@@ -42,6 +42,7 @@
 * [[Implement Stack Using Queue]]
 * [[Moving Average from Data Stream]]
 * [[Number of Students Unable to Eat Lunch]]
+* [[New UMPIRE Problem: Queues]]
 
 ## Heaps
 
