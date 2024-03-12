@@ -1,7 +1,7 @@
 > "Algorithm Complexity: you need to know Big-O. It's a must. If you struggle with basic big-O complexity analysis, then you are almost guaranteed not to get hired." -- Steve Yegge, "[Get that job at Google]"
 
 ## Introduction
-Big O notation is used to describe the complexity of an algorithm when measuring its _efficiency_, which in this case means _how well the algorithm scales with the size of the dataset_. (Broadly speaking, the process of measuring this type of efficiency is known as "Complexity Analysis," and "Big O" simply refers to the notational system we use to talk about it.) It is important to note that Big O notation represents the _worst case_ scenario: the input for which the function in question would perform least efficiently.
+Big O notation is used to describe the complexity of an algorithm when measuring its _efficiency_, which in this case means _how well the algorithm scales with the size of the dataset_. (Broadly speaking, the process of measuring this type of efficiency is known as "Complexity Analysis," and "Big O" simply refers to the notational system we use to talk about it.) It is important to note that Big O notation represents the _worst case_ scenario - the input for which the function in question would perform least efficiently.
 
 Big O is represented with the following syntax: _O(n)_. The value we're concerned with is between the parentheses and will in most cases include the variable _n_, which denotes the size of the algorithm's input. In most scenarios (i.e., interview problems), the algorithm will be a simple function, and _n_ will typically refer to the size of a collection taken by the function as its input. The value between the parentheses expresses that function's complexity in terms of _n_.
 
