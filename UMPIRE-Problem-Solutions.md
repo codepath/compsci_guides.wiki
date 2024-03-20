@@ -1,5 +1,5 @@
 ## Python Fundamentals
-# [[Leap Year]]
+* [[Leap Year]]
 
 ## Linked Lists
 
