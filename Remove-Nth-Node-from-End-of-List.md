@@ -3,7 +3,7 @@
 * 🔗 **Leetcode Link:** [Remove Nth Node from End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)
 * 💡 **Difficulty:** Medium
 * ⏰ **Time to complete**: 20 mins
-* 🛠️ **Topics**: Linked List, Dummy Node, Two Pointer
+* 🛠️ **Topics**: Linked List, Temp Node, Two Pointer
 * 🗒️ **Similar Questions**: [Delete N Nodes After M Nodes of a Linked List](https://leetcode.com/problems/delete-n-nodes-after-m-nodes-of-a-linked-list/), [Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/), [Swapping Nodes in a Linked List](https://leetcode.com/problems/swapping-nodes-in-a-linked-list/)
 
 ## 1: U-nderstand
@@ -45,7 +45,7 @@ For Linked Lists problems, we want to consider the following approaches:
 
 - Multiple passes over the linked list. If we were able to take multiple passes of the linked list, would that help solve the problem?
   - Do we need to discover the length of the lists? This might be useful when trying to delete a node from the end of the list.
-- Dummy Head. Would using a dummy head as a starting point help simplify our code and handle edge cases?
+- Temp Head. Would using a temp head as a starting point help simplify our code and handle edge cases?
   - Are we restructuring the given lists? Creating a new one? Yes; this could be useful when trying to delete the first node in the list.
 - Two Pointers. If we used two pointers to iterate through list, would that help us solve this problem?
   - Two pointers would be useful in helping us find the node that we're trying to remove, and then allow us to restructure the pointers to "remove" the node from the list.
@@ -57,17 +57,17 @@ For Linked Lists problems, we want to consider the following approaches:
 **General Idea:** Find the nth node and skip it.
 
 ```markdown
-1) Create a dummy node and attach it to the head of the input list.
-2) Initialize 2 pointers, first and second, to point to the dummy node.
+1) Create a temp node and attach it to the head of the input list.
+2) Initialize 2 pointers, first and second, to point to the temp node.
 3) Advance the first pointer so that the gap between the first and second pointers is n nodes
 4) While the first pointer does not equal null move both first and second to maintain the gap and get nth node from the end
 5) Delete the node being pointed to by second.
-6) Return dummy.next
+6) Return temp.next
 ```
 
 **⚠️ Common Mistakes**
 
-- Not recognizing the dummy head technique as useful. The dummy head allows us to easily remove the value at the head of the list.
+- Not recognizing the temp head technique as useful. The temp head allows us to easily remove the value at the head of the list.
 
 - Thinking that you have to replace the nth node to delete it. Usually with linked list problems where we want to delete a node, we end up restructure pointers that point to and from that node to remove it from the list.
 
@@ -78,12 +78,12 @@ For Linked Lists problems, we want to consider the following approaches:
 ```python
 class Solution:
     def removeNthFromEnd(self, head: ListNode, n: int) -> ListNode:
-        # Create a dummy node and attach it to the head of the input list.
-        dummy = ListNode(val=0, next = head)
+        # Create a temp node and attach it to the head of the input list.
+        temp = ListNode(val=0, next = head)
         
-        # Initialize 2 pointers, first and second, to point to the dummy node.
-        first = dummy
-        second = dummy
+        # Initialize 2 pointers, first and second, to point to the temp node.
+        first = temp
+        second = temp
         
         # Advances first pointer so that the gap between first and second is n nodes apart
         for i in range(n+1):
@@ -97,19 +97,19 @@ class Solution:
         # Delete the node being pointed to by second.
         second.next = second.next.next
         
-        # Return dummy.next
-        return dummy.next
+        # Return temp.next
+        return temp.next
 ```
 ```java
 class Solution {
     public ListNode removeNthFromEnd(ListNode head, int n) {
-        // Create a dummy node and attach it to the head of the input list.
-        ListNode dummy = new ListNode(0);
-        dummy.next = head;
+        // Create a temp node and attach it to the head of the input list.
+        ListNode temp = new ListNode(0);
+        temp.next = head;
         
-        // Initialize 2 pointers, first and second, to point to the dummy node
-        ListNode first = dummy;
-        ListNode second = dummy;
+        // Initialize 2 pointers, first and second, to point to the temp node
+        ListNode first = temp;
+        ListNode second = temp;
         
         // Advance the first pointer so that the gap between the first and second pointers is n nodes
         for (int i = 1; i <= n + 1; i++) {
@@ -125,8 +125,8 @@ class Solution {
         // Delete the node being pointed to by second.
         second.next = second.next.next;
         
-        //Return dummy.next
-        return dummy.next;
+        //Return temp.next
+        return temp.next;
     }
 }
 ```
@@ -145,4 +145,4 @@ class Solution {
 Assume `N` represents the number of nodes in the linked list
 
 * **Time Complexity**: `O(N)` because we need to traverse all numbers in linked list
-* **Space Complexity**: `O(1)` because we only needed a dummy node, first node, second node
+* **Space Complexity**: `O(1)` because we only needed a temp node, first node, second node
