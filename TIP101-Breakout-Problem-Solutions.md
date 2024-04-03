@@ -19,3 +19,21 @@
 13. [[Total Sum]]
 14. [[Total Sum in Range]]
 15. [[Negative Numbers]]
+
+#### Problem Set Version 2
+
+1. [[Hello User!]]
+2. [[Calculate Difference]]
+3. [[List Concatenation]]
+4. [[Sleep Assessment]]
+5. [[Calculate Tip]]
+6. [[Rock, Paper, Scissors]]
+7. [[Unscramble and Divide]]
+8. [[Above the Threshold]]
+9. [[Countdown]]
+10. [[Calculate Power]]
+11. [[Length of List]]
+12. [[Calculate Factorial]]
+13. [[Calculate the Squares]]
+14. [[Multiply List]]
+15. [[Count Evens]]
