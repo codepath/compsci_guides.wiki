@@ -7,7 +7,7 @@ Welcome to the fundamental CodePath Computer Science guides on data structures, 
  * [[UMPIRE Interview Strategy]]
  * [[UMPIRE Cheat Sheets]]
  * [[UMPIRE Problem Solutions]]
- * [[TIP101 Breakout Problems Problems]]
+ * [[TIP101 Breakout Problems]]
 <!--- TODO: add this * [[Identifying Problems]]-->
 
 ## Data Structures
