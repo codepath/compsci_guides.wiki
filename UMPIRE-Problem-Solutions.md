@@ -1,6 +1,6 @@
 ## Python Fundamentals
 * [[Leap Year]]
-* [[TIP101 Example Problm]]
+* [[TIP101 Example Problem]]
 
 ## Linked Lists
 
