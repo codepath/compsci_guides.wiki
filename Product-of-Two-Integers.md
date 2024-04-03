@@ -1,3 +1,4 @@
-`def product(a, b):`
-
-> `return a * b`
+```python
+def product(a, b):
+	return a * b
+```
