@@ -1,4 +1,4 @@
 ```python
-def concatenate_array(nums):
+def concatenate_list(nums):
 	return nums * 2
 ```
