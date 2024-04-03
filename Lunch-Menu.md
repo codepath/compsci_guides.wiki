@@ -1,1 +1,3 @@
-`print_menu("🍕")`
+```python
+print_menu("🍕")
+```
