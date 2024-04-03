@@ -4,7 +4,7 @@
 def get_last(lst):
 	if lst:
 		length = len(lst)
-		return lst[length-1]
+		return lst[length - 1]
 	else:
 		return None
 ```
