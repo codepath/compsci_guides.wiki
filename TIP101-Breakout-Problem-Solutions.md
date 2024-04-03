@@ -4,4 +4,4 @@
 
 #### Problem Set Version 1
 
-* [[Problem 1: Hello World!]]
+1. [[Hello World!]]
