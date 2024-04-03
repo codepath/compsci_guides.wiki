@@ -1,7 +1,7 @@
-`def todays_mood():`
+```python
+def todays_mood():
+	mood = "🥱" 
+	print("Today's mood: " + mood )
 
-> `mood = "🥱"`
-
-> `print("Today's mood: " + mood)`
-
-`todays_mood()`
+todays_mood()
+```
