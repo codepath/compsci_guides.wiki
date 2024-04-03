@@ -2,12 +2,6 @@
 
 ### Session A
 
-```markdown
-^^^Problem Set Version 1^^^
-
-Stuff
-
-^^^
-```
+#### Problem Set Version 1
 
 * [[Leap Year]]
