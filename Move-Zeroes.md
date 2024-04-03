@@ -7,7 +7,7 @@ def move_zeroes(nums):
 		
 	zero_count = nums.count(0)
 	for num in range(1, zero_count + 1):
-	result.append(0)
+		result.append(0)
 
     return result
 ```
