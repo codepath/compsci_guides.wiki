@@ -1,7 +1,3 @@
-## Python Fundamentals
-* [[Leap Year]]
-* [[TIP101 Example Problem]]
-
 ## Linked Lists
 
 * [[Reverse a Doubly Linked List]]
