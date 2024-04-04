@@ -1,3 +1,3 @@
-### [[Session A]]
+### [[Unit 2 Session A]]
 
-### [[Session B]]
+### [[Unit 2 Session B]]
