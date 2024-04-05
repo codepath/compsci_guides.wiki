@@ -11,7 +11,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Put the lines of code in order to write and call a function that prints a message.
+**General Idea:** Make a function that prints an emoji representing today's mood.
 
 ```markdown
 1) Create a new function by writing a function signature
