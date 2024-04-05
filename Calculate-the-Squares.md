@@ -4,6 +4,9 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
+- Can the list be empty?
+  - Yes.  In that case, your function should return an empty list.
+
 ## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
