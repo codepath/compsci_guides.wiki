@@ -7,7 +7,7 @@
 - Will the input always be an integer?
   - Yes.
 - Should the function print anything out?
-  - No, it should return the answer as a string.
+  - Yes.
   
 ## P-lan
 
