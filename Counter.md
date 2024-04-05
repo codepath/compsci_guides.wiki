@@ -11,7 +11,7 @@
 **General Idea:** Create a function to count from 1 to `stop`.
 
 ```markdown
-1) Create a new function with a parameter for the `stop` value
+1) Create a new function with a parameter for the stop value
 2) For each number between 1 and stop + 1, print that value
 ```
 
