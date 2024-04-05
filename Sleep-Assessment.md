@@ -1,3 +1,27 @@
+*[[Unit 1 Session A]]*
+
+## U-nderstand
+ 
+> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
+
+- Will the input always be an integer?
+  - Yes.
+- Should the function print anything out?
+  - No, it should return the answer as a string.
+  
+## P-lan
+
+> **Plan** the solution with appropriate visualizations and pseudocode.
+
+**General Idea:** Print out a result based on how many hours the user slept.
+
+```markdown
+1) Create a new function with a parameter representing the hours slept
+2) Check if the number of hours meets each category.  If it does, print that result.
+```
+
+## I-mplement
+
 ```python
 def sleep_assessment(hours):
 	if hours < 8:
