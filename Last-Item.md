@@ -11,7 +11,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Create a function to safely get the first element of a list.
+**General Idea:** Create a function to safely get the last element of a list.
 
 
 ```markdown
