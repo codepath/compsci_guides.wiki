@@ -1,3 +1,30 @@
+*[[Unit 1 Session A]]*
+
+## U-nderstand
+ 
+> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
+
+- Will the list always contain only numbers?
+  - Yes.
+- Can the list be empty?
+  - Yes.
+
+## P-lan
+
+> **Plan** the solution with appropriate visualizations and pseudocode.
+
+**General Idea:** Loop through a list, keep track of all elements larger than a threshold value.
+
+```markdown
+1) Create a function with parameters for the "list" and "threshold"
+2) Make an empty list to store "results"
+3) Loop through the input list
+  a) If the element is larger than the threshold, add it to the results list
+4) Return the results list
+```
+
+## I-mplement
+
 ```python
 def above_threshold(lst, threshold):
 	result = []
