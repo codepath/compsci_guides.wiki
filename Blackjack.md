@@ -13,7 +13,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Return "adult" if the provided number is over 18, and "child" otherwise.
+**General Idea:** Given a points total, print out the Blackjack game result.
 
 ```markdown
 1) Set up the function:
