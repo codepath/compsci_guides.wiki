@@ -13,15 +13,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Put the lines of code in order to write and call a function that prints a message.
-
-```markdown
-1) Call the provided function, passing in a food item.
-```
-
-**⚠️ Common Mistakes**
-
-- Emojis are considered characters by python, and thus need to be put in quote-marks, like strings.
+**General Idea:** Use the provided function to print out an emoji representing today's lunch.
 
 ## I-mplement
 
