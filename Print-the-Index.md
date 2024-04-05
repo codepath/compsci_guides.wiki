@@ -22,4 +22,4 @@
 ```
 
 - Q: *What if I used a counter variable?* 
-- A: *While this solution will also work, the extra variable takes up unnecessary space in memory.  Using range(len(LIST)) is the more efficient way to solve the problem.*
+- A: *While this solution will also work, the extra variable takes up unnecessary space in memory.  Using `range(len(LIST))` is the more efficient way to solve the problem in Python.*
