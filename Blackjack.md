@@ -1,3 +1,30 @@
+*[[Unit 1 Session A]]*
+
+## U-nderstand
+ 
+> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
+
+- Will the input always be an integer?
+  - Yes.
+- Should the function print anything out?
+  - Yes, print the results from inside the function.
+  
+## P-lan
+
+> **Plan** the solution with appropriate visualizations and pseudocode.
+
+**General Idea:** Return "adult" if the provided number is over 18, and "child" otherwise.
+
+```markdown
+1) Set up the function:
+  a) Create a new function with a parameter representing the score
+  b) Check each condition and print the appropriate result
+2) Test the function for all possible results by:
+  a) Calling the function
+```
+
+## I-mplement
+
 ```python
 def blackjack(score):
 	if score < 17:
