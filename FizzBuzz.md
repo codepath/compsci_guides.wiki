@@ -40,7 +40,7 @@ def fizzbuzz(n):
             print(i)
 ```
 
-Alternatively, we can simplify, using the fact that for a number to be divisible by BOTH 3 AND 5, it must be divisible by their product, 15:
+Alternative solution:
 
 ```python
 def fizzbuzz(n):
