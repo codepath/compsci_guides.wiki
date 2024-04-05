@@ -1,3 +1,21 @@
+*[[Unit 1 Session B]]*
+
+## U-nderstand
+ 
+> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
+  
+## P-lan
+
+> **Plan** the solution with appropriate visualizations and pseudocode.
+
+**General Idea:** Loop from 5 to 100, stepping up by 5 each time.
+
+**⚠️ Common Mistakes**
+
+- Make sure your loop doesn't exclude the last value (100).  
+
+## I-mplement
+
 ```python
 # Output:
 # 5
