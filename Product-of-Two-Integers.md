@@ -4,14 +4,14 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
-- Do I need to modify the provided function?
-  - No.
+- Can I assume both inputs will always be integers?
+  - Yes.
   
 ## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Use the product function to calculate a product, save it to a variable, then print that to the console.
+**General Idea:** Implement a function to calculate a product, then return the result.
 
 ## I-mplement
 
