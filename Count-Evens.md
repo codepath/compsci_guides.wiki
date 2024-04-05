@@ -18,14 +18,14 @@
 ```markdown
 1) Create a count variable with an initial count of zero
 2) For each element in the list
-  a) Check if the number is even (divisible by 2)
+  a) Check if the number is even
   b) If so, increment the count by 1
 3) Return the count
 ```
 
 **⚠️ Common Mistakes**
 
-- A number is even when it is evenly divisible by zero.  How can we check that in python?
+- A number is even when it is evenly divisible by two.  How can we check that in python?
 
 ## I-mplement
 
