@@ -13,14 +13,12 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Return "adult" if the provided number is over 18, and "child" otherwise.
+**General Idea:** Print out what time it is based on the current hour
 
 ```markdown
 1) Set up the function:
   a) Create a new function with a parameter representing the hour
-  b) If it's taco time, return the appropriate string
-  c) If it's peanut butter jelly time, return the appropriate string
-  d) Otherwise, it must be nap time!  Return the appropriate string
+  b) Check for each time, and if it matches, return the appropriate string
 2) Test the function for all possible results by:
   a) Calling the function and saving the result to a variable
   b) Printing out the result.
