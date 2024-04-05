@@ -18,9 +18,9 @@
 ```markdown
 1) Create a count variable with an initial count of zero
 2) For each element in the list
-  a) Check if the number is even (divisible by 2
-  b) add the squared value to the result list
-3) Return the result list
+  a) Check if the number is even (divisible by 2)
+  b) If so, increment the count by 1
+3) Return the count
 ```
 
 **⚠️ Common Mistakes**
