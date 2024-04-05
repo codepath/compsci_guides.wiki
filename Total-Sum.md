@@ -4,8 +4,8 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
-- Should the function print anything?
-  - No. Only return the final sum.
+- Will `stop` always be a positive integer?
+  - Yes.
 
 ## P-lan
 
