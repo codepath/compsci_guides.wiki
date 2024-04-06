@@ -1,3 +1,20 @@
+*[[Unit 1 Session B]]*
+
+## U-nderstand
+ 
+> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
+  
+- Will the number always be an integer?
+  - Yes.
+
+## P-lan
+
+> **Plan** the solution with appropriate visualizations and pseudocode.
+
+**General Idea:** Loop from 1 to 10, and print the result of multiplying by `n` each time.
+
+## I-mplement
+
 ```python
 def multiplication_table(n):
 	for multiplicand in range(1, 11):
