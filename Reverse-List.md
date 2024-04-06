@@ -1,4 +1,4 @@
-*[[Unit 1 Session X]]*
+*[[Unit 1 Session B]]*
 
 ## U-nderstand
  
@@ -10,38 +10,17 @@
 
 **General Idea:** Create a reversed list by looping through each element and adding them to the beginning of another list.
 
-*Tip*: To visualize this strategy, it might help to try imagining that you have a stack of papers that you need to put in reverse order:
-
-```
-A <- top/start
-B
-C
-D <- bottom/end
-```
-
-- First, you pick up the top sheet A and start a new pile.
-
-```
-B <- top/start
-C
-D <- bottom/end          A <- top/start AND bottom/end
-```
-
-- Next, you move B over to the new stack -- and **insert it** at the **start** of the new list.
-
-```
-C <- top/start           B <- top/start
-D <- bottom/end          A <- bottom/end
-```
-
-
 ```markdown
-1) TODO
+1) Create a new list to hold the reversed values
+2) Loop through each value in the original list
+  a) Add each value to the BEGINNING of the new list
+3) Return the new list
 ```
 
 **⚠️ Common Mistakes**
 
-- 
+- To visualize this strategy, it might help to try drawing out an example.
+  - You've most likely reversed a "list" using this strategy in real life.  For example, have you ever had to reverse the order of a stack of papers?  How did you do it?
 
 ## I-mplement
 
