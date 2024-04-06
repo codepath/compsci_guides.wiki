@@ -13,6 +13,10 @@
 
 **General Idea:** Loop from 1 to 10, and print the result of multiplying by `n` each time.
 
+**⚠️ Common Mistakes**
+
+- Make sure your loop doesn't exclude the last value (10).  
+
 ## I-mplement
 
 ```python
