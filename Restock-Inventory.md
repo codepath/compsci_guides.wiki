@@ -4,8 +4,10 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
-- Q
-  - A
+- If the restock list is empty, should I return the unchanged inventory?
+  - Yes.
+- If the inventory is empty, what should happen?
+  - All restock items would be added to the inventory.
 
 ## P-lan
 
