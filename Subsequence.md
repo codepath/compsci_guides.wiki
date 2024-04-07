@@ -17,15 +17,11 @@
 1) First, make a variable to keep track of our current sequence entry
 2) Initialize the sequence_index variable to 0
 3) Loop through the number array, and each time:
-  a) Check if sequence_index is a valid index for sequence
-  b) If the index is invalid, we've reached the end of the
-     sequence and can return True
-  c) If the index is still valid, compare the value at that
-     index to the current array value
-       i) If it matches, we found the element, and can
-          increment sequence by 1
-4) If the loop finishes without returning True, we ran out of numbers
-   to search, so return False
+  a) If sequence_index is invalid, we've found everything, return True
+  b) If sequence_index is valid, compare the value at sequence_index to
+     the current loop value
+       i) If it matches, we can increment sequence_index by 1
+4) If the loop finishes, we ran out of numbers, so return False
 ```
 
 ## I-mplement
