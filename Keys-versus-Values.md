@@ -21,10 +21,6 @@
 3) Check which is larger, and print the result accordingly
 ```
 
-**⚠️ Common Mistakes**
-
-- 
-
 ## I-mplement
 
 ```python
