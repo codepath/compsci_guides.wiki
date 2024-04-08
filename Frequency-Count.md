@@ -34,7 +34,7 @@ def count_occurrences(arr):
 	    if num in frequency_map[num]:
 		frequency_map[num] += 1
 	    else:
-	        frequency_map = 1
+	        frequency_map[num] = 1
     return frequency_map
 ```
 
@@ -45,7 +45,7 @@ def count_occurrences(arr):
     frequency_map = {}
     for num in arr:
 	    if num not in frequency_map[num]:
-                frequency_map = 0
+                frequency_map[num] = 0
 	    frequency_map[num] += 1
     return frequency_map
 ```
