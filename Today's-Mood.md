@@ -6,6 +6,9 @@
 
 - Should the function always print the same mood?
   - Yes.
+- Should the mood be updated inside the function definition or passed as a parameter
+  - The mood variable is set inside the function definition
+
    
 ## P-lan
 
