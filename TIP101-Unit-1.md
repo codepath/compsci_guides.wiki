@@ -1,5 +1,5 @@
 *Part of [[TIP101 Breakout Problem Solutions]]*
 
-### [[Unit 1 Session A]]
+### [[Unit 1 Session 1]]
 
-### [[Unit 1 Session B]]
+### [[Unit 1 Session 2]]
