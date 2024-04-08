@@ -22,10 +22,6 @@
 3) Never found anything, so return None
 ```
 
-**⚠️ Common Mistakes**
-
-- 
-
 ## I-mplement
 
 ```python
