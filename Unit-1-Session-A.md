@@ -1,6 +1,6 @@
 *Part of [[TIP101 Unit 1]]*
 
-### [🔗 Problem Sets](https://courses.codepath.org/courses/tip101/unit/1#!session_one)
+### [🔗 Problem Statements](https://courses.codepath.org/courses/tip101/unit/1#!session_one)
 
 #### Problem Set Version 1
 
