@@ -1,6 +1,4 @@
-*[[Unit 1 Session A]]*
-
-### [🔗 Problem Description](https://courses.codepath.org/courses/tip101/unit/1#!session_one)
+*[[Unit 1 Session A]] (Click for link to problem statements)*
 
 ## U-nderstand
  
