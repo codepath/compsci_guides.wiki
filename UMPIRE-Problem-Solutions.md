@@ -65,7 +65,6 @@
 * [[Roman to Integer]]
 * [[Destination City]]
 * [[Number of Arithmetic Triplets]]
-* [[Testing-New-Page-1-23-24]]
 
 
 ## Arrays and Strings
