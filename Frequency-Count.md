@@ -1,4 +1,4 @@
-*[[Unit 2 Session B]] (Click for link to problem statements)*
+*[[Unit 2 Session 2]] (Click for link to problem statements)*
 
 ## U-nderstand
  
