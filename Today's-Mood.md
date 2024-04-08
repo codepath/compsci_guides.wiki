@@ -8,6 +8,8 @@
   - Yes.
 - Should the mood variable be updated inside the function definition or passed as a parameter
   - The mood variable is set inside the function definition
+- Does the function require any parameters when being called?
+  - No, the function does not require any parameters as indicated by the lack of a variable name in the signature todays_mood()
 
    
 ## P-lan
