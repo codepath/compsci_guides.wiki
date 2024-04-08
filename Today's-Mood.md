@@ -1,4 +1,4 @@
-*[[Unit 1 Session A]]*
+*[[Unit 1 Session A - Click for link to problem descriptions]]*
 
 ## U-nderstand
  
