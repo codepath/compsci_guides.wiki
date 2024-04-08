@@ -2,7 +2,7 @@
 
 ### [🔗 Problem Statements](https://courses.codepath.org/courses/tip101/unit/1#!session_one)
 
-#### Problem Set Version 1
+#### Problem Set Version 1 (Solutions Only)
 
 1. [[Hello World!]]
 2. [[Today's Mood]]
@@ -20,7 +20,7 @@
 14. [[Total Sum in Range]]
 15. [[Negative Numbers]]
 
-#### Problem Set Version 2
+#### Problem Set Version 2 (Solutions Only)
 
 1. [[Hello User!]]
 2. [[Calculate Difference]]
