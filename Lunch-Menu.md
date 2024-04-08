@@ -8,6 +8,8 @@
   - No.  It should print whatever food item was used when the function was called.
 - Does it matter which emoji I use?
   - Not really, but the output will make more sense if you use a food emoji.
+- Should the variable menu be set inside of the function definition or passed as a parameter?
+  - The menu item is passed as a parameter and does not need to be defined inside the function definition.
    
 ## P-lan
 
