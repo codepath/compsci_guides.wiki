@@ -1,0 +1,19 @@
+{
+  "default": false,
+  "line-length": false,
+  "MD005": true,
+  "MD007": true,
+  "MD022": true,
+  "MD028": true,
+  "MD029": true,
+  "MD031": true,
+  "MD032": false,
+  "MD033": {
+    "allowed_elements": [
+      "img", "b", "div", "br", "kbd", "a", "iframe", "span", "li", "ul", "details", "summary", "pow", "sup", "strong", "code"
+    ]
+  },
+  "MD034": false,
+  "MD040": true,
+  "MD042": true
+}

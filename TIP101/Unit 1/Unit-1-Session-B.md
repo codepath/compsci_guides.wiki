@@ -1,5 +1,7 @@
 *Part of [[TIP101 Unit 1]]*
 
+### [🔗 Problem Statements](https://courses.codepath.org/courses/tip101/unit/1#!session_two)
+
 #### Problem Set Version 1
 
 1. [[Print List]]
