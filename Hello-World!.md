@@ -1,5 +1,7 @@
 *[[Unit 1 Session A]]*
 
+### [🔗 Problem Description](https://courses.codepath.org/courses/tip101/unit/1#!session_one)
+
 ## U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
