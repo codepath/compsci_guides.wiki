@@ -15,7 +15,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Use the provided function to print out an emoji representing today's lunch.
+**General Idea:** Use the provided function to print out an emoji representing today's lunch. The function is already defined for you, so your job is to call it and give it the menu item you'd like.
 
 ## I-mplement
 
