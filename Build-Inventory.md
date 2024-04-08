@@ -4,7 +4,7 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
-- What if product_names and product_prices are both empty?
+- What if `product_names` and `product_prices` are both empty?
   - In this case, return an empty dict.
 
 ## P-lan
