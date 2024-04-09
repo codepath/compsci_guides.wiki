@@ -33,13 +33,9 @@ Welcome to the fundamental CodePath Computer Science guides on data structures, 
 ## Algorithms
 
  * [[Backtracking]]
- * [[Bit Manipulation]]
  * [[Dynamic Programming]]
  * [[Greedy Algorithms]]
    * [[Scheduling Meeting Rooms]]
  * [[Sorting Algorithms]]
    * [[Sorting colors]]
 
-## System Design
-
- * [[Introduction to System Design]]
