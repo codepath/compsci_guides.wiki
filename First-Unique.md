@@ -1,4 +1,4 @@
-*[[Unit 3 Session X]] (Click for link to problem statements)*
+*[[Unit 3 Session 1]] (Click for link to problem statements)*
 
 ## U-nderstand
  
@@ -11,7 +11,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** TODO
+**General Idea:** Use a dictionary to track character occurrences.
 
 ```markdown
 1) First, create a dictionary to track character occurrences
