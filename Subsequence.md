@@ -15,11 +15,11 @@
 
 ```markdown
 1) Start at the beginning of the sequence (second list)
-3) Loop through the first list, and each time:
+2) Loop through the first list, and each time:
   a) If we are out of numbers in the sequence, return true
   b) Otherwise, if the current sequence value matches,
      move on to the next sequence index
-4) If the loop finishes, we didn't match them all, so return false
+3) If the loop finishes, we didn't match them all, so return false
 ```
 
 ## I-mplement
