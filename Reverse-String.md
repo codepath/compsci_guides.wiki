@@ -11,7 +11,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Use the step parameter to slice the entire string in reverse order.
+**General Idea:** Slice the entire string in reverse order.
 
 ```markdown
 1) Return a slicing of the entire input string, but with a negated step parameter
