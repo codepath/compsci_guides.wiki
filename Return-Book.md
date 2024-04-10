@@ -4,22 +4,16 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
-- Q
-  - A
-
 ## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** TODO
+**General Idea:** Check if the book is already in the dictionary, add them if not, then increment their quantity by 1.
 
 ```markdown
-1) TODO
+1) If the book is a key in the dict, increment the value by 1
+2) Otherwise, map book -> 1 in the dict
 ```
-
-**⚠️ Common Mistakes**
-
-- 
 
 ## I-mplement
 
