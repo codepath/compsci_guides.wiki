@@ -4,8 +4,8 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
-- Q
-  - A
+- Why does the `i < j` thing matter?
+  - It prevents you from counting the same pair twice! 
 
 ## P-lan
 
@@ -14,12 +14,19 @@
 **General Idea:** First, find out how many of each element are in the list.  Then calculate how many possible pairs can exist for each value, and add these up.
 
 ```markdown
-1) First, create a frequency map for the list (
+1) First, create a frequency map for the list*
+2) Create a variable to hold pairs, initialized to 0
+3) For each value in our frequency map:
+  a) Calculate the possible pairs for that value
+  b) Add the possible pairs to our pairs variable
+4) Return the total number of pairs
 ```
+* see [[Frequency Count]] for psuedocode
 
 **⚠️ Common Mistakes**
 
-- 
+- You will need to use a Combination Formula for this problem.  If you're not brushed up on statistics, try looking up "n choose 2 formula". 
+
 
 ## I-mplement
 
