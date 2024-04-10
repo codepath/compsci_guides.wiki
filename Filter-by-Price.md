@@ -17,10 +17,10 @@
 1) Create an empty list to store keys to remove
 2) Loop through the keys of the items dict
   a) If the price for that key is below threshold, add to list
-3) Loop through the list of items to remove
+3) If the list of items to remove is empty, return None
+4) Loop through the list of items to remove
   a) For each item, remove the dictionary entry for that key
-4) If the list of items to remove is empty, return None
-5) Otherwise, return the list of items to remove
+5) Return the list of items to remove
 ```
 
 **⚠️ Common Mistakes**
