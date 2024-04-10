@@ -5,7 +5,7 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - What if there are only repeated characters?
-  - In this case, return -1
+  - In this case, return -1.
 
 ## P-lan
 
