@@ -27,7 +27,7 @@
 1. [[Return Book]]
 2. [[Dictionary Difference]]
 3. [[Take from Stock]]
-4. [[Same Frequency]]
+4. [[Group By Frequency]]
 5. [[No Duplicates Allowed]]
 6. [[First Repeating Element]]
 7. [[Target Sum]]
