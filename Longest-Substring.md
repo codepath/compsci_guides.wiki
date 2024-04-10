@@ -4,8 +4,8 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
-- Q
-  - A
+- What if there are only repeated characters?
+  - In this case, the longest substring would end up being 0.
 
 ## P-lan
 
