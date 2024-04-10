@@ -17,7 +17,7 @@
 2. [[Remove Char]]
 3. [[Count Vowels]]
 4. [[Reverse Sentence]]
-5. [[]String Compression]
+5. [[String Compression]]
 6. [[Needle in a Haystack]]
 
 #### Problem Set Version 3
