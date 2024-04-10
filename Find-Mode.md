@@ -25,10 +25,6 @@
 4) Return the most_frequent 
 ```
 
-**⚠️ Common Mistakes**
-
-- 
-
 ## I-mplement
 
 ```python
