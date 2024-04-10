@@ -23,10 +23,6 @@
 3) Return maxLength
 ```
 
-**⚠️ Common Mistakes**
-
-- 
-
 ## I-mplement
 
 ```python
