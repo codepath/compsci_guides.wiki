@@ -4,9 +4,6 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
-- 
-  - A
-
 ## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
@@ -14,12 +11,15 @@
 **General Idea:** TODO
 
 ```markdown
-1) TODO
+1) First, create a frequency map for the list¹
+2) Next, create an empty dict to hold our inverted map
+3) Loop through each num, frequency in frequency map:
+  a) If the frequency is not in inverted map
+    i) Map it to an empty list
+  b) Add the num to the inverted dict's list for that frequency
+4) Return the inverted map
 ```
-
-**⚠️ Common Mistakes**
-
-- 
+*¹ see [[Frequency Count]] for psuedocode*
 
 ## I-mplement
 
