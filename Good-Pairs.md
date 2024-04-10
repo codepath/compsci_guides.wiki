@@ -14,14 +14,14 @@
 **General Idea:** First, find out how many of each element are in the list.  Then calculate how many possible pairs can exist for each value, and add these up.
 
 ```markdown
-1) First, create a frequency map for the list*
+1) First, create a frequency map for the list¹
 2) Create a variable to hold pairs, initialized to 0
 3) For each value in our frequency map:
   a) Calculate the possible pairs for that value
   b) Add the possible pairs to our pairs variable
 4) Return the total number of pairs
 ```
-* see [[Frequency Count]] for psuedocode
+*¹ see [[Frequency Count]] for psuedocode*
 
 **⚠️ Common Mistakes**
 
