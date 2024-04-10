@@ -4,9 +4,9 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
-- Do I need to return anything different to distinguish between an increasing and decreasing array?
+- Do I need to return anything different to distinguish between an increasing and decreasing list?
   - No.  In both cases, your function should return `True`.
-- What if the array is empty?
+- What if the list is empty?
   - In this case, return True.
 
 ## P-lan
@@ -16,8 +16,8 @@
 **General Idea:** Loop through each element in the list, and keep track of whether it consistently increases or descreases.
 
 ```markdown
-1) By default, assume the array is both increasing AND decreasing
-2) Loop through each index in the array, starting at index 1
+1) By default, assume the list is both increasing AND decreasing
+2) Loop through each index in the list, starting at index 1
   a) Compare the current value to the previous value
       i) If previous < current, decreasing must be False
      ii) If previous > current, increasing must be False

@@ -51,7 +51,7 @@ def find_min_index_of_repeating(nums):
     first_occurrence = {}
     min_index = None  # Initialize min_index to infinity
     
-    # Traverse the array from right to left to ensure the minimum index of the first repeating element is found
+    # Traverse the list from right to left to ensure the minimum index of the first repeating element is found
     for i in range(len(nums)-1, -1, -1):
         if nums[i] in first_occurrence:
             # If the element is found in the dictionary, update min_index if necessary

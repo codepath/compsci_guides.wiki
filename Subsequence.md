@@ -25,9 +25,9 @@
 ## I-mplement
 
 ```python
-def is_subsequence(array, sequence):
+def is_subsequence(lst, sequence):
     seq_idx = 0
-    for num in array:
+    for num in lst:
         if seq_idx == len(sequence):
             return True
         if sequence[seq_idx] == num:

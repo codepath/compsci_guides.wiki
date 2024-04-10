@@ -4,20 +4,20 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
-- Will the array ever be empty?
+- Will the list ever be empty?
   - No.  You can assume it has at least 2 numbers.
-- Will the array ever have an odd number of entries?
+- Will the list ever have an odd number of entries?
   - No.
 
 ## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** In order to be able to make pairs, every element in the array most occur an even number of times.  Use a frequency map to check for that!
+**General Idea:** In order to be able to make pairs, every element in the list most occur an even number of times.  Use a frequency map to check for that!
 
 ```markdown
 1) Create an empty dict for the frequency map
-2) For each num in the array:
+2) For each num in the list:
   a) Add 1 to the current frequency map value (default to 0)
 3) For each count in the frequency map values:
   a) If the count is odd, return False

@@ -11,7 +11,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** First, sort the array from smallest to largest.  When sorted, the lowest index a value appears at will ALSO be the number of elements smaller.  Finally, put the results back in the original order.
+**General Idea:** First, sort the list from smallest to largest.  When sorted, the lowest index a value appears at will ALSO be the number of elements smaller.  Finally, put the results back in the original order.
 
 ```markdown
 1) Create a sorted copy of the nums list

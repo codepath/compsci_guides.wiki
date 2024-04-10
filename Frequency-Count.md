@@ -1,7 +1,7 @@
 *[[Unit 2 Session 2]] (Click for link to problem statements)*
 
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - What type should my function output be?
@@ -28,24 +28,24 @@
 ## I-mplement
 
 ```python
-def count_occurrences(arr):
+def count_occurrences(nums):
     frequency_map = {}
-    for num in arr:
-	    if num in frequency_map[num]:
-		frequency_map[num] += 1
-	    else:
-	        frequency_map[num] = 1
+    for num in nums:
+        if num in frequency_map[num]:
+            frequency_map[num] += 1
+        else:
+            frequency_map[num] = 1
     return frequency_map
 ```
 
 *Alternative Solution*
 
 ```python
-def count_occurrences(arr):
+def count_occurrences(nums):
     frequency_map = {}
-    for num in arr:
-	    if num not in frequency_map[num]:
-                frequency_map[num] = 0
-	    frequency_map[num] += 1
+    for num in nums:
+        if num not in frequency_map[num]:
+            frequency_map[num] = 0
+        frequency_map[num] += 1
     return frequency_map
 ```
