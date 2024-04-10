@@ -8,7 +8,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** TODO
+**General Idea:** Create a frequency map, then create an inverted version -- so the frequencies are KEYS and the values are a list of nums with that frequency.
 
 ```markdown
 1) First, create a frequency map for the list¹
