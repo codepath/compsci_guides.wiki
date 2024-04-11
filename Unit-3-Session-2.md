@@ -4,27 +4,27 @@
 
 #### Problem Set Version 1
 
-1. [[Calling Mississippi]]
-2. [[Swap Ends]]
-3. [[Is Pangram]]
-4. [[Reverse String]]
-5. [[First Unique]]
-6. [[Minimum Distance]]
+1. [[Sum of Strings]]
+2. [[Remove Duplicates]]
+3. [[Reverse Letters]]
+4. [[Longest Substring]]
+5. [[Teemo's Attack]]
+6. [[List Intersection]]
 
 #### Problem Set Version 2
 
-1. [[Perfect Match]]
-2. [[Remove Char]]
-3. [[Count Vowels]]
-4. [[Reverse Sentence]]
-5. [[String Compression]]
-6. [[Needle in a Haystack]]
+1. [[]]
+2. [[]]
+3. [[]]
+4. [[]]
+5. [[]]
+6. [[]]
 
 #### Problem Set Version 3
 
-1. [[Choose Your Pokemon]]
-2. [[Rotate Left]]
-3. [[First Duplicate]]
-4. [[Find the Imposter]]
-5. [[Longest Substring]]
-6. [[Roman to Integer]]
+1. [[]]
+2. [[]]
+3. [[]]
+4. [[]]
+5. [[]]
+6. [[]]
