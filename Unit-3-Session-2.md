@@ -7,7 +7,7 @@
 1. [[Sum of Strings]]
 2. [[Remove Duplicates]]
 3. [[Reverse Letters]]
-4. [[Longest Substring]]
+4. [[Longest Uniform Substring]]
 5. [[Teemo's Attack]]
 6. [[List Intersection]]
 
