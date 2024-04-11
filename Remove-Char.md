@@ -16,7 +16,7 @@
 ```markdown
 1) Slice the string from the beginning up to the index n
 2) Slice the string from the index after n to the end
-3) Return these two components added together in the order: beginning, end
+3) Return these two components added together in the order: first, last
 ```
 
 ## I-mplement
