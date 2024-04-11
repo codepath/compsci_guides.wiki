@@ -11,7 +11,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** TODO
+**General Idea:** Loop through the list and remove any duplicates found in the process.
 
 ```markdown
 1) Check if the input list is empty, and return an empty list if so.
