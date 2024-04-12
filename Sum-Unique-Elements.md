@@ -16,12 +16,15 @@
 **General Idea:** Create a frequency map of elements across both lists, then add up any element in `lst1` with a frequency of 1.
 
 ```markdown
-1) TODO
+1) Create a frequency map¹ for all elements across both lists
+2) For each element in lst1, if the frequency is 1, add to sum
+3) Return the sum
 ```
+*¹ see [[Frequency Count]] for psuedocode*
 
 **⚠️ Common Mistakes**
 
-- 
+- Two separate frequency maps will slow down your solution -- how can you do it with just one?
 
 ## I-mplement
 
