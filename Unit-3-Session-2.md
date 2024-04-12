@@ -13,12 +13,12 @@
 
 #### Problem Set Version 2
 
-1. [[]]
-2. [[]]
-3. [[]]
-4. [[]]
-5. [[]]
-6. [[]]
+1. [[String to Integer]]
+2. [[Delete Minimum]]
+3. [[Longest Common Prefix]]
+4. [[Consecutive Characters]]
+5. [[Partition Labels]]
+6. [[Interleave Lists]]
 
 #### Problem Set Version 3
 
