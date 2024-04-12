@@ -9,7 +9,7 @@
 3. [[Reverse Letters]]
 4. [[Longest Uniform Substring]]
 5. [[Teemo's Attack]]
-6. [[List Intersection]]
+6. [[Sum Unique]]
 
 #### Problem Set Version 2
 
