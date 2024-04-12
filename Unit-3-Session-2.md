@@ -24,7 +24,7 @@
 
 1. [[Remove Vowels]]
 2. [[Missing Integer]]
-3. [[Word Pattern]]
+3. [[Word Follows Pattern]]
 4. [[Binary Substrings]]
 5. [[Exclusive Elements]]
 6. [[Flowerbed]]
