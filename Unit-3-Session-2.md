@@ -22,9 +22,9 @@
 
 #### Problem Set Version 3
 
-1. [[]]
-2. [[]]
-3. [[]]
-4. [[]]
-5. [[]]
-6. [[]]
+1. [[Remove Vowels]]
+2. [[Missing Integer]]
+3. [[Word Pattern]]
+4. [[Binary Substrings]]
+5. [[Exclusive Elements]]
+6. [[Flowerbed]]
