@@ -26,8 +26,8 @@
 
 **⚠️ Common Mistakes**
 
-- Forgetting to handle edge cases where base is 1 or limit is less than base.
-- Incorrectly updating the power or misplacing the increment of exponent
+- Forgetting to handle edge cases where `base` is 1 or `limit` is less than `base`.
+- Incorrectly updating the `power` or misplacing the increment of `exponent`.
 
 ## I-mplement
 
