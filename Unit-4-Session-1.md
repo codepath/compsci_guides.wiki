@@ -4,8 +4,8 @@
 
 #### Problem Set Version 1
 
-1. [[]]
-2. [[]]
+1. [[Prime Number]]
+2. [[2-Pointer Reverse List]]
 3. [[]]
 4. [[]]
 5. [[]]
