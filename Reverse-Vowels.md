@@ -2,7 +2,7 @@
 
 ## U-nderstand
  
-> **Understand** what the interviewer is asking for by identifying key aspects of the problem.
+> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Are we considering both uppercase and lowercase vowels?
   - Yes, both cases should be considered.
@@ -11,7 +11,7 @@
 
 ## P-lan
 
-> **Plan** the solution with pseudocode before coding.
+> **Plan** the solution with appropriate visualizations and pseudocode.
 
 **General Idea:** Identify vowels using a helper function, then use two pointers to swap the vowels from both ends towards the middle.
 
