@@ -24,8 +24,8 @@
 
 **⚠️ Common Mistakes**
 
-- Forgetting to exclude n itself from its list of divisors.
-- Not handling the case when n is less than or equal to 1 correctly. 
+- Forgetting to exclude `n` itself from its list of divisors.
+- Not handling the case when `n` is less than or equal to 1 correctly. 
 
 ## I-mplement
 
