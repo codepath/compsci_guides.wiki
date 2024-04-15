@@ -2,7 +2,7 @@
 
 ## U-nderstand
  
-> **Understand** what the interviewer is asking for by analyzing the requirements of the problem.
+> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - What do we do if there are multiple pairs that could work but we only need one?
   - Since the problem guarantees exactly one solution, this situation will not occur.
