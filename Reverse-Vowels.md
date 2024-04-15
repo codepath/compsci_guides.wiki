@@ -13,41 +13,52 @@
 
 > **Plan** the solution with pseudocode before coding.
 
-**General Idea:** Use two pointers to locate vowels from both ends of the string and swap them until they meet.
+**General Idea:** Identify vowels using a helper function, then use two pointers to swap the vowels from both ends towards the middle.
 
 ```markdown
-1) Convert the string into a list to enable in-place swaps.
-2) Set up two pointers, one starting at the beginning (`left`) and the other at the end (`right`) of the list.
-3) While `left` pointer is less than `right` pointer:
-  a) Move `left` pointer rightward until it points to a vowel.
-  b) Move `right` pointer leftward until it points to a vowel.
-  c) If both pointers point to vowels, swap them and move both pointers towards the center.
-4) Join the list back into a string and return.
+1) Define a helper function `is_vowel` to check if a character is a vowel.
+2) Convert the string to a list for in-place modifications.
+3) Initialize two pointers, `left` at the beginning and `right` at the end of the list.
+4) While `left` pointer is less than `right` pointer:
+  a) Increment `left` until it points to a vowel.
+  b) Decrement `right` until it points to a vowel.
+  c) Swap the characters at `left` and `right`.
+  d) Move both `left` and `right` inward to continue the process.
+5) Convert the list back to a string and return.
 ```
 
 **⚠️ Common Mistakes**
 
 - Skipping characters that are vowels due to incorrect condition checks.
-- Not preserving the position of consonants.
+- Incorrect handling of the two pointers can cause an infinite loop or early termination of the function.
 
 ## I-mplement
 
 ```python
-def make_palindrome(s):
-    # Convert the string to a list to modify characters
-    chars = list(s)
-    left, right = 0, len(s) - 1
+def is_vowel(c):
+    # Check if a character is a vowel (considering both lowercase and uppercase)
+    return c in 'aeiouAEIOU'
+
+def reverse_vowels(s):
+    # Convert the string to a list to modify it in place
+    s_list = list(s)
+    left = 0
+    right = 0 len(s) - 1
 
     while left < right:
-        if chars[left] != chars[right]:
-            # Replace the character at the higher index with the smaller of the two
-            if chars[left] > chars[right]:
-                chars[left] = chars[right]
-            else:
-                chars[right] = chars[left]
-        left += 1
-        right -= 1
+        # Move the left pointer until it points to a vowel
+        while left < right and not is_vowel(s_list[left]):
+            left += 1
+        # Move the right pointer until it points to a vowel
+        while left < right and not is_vowel(s_list[right]):
+            right -= 1
+        # Swap the vowels
+        temp = s_list[left]
+        s_list[left] = s_list[right]
+        s_list[right] = temp
+        left = left + 1
+        right = right - 1
 
-    # Convert the list back to a string
-    return "".join(chars)
+    # Convert the list back into a string
+    return ''.join(s_list)
 ```
