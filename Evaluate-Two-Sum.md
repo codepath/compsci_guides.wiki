@@ -5,7 +5,6 @@
 > **Understand** the complexities of different approaches to the two_sum problem.
 
 - What are the main differences between the two-pointer and dict methods in terms of algorithm efficiency?
-  - The two-pointer approach assumes a sorted list and uses less space, while the dict method is versatile for unsorted lists but uses more space.
 
 ## P-lan
 
