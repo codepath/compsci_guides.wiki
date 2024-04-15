@@ -6,10 +6,10 @@
 
 1. [[Prime Number]]
 2. [[2-Pointer Reverse List]]
-3. [[]]
-4. [[]]
-5. [[]]
-6. [[]]
+3. [[Evaluating Solution]]
+4. [[Move Even Integers]]
+5. [[Palindrome]]
+6. [[Remove Duplicates with O(1)]]
 
 #### Problem Set Version 2
 
