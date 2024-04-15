@@ -2,20 +2,21 @@
 
 ## U-nderstand
  
-> **Understand** what the interviewer is asking for by exploring different solutions and analyzing their complexities.
+> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - What types of efficiency should we be comparing based on?
   - We evaluate both the time and space complexity.
 
 ## P-lan
 
-> **Plan** the solution by analyzing each method's performance.
+> **Plan** the solution with appropriate visualizations and pseudocode.
 
 **Two-pointer method:**
 ```markdown
 - **Time Complexity:** O(n), where `n` is the length of the string. Each comparison reduces the problem size by 2 until the middle is reached.
 - **Space Complexity:** O(1) since we are only using two pointers and no additional data structures.
 ```
+
 **Reverse string method:**
 ```markdown
 - **Time Complexity:** O(n), similar to the two-pointer method, as reversing the string also traverses all characters.

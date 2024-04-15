@@ -11,7 +11,7 @@
 
 ## P-lan
 
-> **Plan** the solution by explaining the logic behind the two-pointer approach, given that the list is sorted.
+> **Plan** the solution with appropriate visualizations and pseudocode.
 
 **General Idea:** Use two pointers to find two numbers that add up to the target by adjusting their positions based on the sum comparison to the target.
 

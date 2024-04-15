@@ -2,13 +2,13 @@
 
 ## U-nderstand
  
-> **Understand** the complexities of different approaches to the two_sum problem.
+> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - What are the main differences between the two-pointer and dict methods in terms of algorithm efficiency?
 
 ## P-lan
 
-> **Plan** the analysis of each solution based on its operational complexity.
+> **Plan** the solution with appropriate visualizations and pseudocode.
 
 **Two-pointer method:**
 ```markdown

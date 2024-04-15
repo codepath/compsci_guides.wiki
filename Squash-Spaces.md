@@ -2,7 +2,7 @@
 
 ## U-nderstand
  
-> **Understand** the function requirements and the specific conditions that need to be handled.
+> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - How should the function deal with spaces between words?
   - The function should reduce consecutive spaces between words to a single space.
@@ -11,7 +11,7 @@
 
 ## P-lan
 
-> **Plan** the solution by explaining the use of two pointers to effectively manage spaces.
+> **Plan** the solution with appropriate visualizations and pseudocode.
 
 **General Idea:** Use a 'left' pointer to write characters to the string and a 'right' pointer to read characters from the original string. Manage spaces carefully to ensure no leading or excessive spaces are included.
 

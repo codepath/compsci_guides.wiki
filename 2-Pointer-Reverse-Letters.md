@@ -2,7 +2,7 @@
 
 ## U-nderstand
  
-> **Understand** the key components of the problem by identifying what needs to be manipulated and what should remain unchanged.
+> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Are numbers or special characters considered as non-letters?
   - Yes, only alphabetic characters should be reversed. Numbers, punctuation, and other special characters should remain in their original positions.
@@ -11,7 +11,7 @@
 
 ## P-lan
 
-> **Plan** the solution using a two-pointer approach, ensuring that only letters are reversed.
+> **Plan** the solution with appropriate visualizations and pseudocode.
 
 **General Idea:** Use two pointers to identify letters from both ends of the string and swap them until they meet in the middle.
 

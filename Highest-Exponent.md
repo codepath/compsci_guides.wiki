@@ -11,7 +11,7 @@
 
 ## P-lan
 
-> **Plan** the solution by outlining the steps needed to achieve the result.
+> **Plan** the solution with appropriate visualizations and pseudocode.
 
 **General Idea:** Start with the smallest exponent and multiply the base until the result exceeds the limit.
 

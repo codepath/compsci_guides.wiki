@@ -2,7 +2,7 @@
 
 ## U-nderstand
  
-> **Understand** the function requirements and the conditions under which the function operates.
+> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - What should happen if the character `ch` does not exist in the string `word`?
   - The function should return the original string unchanged.
@@ -11,7 +11,7 @@
 
 ## P-lan
 
-> **Plan** the solution by outlining the steps to find `ch` and reverse the segment of the string.
+> **Plan** the solution with appropriate visualizations and pseudocode.
 
 **General Idea:** Locate the first occurrence of `ch`, then reverse the segment from the start of the string to this index.
 
