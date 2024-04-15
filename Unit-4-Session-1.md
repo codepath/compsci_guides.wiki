@@ -22,9 +22,9 @@
 
 #### Problem Set Version 3
 
-1. [[]]
-2. [[]]
-3. [[]]
-4. [[]]
-5. [[]]
-6. [[]]
+1. [[Highest Exponent]]
+2. [[2-Pointer Target Sum]]
+3. [[Evaluate Two Sum]]
+4. [[2-Pointer Reverse Letters]]
+5. [[Reverse Prefix]]
+6. [[Squash Spaces]]
