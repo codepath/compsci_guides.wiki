@@ -13,12 +13,12 @@
 
 #### Problem Set Version 2
 
-1. [[]]
-2. [[]]
-3. [[]]
-4. [[]]
-5. [[]]
-6. [[]]
+1. [[Perfect Number]]
+2. [[2-Pointer Palindrome]]
+3. [[Evaluate Palindrome]]
+4. [[Make Palindromes]]
+5. [[Reverse Vowels]]
+6. [[2-Pointer Remove Element]]
 
 #### Problem Set Version 3
 
