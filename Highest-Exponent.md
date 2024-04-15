@@ -2,7 +2,7 @@
 
 ## U-nderstand
  
-> **Understand** what the interviewer is asking for by identifying the core components of the problem.
+> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - What if the base is 1?
   - The exponent can be indefinitely large as any power of 1 is still 1. Handling this edge case is important.
