@@ -2,7 +2,7 @@
 
 ## U-nderstand
  
-> **Understand** what the interviewer is asking for by examining the requirements and possible edge cases.
+> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - How do we handle strings that are already palindromes?
   - No operations are needed; the function should return the string as is.
@@ -11,7 +11,7 @@
 
 ## P-lan
 
-> **Plan** the solution with detailed pseudocode, focusing on achieving the lexicographically smallest palindrome with the minimum operations.
+> **Plan** the solution with appropriate visualizations and pseudocode.
 
 **General Idea:** Use two pointers to compare and adjust characters from the start and end of the string.
 
