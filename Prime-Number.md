@@ -22,7 +22,8 @@
 
 **⚠️ Common Mistakes**
 
-- 
+- Forgetting that all non-prime numbers less than 2 should return False.
+- Forgetting to check for divisibility by the square root of `n` 
 
 ## I-mplement
 
