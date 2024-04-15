@@ -2,7 +2,7 @@
 
 ## U-nderstand
  
-> **Understand** what the interviewer is asking for by clarifying the problem's requirement and constraints.
+> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - What happens to the elements in the array after the specified value is removed?
   - They should be moved to the front of the array in their original order, and the remaining space will not be considered.
@@ -11,7 +11,7 @@
 
 ## P-lan
 
-> **Plan** the solution using a two-pointer technique, with one pointer tracking the place to insert the non-target elements.
+> **Plan** the solution with appropriate visualizations and pseudocode.
 
 **General Idea:** Iterate through the array with a fast pointer to examine each element. Use a slow pointer to place elements that are not equal to the target value.
 
