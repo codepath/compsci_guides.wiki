@@ -6,7 +6,7 @@
 
 1. [[Prime Number]]
 2. [[2-Pointer Reverse List]]
-3. [[Evaluating Solution]]
+3. [[Evaluating Solutions]]
 4. [[Move Even Integers]]
 5. [[Palindrome]]
 6. [[Remove Duplicates with O(1)]]
