@@ -4,12 +4,12 @@
 
 #### Problem Set Version 1
 
-1. [[]]
-2. [[]]
-3. [[]]
-4. [[]]
-5. [[]]
-6. [[]]
+1. [[Long Pressed]]
+2. [[Sharing Cookies]]
+3. [[Valid Plaindrome]]
+4. [[Positive Negative Pairs]]
+5. [[Good Substring]]
+6. [[Duplicates Within Range]]
 
 #### Problem Set Version 2
 
