@@ -26,7 +26,8 @@
 
 **⚠️ Common Mistakes**
 
-- 
+- Forgetting to increment the `t_index` when characters do not match, which could lead to an infinite loop.
+- Returning True prematurely without checking if all characters of `s` have been matched.
 
 ## I-mplement
 
