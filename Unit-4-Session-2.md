@@ -22,9 +22,9 @@
 
 #### Problem Set Version 3
 
-1. [[]]
-2. [[]]
-3. [[]]
-4. [[]]
-5. [[]]
-6. [[]]
+1. [[List Intersection]]
+2. [[Count Pairs]]
+3. [[Sort List by Parity]]
+4. [[Sorted Squares]]
+5. [[Count Negatives]]
+6. [[Vowels in Substring]]
