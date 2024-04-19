@@ -5,7 +5,7 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - What is expected to be printed when calling `print_card()`?
-  - The method likely prints the suit and value of the card, though the exact format isn't specified here.
+  - The method prints cards in the format "Ace of Clubs".
 
 ## P-lan
 
