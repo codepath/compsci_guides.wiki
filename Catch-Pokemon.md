@@ -4,8 +4,8 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
-- How do we add a method to a class that modifies one of its attributes?
-  - Define the method within the class structure, making sure it appropriately changes the desired attribute.
+- Do we need to modify any of the existing class methods?
+  - No.  You only need to add the new method.
 
 ## P-lan
 
