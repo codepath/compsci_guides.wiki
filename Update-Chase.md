@@ -22,7 +22,8 @@
 
 **⚠️ Common Mistakes**
 
-- 
+- Incorrectly managing the `next` pointers can lead to either lost nodes or a list that does not include all intended nodes.
+Failing to set `dog.next` to `None` could leave a hanging reference, potentially causing issues in list operations.
 
 ## I-mplement
 
