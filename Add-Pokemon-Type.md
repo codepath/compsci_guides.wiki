@@ -1,7 +1,7 @@
-*[[Unit 5 Session 1]] (Click for link to problem statements)*
+_[[Unit 5 Session 1]] (Click for link to problem statements)_
 
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Will the method handle any checks for existing types or duplicates?
@@ -14,8 +14,8 @@
 **General Idea:** Implement a method `add_type()` that takes a type as a parameter and adds it to the Pokemon's type list.
 
 ```markdown
-1) Define a method `add_type` that accepts a single parameter `new_type`.
-2) Append `new_type` to the `types` list of the Pokemon instance.
+1. Define a method `add_type` that accepts a single parameter `new_type`.
+2. Append `new_type` to the `types` list of the Pokemon instance.
 ```
 
 **⚠️ Common Mistakes**
@@ -28,27 +28,27 @@
 
 class Pokemon():
     def  __init__(self, name, types):
-	self.name = name
-	self.types = types
-	self.is_caught = False
-		
+    self.name = name
+    self.types = types
+    self.is_caught = False
+
     def print_pokemon(self):
         print( {
             "name": self.name,
             "types": self.types,
             "is_caught": self.is_caught
         })
- 
+
     def catch(self):
-	self.is_caught = True
-	  
+    self.is_caught = True
+
     def choose(self):
-	if self.is_caught:
+    if self.is_caught:
             print(f"{self.name} I choose you!")
-	else:
-	    print(f"{self.name} is wild! Catch them if you can!")
-		
-    # New Code	
+    else:
+        print(f"{self.name} is wild! Catch them if you can!")
+
+    # New Code
     def add_type(self, new_type):
         self.types.append(new_type)
 ```

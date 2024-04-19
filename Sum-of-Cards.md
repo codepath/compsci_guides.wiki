@@ -31,10 +31,10 @@
 
 ```python
 def sum_hand(hand):
-	total = 0
-	for card in hand.cards:
-		if not card.is_valid():
-			return None
-		total += card.get_value()
-	return total
+    total = 0
+    for card in hand.cards:
+        if not card.is_valid():
+            return None
+        total += card.get_value()
+    return total
 ```

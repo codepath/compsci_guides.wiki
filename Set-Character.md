@@ -29,16 +29,16 @@
 
 ```python
 class Player():
-	def  __init__(self, character, kart):
-		self.character = character
-		self.kart = kart
-		self.items = []
-		
-	def set_player(self, name):
-		valid_characters = ["Mario", "Luigi", "Peach", "Yoshi", "Toad", "Wario", "Donkey Kong", "Bowser"]
-		if name in valid_characters:
-			self.character = name
-			print("Character updated")
-		else:
-			print("Invalid character")
+    def  __init__(self, character, kart):
+        self.character = character
+        self.kart = kart
+        self.items = []
+        
+    def set_player(self, name):
+        valid_characters = ["Mario", "Luigi", "Peach", "Yoshi", "Toad", "Wario", "Donkey Kong", "Bowser"]
+        if name in valid_characters:
+            self.character = name
+            print("Character updated")
+        else:
+            print("Invalid character")
 ```

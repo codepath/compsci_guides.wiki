@@ -32,30 +32,30 @@
 
 ```python
 class Card():
-	def  __init__(self, suit, rank):
-		self.suit = suit
-		self.rank = rank
-		
-	def is_valid(self):
-	  suits = ['Hearts', 'Diamonds', 'Clubs', 'Spades']
-    ranks = ['2', '3', '4', '5', '6', '7', '8', '9', '10', 'Jack', 'Queen', 'King', 'Ace']
-    if self.suit in suits and self.rank in ranks:
-	    return True
-	  return False
-	  
-	def get_value(self):
-	
-		if not self.is_valid():
-			return None
-		elif self.rank == 'Jack':
-			return 11
-		elif self.rank == 'Queen':
-			return 12
-		elif self.rank == 'King':
-			return 13
-		elif self.rank == 'Ace':
-			return 1
-		else:
-			return int(self.rank)
-	  
+    def  __init__(self, suit, rank):
+        self.suit = suit
+        self.rank = rank
+        
+    def is_valid(self):
+        suits = ['Hearts', 'Diamonds', 'Clubs', 'Spades']
+        ranks = ['2', '3', '4', '5', '6', '7', '8', '9', '10', 'Jack', 'Queen', 'King', 'Ace']
+        if self.suit in suits and self.rank in ranks:
+            return True
+        return False
+      
+    def get_value(self):
+    
+        if not self.is_valid():
+            return None
+        elif self.rank == 'Jack':
+            return 11
+        elif self.rank == 'Queen':
+            return 12
+        elif self.rank == 'King':
+            return 13
+        elif self.rank == 'Ace':
+            return 1
+        else:
+            return int(self.rank)
+      
 ```

@@ -23,7 +23,6 @@
 - Not including the `self` parameter in the method definition.
 - Attempting to return a value from a method that should only update an attribute.
 
-
 ## I-mplement
 
 ```python
