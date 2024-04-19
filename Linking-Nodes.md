@@ -21,7 +21,7 @@
 **⚠️ Common Mistakes**
 
 - Failing to initialize the `next` attribute properly, which might not establish the link.
-= Confusing the assignment direction, e.g., setting `node_two.next = node_one` instead of the correct order.
+- Confusing the assignment direction, e.g., setting `node_two.next = node_one` instead of the correct order.
 
 ## I-mplement
 
