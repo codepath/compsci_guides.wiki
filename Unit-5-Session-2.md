@@ -17,7 +17,7 @@
 
 #### Problem Set Version 2
 
-1. [[Poker Two Hand]]
+1. [[Poker Two-Pair Hand]]
 2. [[Barbie Linked List]]
 3. [[Insert Value First]]
 4. [[Linked List Length]]
