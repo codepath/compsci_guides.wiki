@@ -29,6 +29,14 @@
 ## I-mplement
 
 ```python
+# Provided code
+crazy_in_love = Node("Crazy in Love")
+formation = Node("Formation")
+texas_hold_em = Node("Texas Hold 'Em")
+crazy_in_love.next = formation
+formation.next = texas_hold_em
+
+# Solution code
 texas_hold_em.prev = formation
 formation.prev = crazy_in_love
 ```
