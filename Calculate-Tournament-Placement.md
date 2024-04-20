@@ -5,7 +5,7 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - How should ties in average race outcomes be handled?
-  - The problem doesn't explicitly specify how to handle ties, but since the requirement is to find the lowest average, tied averages should not affect the ranking of a player whose average is not surpassed.
+  - Tied averages should not affect the ranking of a player whose average is not surpassed.
 
 ## P-lan
 
