@@ -30,7 +30,7 @@
 
 #### Problem Set Version 3
 
-1. [[]]
+1. [[Calculate Tournament Placement]]
 2. [[]]
 3. [[]]
 4. [[]]
