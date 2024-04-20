@@ -32,18 +32,25 @@
 
 ```python
 def ll_insert(head, val, i):
-  if not head:
-    return Node(val)
+    # Handle the case where the list is initially empty or `i` is 0
+    if not head or i == 0:
+        return Node(val, head)
 
-  if i == 0:
-    return Node(val, head)
+    # Traverse to find the insertion point
+    current = head
+    count = 1  # Start count at 1 since we've already handled `i == 0`
+    while current:
+        # Insert at index `i` by adjusting the `next` pointers
+        if count == i:
+            new_node = Node(val, current.next)
+            current.next = new_node
+            return head
+        current = current.next
+        count += 1
 
-  current = head
-  count = 0
-  while current:
-      if i == count:
-        new_node = Node(val)
-        new_node.next = current.next
-        current.next = new_node
-        return head
+    # If `i` was beyond the end, append to the last
+    if count < i:
+        current.next = Node(val)
+
+    return head
 ```
