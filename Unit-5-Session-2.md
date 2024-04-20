@@ -24,7 +24,7 @@
 5. [[Delete Tail]]
 6. [[Greatest Node]]
 7. [[Pop Node]]
-8. [[Middle Node]]
+8. [[Find Middle Node]]
 9. [[Create Double Links]]
 10. [[Double to Single]]
 
