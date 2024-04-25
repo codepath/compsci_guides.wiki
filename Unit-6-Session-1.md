@@ -4,8 +4,8 @@
 
 #### Problem Set Version 1
 
-1. [[]]
-2. [[]]
+1. [[Nested Constructors]]
+2. [[Find Frequency]]
 3. [[]]
 4. [[]]
 5. [[]]
@@ -13,8 +13,8 @@
 
 #### Problem Set Version 2
 
-1. [[Nested Constructors]]
-2. [[Find Frequency]]
+1. [[]]
+2. [[]]
 3. [[]]
 4. [[]]
 5. [[]]
