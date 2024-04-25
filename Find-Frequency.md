@@ -44,6 +44,7 @@ def count_element(head, val):
         current = current.next  # Move to the next node
     
     return count  # Return the total count of occurrences
+```
 
 **Time Complexity:** The time complexity of this solution is O(n), where n is the number of nodes in the linked list. This is because each node is visited exactly once.
 
