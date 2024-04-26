@@ -7,7 +7,7 @@
 1. [[Nested Constructors]]
 2. [[Find Frequency]]
 3. [[Remove Tail]]
-4. [[Does it Cycle?]]
+4. [[Find the Middle]]
 5. [[Is Palindrome?]]
 6. [[Put it in Reverse]]
 
@@ -16,7 +16,7 @@
 1. [[One to Many]]
 2. [[Find Max]]
 3. [[Remove First Value]]
-4. [[Find the Middle]]
+4. [[Does it Cycle?]]
 5. [[Where Do We Begin?]]
 6. [[Was That a Crit?]]
 
