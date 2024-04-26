@@ -78,3 +78,17 @@ def remove_by_value(head, val):
     return head
 ```
 
+## 5: R-eview
+
+> **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
+
+- Validate the function with several inputs to ensure it handles different cases correctly.
+
+## 6: E-valuate
+
+> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
+
+* **Time Complexity**: `O(n)` because we may need to traverse the entire list.
+* **Space Complexity**: `O(1)` as no extra space is used aside from temporary pointers.
+
+
