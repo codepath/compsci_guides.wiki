@@ -27,7 +27,8 @@ EDGE CASE
 Input: head = Node('a')
 Output: True
 Explanation: A single character is inherently a palindrome since it reads the same forward and backward.
-    
+```
+
 ## 2: M-atch
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
@@ -45,6 +46,7 @@ The problem is a typical example of palindrome checking in data structures, effe
 2) Reverse the second half of the list starting from the slow pointer.
 3) Compare the first half with the reversed second half. If any values do not match, return False.
 4) Return True if all corresponding values match.
+```
 
 **⚠️ Common Mistakes**
 
@@ -88,6 +90,7 @@ def is_palindrome(head):
         right = right.next
     
     return True
+```
 
 ## 5: R-eview
 
