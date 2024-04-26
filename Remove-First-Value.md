@@ -39,11 +39,6 @@ This debugging task involves tracing through a linked list deletion operation to
 5) Fix the bug by modifying the loop condition to ensure the last node is also checked.
 ```
 
-**⚠️ Common Mistakes**
-
-- Using `while current.next` which skips the check on the last node.
-- Not correctly updating the `next` pointer of the `previous` node when removing the current node.
-
 ## 4: I-mplement
 
 > **Implement** the code to solve the algorithm with added print statements for debugging.
