@@ -16,7 +16,7 @@
 1. [[One to Many]]
 2. [[Find Max]]
 3. [[Remove First Value]]
-4. [[Does it Cycle?]]
+4. [[Middle Match]]
 5. [[Where Do We Begin?]]
 6. [[Was That a Crit?]]
 
@@ -25,6 +25,6 @@
 1. [[The Power of One]]
 2. [[Frequency Map]]
 3. [[Get it Out of Here!]]
-4. [[Middle Match]]
+4. [[Does it Cycle?]]
 5. [[Are We There Yet?]]
 6. [[Reverse Them, K?]]
