@@ -25,6 +25,6 @@
 1. [[The Power of One]]
 2. [[Frequency Map]]
 3. [[Get it Out of Here!]]
-4. [[Find the Middle]]
+4. [[Middle Match]]
 5. [[Are We There Yet?]]
 6. [[Reverse Them, K?]]
