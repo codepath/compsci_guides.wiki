@@ -42,11 +42,13 @@ This problem is akin to finding peaks and valleys in an array, but applied to a 
 **General Idea:** Traverse the linked list, comparing each node with its predecessor and successor to identify local maxima and minima.
 
 ```markdown
-1) Start with the second node (if it exists) to ensure it has both a predecessor and a successor.
-2) Traverse the list while keeping track of the current, previous, and next nodes.
-3) Check each node to see if it's a local maxima or minima.
-4) Count each critical point and continue until you reach the second to last node.
-5) Return the count of critical points.
+1) Check if the list has fewer than three nodes. If so, return 0 as no critical points can exist.
+2) Initialize pointers for the previous, current, and next nodes.
+3) Loop through the list until `next_node` is `None`:
+   - Check if `current` is greater or less than both `prev_node` and `next_node`.
+   - If true, increment a counter.
+   - Update pointers to move to the next set of nodes.
+4) Return the counter of critical points.
 ```
 
 **⚠️ Common Mistakes**
