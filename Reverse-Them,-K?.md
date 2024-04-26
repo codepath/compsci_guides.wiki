@@ -94,5 +94,5 @@ def reverse_first_k(head, k):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(n)` because, in the worst case where k is greater than or equal to N, the entire list is traversed once.
+* **Time Complexity**: `O(n)` because, in the worst case where `k` is greater than or equal to `n`, the entire list is traversed once.
 * **Space Complexity**: `O(1)` because no additional data structures are used; only a few node pointers are needed regardless of the size of the input list.
