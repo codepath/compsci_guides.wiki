@@ -27,7 +27,8 @@ EDGE CASE
 Input: [], 5
 Output: 0
 Explanation: The linked list is empty, so the frequency of any value is 0.
-    
+```
+
 ## 2: M-atch
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
@@ -51,6 +52,7 @@ For Linked List problems, we want to consider the following approaches:
     - If they match, increment the counter.
     - Move to the next node.
 4) Return the counter value after traversing the entire list.
+```
 
 **⚠️ Common Mistakes**
 
@@ -72,7 +74,8 @@ def count_element(head, val):
         current = current.next  # Move to the next node
     
     return count  # Return the total count of occurrences
-    
+```
+  
 ## 5: R-eview
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
