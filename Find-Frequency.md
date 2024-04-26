@@ -1,37 +1,65 @@
-*[[Unit 3 Session 2]] (Click for link to problem statements)*
+*[[Unit 6 Session 1]] (Click for link to problem statements)*
 
-## U-nderstand
+## Problem Highlights
 
+* 💡 **Difficulty:** Easy
+* ⏰ **Time to complete**: 15 mins
+* 🛠️ **Topics**: Linked Lists
+    
+## 1: U-nderstand
+ 
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
+> - Established a set (2-3) of test cases to verify their own solution later.
+> - Established a set (1-2) of edge cases to verify their solution handles complexities.
+> - Have fully understood the problem and have no clarifying questions.
+> - Have you verified any Time/Space Constraints for this problem?
 
-- Q: What should the function return if the linked list is empty?
-  - A: The function should return 0 as the frequency of any value in an empty list is zero.
+- Q: How should the function handle an empty linked list?
+    - A: The function should return 0 if the linked list is empty since there would be no instances of the value.
 
-- Q: Does the function handle different data types stored in the linked list nodes, or are we assuming all values are of the same type?
-  - A: The function as provided assumes all nodes store values of the same type that can be compared with `val`.
+```markdown
+HAPPY CASE
+Input: [1, 2, 3, 4, 3, 3], 3
+Output: 3
+Explanation: The value 3 appears three times in the linked list.
 
-## P-lan
+EDGE CASE
+Input: [], 5
+Output: 0
+Explanation: The linked list is empty, so the frequency of any value is 0.
+    
+## 2: M-atch
+
+> **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
+
+For Linked List problems, we want to consider the following approaches:
+
+- Traverse the list while counting occurrences of a specific value.
+- Use a simple iterative method to handle each node until the end is reached.
+
+## 3: P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Traverse the linked list, counting the number of times the specified value appears.
+**General Idea:** Iterate through the linked list, comparing each node's value to the target value, incrementing a counter if they match.
 
 ```markdown
-1) Initialize a counter to zero to keep track of the number of times `val` appears.
-2) Start traversing the linked list from the head.
-3) For each node, check if the node's value equals `val`.
-   - If yes, increment the counter.
-4) Continue until the end of the list is reached.
-5) Return the counter value.
-```
+1) Start with the head of the list.
+2) Initialize a counter to zero.
+3) Traverse the list:
+    - Compare the current node's value with the target value.
+    - If they match, increment the counter.
+    - Move to the next node.
+4) Return the counter value after traversing the entire list.
 
 **⚠️ Common Mistakes**
 
-- Not initializing the counter to zero before starting the traversal.
-- Not handling the case where the linked list is empty.
-- Assuming node values are comparable to `val` without checking type consistency.
+- Forgetting to handle the case where the linked list is empty.
+- Not updating the current node to the next node in the loop, which would cause an infinite loop.
 
-## I-mplement
+## 4: I-mplement
+
+> **Implement** the code to solve the algorithm.
 
 ```python
 def count_element(head, val):
@@ -44,12 +72,19 @@ def count_element(head, val):
         current = current.next  # Move to the next node
     
     return count  # Return the total count of occurrences
-```
+    
+## 5: R-eview
 
-**Time Complexity:** The time complexity of this solution is O(n), where n is the number of nodes in the linked list. This is because each node is visited exactly once.
+> **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-**Space Complexity:** The space complexity is O(1), as we only use a fixed amount of space (for the counter and a pointer to traverse the list).
+- Trace through your code with an input to check for the expected output
+- Catch possible edge cases and off-by-one errors
 
-**Explanation:**
-- **Time Complexity:** Each node in the linked list is visited once, hence the complexity is proportional to the length of the list.
-- **Space Complexity:** Only a small, constant amount of space is needed for the counter and the current pointer regardless of the size of the input list.
+## 6: E-valuate
+
+> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
+
+Assume `N` represents the number of nodes in the linked list.
+
+* **Time Complexity**: `O(N)` because we need to traverse each node in the linked list to check for the value.
+* **Space Complexity**: `O(1)` because we use only a fixed amount of space regardless of the input size.
