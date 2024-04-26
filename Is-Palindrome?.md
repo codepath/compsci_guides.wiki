@@ -94,7 +94,7 @@ def is_palindrome(head):
 
 ## 5: R-eview
 
-> **Review** the code by running it with both palindromic and non-palindromic linked lists to ensure it behaves as expected.
+> **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Confirm that it correctly identifies palindromes in various configurations and sizes.
 - Ensure that reversing the second half and comparisons are correctly implemented.

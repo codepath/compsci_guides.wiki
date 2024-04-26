@@ -67,7 +67,7 @@ luigi.next = wario
 
 ## 5: R-eview
 
-> **Review** the code by checking if the list correctly represents 'Mario -> Luigi -> Wario'.
+> **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Confirm the link between each node by traversing the list from the head to the tail.
 - Ensure that no node is orphaned or incorrectly linked.

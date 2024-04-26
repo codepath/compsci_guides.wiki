@@ -84,7 +84,7 @@ def get_loop_start(head):
 
 ## 5: R-eview
 
-> **Review** the code by running it against specially crafted linked lists that contain cycles to ensure that the loop's start is correctly identified.
+> **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Validate the function with a list having a cycle and another without a cycle.
 - Check for correctness in both odd and even-length cycles.

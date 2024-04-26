@@ -80,7 +80,7 @@ def reverse(head):
 
 ## 5: R-eview
 
-> **Review** the code by running it on test cases to ensure it correctly reverses the linked list in every case.
+> **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Test the function with varying lengths of lists, including the edge case of an empty list.
 - Ensure that the function does not use extra space beyond the necessary pointers.

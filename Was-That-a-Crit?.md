@@ -84,7 +84,7 @@ def count_critical_points(head):
 
 ## 5: R-eview
 
-> **Review** the code by running it on various linked lists with known critical points to ensure correctness.
+> **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Test with increasing, decreasing, and mixed value sequences.
 - Confirm the function correctly ignores the head and tail nodes as potential critical points.

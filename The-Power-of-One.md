@@ -13,13 +13,14 @@
 
 ## 2: M-atch
 
-> **Match** what this problem looks like to known categories of problems.
+> **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
+
 
 This task involves creating a linked list in a more compact and efficient manner than originally provided, showcasing how constructor chaining can be used to streamline the code.
 
 ## 3: P-lan
 
-> **Plan** the solution.
+> **Plan** the solution with appropriate visualizations and pseudocode.
 
 **General Idea:** Instead of manually linking each node line by line, use constructor nesting to directly link all nodes in a single statement.
 
@@ -33,7 +34,7 @@ head = Node("Ash", Node("Misty", Node("Brock")))
 
 ## 5: R-eview
 
-> **Review** the code by visual inspection and logical reasoning to ensure it meets the requirements.
+> **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - The new implementation should create a linked list starting at "Ash" and ending at "Brock" without any intermediary steps or additional assignments.
 

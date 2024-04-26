@@ -69,7 +69,7 @@ def has_cycle(head):
 
 ## 5: R-eview
 
-> **Review** the code by using test cases to ensure it handles all types of inputs properly, including those without a cycle.
+> **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Validate against both cyclic and acyclic lists.
 - Ensure the function exits correctly when the list is empty or has one node.

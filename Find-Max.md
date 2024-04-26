@@ -79,7 +79,7 @@ def find_max(head):
 
 ## 5: R-eview
 
-> **Review** the code by running it against a variety of test cases, including lists with negative and positive integers, as well as edge cases like empty lists.
+> **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Ensure the function returns the correct maximum or None when appropriate.
 - Test with single-node lists to confirm they handle self-contained maximums correctly.

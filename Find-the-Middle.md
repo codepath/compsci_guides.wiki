@@ -72,7 +72,7 @@ def find_middle_element(head):
 
 ## 5: R-eview
 
-> **Review** the code by running it on a list with both odd and even numbers of elements to ensure it correctly identifies the middle.
+> **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Validate the function against a test suite that includes lists of varying lengths.
 - Ensure it correctly handles the edge case of an even-length list by returning the second middle node.

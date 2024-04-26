@@ -37,7 +37,7 @@ This problem revolves around bug identification and correction in a singly linke
 
 ## 3: P-lan
 
-> **Plan** the solution with appropriate visualizations and pseudocode, focusing on identifying the bug using test cases.
+> **Plan** the solution with appropriate visualizations and pseudocode.
 
 **General Idea:** Use print statements to trace the code's behavior at critical steps to locate the bug in the tail removal function.
 
@@ -72,7 +72,7 @@ def remove_tail(head):
 
 ## 5: R-eview
 
-> **Review** the code by running the test cases and observing the print outputs to verify the expected behavior.
+> **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Test with a multi-node list to ensure the last node is removed correctly.
 - Test with a single node to confirm the function handles it without errors.

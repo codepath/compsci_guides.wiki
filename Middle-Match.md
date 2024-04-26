@@ -77,7 +77,7 @@ def middle_match(head, val):
 
 ## 5: R-eview
 
-> **Review** the code by running it with a sample linked list to ensure that the middle node's value is correctly identified and compared.
+> **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Test with both odd and even number of nodes.
 - Test with edge cases such as a single-node list or an empty list.
