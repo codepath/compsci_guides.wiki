@@ -58,7 +58,7 @@ This problem is about calculating the length of a circular linked list, which in
 ```python
 def circular_list_length(head):
     if not head:
-        return 0
+        return 0  # An empty list has a length of 0
     
     current = head
     count = 0
@@ -66,7 +66,7 @@ def circular_list_length(head):
         count += 1
         current = current.next
         if current == head:
-            break
+            break  # Once we loop back to the head, we've seen all nodes
     
     return count
 ```
