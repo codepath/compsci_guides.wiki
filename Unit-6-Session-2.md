@@ -13,8 +13,8 @@
 
 #### Problem Set Version 2
 
-1. [[]]
-2. [[]]
+1. [[Convert a Singly Linked List to a Circular Linked List]]
+2. [[Collect Nodes of a Cycle in a Linked List]]
 3. [[]]
 4. [[]]
 5. [[]]
@@ -22,9 +22,9 @@
 
 #### Problem Set Version 3
 
-1. [[]]
-2. [[]]
-3. [[]]
-4. [[]]
-5. [[]]
-6. [[]]
+1. [[Circular List Length]]
+2. [[Detect and Remove Cycle in a Linked List]]
+3. [[Merge Two Sorted Linked Lists]]
+4. [[Skip and Remove Nodes in a Linked List]]
+5. [[Rotate a Doubly Linked List to the Left]]
+6. [[Merge Nodes Between Zeros in a Linked List]]
