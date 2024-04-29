@@ -15,10 +15,10 @@
 
 1. [[Convert a Singly Linked List to a Circular Linked List]]
 2. [[Collect Nodes of a Cycle in a Linked List]]
-3. [[]]
-4. [[]]
-5. [[]]
-6. [[]]
+3. [[Delete Duplicates in a Linked List]]
+4. [[Identical Linked Lists]]
+5. [[Circular Linked List Rotate]]
+6. [[Circular Linked List Delete]]
 
 #### Problem Set Version 3
 
