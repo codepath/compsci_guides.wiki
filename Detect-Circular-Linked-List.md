@@ -33,7 +33,7 @@ Explanation: The single node points to None, indicating it is not a circular lin
 
 For Circular Linked List detection problems, we want to consider the following approaches:
 
-- Traversing from head to tail and checking if tail points back to head.
+- Traversing from head to tail and checking if tail points back to head. A circular linked list should not have any node pointing to None.
 
 ## 3: P-lan
 
