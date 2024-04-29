@@ -42,7 +42,7 @@ This problem is a variation of the classic linked list reversal but with a const
 **General Idea:** Use a temporary node to simplify edge cases and use pointers to reverse the specified section.
 
 ```markdown
-1) Create a dummy node to simplify operations at the head.
+1) Create a temp node to simplify operations at the head.
 2) Use pointers to navigate to the start of the section to reverse.
 3) Reverse the nodes between m and n using pointer manipulation.
 4) Connect the reversed section back into the list.
