@@ -33,7 +33,7 @@ Explanation: Since List B is empty, the merged list is just List A.
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
 
-This is a merging problem involving two sorted lists, typically solved by using a dummy head to simplify the management of the list's start.
+This is a merging problem involving two sorted lists, typically solved by using a temp head to simplify the management of the list's start.
 
 ## 3: P-lan
 
@@ -42,16 +42,16 @@ This is a merging problem involving two sorted lists, typically solved by using 
 **General Idea:** Traverse both lists, comparing and linking nodes in order to form a new sorted list.
 
 ```markdown
-1) Create a dummy node to act as the starting point of the merged list.
+1) Create a temp node to act as the starting point of the merged list.
 2) Compare the current nodes of each list, attach the smaller value to the merged list, and move the pointer in that list forward.
 3) Once one list is exhausted, attach the remaining part of the other list.
-4) Return the node following the dummy, as it represents the start of the merged list.
+4) Return the node following the temp, as it represents the start of the merged list.
 ```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to handle the rest of the list once the other is exhausted.
-- Mismanaging the dummy head and returning it instead of its next node.
+- Mismanaging the temp head and returning it instead of its next node.
 
 ## 4: I-mplement
 

@@ -42,11 +42,11 @@ This problem involves traversing a linked list and performing aggregation based 
 **General Idea:** Traverse the list, summing values between zeros and adding each sum to a new list upon reaching the next zero.
 
 ```markdown
-1) Initialize a dummy head for the result list and a pointer to manage the current sum.
+1) Initialize a temp head for the result list and a pointer to manage the current sum.
 2) Traverse the original list, adding values to the current sum until a zero is encountered.
 3) Upon hitting a zero, if a sum has been accumulated, append it to the result list and reset the sum.
 4) Continue until the end of the list is reached.
-5) Return the list starting after the dummy head.
+5) Return the list starting after the temp head.
 ```
 
 **⚠️ Common Mistakes**
@@ -60,7 +60,7 @@ This problem involves traversing a linked list and performing aggregation based 
 
 ```python
 def merge_nodes(head):
-    temp = Node(0)  # Dummy node to handle edge cases cleanly
+    temp = Node(0)  # Temp node to handle edge cases cleanly
     current_sum = 0
     new_list_tail = temp  # Tail of the new linked list
 
@@ -76,7 +76,7 @@ def merge_nodes(head):
         
         current = current.next  # Move to the next node
 
-    return temp.next  # The first node after the dummy node is the head of the result list
+    return temp.next  # The first node after the temp node is the head of the result list
 ```
 
 ## 5: R-eview

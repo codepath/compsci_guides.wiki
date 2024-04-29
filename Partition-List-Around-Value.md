@@ -100,4 +100,4 @@ def partition(head, val):
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
 * **Time Complexity**: `O(N)` because we need to traverse the list once.
-* **Space Complexity**: `O(1)` because we only use existing nodes without allocating new space except for the two dummy head nodes.
+* **Space Complexity**: `O(1)` because we only use existing nodes without allocating new space except for the two temp head nodes.

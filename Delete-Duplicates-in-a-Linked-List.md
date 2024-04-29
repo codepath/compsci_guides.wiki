@@ -15,7 +15,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - Q: What if all elements are duplicates?
-  - A: The list should end up empty except for the dummy head.
+  - A: The list should end up empty except for the temp head.
 
 ```markdown
 HAPPY CASE
@@ -28,7 +28,7 @@ Input: 1 -> 1 -> 1
 Output: (Empty)
 Explanation: All nodes are duplicates and are thus removed.
 ```
-    
+
 ## 2: M-atch
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
@@ -39,13 +39,13 @@ This problem involves removing duplicates from a sorted linked list, which is ty
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Use a dummy node to handle edge cases easily, and two pointers to manage duplicates.
+**General Idea:** Use a temp node to handle edge cases easily, and two pointers to manage duplicates.
 
 ```markdown
-1) Initialize a dummy node with next pointing to head.
+1) Initialize a temp node with next pointing to head.
 2) Use two pointers: one to keep track of the last node before a series of duplicates (prev) and another to traverse and skip duplicates (current).
 3) Adjust links to skip over duplicates.
-4) Return the modified list starting from dummy's next.
+4) Return the modified list starting from temp's next.
 ```
 
 **⚠️ Common Mistakes**
@@ -58,7 +58,7 @@ This problem involves removing duplicates from a sorted linked list, which is ty
 
 ```python
 def delete_dupes(head):
-    temp = Node(0)  # Dummy node to simplify head operations
+    temp = Node(0)  # Temp node to simplify head operations
     temp.next = head
 
     prev = temp

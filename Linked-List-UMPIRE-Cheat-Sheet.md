@@ -26,7 +26,7 @@
   * To find the length, or save other information about the contents
 * Two pointers
   * ‘Race car’ strategy with one regular pointer, and one fast pointer
-* Dummy node
+* Temp node
   * Helpful for preventing errors when returning ‘head’ if merging lists, deleting from lists
 
 ### P-lan/Pseudocode

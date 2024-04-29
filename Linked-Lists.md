@@ -56,7 +56,7 @@ Deleting: `O(N)`
  * **Node** - a position in a list that contains the value of whatever is stored at the position as well as at least one reference to another node.
  * **Head** — node at the beginning of the list.
  * **Tail** — node at the end of the list.
- * **Sentinel** — a dummy node, typically placed at the head or end of the list to help make operations simpler (e.g., delete) or to indicate the termination of the list.
+ * **Sentinel** — a temp node, typically placed at the head or end of the list to help make operations simpler (e.g., delete) or to indicate the termination of the list.
 
 ## Common Operations
 
