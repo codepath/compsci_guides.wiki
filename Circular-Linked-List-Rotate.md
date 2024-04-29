@@ -15,7 +15,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - Q: What happens if k is greater than the length of the list?
-  - A: Since the list is circular, k should be taken modulo the length of the list to find the effective number of rotations.
+  - A: Since we'll temporarily make the list circular, k should be taken modulo the length of the list to find the effective number of rotations.
 
 ```markdown
 HAPPY CASE
