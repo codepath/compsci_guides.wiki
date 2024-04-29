@@ -58,21 +58,27 @@ This problem involves removing duplicates from a sorted linked list, which is ty
 
 ```python
 def delete_dupes(head):
-    temp = Node(0)  # Temp node to simplify head operations
+    # Use a temp node to simplify head operations
+    temp = Node(0)
     temp.next = head
 
+    # `prev` is the last node before the current sequence of duplicates or unique values
     prev = temp
     current = head
 
     while current:
+        # Move current to skip over all duplicates
         while current.next and current.value == current.next.value:
             current = current.next
 
+        # If `prev.next` is `current`, no duplicates were found between `prev` and `current`
         if prev.next == current:
             prev = prev.next
         else:
+            # Otherwise, skip all duplicates
             prev.next = current.next
 
+        # Move current to the next distinct value
         current = current.next
 
     return temp.next
