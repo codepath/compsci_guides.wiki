@@ -42,7 +42,7 @@ This is a problem involving arithmetic operations directly on linked lists, typi
 **General Idea:** Simultaneously traverse both linked lists, adding corresponding digits along with any carry, and form a new linked list with the sum.
 
 ```markdown
-1) Initialize a dummy node to handle the result and a pointer for the current node in the result list.
+1) Initialize a temp node to handle the result and a pointer for the current node in the result list.
 2) Traverse both lists, adding values of corresponding nodes plus any carry.
 3) Store the units digit in the current node of the result list and update the carry.
 4) Continue until both lists are exhausted and any carry is added.
