@@ -65,6 +65,7 @@ def detect_and_remove_cycle(head):
     slow = fast = head
     has_cycle = False
 
+    # Phase 1: Detecting the cycle using the Floyd's Cycle Detection Algorithm
     while fast and fast.next:
         slow = slow.next
         fast = fast.next.next
@@ -72,19 +73,22 @@ def detect_and_remove_cycle(head):
             has_cycle = True
             break
 
+    # If there's no cycle, we can safely return as the list is already fine
     if not has_cycle:
         return head
 
+    # Phase 2: Identifying the start of the cycle
     slow = head
     while slow != fast:
         slow = slow.next
         fast = fast.next
 
-    # To find the last node in the cycle
+    # Phase 3: Remove the cycle by setting the `next` of the last node in the cycle to None
+    # To find the last node in the cycle, continue from 'fast' until you reach 'slow' again
     while fast.next != slow:
         fast = fast.next
 
-    fast.next = None
+    fast.next = None  # Removing the cycle
     return head
 ```
 
