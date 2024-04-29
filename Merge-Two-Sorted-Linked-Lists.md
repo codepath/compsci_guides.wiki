@@ -61,9 +61,9 @@ This is a merging problem involving two sorted lists, typically solved by using 
 def merge_two_lists(head_a, head_b):
     temp_head = Node(0)
     tail = temp_head
-    
-    current_a = head_a
-    current_b = head_b
+		
+		current_a = head_a 
+		current_b = head_b 
     while current_a and current_b:
         if current_a.value < current_b.value:
             tail.next = current_a
@@ -73,8 +73,11 @@ def merge_two_lists(head_a, head_b):
             current_b = current_b.next
         tail = tail.next
 
-    # Attach the remainder of either list to the merged list
-    tail.next = current_a if current_a else current_b
+    # At least one of l1 and l2 can still have nodes at this point, so connect the remainder
+    if current_a:
+        tail.next = current_a
+    else:
+        tail.next = current_b
     
     return temp_head.next
 ```
