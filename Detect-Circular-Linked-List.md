@@ -17,12 +17,12 @@
 
 ```markdown
 HAPPY CASE
-Input: A list where the last node points back to the first node (e.g., 1 -> 2 -> 3 -> 1)
+Input: A list where the last node points back to the first node (e.g., num1 -> num2 -> num3 -> num1)
 Output: True
 Explanation: The tail node points back to the head, forming a circular linked list.
 
 EDGE CASE
-Input: A single node that does not point to itself (e.g., 1)
+Input: A single node that does not point to itself (e.g., num1)
 Output: False
 Explanation: The single node points to None, indicating it is not a circular linked list.
 ```
