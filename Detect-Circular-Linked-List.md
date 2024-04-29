@@ -10,8 +10,10 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
-- Q: What if the linked list only contains one node?
-  - A: If the single node points to itself, the function should return True; otherwise, it should return False.
+- What if the linked list only contains one node?
+  - If the single node points to itself, the function should return True; otherwise, it should return False.
+- What if the linked list is empty?
+  - An empty list is not circular by definition so the function should return False.
 
 ```markdown
 HAPPY CASE
