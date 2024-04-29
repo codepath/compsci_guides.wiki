@@ -63,31 +63,38 @@ def delete_node(head, val):
     if not head:
         return None
 
+    # Handle the case where the list might only have one node
     if head == head.next:
         if head.value == val:
-            return None
+            return None  # Delete the only node in the list
         else:
-            return head
+            return head  # The value does not match; no node is deleted
 
+    # Start searching for the node to delete
     current = head
     prev = None
     while True:
         if current.value == val:
             if current == head:
+                # If it's the head, we need to change the head and fix the tail
+                # Find the tail (node before head)
                 tail = head
                 while tail.next != head:
                     tail = tail.next
+                # Move head to next node
                 head = head.next
                 tail.next = head
             else:
+                # If it's not the head, just adjust the previous node's next
                 prev.next = current.next
             return head
         prev = current
         current = current.next
+        # Since it's circular, stop if we have gone through the list once
         if current == head:
             break
 
-    return head
+    return head  # Return the possibly new head of the list
 ```
 
 ## 5: R-eview
