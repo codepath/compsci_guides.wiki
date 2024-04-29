@@ -68,6 +68,10 @@ def skip_and_remove(head, m, n):
                 return head
             current = current.next
 
+        # Now current is the last node before the n nodes to delete
+        if current is None:
+            return head
+
         # Start deletion of next n nodes
         temp = current
         for j in range(n):
