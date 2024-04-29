@@ -82,6 +82,7 @@ def partition(head, val):
     greater.next = None
     
     # Attach the end of the less list to the start of the greater list
+    # Important: Skip the temp head
     less.next = greater_head.next
     
     return less_head.next
