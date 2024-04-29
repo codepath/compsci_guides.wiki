@@ -62,8 +62,8 @@ def merge_two_lists(head_a, head_b):
     temp_head = Node(0)
     tail = temp_head
 		
-		current_a = head_a 
-		current_b = head_b 
+    current_a = head_a 
+    current_b = head_b 
     while current_a and current_b:
         if current_a.value < current_b.value:
             tail.next = current_a
