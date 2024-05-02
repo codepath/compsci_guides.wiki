@@ -22,7 +22,7 @@
 
 #### Problem Set Version 3
 
-1. [[Recursive Remove]]
+1. [[Recursive Remove Char]]
 2. [[Where Does it Go (Iterative)]]
 3. [[Where Does it Go (Recursive)]]
 4. [[Find Frequencies]]
