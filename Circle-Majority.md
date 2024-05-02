@@ -45,10 +45,12 @@ This problem is a classic case for the divide and conquer approach:
 **General Idea:** Recursively divide the array into halves, find the majority element in each half, and then determine the majority for the entire segment by counting.
 
 ```markdown
-1) Divide the array into two halves.
+1) Divide the array into two halves, breaking the problem into smaller sub-problems.
 2) Recursively find the majority element in each half.
-3) Use a helper function to count the occurrences of these two candidates in the original segment.
+3) Once you have potential majority elements 
+  - Use a helper function to count the occurrences of these two candidates in the original segment.
 4) Determine which candidate is the true majority by comparing their counts.
+  - Return the candidate that has the higher count
 ```
 
 **⚠️ Common Mistakes**
@@ -61,26 +63,42 @@ This problem is a classic case for the divide and conquer approach:
 > **Implement** the code to solve the algorithm.
 
 ```python
+def count_frequency(nums, num, start, end):
+    """ Counts how many times 'num' appears in 'nums' between 'start' and 'end' inclusive. """
+    count = 0
+    for i in range(start, end + 1):
+        if nums[i] == num:
+            count += 1
+    return count
+
+def find_majority(nums, left, right):
+    """ Recursively finds the majority element in nums between left and right indices. """
+    # Base case: single element, the majority element is trivially the element itself
+    if left == right:
+        return nums[left]
+
+    # Recursively find the majority element in the left and right halves
+    mid = (left + right) // 2
+    left_majority = find_majority(nums, left, mid)
+    right_majority = find_majority(nums, mid + 1, right)
+
+    # If the two halves agree on the majority, return it
+    if left_majority == right_majority:
+        return left_majority
+
+    # Count each majority candidate in the entire current range
+    left_count = count_frequency(nums, left_majority, left, right)
+    right_count = count_frequency(nums, right_majority, left, right)
+
+    # Return the element with the higher count
+    if left_count > right_count:
+            return left_majority
+           else:
+                   return right_majority
+
 def majority_element(nums):
-    def count_in_range(x, left, right):
-        return sum(1 for i in range(left, right + 1) if nums[i] == x)
-
-    def rec(left, right):
-        if left == right:
-            return nums[left]
-        mid = (left + right) // 2
-        left_major = rec(left, mid)
-        right_major = rec(mid + 1, right)
-        
-        if left_major == right_major:
-            return left_major
-        
-        left_count = count_in_range(left_major, left, right)
-        right_count = count_in_range(right_major, left, right)
-        
-        return left_major if left_count > right_count else right_major
-
-    return rec(0, len(nums) - 1)
+    """ Uses divide and conquer to find the majority element in nums. """
+    return find_majority(nums, 0, len(nums) - 1)
 ```
 
 ## 5: R-eview
