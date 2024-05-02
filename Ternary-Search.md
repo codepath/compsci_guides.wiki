@@ -1,4 +1,4 @@
-*[[Unit 7 Session X]] (Click for link to problem statements)*
+*[[Unit 7 Session 1]] (Click for link to problem statements)*
 
 ## Problem Highlights
 
@@ -17,6 +17,7 @@
 - Q: How does the algorithm handle when the target value does not exist in the array?
   - A: The function should return -1 if the target is not found.
 
+```
 HAPPY CASE
 Input: lst = [1, 2, 5, 8, 12, 15, 18, 22, 27], target = 15
 Output: 5
@@ -26,7 +27,7 @@ EDGE CASE
 Input: lst = [1, 2, 5, 8, 12, 15, 18, 22, 27], target = 20
 Output: -1
 Explanation: The target value 20 is not in the list.
-
+```
     
 ## 2: M-atch
 
@@ -50,6 +51,7 @@ This problem is a variation of binary search known as ternary search:
      - If the target matches mid1 or mid2, return the index.
      - Adjust pointers based on whether the target is less than mid1, between mid1 and mid2, or greater than mid2.
 3) If the loop exits without finding the target, return -1.
+```
 
 **⚠️ Common Mistakes**
 
@@ -85,7 +87,8 @@ def ternary_search(lst, target):
             high = mid2 - 1
     
     return -1  # Target not found
-    
+```
+  
 ## 5: R-eview
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
