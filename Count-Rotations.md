@@ -17,6 +17,7 @@
 - Q: What happens if the array has not been rotated?
   - A: If the array has not been rotated, the function should return 0 as the array's minimum element will be at the first index.
 
+```
 HAPPY CASE
 Input: [11, 12, 15, 18, 2, 5, 6, 8]
 Output: 4
@@ -26,7 +27,7 @@ EDGE CASE
 Input: [2, 5, 6, 8, 11, 12, 15, 18]
 Output: 0
 Explanation: The array is not rotated (the minimum element is at index 0).
-
+```
     
 ## 2: M-atch
 
@@ -51,6 +52,7 @@ This problem is a variant of binary search, adapted to detect the number of rota
      - If the element at `mid` is greater than the element at `high`, the rotation is in the right half, set `low` to `mid + 1`.
      - Otherwise, set `high` to `mid`.
 4) At the end of the loop, `low` will point to the smallest element, which is the number of rotations.
+```
 
 **⚠️ Common Mistakes**
 
@@ -72,6 +74,7 @@ def count_rotations(nums):
         else:
             high = mid
     return low
+```
 
 ## 5: R-eview
 
