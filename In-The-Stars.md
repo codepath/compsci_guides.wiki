@@ -42,13 +42,15 @@ This problem is a string manipulation challenge that can be solved using both re
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Create two versions of a function, one recursive and one iterative, to insert '*' between each character of a given string.
+**General Idea:** Given a recursive implementation, write an iterative implementation, to insert '*' between each character of a given string.
 
 ```markdown
-**Recursive Approach:**
+**Recursive Approach: (Provided)**
 1) Base Case: If the string length is 1 or less, return the string as is.
 2) Recursive Case: Return the first character + '*' + recursive call on the rest of the string.
+```
 
+```markdown
 **Iterative Approach:**
 1) If the string length is 1 or less, return the string as is.
 2) Initialize an empty result string and add the first character.
@@ -66,7 +68,7 @@ This problem is a string manipulation challenge that can be solved using both re
 > **Implement** the code to solve the algorithm.
 
 ```python
-# Recursive approach
+# Recursive approach (Provided)
 def insert_stars_recursive(s):
     if len(s) <= 1:
         return s
