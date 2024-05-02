@@ -41,15 +41,15 @@ This problem involves identifying a special index using an optimized search stra
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Use a binary search to find \( x \) such that there are exactly \( x \) numbers greater than or equal to \( x \) by checking possible values for \( x \).
+**General Idea:** Use a binary search to find `x` such that there are exactly `x` numbers greater than or equal to `x` by checking possible values for `x`.
 
 ```markdown
 1) Sort the array.
 2) Use binary search on the value range [0, n] where n is the length of the array:
    - For each mid point during the binary search, count how many numbers are greater than or equal to \( mid \).
-   - If count equals \( mid \), then \( mid \) is the answer.
+   - If count equals mid, then mid is the answer.
    - Adjust the binary search bounds based on whether the count is greater or less than \( mid \).
-3) Return -1 if no valid \( x \) is found.
+3) Return -1 if no valid x is found.
 ```
 
 **⚠️ Common Mistakes**
