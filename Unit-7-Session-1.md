@@ -24,9 +24,10 @@
 
 #### Problem Set Version 3
 
-1. [[]]
-2. [[]]
-3. [[]]
-4. [[]]
-5. [[]]
-6. [[]]
+1. [[In The Stars]]
+2. [[String Length Cases]]
+3. [[Recursive Digits Sum]]
+4. [[Recursive Count 7s]]
+5. [[Binary Search III]]
+6. [[Find Missing]]
+7. [[Square Root]]
