@@ -4,12 +4,14 @@
 
 #### Problem Set Version 1
 
-1. [[]]
-2. [[]]
-3. [[]]
-4. [[]]
-5. [[]]
-6. [[]]
+1. [[Hello Hello]]
+2. [[Factorial Cases]]
+3. [[Recursive Sum]]
+4. [[Recursive Power of 2]]
+5. [[Binary Search A]]
+6. [[Backwards Binary Search]]
+7. [[Find Floor]]
+
 
 #### Problem Set Version 2
 
