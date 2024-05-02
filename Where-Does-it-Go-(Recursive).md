@@ -62,17 +62,26 @@ This problem is a classic application of binary search:
 
 ```python
 def search_insert_recursive(nums, target):
-    def binary_search(left, right):
-        if left > right:
-            return left
-        mid = (left + right) // 2
-        if nums[mid] == target:
-            return mid
-        elif nums[mid] > target:
-            return binary_search(left, mid - 1)
-        else:
-            return binary_search(mid + 1, right)
-    return binary_search(0, len(nums) - 1)
+    # Helper function defined below
+    return binary_search(nums, 0, len(nums) - 1, target)
+
+def binary_search(nums, left, right, target):
+    if left > right:
+        # If we exit the loop without finding the target,
+        # 'left' will be at the correct insertion position.
+        return left
+
+    mid = (left + right) // 2
+
+    # Found the target, return its index.
+    if nums[mid] == target:
+        return mid
+    
+    # Recurse into the appropriate half of the array.
+    if target < nums[mid]:
+        return binary_search(nums, left, mid - 1, target)
+    else:
+        return binary_search(nums, mid + 1, right, target)
 ```
 
 ## 5: R-eview
