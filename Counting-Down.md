@@ -69,4 +69,11 @@ def countdown_iterative(n):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Trace through your code with an input of 5 to check for the expected output of "5 4 3 2 1".
-- Valida
+- Validate that input 0 results in no output, correctly handling the edge case.
+
+## 6: E-valuate
+
+> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
+
+* **Time Complexity**: `O(n)` because the loop iterates from n down to 1.
+* **Space Complexity**: `O(1)` because no additional space is used beyond the loop control variable.
