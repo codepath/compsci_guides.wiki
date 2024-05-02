@@ -17,6 +17,7 @@
 - Q: How should the function handle negative inputs?
   - A: The factorial function is traditionally defined for non-negative integers, so a negative input could either not be allowed or handled separately.
 
+```
 HAPPY CASE
 Input: 5
 Output: 120
@@ -26,7 +27,7 @@ EDGE CASE
 Input: 0
 Output: 1
 Explanation: The factorial of 0 is defined as 1.
-
+```
     
 ## 2: M-atch
 
@@ -46,6 +47,7 @@ For factorial computation problems, we can use:
 ```markdown
 1) Base Case: If `n` is 0, return 1 (since 0! = 1).
 2) Recursive Case: Return `n * factorial(n - 1)`.
+```
 
 **⚠️ Common Mistakes**
 
@@ -60,6 +62,7 @@ def factorial(n):
     if n == 0:
         return 1
     return n * factorial(n-1)
+```
     
 ## 5: R-eview
 
