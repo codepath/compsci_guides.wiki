@@ -4,8 +4,8 @@
 
 #### Problem Set Version 1
 
-1. [[]]
-2. [[]]
+1. [[Nicely Nested]]
+2. [[How Many 1s]]
 3. [[]]
 4. [[]]
 5. [[]]
