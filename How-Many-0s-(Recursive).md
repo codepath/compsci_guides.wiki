@@ -17,6 +17,7 @@
 - Q: How should the function behave if the entire array contains only 1s?
   - A: The function should return 0 since there are no 0s present.
 
+```
 HAPPY CASE
 Input: [0, 0, 0, 0, 1, 1, 1]
 Output: 4
@@ -26,7 +27,7 @@ EDGE CASE
 Input: [1, 1, 1, 1, 1]
 Output: 0
 Explanation: No zeros are present in the array.
-
+```
     
 ## 2: M-atch
 
@@ -50,6 +51,7 @@ This problem leverages binary search within a recursive strategy:
    - If mid-point is 1 and it's the first element or the previous is 0, return its index.
    - Adjust the search range based on whether the mid-point element is 0 or 1.
 4) Use the index returned to calculate the number of 0s.
+```
 
 **⚠️ Common Mistakes**
 
@@ -78,6 +80,7 @@ def count_zeros(nums):
     if index_of_first_one == -1:
         return len(nums) if nums[0] == 0 else 0
     return index_of_first_one
+```
 
 ## 5: R-eview
 
