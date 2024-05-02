@@ -14,8 +14,8 @@
 > - Have fully understood the problem and have no clarifying questions.
 > - Have you verified any Time/Space Constraints for this problem?
 
-- Q: What should happen if no such \( x \) exists?
-  - A: If no such \( x \) exists that fulfills the condition, the function should return -1.
+- Q: What should happen if no such `x` exists?
+  - A: If no such `x` exists that fulfills the condition, the function should return -1.
 
 ```
 HAPPY CASE
@@ -26,7 +26,7 @@ Explanation: There are exactly three numbers that are greater than or equal to 3
 EDGE CASE
 Input: nums = [0, 0, 0, 0]
 Output: -1
-Explanation: There is no number ( x ) such that there are ( x ) numbers greater than or equal to ( x ).
+Explanation: There is no number x such that there are x numbers greater than or equal to x.
 ```
     
 ## 2: M-atch
