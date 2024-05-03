@@ -71,7 +71,7 @@ def find_last(lst, target):
         mid = (left + right) // 2
         
         if lst[mid] == target:
-            last_occurrence = mid
+            last_occurrence = lst[mid]
             left = mid + 1  # Continue searching in the right half
         elif lst[mid] < target:
             left = mid + 1
