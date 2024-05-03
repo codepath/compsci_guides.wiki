@@ -59,9 +59,11 @@ This problem falls into a category of counting specific items within a larger st
 ```python
 def count_sevens(n):
     if n == 0:
-        return 0
+        return 0  # Base case: no more digits to check
+    elif n % 10 == 7:
+        return 1 + count_sevens(n // 10)  # Increment count and recurse on the rest
     else:
-        return (1 if n % 10 == 7 else 0) + count_sevens(n // 10)
+        return count_sevens(n // 10)  # Just recurse without incrementing
 ```
     
 ## 5: R-eview
