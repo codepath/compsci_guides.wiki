@@ -63,21 +63,36 @@ This problem is a classic example of the divide and conquer technique:
 ```python
 def merge_sort(lst):
     if len(lst) <= 1:
-        return lst
-    mid = len(lst) // 2
-    left_half = merge_sort(lst[:mid])
-    right_half = merge_sort(lst[mid:])
+        return arr
+    
+    mid = len(arr) // 2
+    left_half = arr[:mid]
+    right_half = arr[mid:]
+    
+    # Recursive calls to merge_sort for sorting the left and right halves
+    left_half = merge_sort(left_half)
+    right_half = merge_sort(right_half)
+    
     return merge(left_half, right_half)
-
+    
 def merge(left, right):
-    sorted_list = []
-    while left and right:
-        if left[0] < right[0]:
-            sorted_list.append(left.pop(0))
+    result = [] 
+    i = j = 0  
+		while i < len(left) and j < len(right):
+        if left[i] <= right[j]:
+            result.append(left[i])
+            i += 1
         else:
-            sorted_list.append(right.pop(0))
-    sorted_list.extend(left or right)
-    return sorted_list
+            result.append(right[j])
+            j += 1
+    while i < len(left):
+        result.append(left[i])
+        i += 1
+    while j < len(right):
+        result.append(right[j])
+        j += 1
+    
+    return result
 ```
 
 ## 5: R-eview
