@@ -92,9 +92,9 @@ def find_majority(nums, left, right):
 
     # Return the element with the higher count
     if left_count > right_count:
-            return left_majority
-           else:
-                   return right_majority
+        return left_majority
+    else:
+        return right_majority
 
 def majority_element(nums):
     """ Uses divide and conquer to find the majority element in nums. """
