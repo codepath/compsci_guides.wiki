@@ -42,46 +42,62 @@ This problem is a classic application of binary search, using recursion to reduc
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Develop a recursive binary search function that checks for the presence of a target value within a sorted list.
+**General Idea:** Use binary search to find if the target exists in the list.
 
 ```markdown
-1) Base Case: If the range is exhausted without finding the target, return False.
-2) Calculate the middle index of the current search range.
-3) If the middle element is the target, return True.
-4) Recurse into the appropriate half of the list based on the comparison between the middle element and the target.
+1) Initialize two pointers, `left` and `right`, at the start and end of the list, respectively.
+2) While `left` is less than or equal to `right`:
+    a) Compute the middle index `mid`.
+    b) If the element at `mid` is the target, return True.
+    c) If the target is less than the element at `mid`, adjust `right` to `mid - 1`.
+    d) If the target is greater than the element at `mid`, adjust `left` to `mid + 1`.
+3) Return False if the target is not found after exhausting the search.
 ```
 
 **⚠️ Common Mistakes**
 
-- Not correctly adjusting the search boundaries, which might skip the target or cause unnecessary recursion.
+- Forgetting to handle the case where the target is not present and should return False.
 
 ## 4: I-mplement
 
 > **Implement** the code to solve the algorithm.
 
 ```python
-def binary_search_recursive(lst, left, right, target):
-    if left > right:
-        return False  # Base case: Target not found within bounds
-    mid = (left + right) // 2
-    if lst[mid] == target:
-        return True
-    elif lst[mid] > target:
-        return binary_search_recursive(lst, left, mid - 1, target)
-    else:
-        return binary_search_recursive(lst, mid + 1, right, target)
+def binary_search(lst, target):
+    # Initialize left and right pointers
+    left, right = 0, len(lst) - 1
+    
+    # Iterate while left pointer is less than or equal to right pointer
+    while left <= right:
+        # Find the middle index
+        mid = (left + right) // 2
+        
+        # If the middle element is the target, return True
+        if lst[mid] == target:
+            return True
+        # If the target is less than the middle element, search the left half
+        elif lst[mid] > target:
+            right = mid - 1
+        # If the target is greater than the middle element, search the right half
+        else:
+            left = mid + 1
+    
+    # If target is not found, return False
+    return False
 ```
 
 ## 5: R-eview
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Trace through your code with a list [1, 3, 5, 7, 9] and a target of 5 to ensure it returns True.
-- Validate with a target not in the list (e.g., 2) to check that it returns False.
+- Trace through your code with an input to check for the expected output
+- Catch possible edge cases and off-by-one errors
 
 ## 6: E-valuate
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(log n)` because each recursive call reduces the problem size by half.
-* **Space Complexity**: `O(log n)` due to the recursion depth being equal to the logarithm of the list size.
+Assume `n` represents the length of the list.
+
+* **Time Complexity**: `O(log n)` because the binary search algorithm halves the search space with each iteration.
+* **Space Complexity**: `O(1)` because we only use a few variables for pointer management, without any additional data structures.
