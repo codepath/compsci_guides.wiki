@@ -63,23 +63,29 @@ This problem leverages binary search within a recursive strategy:
 > **Implement** the code to solve the algorithm.
 
 ```python
-def find_first_one(nums, low, high):
+def find_first_one(lst, low, high):
+    """ Recursively find the index of the first '1' in the list using binary search. """
     if low > high:
-        return -1  # Adjust based on the problem's specifics or assumptions
+        return high + 1  # This handles the case when there are no '1's in the list.
 
     mid = (low + high) // 2
-    if (nums[mid] == 1) and (mid == 0 or nums[mid - 1] == 0):
-        return mid
-    elif nums[mid] == 0:
-        return find_first_one(nums, mid + 1, high)
+    if lst[mid] == 1:
+        # Check if it's the first '1' or if the element before it is '0'
+        if mid == 0 or lst[mid - 1] == 0:
+            return mid
+        else:
+            return find_first_one(lst, low, mid - 1)
     else:
-        return find_first_one(nums, low, mid - 1)
+        return find_first_one(lst, mid + 1, high)
 
-def count_zeros(nums):
-    index_of_first_one = find_first_one(nums, 0, len(nums) - 1)
-    if index_of_first_one == -1:
-        return len(nums) if nums[0] == 0 else 0
-    return index_of_first_one
+def count_zeros(lst):
+    """ Uses the recursive binary search to find the first '1' and calculate the number of '0's. """
+    if not lst:
+        return 0
+    n = len(lst)
+    # If thelist has elements, find the first '1'
+    first_one_index = find_first_one(lst, 0, n - 1)
+    return first_one_index  # The index itself represents the number of '0's since it's zero-indexed
 ```
 
 ## 5: R-eview
