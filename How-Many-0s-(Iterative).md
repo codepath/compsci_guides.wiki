@@ -68,13 +68,14 @@ def count_zeros(nums):
     low, high = 0, len(nums) - 1
     while low <= high:
         mid = (low + high) // 2
-        if nums[mid] == 1 and (mid == 0 or nums[mid - 1] == 0):
-            return mid
-        elif nums[mid] == 0:
-            low = mid + 1
-        else:
+        if lst[mid] == 1:
+            if mid == 0 or lst[mid - 1] == 0:
+                return mid  # Number of 0's is the index of the first '1'
             high = mid - 1
-    return len(nums) if nums[-1] == 0 else 0
+        else:
+            low = mid + 1
+
+    return len(nums)  # If no '1' is found, all are zeros
 ```
 
 ## 5: R-eview
