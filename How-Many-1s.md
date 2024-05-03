@@ -64,12 +64,14 @@ def count_ones(lst):
     low, high = 0, len(lst) - 1
     while low <= high:
         mid = (low + high) // 2
-        if lst[mid] == 1 and (mid == 0 or lst[mid - 1] == 0):
-            return len(lst) - mid
-        elif lst[mid] == 0:
+        if lst[mid] == 0:
             low = mid + 1
         else:
             high = mid - 1
+    
+    # Check if low is within the array bounds and points to a 1
+    if low < len(lst) and lst[low] == 1:
+        return len(lst) - low
     return 0
 ```
 
