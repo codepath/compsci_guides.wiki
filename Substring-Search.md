@@ -63,18 +63,18 @@ This problem is an application of string manipulation and recursion:
 
 ```python
 def count_substring(s, sub):
-    # Handle edge cases
-    if len(s) < len(sub):
+    sub_len = len(sub)
+    
+    # Base case: If the remaining string is shorter than the substring
+    if len(s) < sub_len:
         return 0
     
-    # Base case for recursion
-    if not s:
-        return 0
-    
-    # Recursive cases
-    if s.startswith(sub):
-        return 1 + count_substring(s[len(sub):], sub)
+    # Check if the current position contains the substring
+    if s[:sub_len] == sub:
+        # Skip the length of the substring to avoid overlap
+        return 1 + count_substring(s[sub_len:], sub)
     else:
+        # Move one character forward
         return count_substring(s[1:], sub)
 ```
 
