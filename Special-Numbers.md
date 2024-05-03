@@ -44,12 +44,11 @@ This problem involves identifying a special index using an optimized search stra
 **General Idea:** Use a binary search to find `x` such that there are exactly `x` numbers greater than or equal to `x` by checking possible values for `x`.
 
 ```markdown
-1) Sort the array.
-2) Use binary search on the value range [0, n] where n is the length of the array:
+1) Use binary search on the value range [0, n] where n is the length of the array:
    - For each mid point during the binary search, count how many numbers are greater than or equal to \( mid \).
    - If count equals mid, then mid is the answer.
    - Adjust the binary search bounds based on whether the count is greater or less than \( mid \).
-3) Return -1 if no valid x is found.
+2) Return -1 if no valid x is found.
 ```
 
 **⚠️ Common Mistakes**
@@ -62,19 +61,23 @@ This problem involves identifying a special index using an optimized search stra
 
 ```python
 def is_special(nums):
-    nums.sort()
     n = len(nums)
-    left, right = 0, n
-    while left < right:
-        mid = (left + right) // 2
-        # Count how many elements are >= mid
-        count = sum(1 for x in nums if x >= mid)
-        if count == mid:
-            return mid
-        elif count > mid:
-            left = mid + 1
-        else:
-            right = mid
+    # Traverse from x = 0 to x = len(nums)
+    for x in range(n + 1):
+        # Find the position in nums where the elements start being >= x
+        # Since the list is sorted, we can use the position directly to find how many elements are >= x
+        # Binary search can be used here for optimization
+        low, high = 0, n
+        while low < high:
+            mid = (low + high) // 2
+            if nums[mid] >= x:
+                high = mid
+            else:
+                low = mid + 1
+        # low is now the first index where nums[low] >= x
+        # The number of elements >= x is n - low
+        if n - low == x:
+            return x
     return -1
 ```
 
