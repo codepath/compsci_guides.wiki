@@ -65,15 +65,22 @@ This problem is a variant of binary search, adapted to detect the number of rota
 ```python
 def count_rotations(nums):
     low, high = 0, len(nums) - 1
-    while low < high:
-        if nums[low] <= nums[high]:
+    while low <= high:
+        if nums[low] <= nums[high]:  # Array is sorted, no rotation
             return low
         mid = (low + high) // 2
-        if nums[mid] >= nums[low]:
-            low = mid + 1
+        next_index = (mid + 1) % len(nums)  # circular indexing
+        prev_index = (mid - 1 + len(nums)) % len(nums)  # circular indexing
+        
+        # Check if the mid element is the minimum element
+        if nums[mid] <= nums[next_index] and nums[mid] <= nums[prev_index]:
+            return mid
+        elif nums[mid] > nums[high]:
+            low = mid + 1  # Min must be in the right unsorted portion
         else:
-            high = mid
-    return low
+            high = mid - 1  # Min must be in the left unsorted portion
+
+    return 0  # This return is technically unreachable due to the logic
 ```
 
 ## 5: R-eview
