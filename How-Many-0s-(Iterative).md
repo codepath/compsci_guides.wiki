@@ -51,7 +51,7 @@ This problem is an efficient counting challenge best suited for a binary search 
      - If nums[mid] is 1 and nums[mid - 1] is 0 (or mid is 0), then count of zeros is mid.
      - If nums[mid] is 0, move the low to mid + 1.
      - Otherwise, move the high to mid - 1.
-3) If 1 is never found, check if the entire array is 0s and return the array length; otherwise, return 0.
+3) If 1 is never found, return the array length
 ```
 
 **⚠️ Common Mistakes**
