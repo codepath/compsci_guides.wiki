@@ -61,16 +61,25 @@ This problem is a classic application of binary search, adapted to a recursive m
 > **Implement** the code to solve the algorithm.
 
 ```python
-def binary_search_recursive(nums, target, left, right):
+"def binary_search(nums, left, right, target):
     if left > right:
-        return -1  # Base case: Target not found within bounds
+        return -1  # Target is not found
+
     mid = (left + right) // 2
+    
+    # Found the target, return its index.
     if nums[mid] == target:
         return mid
-    elif nums[mid] > target:
-        return binary_search_recursive(nums, target, left, mid - 1)
+    
+    # Decide to search left or right half.
+    if target < nums[mid]:
+        return binary_search(nums, left, mid - 1, target)
     else:
-        return binary_search_recursive(nums, target, mid + 1, right)
+        return binary_search(nums, mid + 1, right, target)
+
+def binary_search_recursive(nums, target):
+    # Initial call to the external binary search function
+    return binary_search(nums, 0, len(nums) - 1, target)"
 ```
 
 ## 5: R-eview
