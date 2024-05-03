@@ -17,6 +17,7 @@
 - Q: How should the function handle an empty string?
   - A: An empty string should be considered as correctly nested, so the function should return `True`.
 
+```
 HAPPY CASE
 Input: "(())"
 Output: True
@@ -26,7 +27,7 @@ EDGE CASE
 Input: "(()"
 Output: False
 Explanation: The string has an unmatched opening parenthesis.
-
+```
     
 ## 2: M-atch
 
@@ -46,6 +47,7 @@ This problem is a typical string parsing problem that can be elegantly solved wi
 1) If the string is empty, return True (base case).
 2) If the string starts with '(' and ends with ')', recursively validate the substring between them.
 3) Otherwise, return False.
+```
 
 **⚠️ Common Mistakes**
 
@@ -63,6 +65,7 @@ def is_nested_parens(s):
     if len(s) >= 2 and s[0] == '(' and s[-1] == ')':
         return is_nested_parens(s[1:-1])
     return False
+```
 
 ## 5: R-eview
 
