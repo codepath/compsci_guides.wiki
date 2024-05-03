@@ -60,12 +60,18 @@ This problem aligns with a mathematical and recursive decomposition problem, foc
 
 ```python
 def is_power_of_two(n):
+    # Base case: if n is 1, it's a power of 2
     if n == 1:
         return True
+
+    # Base case: if n is less than 1 or not divisible by 2, it's not a power of 2
     elif n < 1 or n % 2 != 0:
         return False
+
+    # Recursive case: recursively check if n divided by 2 is a power of 2
     else:
         return is_power_of_two(n // 2)
+        
 ```
 
 ## 5: R-eview
