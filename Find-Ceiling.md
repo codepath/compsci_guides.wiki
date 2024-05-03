@@ -75,7 +75,7 @@ def find_ceiling(lst, x):
             result = mid  # Update result to current mid (potential ceiling)
             high = mid - 1  # Continue to search left to find a smaller ceiling
     
-    return result if result != -1 else -1
+    return result
 ```
 
 ## 5: R-eview
