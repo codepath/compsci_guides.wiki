@@ -5,8 +5,8 @@
 #### Problem Set Version 1
 
 1. [[Build A Binary Tree I]]
-2. [[Parent Children Sum I]]
-3. [[Parent Children Sum II]]
+2. [[3-Node Sum I]]
+3. [[3-Node Sum II]]
 4. [[Find Leftmost Node I]]
 5. [[Find Leftmost Node II]]
 6. [[In-order Traversal]]
@@ -18,8 +18,8 @@
 #### Problem Set Version 2
 
 1. [[Build A Binary Tree II]]
-2. [[Parent Children Product I]]
-3. [[Parent Children Product II]]
+2. [[3-Node Product I]]
+3. [[3-Node Product II]]
 4. [[Find Rightmost Node I]]
 5. [[Find Rightmost Node II]]
 6. [[Post-order Traversal]]
@@ -30,13 +30,13 @@
 
 #### Problem Set Version 3
 
-1. [[]]
-2. [[]]
-3. [[]]
-4. [[]]
-5. [[]]
-6. [[]]
-7. [[]]
-8. [[]]
-9. [[]]
-10. [[]]
+1. [[Build A Binary Tree III]]
+2. [[3-Node Booleans]]
+3. [[3-Node Equality]]
+4. [[Find Leftmost Path I]]
+5. [[Find Leftmost Path II]]
+6. [[Pre-order Traversal]]
+7. [[Binary Tree All Lesser]]
+8. [[Binary Tree Any Greater]]
+9. [[BST Any Greater]]
+10. [[BST Leaves Sum to Root]]
