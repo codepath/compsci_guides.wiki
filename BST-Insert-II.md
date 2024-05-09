@@ -15,7 +15,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - Question: How does the tree handle duplicate values?
-    - Answer: If a duplicate value is inserted, it should be placed in the left subtree to maintain a consistent approach.
+    - Answer: If a duplicate value is inserted, it should be placed in the right subtree to maintain a consistent approach.
 
 ```
 HAPPY CASE
@@ -25,8 +25,8 @@ Explanation: The value 25 fits between the values 20 and 30, and is added to the
 
 EDGE CASE
 Input: TreeNode(20, TreeNode(10), TreeNode(30)), value = 20
-Output: TreeNode structure with new TreeNode(20) under TreeNode(10).
-Explanation: As 20 is a duplicate, it's added to the left subtree of the existing 20.
+Output: TreeNode structure with new TreeNode(20) under TreeNode(30).
+Explanation: As 20 is a duplicate, it's added to the right subtree of the existing 20.
 ```
 
 ## 2: M-atch
@@ -39,38 +39,39 @@ This problem is a typical binary search tree insertion, which is fundamental for
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Insert the new value into the tree following BST rules and handling duplicates by inserting them into the left subtree.
+**General Idea:** Insert the new value into the tree following BST rules and handling duplicates by inserting them into the right subtree.
 
 ```
 1) If the tree is empty, insert the new node here.
-2) If the new value is less than the current node’s value or equal (to handle duplicates), recurse into the left subtree.
-3) If the new value is greater, recurse into the right subtree.
+2) If the new value is less, recurse into the left subtree.
+3) If the new value is greater or equal (to handle duplicates), recurse into the right subtree.
 4) Return the unchanged root node.
 ```
 
 **⚠️ Common Mistakes**
 
-- Placing duplicates in the right subtree or not allowing duplicates at all, which could lead to unexpected behavior or data loss.
+- Placing duplicates in the left subtree or not allowing duplicates at all, which could lead to unexpected behavior or data loss.
 
 ## 4: I-mplement
 
 > **Implement** the code to solve the algorithm.
 
 ```python
-def insert_with_duplicates(root, value):
-    """
+"def insert_with_duplicates(root, value):
+    """"""
     Insert a new node with the given `value` into the binary search tree rooted at `root`.
-    Allows duplicates to be inserted into the left subtree.
-    """
+    Allows duplicates to be inserted into the right subtree.
+    """"""
     if root is None:
         return TreeNode(value)
 
-    if value <= root.val:
+    if value < root.val:
         root.left = insert_with_duplicates(root.left, value)
     else:
+        # Duplicates and greater values go to the right subtree
         root.right = insert_with_duplicates(root.right, value)
 
-    return root
+    return root"
 ```
     
 ## 5: R-eview
