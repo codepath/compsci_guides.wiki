@@ -1,5 +1,7 @@
 *[[Unit 8 Session 1]] (Click for link to problem statements)*
 
+*Looking for the iterative version of this problem?  Go to [[Find Leftmost Path II]]*
+
 ## Problem Highlights
 
 * 💡 **Difficulty:** Easy
