@@ -23,7 +23,7 @@
 #### Problem Set Version 3
 
 1. [[Is Odd-valued]]
-2. [[Binary Tree Max]]
+2. [[Binary Tree Min]]
 3. [[BST Insert III]]
 4. [[BST Remove III]]
 5. [[BST Find Floor]]
