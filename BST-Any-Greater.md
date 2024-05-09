@@ -43,7 +43,9 @@ This problem is a targeted search problem within a binary search tree (BST), mak
 
 ```
 1) Start at the root.
-2) Use the BST property to navigate: if the value is less than the current node's, go left; if more, go right.
+2) Use the BST property to navigate: 
+  a) if the value is less than the current node's, go left
+  b) if more, go right.
 3) If you find the node and it has no children, return True.
 4) If the node isn't found or isn't a leaf, return False.
 ```
