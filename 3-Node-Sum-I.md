@@ -60,12 +60,6 @@ This is a simple tree value comparison problem where the solution involves check
 def check_tree(root):
     return root.val == root.left.val + root.right.val
 ```
-```
-def check_tree(root):
-    return root.val == root.left.val + root.right.val
-```
-	
-# Time: O(1)
 
 ## 5: R-eview
 
