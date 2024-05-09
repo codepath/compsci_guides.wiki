@@ -1,4 +1,4 @@
-*[[Unit X Session Y]] (Click for link to problem statements)*
+*[[Unit 8 Session 2]] (Click for link to problem statements)*
 
 ## Problem Highlights
 
@@ -73,3 +73,17 @@ def find_floor(root, value):
     return floor
 ```
 
+
+## 5: R-eview
+
+> **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
+
+- Trace through your code with an input to check for the expected output
+- Catch possible edge cases and off-by-one errors
+
+## 6: E-valuate
+
+> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
+
+* **Time Complexity**: `O(log n)` for a balanced binary search tree, because each step halves the number of nodes to examine.
+* **Space Complexity**: `O(1)` because we only use a few pointers for iteration.
