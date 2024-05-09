@@ -4,7 +4,7 @@
 
 * 💡 **Difficulty:** Easy
 * ⏰ **Time to complete**: 10 mins
-* 🛠️ **Topics**: Trees, Binary Trees, Path Finding
+* 🛠️ **Topics**: Trees, Binary Trees, Recursive Algorithms
     
 ## 1: U-nderstand
 
@@ -15,41 +15,42 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - Question: What should the function return if the tree is empty?
-    - Answer: Return an empty list as there are no nodes to form a path.
+    - Answer: The function should return an empty list as there is no path to follow.
 
 ```
 HAPPY CASE
-Input: TreeNode('a', TreeNode('b', TreeNode('d'), TreeNode('e')), TreeNode('c'))
+Input: TreeNode('a', TreeNode('b', TreeNode('d'), None), None)
 Output: ['a', 'b', 'd']
-Explanation: The leftmost path from the root leads to 'd'.
+Explanation: The leftmost path from the root 'a' leads to 'b' and continues to 'd'.
 
 EDGE CASE
 Input: TreeNode('a')
 Output: ['a']
 Explanation: The tree has only one node, so the leftmost path includes just the root node.
 ```
-    
+ 
 ## 2: M-atch
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
 
-This problem fits into tree traversal categories, specifically finding a path in a tree. The solution requires navigating through the tree from the root to the leftmost leaf, similar to depth-first search techniques.
+This problem fits into tree traversal categories, specifically finding a path in a tree. It involves a recursive depth-first search tailored to always take the leftmost branch until reaching a leaf.
 
 ## 3: P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Traverse the tree from the root, always choosing the left child until reaching the leftmost node.
+**General Idea:** Recursively navigate down the leftmost side of the tree, collecting nodes until a leaf is reached.
 
 ```
-1) Start with the root node.
-2) Continue to traverse leftward and collect nodes until a node without a left child is reached.
-3) Return the collected list of node values.
+1) Check if the current node is None. If true, return an empty list.
+2) Append the current node’s value to the path list.
+3) Recursively call the function for the left child of the current node and add the result to the path list.
+4) Return the path list.
 ```
 
 **⚠️ Common Mistakes**
 
-- Forgetting to handle the case where the tree or part of its structure is missing, which would lead to incorrect path calculation.
+- Forgetting to handle the case where a node has no left child, which should terminate the recursion.
 
 ## 4: I-mplement
 
@@ -64,11 +65,8 @@ def left_path(root):
     if root is None:
         return []
     
-    path = [root.val]
-    while root.left:
-        root = root.left
-        path.append(root.val)
-    return path
+    # Recursively collect values from the leftmost path
+    return [root.val] + left_path(root.left)
 ```
 
 ## 5: R-eview
@@ -81,5 +79,5 @@ def left_path(root):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(n)` in the worst case where n is the number of nodes along the leftmost path. This assumes a skewed tree leaning to the left.
-* **Space Complexity**: `O(1)` as it primarily collects nodes along a single path without additional overhead.
+* **Time Complexity**: `O(h)` where h is the height of the tree, typically `O(log n)` in a balanced tree but could be `O(n)` in a skewed tree.
+* **Space Complexity**: `O(h)` due to the recursion stack, with the worst-case space usage being `O(n)` in a highly skewed tree.
