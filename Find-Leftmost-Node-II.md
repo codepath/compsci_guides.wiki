@@ -1,6 +1,6 @@
 *[[Unit 8 Session 1]] (Click for link to problem statements)*
 
-*Looking for the iterative version of this problem?  Go to [[Find Leftmost Node I]]*
+*Looking for the recursive version of this problem?  Go to [[Find Leftmost Node I]]*
 
 ## Problem Highlights
 
