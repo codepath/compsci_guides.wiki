@@ -56,21 +56,25 @@ For Binary Search Tree problems, we want to consider the following approaches:
 > **Implement** the code to solve the algorithm.
 
 ```python
-class TreeNode():
-    def __init__(self, value, left=None, right=None):
-        self.val = value
-        self.left = left
-        self.right = right
-
 def find_floor(root, value):
-    floor = None
+    """
+    Find the largest value in the BST less than or equal to the given value.
+    """
+    floor_value = None
+    
     while root:
-        if root.val > value:
-            root = root.left
-        else:
-            floor = root.val
+        if root.val == value:
+            # If we find the exact value, it's the floor
+            return root.val
+        elif root.val < value:
+            # Potential floor, move to the right subtree
+            floor_value = root.val
             root = root.right
-    return floor
+        else:
+            # Move to the left subtree
+            root = root.left
+    
+    return floor_value
 ```
 
 
