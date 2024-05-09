@@ -14,21 +14,6 @@
 > - Have fully understood the problem and have no clarifying questions.
 > - Have you verified any Time/Space Constraints for this problem?
 
-- Question: How should the tree be structured based on the given values?
-    - Answer: Create a root node with value 5 and assign a left child with value 10 and a right child with value 20.
-
-```
-HAPPY CASE
-Input: Instructions to create and connect nodes as described.
-Output: A TreeNode instance for the root with correct child assignments.
-Explanation: The TreeNode instances are created and connected as per the specified tree structure.
-
-EDGE CASE
-Input: Only partial node information given (e.g., missing one child).
-Output: TreeNode instance for the root with one child connected as specified.
-Explanation: Partial node information results in an incomplete tree but should still connect available nodes as described.
-```
- 
 ## 2: M-atch
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
