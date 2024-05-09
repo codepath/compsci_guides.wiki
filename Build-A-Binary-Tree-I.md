@@ -14,21 +14,6 @@
 > - Have fully understood the problem and have no clarifying questions.
 > - Have you verified any Time/Space Constraints for this problem?
 
-- Question: What class should be used to create the nodes of the tree?
-    - Answer: The TreeNode class provided in the problem description.
-
-```
-HAPPY CASE
-Input: Instructions to create nodes and assign left and right children as per the image.
-Output: A TreeNode instance for the root with value 10, left child with value 4, and right child with value 6.
-Explanation: The tree structure matches the description and the image provided.
-
-EDGE CASE
-Input: None (Not applicable as the tree structure is predefined and does not depend on input variables).
-Output: None
-Explanation: Not applicable.
-```
-
 ## 2: M-atch
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
