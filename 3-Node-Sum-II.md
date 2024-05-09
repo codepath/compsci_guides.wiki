@@ -58,11 +58,15 @@ This problem is a variation of the tree validation problem, where we check a spe
 
 ```python
 def check_tree(root):
-    if not root or not root.left or not root.right:
+    if not root:
         return False
-    left_val = root.left.val if root.left else 0
-    right_val = root.right.val if root.right else 0
-    return root.val == left_val + right_val
+    left_val = right_val = 0
+    if root.left:
+        left_val = root.left.val
+    if root.right:
+        right_val = root.right.val           
+    child_sum = left_val + right_val          
+    return root.val == child_sum
 ```
 
 ## 5: R-eview
