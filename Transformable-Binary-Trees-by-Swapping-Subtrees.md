@@ -22,24 +22,31 @@
 
 ```
 HAPPY CASE
-Input: 
-root1  root2
-  1       1
- / \     / \
-2   3   3   2
-root1 = (1, (2, None, None), (3, None, None))
-root2 = (1, (3, None, None), (2, None, None))
+ 
+  1 (root1)
+ / \
+2   3
+
+  1 (root2)
+ / \
+3   2
+
+Input: root1, root2
 Output: True
 Explanation: We can swap the left and right children of the root node in root1 to get root2.
-
+```
+```
 EDGE CASE
-Input: 
-root1  root2
-  1       1
- /         \
-2           2
-root1 = (1, (2, None, None), None)
-root2 = (1, None, (2, None, None))
+
+  1 (root1)
+ /
+2
+
+  1 (root2)
+   \
+    2
+
+Input: root1, root2
 Output: False
 Explanation: The structures are different as one tree has a left child and the other has a right child.
 ```
