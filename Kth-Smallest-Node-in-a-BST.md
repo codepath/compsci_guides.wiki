@@ -22,26 +22,29 @@
 
 ```
 HAPPY CASE
-    3
+
+    3 (root)
    / \
   1   4
    \
     2
-Input: 
-root = (3, (1, None, (2, None, None)), (4, None, None)), k = 1
+
+Input: root, k = 1
 Output: 1
 Explanation: The in-order traversal of the tree is [1,2,3,4]. The 1st smallest value is 1.
+```
+```
+HAPPY CASE 2
 
-EDGE CASE
-      5
+      5 (root)
      / \
     3   6
    / \
   2   4
  /
 1
-Input: 
-root = [5,3,6,2,4,null,null,1], k = 3
+
+Input: root, k = 3
 Output: 3
 Explanation: The in-order traversal of the tree is [1,2,3,4,5,6]. The 3rd smallest value is 3.
 ```
