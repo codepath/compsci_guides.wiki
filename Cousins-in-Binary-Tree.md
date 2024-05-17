@@ -21,7 +21,7 @@
     - Return False, as a single node cannot have any cousins.
 
 ```
-HAPPY CASE
+HAPPY CASE 1
 
       1 (root)
      / \
@@ -34,7 +34,7 @@ Output: False
 Explanation: Node 4 is at depth 2 with parent 2, and Node 3 is at depth 1 with parent 1, so they are not cousins.
 ```
 ```
-EDGE CASE
+HAPPY CASE 2
 
     1 (root)
    / \
