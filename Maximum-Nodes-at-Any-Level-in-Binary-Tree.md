@@ -22,17 +22,20 @@
 
 ```
 HAPPY CASE
-Input: 
-      5
+ 
+      5 (root)
      / \
     3   6
    / \   \
   2   4   7
  /
-1      
+1   
+
+Input: root   
 Output: 3
 Explanation: The third level has the most nodes (3 nodes).
-
+```
+```
 EDGE CASE
 Input: None
 Output: 0
