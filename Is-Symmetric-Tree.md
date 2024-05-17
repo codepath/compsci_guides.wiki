@@ -113,11 +113,7 @@ def is_symmetric(root):
 
 - Trace through your code with an input to check for the expected output
 - Catch possible edge cases and off-by-one errors
-
-Example:
-- Input: root = TreeNode(1, TreeNode(2), TreeNode(2))
-  - Expected Output: True
-  - Trace: Compare left and right subtrees, both values are 2 and they are leaves.
+- For a starting point, try checking your code against the "Happy Case" and "Edge Case" above
 
 ## 6: E-valuate
 
