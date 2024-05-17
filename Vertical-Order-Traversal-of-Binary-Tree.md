@@ -22,15 +22,18 @@
 
 ```
 HAPPY CASE
-Input: 
-  3
- / \
-9   20
-   /  \
-  15   7
+ 
+    3 (root)
+   / \
+  9   20
+     /  \
+    15   7
+
+Input: root
 Output: [[9], [3, 15], [20], [7]]
 Explanation: The vertical order traversal of the tree is [9], [3, 15], [20], [7].
-
+```
+```
 EDGE CASE
 Input: None
 Output: []
