@@ -22,27 +22,30 @@
 
 ```
 HAPPY CASE
-Input: 
-    *
-   / \
-  +   *
- / \ / \
-3  2 4  5
-root = (*, (+, 3, 2), (*, 4, 5))
+
+      * (root)
+     / \
+    +   *
+   / \ / \
+  3  2 4  5
+
+Input: root
 Output: 50
 Explanation: The evaluation proceeds as follows:
 - Evaluate left subtree [+ 3 2] -> 3 + 2 = 5
 - Evaluate right subtree [* 4 5] -> 4 * 5 = 20
 - Apply root operation: 5 * 20 = 100
-
+```
+```
 EDGE CASE
-Input: 
-    +
+
+    + (root)
    / \
   -   *
  / \ / \
 10 5 2 3
-root = (+, (-, 10, 5), (*, 2, 3))
+
+Input: root
 Output: 11
 Explanation: The evaluation proceeds as follows:
 - Evaluate left subtree [- 10 5] -> 10 - 5 = 5
