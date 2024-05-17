@@ -47,11 +47,11 @@ Explanation:
 ```
 ```
 EDGE CASE
+Input: root
 
      1 (root)
 
-Input: root
-Output: 
+Output: root
 
      0 (root)
 
