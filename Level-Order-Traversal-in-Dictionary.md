@@ -22,18 +22,20 @@
 
 ```
 HAPPY CASE
-Input: 
+
     3 (root)
    / \
   9   20
      /  \
     15   7
+
+Input: root
 Output: {1: [3], 2: [9, 20], 3: [15, 7]}
 Explanation: The level order traversal of the tree is {1: [3], 2: [9, 20], 3: [15, 7]}.
-
+```
+```
 EDGE CASE
-Input: 
-    None (root)
+Input: None
 Output: {}
 Explanation: The tree is empty, so return an empty dictionary.
 ```
