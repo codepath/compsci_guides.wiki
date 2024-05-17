@@ -22,24 +22,27 @@
 
 ```
 HAPPY CASE
-Input: 
+
       1 (root)
      / \
     2   3
    / 
   4  
-x = 4, y = 3
+
+Input: root, x = 4, y = 3
 Output: False
 Explanation: Node 4 is at depth 2 with parent 2, and Node 3 is at depth 1 with parent 1, so they are not cousins.
-
+```
+```
 EDGE CASE
-Input: 
-    1
+
+    1 (root)
    / \
   2   3
    \   \
     4   5
-x = 4, y = 5
+
+Input: root, x = 4, y = 5
 Output: True
 Explanation: Node 4 and Node 5 are at the same depth 2 but with different parents 2 and 3, so they are cousins.
 ```
