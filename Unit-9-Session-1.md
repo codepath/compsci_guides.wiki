@@ -6,7 +6,7 @@
 
 1. [[Is Symmetric Tree]]
 2. [[Root-to-Leaf Paths]]
-3. [[Maximum Difference in BST]]
+3. [[Minimum Difference in BST]]
 4. [[Increasing Order Search Tree]]
 5. [[Equal Tree Split]]
 
