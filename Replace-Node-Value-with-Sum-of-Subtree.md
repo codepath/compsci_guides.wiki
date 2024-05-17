@@ -114,25 +114,9 @@ def sum_transform(root):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-Example 1:
-- Input: root = [1,2,3,4,5]
-- Expected Output: [14,9,0,0,0]
-
-Trace:
-- Start at root: 1
-- Traverse left subtree: 2
-- Traverse left subtree: 4 (leaf node, value updated to 0)
-- Traverse right subtree: 5 (leaf node, value updated to 0)
-- Node 2 updated to 4 + 5 = 9
-- Traverse right subtree: 3 (leaf node, value updated to 0)
-- Node 1 updated to 9 + 0 = 9
-
-Example 2:
-- Input: root = [1]
-- Expected Output: [0]
-
-Trace:
-- Start at root: 1 (leaf node, value updated to 0)
+- Trace through your code with an input to check for the expected output
+- Catch possible edge cases and off-by-one errors
+- For a starting point, try checking your code against the "Happy Case" and "Edge Case" above
 
 ## 6: E-valuate
 
