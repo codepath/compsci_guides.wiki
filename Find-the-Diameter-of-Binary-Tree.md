@@ -22,18 +22,23 @@
 
 ```
 HAPPY CASE
-Input: 
-    1 (root)
+ 
+      1 (root)
+     / \
+    2   3
    / \
-  2   3
- / \
-4   5
+  4   5
+
+Input: root
 Output: 3
 Explanation: The longest path is [4, 2, 1, 3] or [5, 2, 1, 3], and the length is 3 edges.
-
+```
+```
 EDGE CASE
-Input: 
+
     1 (root)
+
+Input: root
 Output: 0
 Explanation: The tree has only one node, so the diameter is 0.
 ```
