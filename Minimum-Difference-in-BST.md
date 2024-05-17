@@ -98,18 +98,7 @@ def min_diff_in_bst(root):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-Example 1:
-- Input: root = [4,2,6,1,3]
-- Expected Output: 1
 
-Trace:
-- Perform inorder traversal: nodes = [1, 2, 3, 4, 6]
-- Calculate differences: [1, 1, 1, 2]
-- Minimum difference: 1
-
-Example 2:
-- Input: root = [1]
-- Expected Output: inf
 
 ## 6: E-valuate
 
