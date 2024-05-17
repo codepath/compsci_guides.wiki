@@ -22,21 +22,26 @@
 
 ```
 HAPPY CASE
-Input: 
-    1
-   / \
-  2   3
- / \ / \
-4  5 6  7
+
+      1 (root)
+     / \
+    2   3
+   / \ / \
+  4  5 6  7
+
+Input: root
 Output: 18
 Explanation: 
 - Odd level nodes: 1 + 4 + 5 + 6 + 7 = 23
 - Even level nodes: 2 + 3 = 5
 - Difference: 23 - 5 = 18
-
+```
+```
 EDGE CASE
-Input: 
-    1
+
+    1 (root)
+
+Input: root
 Output: 1
 Explanation: The tree has only one node which is at level 1, so the difference is 1.
 ```
