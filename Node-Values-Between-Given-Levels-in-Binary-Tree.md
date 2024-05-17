@@ -22,22 +22,22 @@
 
 ```
 HAPPY CASE
-Input: 
+
     3 (root)
    / \
   9   20
      /  \
     15   7
-  start_level = 2
-  end_level = 3
+
+Input: root, start_level = 2, end_level = 3
 Output: [9, 20, 15, 7]
 Explanation: The nodes between level 2 and 3 are [9, 20, 15, 7].
-
+```
 EDGE CASE
-Input: 
+ 
     None (root)
-  start_level = 1
-  end_level = 2
+
+Input: root, start_level = 1, end_level = 2
 Output: []
 Explanation: The tree is empty, so return an empty list.
 ```
