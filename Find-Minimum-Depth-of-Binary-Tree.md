@@ -22,15 +22,18 @@
 
 ```
 HAPPY CASE
-Input: 
-    3
+
+    3 (root)
    / \
   9   20
      /  \
     15   7
+
+Input: root
 Output: 2
 Explanation: The minimum depth path is [3, 9] with length 2.
-
+```
+```
 EDGE CASE
 Input: None
 Output: 0
