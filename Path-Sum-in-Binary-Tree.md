@@ -102,7 +102,7 @@ def has_path_sum(root, target_sum):
 
 - Trace through your code with an input to check for the expected output
 - Catch possible edge cases and off-by-one errors
-- For a starting point, try checking your code against the "Happy Case" and "Edge Case" above
+- For a starting point, try checking your code against the Happy/Edge Case(s) above
 
 ## 6: E-valuate
 
