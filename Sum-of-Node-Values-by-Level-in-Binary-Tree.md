@@ -22,15 +22,18 @@
 
 ```
 HAPPY CASE
-Input: 
-  3
- / \
-9   20
-   /  \
-  15   7
+
+    3 (root)
+   / \
+  9   20
+     /  \
+    15   7
+
+Input: root
 Output: [3, 29, 22]
 Explanation: The level sums are 3 for the first level, 29 for the second level, and 22 for the third level.
-
+```
+```
 EDGE CASE
 Input: None
 Output: []
