@@ -22,29 +22,24 @@
 
 ```
 HAPPY CASE
-Input: 
-    1 (root)
-   / \
-  2   3
- / \ / \
-4  5 6  7
-Output: 
-1
-2
-3
-4
-7
+ 
+      1 (root)
+     / \
+    2   3
+   / \ / \
+  4  5 6  7
 
+Input: root
+Output: 1 2 3 4 7
 Explanation: The first and last node of each level are printed. 
-1 is the only node at level 1, so it is both the first and last node. 
-2 and 3 are the first and last nodes at level 2.
-4 and 7 are the first and last nodes at level 3.
-
+  1 is the only node at level 1, so it is both the first and last node. 
+  2 and 3 are the first and last nodes at level 2.
+  4 and 7 are the first and last nodes at level 3.
+```
+```
 EDGE CASE
-Input: 
-    None (root)
-Output: 
-(no output, as the tree is empty)
+Input: None (root)
+Output: (no output, as the tree is empty)
 ```
 
 ## 2: M-atch
