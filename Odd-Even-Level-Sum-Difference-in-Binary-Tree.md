@@ -132,5 +132,7 @@ def level_difference(root):
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
 ### Time Complexity: 
-- **Time Complexity**: `O(N)` because we need to traverse all nodes in the tree.
-- **Space Complexity**: `O(N)` for the queue that stores nodes at each level during traversal.
+- **`O(N)`**, because we need to traverse all nodes in the tree.
+
+### Space Complexity:
+- **`O(N)`**, because of the queue that stores nodes at each level during traversal.
