@@ -22,19 +22,21 @@
 
 ```
 HAPPY CASE
-    1
+
+    1 (root)
    / \
   2   3
    \
     5
-Input: 
-root = TreeNode(1, TreeNode(2, None, TreeNode(5)), TreeNode(3))
-Output: [""1->2->5"", ""1->3""]
-Explanation: There are two root-to-leaf paths in the given tree.
 
+Input: root
+Output: ["1->2->5", "1->3"]
+Explanation: There are two root-to-leaf paths in the given tree.
+```
+```
 EDGE CASE
-Input: 
-root = None
+    None (root)
+Input: root
 Output: []
 Explanation: The tree is empty, so no paths exist.
 ```
