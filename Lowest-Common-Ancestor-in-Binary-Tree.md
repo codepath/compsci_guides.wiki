@@ -22,7 +22,7 @@
 
 ```
 HAPPY CASE
-Input: 
+
       3 (root)
      / \
     5   1
@@ -30,12 +30,14 @@ Input:
   6  2 0  8
     / \
    7   4
-root = 3, p = 5, q = 1
+
+Input: root, p = 5, q = 1
 Output: 3
 Explanation: The LCA of nodes 5 and 1 is 3.
-
+```
+```
 EDGE CASE
-Input: 
+
       3 (root)
      / \
     5   1
@@ -43,7 +45,8 @@ Input:
   6  2 0  8
     / \
    7   4
-root, p = 5, q = 4
+
+Input: root, p = 5, q = 4
 Output: 5
 Explanation: The LCA of nodes 5 and 4 is 5 since 5 is an ancestor of 4.
 ```
