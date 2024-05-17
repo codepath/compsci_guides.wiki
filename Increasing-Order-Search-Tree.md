@@ -30,9 +30,9 @@ HAPPY CASE
  /       / \
 1       7   9
 Input: 
-root = TreeNode(5, TreeNode(3, TreeNode(2, TreeNode(1)), TreeNode(4)), TreeNode(6, None, TreeNode(8, TreeNode(7), TreeNode(9))))
+root = (5, (3, (2, (1, None, None), None), (4, None, None)), (6, None, (8, (7, None, None), (9, None, None))))
 Output: 
-root = TreeNode(1, None, TreeNode(2, None, TreeNode(3, None, TreeNode(4, None, TreeNode(5, None, TreeNode(6, None, TreeNode(7, None, TreeNode(8, None, TreeNode(9)))))))))
+root = (1, None, (2, None, (3, None, (4, None, (5, None, (6, None, (7, None, (8, None, (9, None, None)))))))))
 Explanation: The new tree should be a right-skewed tree with nodes in increasing order.
 
 EDGE CASE
@@ -113,8 +113,8 @@ def increasing_bst(root):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 Example 1:
-- Input: root = TreeNode(5, TreeNode(3, TreeNode(2, TreeNode(1)), TreeNode(4)), TreeNode(6, None, TreeNode(8, TreeNode(7), 
-- Expected Output: TreeNode(1, None, TreeNode(2, None, TreeNode(3, None, TreeNode(4, None, TreeNode(5, None, TreeNode(6, None, TreeNode(7, None, TreeNode(8, None, TreeNode(9)))))))))
+- Input: root = (5, (3, (2, (1, None, None), None), (4, None, None)), (6, None, (8, (7, None, None), (9, None, None))))
+- Expected Output: (1, None, (2, None, (3, None, (4, None, (5, None, (6, None, (7, None, (8, None, (9, None, None)))))))))
 
 Trace:
 - Perform inorder traversal: nodes = [1, 2, 3, 4, 5, 6, 7, 8, 9]
