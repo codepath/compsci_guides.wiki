@@ -23,13 +23,14 @@
 ```
 HAPPY CASE
 
+Input: root
+
     1 (root)
    / \
   2   3
  / \
 4   5
 
-Input: root
 Output: root
 
     14 (root)
@@ -47,6 +48,7 @@ Explanation:
 ```
 ```
 EDGE CASE
+
 Input: root
 
      1 (root)
