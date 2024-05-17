@@ -22,22 +22,33 @@
 
 ```
 HAPPY CASE
-      5
+
+      5 (root)
      / \
     3   6
    / \   \
   2   4   8
  /       / \
 1       7   9
-Input: 
-root = (5, (3, (2, (1, None, None), None), (4, None, None)), (6, None, (8, (7, None, None), (9, None, None))))
-Output: 
-root = (1, None, (2, None, (3, None, (4, None, (5, None, (6, None, (7, None, (8, None, (9, None, None)))))))))
-Explanation: The new tree should be a right-skewed tree with nodes in increasing order.
 
+Input: root
+Output: 
+
+  1 (root)
+   \
+    2
+     \
+      3
+       \
+        ...etc
+         \
+          9
+
+Explanation: The new tree should be a right-skewed tree with nodes in increasing order.
+```
+```
 EDGE CASE
-Input: 
-root = None
+Input: root = None
 Output: None
 Explanation: The tree is empty, so return None.
 ```
