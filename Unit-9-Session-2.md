@@ -5,7 +5,7 @@
 #### Problem Set Version 1
 
 1. [[Level Order Traversal of Binary Tree]]
-2. [[Minimum Depth of Binary Tree]]
+2. [[Find Minimum Depth of Binary Tree]]
 3. [[Odd-Even Level Sum Difference in Binary Tree]]
 4. [[Level Order Traversal of Binary Tree with Nested Lists]]
 5. [[Sum of Binary Tree Node Tilts]]
