@@ -1,9 +1,9 @@
-"*[[Unit 9 Session 1]] (Click for link to problem statements)*
+*[[Unit 9 Session 1]] (Click for link to problem statements)*
 
 ## Problem Highlights
 
 * 💡 **Difficulty:** Medium
-* ⏰ **Time to complete**: 30+ mins
+* ⏰ **Time to complete**: 20+ mins
 * 🛠️ **Topics**: Tree, Recursion, Arithmetic Operations
     
 ## 1: U-nderstand
@@ -126,4 +126,4 @@ def evaluate_tree(root):
 Assume `N` represents the number of nodes in the tree.
 
 * **Time Complexity**: `O(N)` because we need to traverse all the nodes in the tree.
-* **Space Complexity**: `O(N)` for the recursion stack in the worst case when the tree is completely unbalanced."
+* **Space Complexity**: `O(N)` for the recursion stack in the worst case when the tree is completely unbalanced.
