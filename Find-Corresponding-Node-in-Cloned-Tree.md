@@ -22,23 +22,23 @@
 
 ```
 HAPPY CASE
-Input: 
-    7
-   / \
-  4   3
-     / \
-    6  19
-original = (7, (4, None, None), (3, (6, None, None), (19, None, None)))
-cloned = (7, (4, None, None), (3, (6, None, None), (19, None, None)))
-target = 3
+ 
+    7 (root)    7 (clone_root)
+   / \         / \
+  4   3       4   3
+     / \     / \
+    6  19   6  19
+
+Input: root, clone_root, target = 3
 Output: Reference to the node with value 3 in the cloned tree.
 Explanation: The target node with value 3 in the original tree should correspond to the node with value 3 in the cloned tree.
-
+```
+```
 EDGE CASE
-Input: 
-original = (1, None, None)
-cloned = (1, None, None)
-target = 1
+
+   1 (root)    1 (clone_root) 
+
+Input: root, clone_root, 1
 Output: Reference to the node with value 1 in the cloned tree.
 Explanation: There is only one node in the tree, so it must be the target node.
 ```
