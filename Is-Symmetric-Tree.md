@@ -23,17 +23,30 @@
 
 ```
 HAPPY CASE
+  1
+ / \
+2   2
 Input: root = TreeNode(1, TreeNode(2), TreeNode(2))
 Output: True
 Explanation: The left and right subtrees are mirrors of each other.
 
 HAPPY CASE
+    1
+   / \
+  2   2
+ / \ / \
+3  4 4  3
 Input: root = TreeNode(1, TreeNode(2, TreeNode(3), TreeNode(4)), TreeNode(2, TreeNode(4), TreeNode(3)))
 Output: True
 Explanation: The left and right subtrees are mirrors of each other.
 
 EDGE CASE
-Input: root = TreeNode(1, TreeNode(2, TreeNode(3)), TreeNode(2, None, TreeNode(3)))
+    1
+   / \
+  2   2
+ /   / \
+3   3   4
+Input: root = TreeNode(1, TreeNode(2, TreeNode(3)), TreeNode(2, TreeNode(3), TreeNode(4))
 Output: False
 Explanation: The left and right subtrees are not mirrors of each other.
 ```
