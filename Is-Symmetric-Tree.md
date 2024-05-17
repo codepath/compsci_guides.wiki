@@ -1,4 +1,4 @@
-*[[Unit X Session Y]] (Click for link to problem statements)*
+*[[Unit 9 Session 1]] (Click for link to problem statements)*
 
 ## Problem Highlights
 
@@ -21,7 +21,7 @@
 - How do we handle leaf nodes?
     - Leaf nodes are symmetric as they have no children.
 
-~~~
+```
 HAPPY CASE
 Input: root = TreeNode(1, TreeNode(2), TreeNode(2))
 Output: True
@@ -36,7 +36,7 @@ EDGE CASE
 Input: root = TreeNode(1, TreeNode(2, TreeNode(3)), TreeNode(2, None, TreeNode(3)))
 Output: False
 Explanation: The left and right subtrees are not mirrors of each other.
-~~~
+```
     
 ## 2: M-atch
 
@@ -54,13 +54,13 @@ For Tree problems, we want to consider the following approaches:
 
 **General Idea:** Use a helper function to recursively compare the left and right subtrees to determine if they are mirrors.
 
-~~~
+```
 1) If both left and right nodes are None, return True.
 2) If only one of the nodes is None, return False.
 3) If the values of the left and right nodes do not match, return False.
 4) Recursively compare the left child of the left node with the right child of the right node, and the right child of the left node with the left child of the right node.
 5) Return the result of the recursive comparisons.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -71,7 +71,7 @@ For Tree problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-~~~
+```python
 class TreeNode:
     def __init__(self, val, left=None, right=None):
         self.val = val
@@ -92,7 +92,7 @@ def is_symmetric(root):
     if not root:
         return True  # An empty tree is symmetric.
     return is_mirror(root.left, root.right)
-~~~
+```
  
 ## 5: R-eview
 
