@@ -19,19 +19,23 @@
 
 ```
 HAPPY CASE
-    1
-   / \
-  2   3
- / \ /
-4  5 6
-Input: 
-root = (1, (2, (4, None, None), (5, None, None)), (3, (6, None, None), None))
+
+      1 (root)
+     / \
+    2   3
+   / \ /
+  4  5 6
+
+Input: root
 Output: True
 Explanation: Removing the edge between nodes 1 and 2 can split the tree into two trees with 3 nodes each.
-
+```
+```
 EDGE CASE
-Input: 
-root = (1, None, None)
+
+     1 (root)
+
+Input: root
 Output: False
 Explanation: Only one node cannot be split into equal parts.
 ```
