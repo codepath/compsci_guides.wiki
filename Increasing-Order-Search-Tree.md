@@ -112,17 +112,9 @@ def increasing_bst(root):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-Example 1:
-- Input: root = (5, (3, (2, (1, None, None), None), (4, None, None)), (6, None, (8, (7, None, None), (9, None, None))))
-- Expected Output: (1, None, (2, None, (3, None, (4, None, (5, None, (6, None, (7, None, (8, None, (9, None, None)))))))))
-
-Trace:
-- Perform inorder traversal: nodes = [1, 2, 3, 4, 5, 6, 7, 8, 9]
-- Create new tree with nodes as right children.
-
-Example 2:
-- Input: root = []
-- Expected Output: None
+- Trace through your code with an input to check for the expected output
+- Catch possible edge cases and off-by-one errors
+- For a starting point, try checking your code against the "Happy Case" and "Edge Case" above
 
 ## 6: E-valuate
 
