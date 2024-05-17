@@ -1,9 +1,9 @@
-"*[[Unit 9 Session 1]] (Click for link to problem statements)*
+*[[Unit 9 Session 1]] (Click for link to problem statements)*
 
 ## Problem Highlights
 
 * 💡 **Difficulty:** Medium
-* ⏰ **Time to complete**: 45 mins
+* ⏰ **Time to complete**: 30+ mins
 * 🛠️ **Topics**: Tree, Depth-First Search
     
 ## 1: U-nderstand
