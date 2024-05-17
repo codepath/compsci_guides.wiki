@@ -22,20 +22,25 @@
 
 ```
 HAPPY CASE
-Input: 
-    1
+
+    1 (root)
    / \
   2   3
+
+Input: root
 Output: 1
 Explanation: 
 - Node 1: left sum = 2, right sum = 3, tilt = |2 - 3| = 1
 - Node 2: left sum = 0, right sum = 0, tilt = |0 - 0| = 0
 - Node 3: left sum = 0, right sum = 0, tilt = |0 - 0| = 0
 - Total tilt = 1 + 0 + 0 = 1
-
+```
+```
 EDGE CASE
-Input: 
-    1
+
+    1 (root)
+
+Input: root
 Output: 0
 Explanation: The tree has only one node, so the tilt is 0.
 ```
