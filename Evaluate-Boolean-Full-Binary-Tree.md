@@ -21,28 +21,31 @@
     - The problem guarantees a non-empty full binary tree, so this case is not applicable.
 
 ```
-HAPPY CASE
-    AND
-   /   \
-  OR    AND
- / \    / \
-T   F  T   T
-Input: 
-root = ('AND', ('OR', True, False), ('AND', True, True))
+HAPPY CASE 1
+
+      AND (root)
+     /   \
+    OR    AND
+   / \    / \
+  T   F  T   T
+
+Input: root
 Output: True
 Explanation: The evaluation proceeds as follows:
 - Evaluate left subtree [OR, True, False] -> True OR False = True
 - Evaluate right subtree [AND, True, True] -> True AND True = True
 - Apply root operation: True AND True = True
+```
+```
+HAPPY CASE 2
 
-EDGE CASE
-    OR
-   /  \
- AND   OR
- / \   / \
-F   F F   F
-Input: 
-root = ('OR', ('AND', False, False), ('OR', False, False))
+      OR (root)
+     /  \
+   AND   OR
+   / \   / \
+  F   F F   F
+
+Input: root
 Output: False
 Explanation: The evaluation proceeds as follows:
 - Evaluate left subtree [AND, False, False] -> False AND False = False
