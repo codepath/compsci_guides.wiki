@@ -28,7 +28,7 @@ Input:
   2   3
  / \ / \
 4  5 6  7
-Output: -4
+Output: 18
 Explanation: 
 - Odd level nodes: 1 + 4 + 5 + 6 + 7 = 23
 - Even level nodes: 2 + 3 = 5
