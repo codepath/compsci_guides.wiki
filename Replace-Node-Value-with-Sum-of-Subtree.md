@@ -22,29 +22,39 @@
 
 ```
 HAPPY CASE
-Input: 
-    1
+
+    1 (root)
    / \
   2   3
  / \
 4   5
-Output:
-    14
+
+Input: root
+Output: root
+
+    14 (root)
    /  \
   9    0
  / \
 0   0
+
 Explanation: 
 - Node with value 1: left subtree sum = 9, right subtree sum = 0, new value = 9
 - Node with value 2: left subtree sum = 4, right subtree sum = 5, new value = 9
 - Node with value 3: left subtree sum = 0, right subtree sum = 0, new value = 0
 - Node with value 4: new value = 0
 - Node with value 5: new value = 0
-
+```
+```
 EDGE CASE
-Input: 
-root = (1, None, None)
-Output: (0, None, None)
+
+     1 (root)
+
+Input: root
+Output: 
+
+     0 (root)
+
 Explanation: The tree has only one node which is a leaf node, so its value is replaced by 0.
 ```
     
