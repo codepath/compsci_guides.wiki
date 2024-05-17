@@ -1,4 +1,4 @@
-"*[[Unit 9 Session 2]] (Click for link to problem statements)*
+*[[Unit 9 Session 2]] (Click for link to problem statements)*
 
 ## Problem Highlights
 
