@@ -16,7 +16,7 @@
 2. [[Sum of Node Values by Level in Binary Tree]]
 3. [[Maximum Nodes at Any Level in Binary Tree]]
 4. [[Vertical Order Traversal of Binary Tree]]
-5. [[Diameter of Binary Tree]]
+5. [[Find the Diameter of Binary Tree]]
 
 #### Problem Set Version 3
 
