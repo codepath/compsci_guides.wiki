@@ -1,4 +1,4 @@
-"*[[Unit 9 Session 2]] (Click for link to problem statements)*
+*[[Unit 9 Session 2]] (Click for link to problem statements)*
 
 ## Problem Highlights
 
@@ -23,7 +23,11 @@
 ```
 HAPPY CASE
 Input: 
-root = [1,2,3,4,5,6,7]
+    1
+   / \
+  2   3
+ / \ / \
+4  5 6  7
 Output: -4
 Explanation: 
 - Odd level nodes: 1 + 4 + 5 + 6 + 7 = 23
@@ -32,7 +36,7 @@ Explanation:
 
 EDGE CASE
 Input: 
-root = [1]
+    1
 Output: 1
 Explanation: The tree has only one node which is at level 1, so the difference is 1.
 ```
