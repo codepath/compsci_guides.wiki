@@ -104,20 +104,9 @@ def binary_tree_paths(root):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-Example 1:
-- Input: root = TreeNode(1, TreeNode(2, None, TreeNode(5)), TreeNode(3))
-- Expected Output: [""1->2->5"", ""1->3""]
-
-Trace:
-- Start at root (1): path=""1""
-- Move to left child (2): path=""1->2""
-- Move to right child (5): path=""1->2->5"" (leaf node, add to paths)
-- Backtrack to (2), then to (1)
-- Move to right child (3): path=""1->3"" (leaf node, add to paths)
-
-Example 2:
-- Input: root = []
-- Expected Output: []
+- Trace through your code with an input to check for the expected output
+- Catch possible edge cases and off-by-one errors
+- For a starting point, try checking your code against the "Happy Case" and "Edge Case" above
 
 ## 6: E-valuate
 
