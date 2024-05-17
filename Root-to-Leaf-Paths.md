@@ -35,7 +35,9 @@ Explanation: There are two root-to-leaf paths in the given tree.
 ```
 ```
 EDGE CASE
+
     None (root)
+
 Input: root
 Output: []
 Explanation: The tree is empty, so no paths exist.
