@@ -4,8 +4,8 @@
 
 #### Problem Set Version 1
 
-1. [[Symmetric Tree]]
-2. [[Binary Tree Paths]]
+1. [[Is Symmetric Tree]]
+2. [[Root-to-Leaf Paths]]
 3. [[Maximum Difference in BST]]
 4. [[Increasing Order Search Tree]]
 5. [[Equal Tree Split]]
