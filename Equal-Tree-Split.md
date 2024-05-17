@@ -14,9 +14,6 @@
 > - Have fully understood the problem and have no clarifying questions.
 > - Have you verified any Time/Space Constraints for this problem?
 
-- Can the tree have duplicate values?
-    - Yes, node values can be duplicated, but we are only interested in the count of nodes.
-
 - What should be returned if the tree has only one node?
     - Return False, as one node cannot be split.
 
@@ -116,20 +113,9 @@ def can_split(root):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-Example 1:
-- Input: root = [1,2,3,4,5,6]
-- Expected Output: True
-
-Trace:
-- Count total nodes: 6
-- Perform DFS and check subtree counts:
-    - Subtree rooted at node 2: 3 nodes
-    - Subtree rooted at node 3: 3 nodes
-- A subtree with 3 nodes is found, return True.
-
-Example 2:
-- Input: root = [1,2]
-- Expected Output: False
+- Trace through your code with an input to check for the expected output
+- Catch possible edge cases and off-by-one errors
+- For a starting point, try checking your code against the "Happy Case" and "Edge Case" above
 
 ## 6: E-valuate
 
