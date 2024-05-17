@@ -29,8 +29,10 @@ HAPPY CASE
 Input: root
 Output: True
 Explanation: The left and right subtrees are mirrors of each other.
+```
 
-HAPPY CASE
+```
+HAPPY CASE 2
       1 (root)
      / \
     2   2
@@ -39,7 +41,8 @@ HAPPY CASE
 Input: root
 Output: True
 Explanation: The left and right subtrees are mirrors of each other.
-
+```
+```
 EDGE CASE
       1 (root)
      / \
