@@ -22,25 +22,27 @@
 
 ```
 HAPPY CASE
-Input: 
-      5
-     / \
-    4   8
-   /   / \
-  11  13  4
- / \        \
-7   2        1
-root = (5, (4, (11, (7, None, None), (2, None, None)), None), (8, (13, None, None), (4, None, (1, None, None))))
-target_sum = 22
+
+        5 (root)
+       / \
+      4   8
+     /   / \
+    11  13  4
+   / \        \
+  7   2        1
+
+Input: root, target_sum = 22
 Output: True
 Explanation: The path is 5 -> 4 -> 11 -> 2 which sums to 22.
-
+```
+```
 EDGE CASE
-Input: 
-  1
- / \
-2   3
-root = (1, (2, None, None), (3, None, None)), target_sum = 5
+
+    1 (root)
+   / \
+  2   3
+
+Input: root, target_sum = 5
 Output: False
 Explanation: No root-to-leaf path sums to 5.
 ```
