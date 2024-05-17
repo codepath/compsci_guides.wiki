@@ -21,27 +21,30 @@
     - A single-node tree is balanced, so return True.
 
 ```
-HAPPY CASE
-Input: 
-  3
- / \
-9   20
-   /  \
-  15   7
-root = (3, (9, None, None), (20, (15, None, None), (7, None, None)))
+HAPPY CASE 1
+
+    3 (root)
+   / \
+  9   20
+     /  \
+    15   7
+
+Input: root
 Output: True
 Explanation: The tree is balanced as the height difference between the left and right subtrees of every node is not more than 1.
-
-EDGE CASE
-Input: 
-      1
+```
+```
+HAPPY CASE 2
+ 
+        1 (root)
+       / \
+      2   2
      / \
-    2   2
+    3   3
    / \
-  3   3
- / \
-4   4
-root = (1, (2, (3, (4, None, None), (4, None, None)), (3, None, None)), (2, None, None))
+  4   4
+
+Input: root
 Output: False
 Explanation: The tree is not balanced as the height difference between the left and right subtrees of the node with value 1 is more than 1.
 ```
