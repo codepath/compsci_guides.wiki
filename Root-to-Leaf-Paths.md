@@ -126,4 +126,4 @@ Example 2:
 Assume `N` represents the number of nodes in the binary tree.
 
 * **Time Complexity**: `O(N)` because we need to traverse all the nodes in the tree.
-* **Space Complexity**: `O(N)` for the recursion stack in the worst case when the tree is completely unbalanced."
+* **Space Complexity**: `O(N)` for the recursion stack in the worst case when the tree is completely unbalanced.
