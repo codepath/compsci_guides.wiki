@@ -22,10 +22,12 @@
     - Leaf nodes are symmetric as they have no children.
 
 ```
-HAPPY CASE
+HAPPY CASE 1
+
     1 (root)
    / \
   2   2
+
 Input: root
 Output: True
 Explanation: The left and right subtrees are mirrors of each other.
@@ -33,22 +35,26 @@ Explanation: The left and right subtrees are mirrors of each other.
 
 ```
 HAPPY CASE 2
+
       1 (root)
      / \
     2   2
    / \ / \
   3  4 4  3
+
 Input: root
 Output: True
 Explanation: The left and right subtrees are mirrors of each other.
 ```
 ```
 EDGE CASE
+
       1 (root)
      / \
     2   2
    /   / \
   3   3   4
+
 Input: root
 Output: False
 Explanation: The left and right subtrees are not mirrors of each other.
