@@ -22,15 +22,18 @@
 
 ```
 HAPPY CASE
-Input: 
-    3
+
+    3 (root)
    / \
   9   20
      /  \
     15   7
+
+Input: root
 Output: [3, 9, 20, 15, 7]
 Explanation: The level order traversal of the tree is [3, 9, 20, 15, 7].
-
+```
+```
 EDGE CASE
 Input: None
 Output: []
