@@ -22,19 +22,23 @@
 
 ```
 HAPPY CASE
-    4
+
+      4 (root)
+     / \
+    2   6
    / \
-  2   6
- / \
-1   3
-Input: 
-root = root = TreeNode(4, TreeNode(2, TreeNode(1), TreeNode(3)), TreeNode(6))
+  1   3
+
+Input: root
 Output: 1
 Explanation: The minimum difference is between nodes 2 and 3, or nodes 1 and 2.
-
+```
+```
 EDGE CASE
-Input: 
-root = TreeNode(1)
+
+    1 (root)
+
+Input: root
 Output: inf
 Explanation: There is only one node, hence no valid answer.
 ```
@@ -98,7 +102,9 @@ def min_diff_in_bst(root):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-
+- Trace through your code with an input to check for the expected output
+- Catch possible edge cases and off-by-one errors
+- For a starting point, try checking your code against the Happy/Edge Case(s) above
 
 ## 6: E-valuate
 
