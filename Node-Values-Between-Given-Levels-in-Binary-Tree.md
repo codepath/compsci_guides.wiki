@@ -1,4 +1,4 @@
-"*[[Unit 9 Session 2]] (Click for link to problem statements)*
+*[[Unit 9 Session 2]] (Click for link to problem statements)*
 
 ## Problem Highlights
 
@@ -129,4 +129,4 @@ def get_level_range(root, start_level, end_level):
 
 ### Space Complexity:
 - **O(N)**, where N is the number of nodes in the tree.
-- This is because the queue and result list could hold up to N nodes in the worst case (when the tree is completely unbalanced)."
+- This is because the queue and result list could hold up to N nodes in the worst case (when the tree is completely unbalanced).
