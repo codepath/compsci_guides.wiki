@@ -3,7 +3,7 @@
 ## Problem Highlights
 
 * 💡 **Difficulty:** Medium
-* ⏰ **Time to complete**: 20-30 mins
+* ⏰ **Time to complete**: 20+ mins
 * 🛠️ **Topics**: Binary Trees, Tree Traversal, Recursion
     
 ## 1: U-nderstand
