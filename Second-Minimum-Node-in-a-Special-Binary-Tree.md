@@ -27,17 +27,19 @@ HAPPY CASE
   2   5
      / \
     5   7
-Input: 
-root = (2, (2, None, None), (5, (5, None, None), (7, None, None)))
+
+Input: root
 Output: 5
 Explanation: The second minimum value in the tree is 5.
-
+```
+```
 EDGE CASE
-    2
+
+    2 (root)
    / \
   2   2
-Input: 
-root = (2, (2, None, None), (2, None, None))
+
+Input: root
 Output: -1
 Explanation: All values in the tree are the same, so there is no second minimum value.
 ```
