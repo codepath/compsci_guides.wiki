@@ -22,19 +22,23 @@
 
 ```
 HAPPY CASE
-    1
+
+    1 (root)
    / \
   2   3
    \
     4
-Input: 
-root = (1, (2, None, (4, None, None)), (3, None, None))
+
+Input: root
 Output: [(4, None, None)]
 Explanation: Node 4 is the only lonely node as it is the only child of its parent node 2.
-
+```
+```
 EDGE CASE
-Input: 
-root = (1, None, None)
+
+    1 (root)
+
+Input: root
 Output: []
 Explanation: There are no lonely nodes in a single-node tree.
 ```
