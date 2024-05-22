@@ -1,11 +1,14 @@
-*[[Unit 6 Session 2]] (Click for link to problem statements)*
+*Originally from [[Unit 6 Session 2]] (Click for link to problem statements)*
+
+*Reviewed in [[Unit 10 Session 2]]*
 
 ## Problem Highlights
 
 * 💡 **Difficulty:** Medium
 * ⏰ **Time to complete**: 20 mins
 * 🛠️ **Topics**: Linked Lists, Arithmetic Operations
-    
+* 📺 **Non-TIP101 Version**: [[Add Two Numbers]]
+
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
