@@ -7,9 +7,9 @@
 1. [[Contains Duplicate]]
 2. [[Remove Element]]
 3. [[Greatest Common Divisor of Strings]]
-4. [[Check Balanced Binary Tree]]
+4. [[Check Balanced Binary Tree (TIP101)]] ***
 5. [[Subarray Sum Equals K]]
-6. [[Add Two Numbers]]
+6. [[Add Two Numbers (TIP101)]] ***
 
 #### Problem Set Version 2
 
@@ -24,7 +24,7 @@
 
 1. [[Count of Matches in Tournament]]
 2. [[Intersection of Two Linked Lists]]
-3. [[Power of Four]]
+3. [[Power of Four (TIP101)]] ***
 4. [[Leaves of a Binary Tree]]
 5. [[Custom Sort String]]
 6. [[Find Sum Pair]]
