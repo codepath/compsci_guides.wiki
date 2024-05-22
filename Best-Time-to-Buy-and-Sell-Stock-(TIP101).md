@@ -5,7 +5,7 @@
 * 💡 **Difficulty:** Easy
 * ⏰ **Time to complete**: 15 mins
 * 🛠️ **Topics**: Array, Dynamic Programming
-* 📺 **Non-TIP101 Version**: [[TODO]]
+* 📺 **Non-TIP101 Version**: [[Best Time to Buy and Sell Stock]]
     
 ## 1: U-nderstand
  
