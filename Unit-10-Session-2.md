@@ -24,7 +24,7 @@
 
 1. [[Count of Matches in Tournament]]
 2. [[Intersection of Two Linked Lists]]
-3. [[Power of Four (TIP101)]] *** U7 [[Recursive Power of 4]]
+3. [[Power of Four (TIP101)]] *** SIMILAR U7 [[Recursive Power of 4]]
 4. [[Leaves of a Binary Tree]]
 5. [[Custom Sort String]]
 6. [[Find Sum Pair]]
