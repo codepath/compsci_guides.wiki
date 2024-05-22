@@ -6,7 +6,7 @@
 * ⏰ **Time to complete**: 15 mins
 * 🛠️ **Topics**: Math, Loop
 * 📺 **Non-TIP101 Version**: [[Power of Four]]
-* 🗒️ **Similar Question**: [[Recursive Power of Four]] *(Unit 7 Session 1)*
+* 🗒️ **Similar Question**: [[Recursive Power of 4]] *(Unit 7 Session 1)*
 
 ## 1: U-nderstand
 
