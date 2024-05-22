@@ -19,17 +19,17 @@
 
 ```
 HAPPY CASE
-Input: str1 = ""ABCABC"", str2 = ""ABC""
-Output: ""ABC""
-Explanation: ""ABC"" is the largest string that divides both ""ABCABC"" and ""ABC"".
+Input: str1 = "ABCABC", str2 = "ABC"
+Output: "ABC"
+Explanation: "ABC" is the largest string that divides both "ABCABC" and "ABC".
 
-HAPPY CASE
-Input: str1 = ""ABABAB"", str2 = ""ABAB""
-Output: ""AB""
-Explanation: ""AB"" is the largest string that divides both ""ABABAB"" and ""ABAB"".
+HAPPY CASE 2
+Input: str1 = "ABABAB", str2 = "ABAB"
+Output: "AB"
+Explanation: "AB" is the largest string that divides both "ABABAB" and "ABAB".
 
 EDGE CASE
-Input: str1 = ""LEET"", str2 = ""CODE""
+Input: str1 = "LEET", str2 = "CODE"
 Output: """"
 Explanation: There is no common divisor string that divides both ""LEET"" and ""CODE"".
 ```
@@ -84,7 +84,7 @@ def gcd_of_strings(str1, str2):
     
     if is_divisible(str1, candidate) and is_divisible(str2, candidate):
         return candidate
-    return """"
+    return ""
 ```
  
 ## 5: R-eview
@@ -92,11 +92,11 @@ def gcd_of_strings(str1, str2):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Trace through your code with an input to check for the expected output.
-- Example: Trace with str1 = ""ABCABC"", str2 = ""ABC""
+- Example: Trace with str1 = "ABCABC", str2 = "ABC"
     - gcd_length = gcd(6, 3) = 3
-    - candidate = ""ABC""
-    - is_divisible(""ABCABC"", ""ABC"") -> True
-    - is_divisible(""ABC"", ""ABC"") -> True
+    - candidate = "ABC"
+    - is_divisible("ABCABC", "ABC") -> True
+    - is_divisible("ABC", "ABC") -> True
     - Return ""ABC""
 
 ## 6: E-valuate
