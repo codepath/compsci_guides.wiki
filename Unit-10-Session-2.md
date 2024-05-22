@@ -4,12 +4,12 @@
 
 #### Problem Set Version 1
 
-1. [[Contains Duplicates (TIP101)]] ***
+1. [[Contains Duplicates (TIP101)]]
 2. [[Remove Element]]
 3. [[Greatest Common Divisor of Strings]]
-4. [[Check Balanced Binary Tree]] ***
+4. [[Check Balanced Binary Tree]]
 5. [[Subarray Sum Equals K]]
-6. [[Add Two Numbers Represented By Linked Lists]] *** 
+6. [[Add Two Numbers Represented By Linked Lists]]
 
 #### Problem Set Version 2
 
