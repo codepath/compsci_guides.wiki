@@ -9,7 +9,7 @@
 3. [[Greatest Common Divisor of Strings]]
 4. [[Check Balanced Binary Tree]] ***
 5. [[Subarray Sum Equals K]]
-6. [[Add Two Numbers (TIP101)]] *** U6 [[Add Two Numbers Represented By Linked Lists]]
+6. [[Add Two Numbers Represented By Linked Lists]] *** 
 
 #### Problem Set Version 2
 
