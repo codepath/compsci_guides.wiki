@@ -1,6 +1,6 @@
 *Originally from [[Unit 9 Session 1]] (Click for link to problem statements)*
 
-*Reviewed in [[Unit 10 Session 1]]*
+*Reviewed in [[Unit 10 Session 2]]*
 
 ## Problem Highlights
 
