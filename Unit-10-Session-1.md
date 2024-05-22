@@ -5,7 +5,7 @@
 #### Problem Set Version 1
 
 1. [[Is Valid Parentheses]] ***
-2. [[Best Time to Buy and Sell Stock]] ***
+2. [[Best Time to Buy and Sell Stock (101)]] ***
 3. [[Shuffle Merge]]
 4. [[Group By Anagrams]] ***
 5. [[Sum Root to Leaf Numbers]]
