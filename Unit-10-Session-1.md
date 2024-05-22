@@ -13,7 +13,7 @@
 #### Problem Set Version 2
 
 1. [[Can Place Flowers]] U3 [[Flowerbed]]
-2. [[Reverse Linked List (101)]] ***
+2. [[Reverse Linked List (TIP101)]] ***
 3. [[Valid Word Abbreviation]]
 4. [[Sum Tree]]
 5. [[Container with Most Water (TIP101)]] ***
