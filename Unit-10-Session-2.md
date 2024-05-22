@@ -14,7 +14,7 @@
 #### Problem Set Version 2
 
 1. [[Flip Game]]
-2. [[Intersection of Two Lists]] ***
+2. [[Intersection of Two Lists]]
 3. [[Buildings with an Ocean View]]
 4. [[Leaf-Similar Trees]]
 5. [[Insert into a Sorted Circular Linked List]]
