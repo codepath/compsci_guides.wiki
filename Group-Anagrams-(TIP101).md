@@ -100,9 +100,9 @@ def group_anagrams(strs):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Trace through your code with an input to check for the expected output.
-- Example: Trace with strs = [""eat"", ""tea"", ""tan"", ""ate"", ""nat"", ""bat""]
-    - anagrams_dict = {('a', 'e', 't'): ['eat'], ('a', 'e', 't'): ['eat', 'tea'], ...}
-    - answer = [['eat', 'tea', 'ate'], ['tan', 'nat'], ['bat']]
+- Example: Trace with `strs = [""eat"", ""tea"", ""tan"", ""ate"", ""nat"", ""bat""]`
+    - `anagrams_dict = {('a', 'e', 't'): ['eat'], ('a', 'e', 't'): ['eat', 'tea'], ...}`
+    - `answer = [['eat', 'tea', 'ate'], ['tan', 'nat'], ['bat']]`
 
 ## 6: E-valuate
 
