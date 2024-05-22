@@ -5,7 +5,7 @@
 * 💡 **Difficulty:** Medium
 * ⏰ **Time to complete**: 20 mins
 * 🛠️ **Topics**: Stack, String
-* 📺 **Non-TIP101 Version**: [[Contains Duplicates]
+* 📺 **Non-TIP101 Version**: [[Contains Duplicates]]
     
 ## 1: U-nderstand
  
