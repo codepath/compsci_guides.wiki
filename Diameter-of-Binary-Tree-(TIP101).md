@@ -5,7 +5,7 @@
 * 💡 **Difficulty:** Medium
 * ⏰ **Time to complete**: 30 mins
 * 🛠️ **Topics**: Tree, Depth-First Search (DFS), Recursion
-* 📺 **Non-TIP101 Version**: [[TODO]]
+* 📺 **Non-TIP101 Version**: [[Diameter of Binary Tree]]
     
 ## 1: U-nderstand
  
