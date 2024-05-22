@@ -4,7 +4,7 @@
 
 #### Problem Set Version 1
 
-1. [[Valid Parentheses]]
+1. [[Is Valid Parentheses]] #RENAMED
 2. [[Best Time to Buy & Sell Stock]]
 3. [[Shuffle Merge]]
 4. [[Group Anagrams]]
