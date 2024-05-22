@@ -12,7 +12,7 @@
 
 #### Problem Set Version 2
 
-1. [[Can Place Flowers]]
+1. [[Can Place Flowers]] ([[Flowerbed]])
 2. [[Reverse a Linked List]]
 3. [[Valid Word Abbreviation]]
 4. [[Sum Tree]]
