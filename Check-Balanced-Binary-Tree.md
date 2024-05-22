@@ -7,7 +7,8 @@
 * 💡 **Difficulty:** Medium
 * ⏰ **Time to complete**: 30+ mins
 * 🛠️ **Topics**: Tree, Recursion, Depth-First Search
-    
+* 📺 **Non-TIP101 Version**: [[Balanced Binary Tree]]
+
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
