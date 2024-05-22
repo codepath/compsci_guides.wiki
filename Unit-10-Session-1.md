@@ -20,8 +20,8 @@
 
 #### Problem Set Version 3
 
-1. [[Climbing Stairs]] ***
+1. [[Climbing Stairs (TIP101)]] ***
 2. [[Set Mismatch]]
-3. [[Delete N Nodes after M Nodes]] ***
-4. [[Diameter of Binary Tree]] ***
+3. [[Delete N Nodes after M Nodes]]
+4. [[Diameter of Binary Tree (TIP101)]] ***
 5. [[Two Sum II]]
