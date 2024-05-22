@@ -100,9 +100,9 @@ def find_leaves(root):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Trace through your code with an input to check for the expected output.
-- Example: Trace with root = [1, 2, 3, 4, 5]
-    - Collect [4, 5, 3], then [2], and finally [1]
-    - Result: [[4, 5, 3], [2], [1]]
+- Example: Trace with `root = [1, 2, 3, 4, 5]`
+    - Collect `[4, 5, 3]`, then `[2]`, and finally `[1]`
+    - Result: `[[4, 5, 3], [2], [1]]`
 
 ## 6: E-valuate
 
