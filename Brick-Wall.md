@@ -95,20 +95,28 @@ Output: 3 (A line cannot be drawn at either of the ends, so it must go through
 > **Implement** the code to solve the algorithm.
 
 ```python
-int leastBricks(vector<vector<int>>& wall) {
-	int rows = size(wall), maxBrickEdges = 0, idx;
-	unordered_map<int, int> edgesFrequency; // will map index to count of brick edges at that index
-	for(auto& row : wall) {
-		// idx: denotes index of wall. add each brick-width of row to find the next index having brick edge
-		idx = 0; 
-		for(int i = 0; i < size(row) - 1; i++) // ignore last brick, since we don't want to count wall edge index
-		    idx += row[i], edgesFrequency[idx]++;
-    }
-	// lastly find the maximum number of brickEdges found at any index
-	for(auto& pair : edgesFrequency) maxBrickEdges = max(maxBrickEdges, pair.second);
-	// rest of the bricks(excluding maxBrickEdges) would be intersected which is the minimum answer
-	return rows - maxBrickEdges;
-}
+def least_bricks(wall):
+    freq = {}
+    # the line can be drawn where max rows have brick ends
+    # so calculate the freq of each brick end across rows
+    for row in wall:
+        end = 0
+        for i in range(len(row) - 1):
+            end += row[i]
+            if end in freq:
+                freq[end] += 1
+            else:
+                freq[end] = 1
+    
+    # calculate the brick-end with max freq        
+    max_freq = 0
+    for val in freq.values():
+        if val > max_freq:
+            max_freq = val
+    
+    # the #bricks-crossed is the #rows where the brick-end w/ max freq is not present 
+    # i.e. it has got a brick there.
+    return len(wall) - max_freq
 ```
 ```java
 public int leastBricks(List<List<Integer>> wall) {
