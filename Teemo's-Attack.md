@@ -36,7 +36,8 @@ def find_poisoned_duration(time_series, duration):
     total_duration = 0
     for i in range(len(time_series)-1):
         # Calculate the actual poisoning time between two attacks
-        actual_duration = min(time_series[i+1] - time_series[i], duration)
+        actual_duration = min(time_series[i+1] - time_series[i] - 1, duration)
+
         total_duration += actual_duration
     # Add the duration of the last attack
     total_duration += duration
