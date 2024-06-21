@@ -44,7 +44,8 @@ The time complexity of this solution would be O(N<sup>3</sup>). The double for l
 The space complexity would be **O(1)** because the solution doesn't create new data structures.
 
 ## Improvements
-#### Optimization #1: Keep track of a running sum instead of running `get_sum` in each iteration of the inner `end_idx` for loop
+### Optimization #1:
+Keep track of a running sum instead of running `get_sum` in each iteration of the inner `end_idx` for loop
 In the brute solution, a lot of repetitive calculations are done in the inner `end_idx` for loop with the `get_sum` function. Instead of having to recalculate the sum from elements `start_idx` to `end_idx` within every iteration of the `end_idx` loop, we can store a `subarray_sum` variable to store calculations from previous iterations and simply add to it within each iteration of the `end_idx` loop.
 
 ```python
@@ -62,7 +63,8 @@ def min_sub_array_length(nums, sum):
 This optimization reduces the time complexity from O(N<sup>3</sup>) to O(N<sup>2</sup>) with the addition of a variable to store the accumulating sum.
 
 
-#### Optimization #2: Reduce number of calculations by terminating the inner `end_idx` for loop early
+### Optimization #2: 
+Reduce number of calculations by terminating the inner `end_idx` for loop early
 With the improved solution, we can further reduce the number of iterations in the inner for loop by terminating it early. Once we have a `subarray_sum` that is equal to or greater than the target sum, we can simply move to the next iteration of the outer for loop. This is because the questions asks for minimum length subarray and any further iterations of the inner for loop would only cause an increase in the subarray length.
 
 ```python
