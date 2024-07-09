@@ -24,7 +24,7 @@ When removing from a heap, the root node is always removed. Then, the last eleme
 
 In a min heap, if either one of the new element's children are less than their parent, the new element is swapped with the smaller of the two children. This element keeps getting **bubbled down** in the tree until it either reaches the last level of the heap or it has been placed in the right position. The same process applies to max heaps as well, but the ordering is such that the children are both greater than the current node.
 
-<img src="https://i.imgur.com/9BFH0v1.png" width="700" height="681"/>
+<img src="https://i.imgur.com/Io2FCW9.png" width="700" height="681"/>
 
 ### Building a heap from a list
 One approach to building a heap from a list of N elements is starting with an empty heap and adding each item from a list, one at a time. This approach takes O(N log N) time because it performs N insertions, each of which takes log N time. However, this approach is suboptimal and the optimal approach of building a heap from N items only takes O(N) time!
