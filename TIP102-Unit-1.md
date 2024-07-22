@@ -1,6 +1,6 @@
 *Part of [[TIP102 Breakout Problem Solutions]]*
 
-### [[Unit 1 Session 1 Standard]]
+### [[Session 1 Standard]]
 
 ### [[Session 1 Advanced]]
 
