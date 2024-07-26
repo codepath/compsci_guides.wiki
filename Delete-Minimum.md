@@ -1,5 +1,11 @@
 *[[Unit 3 Session 2]] (Click for link to problem statements)*
 
+## Problem Highlights
+
+* 💡 **Difficulty:** Easy
+* ⏰ **Time to complete**: 10-15 mins
+* 🛠️ **Topics**: List manipulation, Iteration, Finding minimum element, Removing elements
+
 ## U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
