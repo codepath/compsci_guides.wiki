@@ -1,5 +1,11 @@
 *[[Unit 3 Session 2]] (Click for link to problem statements)*
 
+## Problem Highlights
+
+* 💡 **Difficulty:** Easy
+* ⏰ **Time to complete**: 10 mins
+* 🛠️ **Topics**: List manipulation, Removing elements in place, Handling edge cases in lists
+
 ## U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
