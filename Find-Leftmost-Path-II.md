@@ -81,5 +81,5 @@ def left_path(root):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(n)` in the worst case where n is the height of the tree, specifically when the tree is skewed to the left. This assumes a worst-case scenario where each node has only a left child.
-* **Space Complexity**: `O(1)` since no additional data structures are used beyond the list to store the path.
+* **Time Complexity**: `O(h)` in the worst case where h is the height of the tree, specifically when the tree is skewed to the left. This assumes a worst-case scenario where each node has only a left child.
+* **Space Complexity**: `O(h)` since no additional data structures are used beyond the list to store the path.
