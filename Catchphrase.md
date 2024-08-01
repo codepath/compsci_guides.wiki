@@ -6,7 +6,7 @@
 * ⏰ **Time to complete**: 5 mins
 * 🛠️ **Topics**: Functions, Strings, Conditionals
     
-## 1: U-nderstand
+## U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 > - Established a set (2-3) of test cases to verify their own solution later.
@@ -32,14 +32,7 @@ Input: "" (empty string)
 Expected Output: Sorry! I don't know 's catchphrase!
 ```
     
-## 2: M-atch
-
-> **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
-
-This problem falls under:
-Function Definition and Conditionals.
-
-## 3: P-lan
+## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
@@ -57,7 +50,7 @@ Function Definition and Conditionals.
 - Incorrectly formatting the strings (ensure they match exactly).
 - Forgetting to handle characters not listed in the table.
 
-## 4: I-mplement
+## I-mplement
 
 > **Implement** the code to solve the algorithm.
 
@@ -74,37 +67,3 @@ def print_catchphrase(character):
     else:
         print(f"Sorry! I don't know {character}'s catchphrase!")
 ```
- 
-## 5: R-eview
-
-> **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
-
-Call the function with the provided examples:
-
-```
-print_catchphrase("Pooh")
-print_catchphrase("Tigger")
-print_catchphrase("Eeyore")
-print_catchphrase("Christopher Robin")
-print_catchphrase("Piglet")
-print_catchphrase("")
-```
-
-Expected outputs:
-```
-Oh bother!
-TTFN: Ta-ta for now!
-Thanks for noticing me.
-Silly old bear.
-Sorry! I don't know Piglet's catchphrase!
-Sorry! I don't know 's catchphrase!
-```
-
-## 6: E-valuate
-
-> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
-
-
-
-* **Time Complexity**: O(1) since it only involves a fixed number of conditionals.
-* **Space Complexity**: O(1) as no additional data structures are used.
