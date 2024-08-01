@@ -4,10 +4,13 @@
 
 #### Problem Set Version 1 (Solutions Only)
 
-1. [[Merge Intervals]]
-2. [[Integer to Roman]]
-3. [[String Encode and Decode]]
-4. [[Largest Number]]
-5. [[Additive Number]]
+1. [[Hunny Hunt]]
+2. [[Bouncy Flouncy Trouncy Pouncy]]
+3. [[T-I-Double Guh-Er II]]
+4. [[Non-Decreasing Array]]
+5. [[Missing Clues]]
+6. [[Vegetable Harvest]]
+7. [[Eeyore's House]]
+8. [[Local Maximums]]
 
 #### Problem Set Version 2 (Solutions Only)
