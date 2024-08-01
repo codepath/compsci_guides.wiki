@@ -6,7 +6,7 @@
 * ⏰ **Time to complete**: 5 mins
 * 🛠️ **Topics**: Strings, Loops
     
-## 1: U-nderstand
+## U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 > - Established a set (2-3) of test cases to verify their own solution later.
@@ -28,15 +28,8 @@ Expected Output: ""
 Input: "Hunny"
 Expected Output: "Hunny"
 ```
-    
-## 2: M-atch
 
-> **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
-
-This problem falls under:
-String manipulation.
-
-## 3: P-lan
+## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
@@ -57,7 +50,7 @@ String manipulation.
 - Not handling the case sensitivity of the characters.
 - Not correctly iterating through all characters of the input string.
 
-## 4: I-mplement
+## I-mplement
 
 > **Implement** the code to solve the algorithm.
 
@@ -78,31 +71,3 @@ def tiggerfy(s):
     # Return the new string
     return result
 ```
- 
-## 5: R-eview
-
-> **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
-
-Call the function with the provided examples:
-
-```
-print(tiggerfy("suspicerous"))  # Expected Output: "suspcous"
-print(tiggerfy("Trigger"))      # Expected Output: ""
-print(tiggerfy("Hunny"))        # Expected Output: "Hunny"
-```
-
-Expected outputs:
-```
-suspcous
-<empty string>
-Hunny
-```
-
-## 6: E-valuate
-
-> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
-
-
-
-* **Time Complexity**: O(n) where n is the length of the input string s since we need to check each character.
-* **Space Complexity**: O(n) for storing the result string.
