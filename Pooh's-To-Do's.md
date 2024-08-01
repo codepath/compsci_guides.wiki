@@ -6,7 +6,7 @@
 * ⏰ **Time to complete**: 5 mins
 * 🛠️ **Topics**: Functions, Strings, Conditionals
     
-## 1: U-nderstand
+## U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 > - Established a set (2-3) of test cases to verify their own solution later.
@@ -32,15 +32,8 @@ Input: []
 Expected Output:
 Pooh's To Dos:
 ```
-    
-## 2: M-atch
 
-> **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
-
-This problem falls under:
-List Iteration and Formatting Output.
-
-## 3: P-lan
+## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
@@ -57,7 +50,7 @@ List Iteration and Formatting Output.
 
 - Forgetting to adjust the index when printing tasks.
 
-## 4: I-mplement
+## I-mplement
 
 > **Implement** the code to solve the algorithm.
 
@@ -71,32 +64,3 @@ def print_todo_list(tasks):
         # Print each task in the specified format
         print(f"{i}. {tasks[i - 1]}")
 ```
- 
-## 5: R-eview
-
-> **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
-
-Call the function with the provided examples:
-
-```
-print_todo_list(["Count all the bees in the hive", "Chase all the clouds from the sky", "Think", "Stoutness Exercises"])
-print_todo_list([])
-```
-
-Expected outputs:
-```
-Pooh's To Dos:
-1. Count all the bees in the hive
-2. Chase all the clouds from the sky
-3. Think
-4. Stoutness Exercises
-```
-
-## 6: E-valuate
-
-> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
-
-
-
-* **Time Complexity**: O(n) where n is the number of elements in the list since we need to iterate through all elements.
-* **Space Complexity**: O(1) as no additional data structures are used beyond the iteration variable.
