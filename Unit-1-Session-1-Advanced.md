@@ -4,11 +4,14 @@
 
 #### Problem Set Version 1 (Solutions Only)
 
-1. [[Max Difference]]
-2. [[Linear Search]]
-3. [[Longest Palindromic Substring]]
-4. [[Merge Sorted Array]]
-5. [[Non-decreasing Array]]
+1. [[Hunny Hunt]]
+2. [[Bouncy Flouncy Trouncy Pouncy]]
+3. [[T-I-Double Guh-Er II]]
+4. [[Non-Decreasing Array]]
+5. [[Missing Clues]]
+6. [[Vegetable Harvest]]
+7. [[Eeyore's House]]
+8. [[Local Maximums]]
 
 #### Problem Set Version 2 (Solutions Only)
 
