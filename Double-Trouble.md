@@ -6,7 +6,7 @@
 * ⏰ **Time to complete**: 5 mins
 * 🛠️ **Topics**: List Iteration, Loops, Return Statements
     
-## 1: U-nderstand
+## U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 > - Established a set (2-3) of test cases to verify their own solution later.
@@ -28,16 +28,8 @@ EDGE CASE
 Input: []
 Expected Output: []
 ```
-    
-## 2: M-atch
 
-> **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
-
-This problem falls under:
-List Iteration and Transformation.
-
-
-## 3: P-lan
+## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
@@ -56,7 +48,7 @@ List Iteration and Transformation.
 - Forgetting to initialize the result list.
 - Not correctly multiplying each element by 2.
 
-## 4: I-mplement
+## I-mplement
 
 > **Implement** the code to solve the algorithm.
 
@@ -74,32 +66,3 @@ def doubled(hunny_jars):
     return doubled_jars
 ```
  
-## 5: R-eview
-
-> **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
-
-Call the function with the provided examples:
-
-```
-print(doubled([1, 2, 3]))   # Expected Output: [2, 4, 6]
-print(doubled([4, 5, 6]))   # Expected Output: [8, 10, 12]
-print(doubled([]))          # Expected Output: []
-print(doubled([0, 1, -1]))  # Expected Output: [0, 2, -2]
-```
-
-Expected outputs:
-```
-[2, 4, 6]
-[8, 10, 12]
-[]
-[0, 2, -2]
-```
-
-## 6: E-valuate
-
-> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
-
-
-
-* **Time Complexity**: O(n) where n is the number of elements in the list since we need to iterate through all elements.
-* **Space Complexity**: O(n) for the new list that stores the doubled values.
