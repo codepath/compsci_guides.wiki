@@ -6,7 +6,7 @@
 * ⏰ **Time to complete**: 5 mins
 * 🛠️ **Topics**: Divisors, Loops
     
-## 1: U-nderstand
+## U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 > - Established a set (2-3) of test cases to verify their own solution later.
@@ -25,15 +25,8 @@ EDGE CASE
 Input: 1
 Expected Output: [1]
 ```
-    
-## 2: M-atch
-
-> **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
-
-This problem falls under:
-Divisors Calculation.
-
-## 3: P-lan
+  
+## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
@@ -53,7 +46,7 @@ Divisors Calculation.
 - Not handling the case where quantity is 1, which should correctly return [1].
 
 
-## 4: I-mplement
+## I-mplement
 
 > **Implement** the code to solve the algorithm.
 
@@ -71,29 +64,3 @@ def split_haycorns(quantity):
     # Return the list of divisors
     return divisors
 ```
- 
-## 5: R-eview
-
-> **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
-
-Call the function with the provided examples:
-
-```
-print(split_haycorns(6))  # Expected Output: [1, 2, 3, 6]
-print(split_haycorns(1))  # Expected Output: [1]
-```
-
-Expected outputs:
-```
-[1, 2, 3, 6]
-[1]
-```
-
-## 6: E-valuate
-
-> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
-
-
-
-* **Time Complexity**: O(n) where n is the value of quantity since we need to check all numbers from 1 to quantity.
-* **Space Complexity**: O(n) for storing the divisors.
