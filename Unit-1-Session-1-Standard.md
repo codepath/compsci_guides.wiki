@@ -4,7 +4,7 @@
 
 #### Problem Set Version 1 (Solutions Only)
 
-1. [[TIP102-Unit1-Welcome]]
+1. [[TIP102 Unit1 Welcome]]
 2. [[TIP102-Unit1-Greet Player]]
 3. [[TIP102-Unit1-Print Catchphrase]]
 4. [[TIP102-Unit1-Get Items]]
