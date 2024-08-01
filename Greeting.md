@@ -1,4 +1,4 @@
-*[[TIP102 Unit 1 Session 1 Standard]] (Click for link to problem statements)*
+*[[Unit 1 Session 1]] (Click for link to problem statements)*
 
 ## Problem Highlights
 
@@ -6,7 +6,7 @@
 * ⏰ **Time to complete**: 5 mins
 * 🛠️ **Topics**: Functions, Strings, Paramters
     
-## 1: U-nderstand
+## U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 > - Established a set (2-3) of test cases to verify their own solution later.
@@ -29,14 +29,7 @@ Input: "" (empty string)
 Expected Output: Welcome to The Hundred Acre Wood ! My name is Christopher Robin.
 ```
     
-## 2: M-atch
-
-> **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
-
-This problem falls under:
-Function Definition and String Formatting.
-
-## 3: P-lan
+##  P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
@@ -51,3 +44,12 @@ Function Definition and String Formatting.
 
 - Incorrectly formatting the string (ensure it matches exactly).
 - Forgetting to pass the parameter to the function.
+
+## I-mplement 
+
+> **Implement** the code to solve the algorithm.
+
+```
+def greeting(name):
+    print(f"Welcome to The Hundred Acre Wood {name}! My name is Christopher Robin.")
+```
