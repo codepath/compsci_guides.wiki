@@ -6,7 +6,7 @@
 
 1. [[TIP102 Unit1 Reverse Sentence]]
 2. [[Goldilocks Number]]
-3. [[Delete Minimum]]
+3. [[TIP102 Unit1 Delete Minimum]]
 4. [[Sum Of Digits]]
 5. [[Bouncy Flouncy Trouncy Pouncy]]
 6. [[Acronym]]
