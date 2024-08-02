@@ -1,56 +1,86 @@
 *[[Unit 4 Session 1]] (Click for link to problem statements)*
 
+*[[TIP102 Unit 1 Session 2 Advanced]] (Click for link to problem statements)*
+
+## Problem Highlights
+
+* 💡 **Difficulty:** Easy
+* ⏰ **Time to complete**: 10 mins
+* 🛠️ **Topics**: Strings, Two-Pointer Technique
+    
 ## U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
+> - Established a set (2-3) of test cases to verify their own solution later.
+> - Established a set (1-2) of edge cases to verify their solution handles complexities.
+> - Have fully understood the problem and have no clarifying questions.
+> - Have you verified any Time/Space Constraints for this problem?
 
-- How should the function deal with spaces between words?
-  - The function should reduce consecutive spaces between words to a single space.
-- What should happen to leading or trailing spaces?
-  - Leading spaces should be ignored, and trailing spaces should not appear in the output.
+- The function `squash_spaces()` should reduce consecutive spaces in the input string to a single space while trimming any leading or trailing spaces.
 
+```
+HAPPY CASE
+Input: "   Up,     up,   and  away! "
+Expected Output: "Up, up, and away!"
+
+UNHAPPY CASE
+Input: "With great power comes great responsibility."
+Expected Output: "With great power comes great responsibility."
+
+EDGE CASE
+Input: "       "
+Expected Output: ""
+```
+    
 ## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Use a 'left' pointer to write characters to the string and a 'right' pointer to read characters from the original string. Manage spaces carefully to ensure no leading or excessive spaces are included.
+**General Idea:** Use two pointers to traverse the string, appending characters to the result list while skipping consecutive spaces.
 
-```markdown
-1) Convert the input string into a list of characters to facilitate in-place modifications.
-2) Initialize a 'left' pointer for writing to the list and a 'right' pointer for reading from it.
-3) Use a flag `was_space` to track if the last character processed was a space, preventing consecutive spaces.
-4) Iterate through the string with the 'right' pointer:
-  a) If the current character is not a space, copy it to the 'left' pointer's position, increment 'left', and set `was_space` to False.
-  b) If the current character is a space and `was_space` is False:
-     i) Only add a space at 'left' if it's not at the start (to avoid leading spaces).
-    ii) Set `was_space` to True and increment 'left' as necessary.
-5) The final value of 'left' indicates where non-space characters stop; any trailing spaces are ignored.
-6) Convert the modified list back to a string up to the last valid character position and return.
+```
+1. Initialize two pointers: i and j, both set to 0.
+2. Create an empty result list to store characters.
+3. While i is less than the length of the string:
+   a. Skip leading spaces by incrementing i.
+   b. If i is out of bounds, break the loop.
+   c. Append the current non-space character to the result.
+   d. Increment i and skip consecutive spaces.
+4. Convert the result list back to a string and return it after stripping any leading/trailing spaces
 ```
 
 **⚠️ Common Mistakes**
 
-- Incorrectly handling multiple consecutive spaces by either including all or removing all spaces.
-- Including leading or trailing spaces due to mismanagement of the space condition checks.
+- Forgetting to check for boundaries when accessing string indices.
+- Not handling leading or trailing spaces properly.
 
 ## I-mplement
 
-```python
+> **Implement** the code to solve the algorithm.
+
+```
 def squash_spaces(s):
-    chars = list(s)  # Convert string to list for in-place modification
-    left = 0  # Initialize 'left' pointer for writing characters
-    was_space = False  # Flag to track if the previous character was a space
+    # Initialize two pointers
+    i = 0
+    n = len(s)
+    result = []
     
-    for right in range(len(chars)):  # Iterate through the string with 'right' pointer
-        if chars[right] != ' ':
-            chars[left] = chars[right]
-            left += 1
-            was_space = False
-        elif not was_space:
-            if left != 0:  # Avoid leading spaces
-                chars[left] = ' '
-                left += 1
-            was_space = True
+    # Iterate through the string
+    while i < n:
+        # Skip over any leading spaces
+        while i < n and s[i] == ' ':
+            i += 1
+        if i >= n:
+            break
+        
+        # Append the current non-space character
+        result.append(s[i])
+        i += 1
+        
+        # If the current character was a space, skip consecutive spaces
+        while i < n and s[i] == ' ':
+            i += 1
     
-    return ''.join(chars[:left])
+    # Convert list back to string and strip any leading/trailing spaces
+    return ''.join(result)
 ```
