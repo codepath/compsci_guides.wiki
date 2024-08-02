@@ -8,7 +8,7 @@
 3. [[Remove Duplicates]]
 4. [[Sort Array by Parity]]
 5. [[Container with Most Honey]]
-6. [[Merge Intervals]]
+6. [[TIP102 Unit1 Merge Intervals]]
 
 #### Problem Set Version 2 (Solutions Only)
 1. [[Matrix Addition]]
