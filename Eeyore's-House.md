@@ -1,5 +1,7 @@
 *[[TIP102 Unit 1 Session 1 Advanced]] (Click for link to problem statements)*
 
+*[[TIP102 Unit 1 Session 2 Standard]] (Click for link to problem statements)*
+
 ## Problem Highlights
 
 * 💡 **Difficulty:** Easy
