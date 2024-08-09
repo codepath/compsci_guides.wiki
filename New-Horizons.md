@@ -1,4 +1,4 @@
-[[TIP102 Unit 5 Session 1 Standard]] (Click for link to problem statements)
+**[[TIP102 Unit 5 Session 1 Standard]] (Click for link to problem statements)**
 
 ## Problem Highlights
 
