@@ -18,5 +18,5 @@
 3. [[Partition List Around Value]]
 4. [[Middle Match]]
 5. [[Symmetrical]]
-6. [[Delete N Nodes After M Nodes of a Linked List]]
+6. [[Delete N Nodes after M Nodes]]
 
