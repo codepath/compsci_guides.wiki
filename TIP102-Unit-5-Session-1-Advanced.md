@@ -15,7 +15,7 @@
 
 #### Problem Set Version 2 (Solutions Only)
 
-1. [[Player Class]]
+1. [[Player Class II]]
 2. [[Add Special Item]]
 3. [[Race Results]]
 4. [[Get Rank]]
