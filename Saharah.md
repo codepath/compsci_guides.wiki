@@ -101,9 +101,9 @@ tommy.next = saharah
 ## 5: R-eview
 > Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-Initial list: timmy -> tom_nook -> tommy
-After disconnecting tom_nook: timmy -> tommy
-After adding saharah: timmy -> tommy -> saharah
+- Initial list: timmy -> tom_nook -> tommy
+- After disconnecting tom_nook: timmy -> tommy
+- After adding saharah: timmy -> tommy -> saharah
 
 ## 6: E-valuate
 > Evaluate the performance of your algorithm and state any strong/weak or future potential work.
