@@ -78,14 +78,14 @@ print(f""Match: {player_one.get_player()} vs {player_two.get_player()}"")
 
 > Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-Trace through your code with the following input:
-player_one = Player(""Yoshi"", ""Super Blooper"")
-player_two = Player(""Bowser"", ""Pirahna Prowler"")
-Verify that the output is ""Match: Yoshi driving the Super Blooper vs Bowser driving the Pirahna Prowler"".
+- Trace through your code with the following input:
+- player_one = Player(""Yoshi"", ""Super Blooper"")
+- player_two = Player(""Bowser"", ""Pirahna Prowler"")
+- Verify that the output is ""Match: Yoshi driving the Super Blooper vs Bowser driving the Pirahna Prowler"".
 
 ## 6: E-valuate
 
 > Evaluate the performance of your algorithm and state any strong/weak or future potential work.
 
-Time Complexity: O(1) because the method runs in constant time.
-Space Complexity: O(1) as we are only storing and returning a formatted string."
+- Time Complexity: O(1) because the method runs in constant time.
+- Space Complexity: O(1) as we are only storing and returning a formatted string.
