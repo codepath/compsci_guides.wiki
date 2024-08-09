@@ -88,13 +88,13 @@ cat.next = mouse
 > Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 Trace through your code with the following input:
-cat = Node(""Tom"")
-mouse = Node(""Jerry"")
-Verify that cat.next correctly points to mouse and mouse.next is None.
+- cat = Node(""Tom"")
+- mouse = Node(""Jerry"")
+- Verify that cat.next correctly points to mouse and mouse.next is None.
 
 ## 6: E-valuate
 
 > Evaluate the performance of your algorithm and state any strong/weak or future potential work.
 
-Time Complexity: O(1) for creating and linking nodes since each operation is constant time.
-Space Complexity: O(1) as we are only creating and storing two nodes."
+- Time Complexity: O(1) for creating and linking nodes since each operation is constant time.
+- Space Complexity: O(1) as we are only creating and storing two nodes.
