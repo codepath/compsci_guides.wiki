@@ -77,14 +77,14 @@ def get_place(my_player):
 > Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 Trace through your code with the following input:
-my_player = luigi
-Verify that the output is 3 since Luigi has two players ahead of him.
-my_player = peach
-Verify that the output is 1 since Peach has no one ahead of her.
+- my_player = luigi
+- Verify that the output is 3 since Luigi has two players ahead of him.
+- my_player = peach
+- Verify that the output is 1 since Peach has no one ahead of her.
 
 ## 6: E-valuate
 
 > Evaluate the performance of your algorithm and state any strong/weak or future potential work.
 
-Time Complexity: O(N) where N is the number of players ahead of my_player.
-Space Complexity: O(1) as we only use a few variables to store state during the traversal."
+- Time Complexity: O(N) where N is the number of players ahead of my_player.
+- Space Complexity: O(1) as we only use a few variables to store state during the traversal."
