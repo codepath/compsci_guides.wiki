@@ -1,4 +1,4 @@
-**[[TIP102 Unit 5 Session 1]] (Click for link to problem statements)**
+**[[TIP102 Unit 5 Session 1 Standard]] (Click for link to problem statements)**
 
 ## Problem Highlights
 
@@ -105,5 +105,5 @@ Final output: ""Isabelle -> Saharah -> C.J.""
 
 Assume N represents the number of nodes in the linked list.
 
-Time Complexity: O(N) because we need to traverse all the nodes in the linked list.
-Space Complexity: O(N) because we store the values of all nodes in a list.
+- Time Complexity: O(N) because we need to traverse all the nodes in the linked list.
+- Space Complexity: O(N) because we store the values of all nodes in a list.
