@@ -90,14 +90,14 @@ player_one.set_player(""Link"")  # Output: ""Invalid character""
 > Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 Trace through your code with the following input:
-player_one.set_player(""Peach"")
-Verify that player_one.character is now ""Peach"" and the output is ""Character updated"".
-player_one.set_player(""Link"")
-Verify that player_one.character remains unchanged and the output is ""Invalid character"".
+- player_one.set_player(""Peach"")
+- Verify that player_one.character is now ""Peach"" and the output is ""Character updated"".
+- player_one.set_player(""Link"")
+- Verify that player_one.character remains unchanged and the output is ""Invalid character"".
 
 ## 6: E-valuate
 
 > Evaluate the performance of your algorithm and state any strong/weak or future potential work.
 
-Time Complexity: O(1) because the operations involved (list check and assignment) are constant time.
-Space Complexity: O(1) as we only store a small list of valid characters."
+- Time Complexity: O(1) because the operations involved (list check and assignment) are constant time.
+- Space Complexity: O(1) as we only store a small list of valid characters."
