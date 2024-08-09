@@ -95,9 +95,9 @@ print(print_list(isabelle))  # Output: ""Isabelle -> Saharah -> C.J.""
 
 > *Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.*
 
-Initial list: isabelle -> saharah -> cj
-Collected values: [""Isabelle"", ""Saharah"", ""C.J.""]
-Final output: ""Isabelle -> Saharah -> C.J.""
+- Initial list: isabelle -> saharah -> cj
+- Collected values: [""Isabelle"", ""Saharah"", ""C.J.""]
+- Final output: ""Isabelle -> Saharah -> C.J.""
 
 ## 6: E-valuate
 
