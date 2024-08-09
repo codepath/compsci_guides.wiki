@@ -15,7 +15,7 @@
 9. [[Nook's Cranny]]
 10. [[Timmy and tommy]]
 11. [[Saharah]]
-12. [[Print Linked List]]
+12. [[Print Players Linked List]]
 
 #### Problem Set Version 2 (Solutions Only)
 
