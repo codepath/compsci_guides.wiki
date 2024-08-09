@@ -87,13 +87,13 @@ dog.next = cat
 > Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 Trace through your code with the following input:
-dog = Node(""Spike"")
-dog.next = cat
-Verify that the list structure is correctly formed as ""Spike -> Tom -> Jerry"".
+- dog = Node(""Spike"")
+- dog.next = cat
+- Verify that the list structure is correctly formed as ""Spike -> Tom -> Jerry"".
 
 ## 6: E-valuate
 
 > Evaluate the performance of your algorithm and state any strong/weak or future potential work.
 
-Time Complexity: O(1) for creating and linking nodes since each operation is constant time.
-Space Complexity: O(1) as we are only creating and storing a few nodes."
+- Time Complexity: O(1) for creating and linking nodes since each operation is constant time.
+- Space Complexity: O(1) as we are only creating and storing a few nodes.
