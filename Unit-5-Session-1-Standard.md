@@ -26,7 +26,7 @@
 5. [[Add Special Item]]
 6. [[Print Inventory]]
 7. [[Race Results]]
-8. [[Get Rank]
+8. [[Get Rank]]
 9. [[Tom and Jerry]]
 10. [[Chase List]]
 11. [[Update Chase]]
