@@ -89,9 +89,9 @@ mouse.next = cheese
 > Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 Trace through your code with an input to check for the expected output:
-Start with the dog node pointing to cat.
-Disconnect the dog node.
-Connect the cheese node to the end of the list after mouse.
+- Start with the dog node pointing to cat.
+- Disconnect the dog node.
+- Connect the cheese node to the end of the list after mouse.
 
 ## 6: E-valuate
 
@@ -99,5 +99,5 @@ Connect the cheese node to the end of the list after mouse.
 
 Assume N represents the number of nodes in the linked list.
 
-Time Complexity: O(N) because we need to traverse all the nodes in the linked list.
-Space Complexity: O(1) because we only need a constant amount of additional memory "
+- Time Complexity: O(N) because we need to traverse all the nodes in the linked list.
+- Space Complexity: O(1) because we only need a constant amount of additional memory 
