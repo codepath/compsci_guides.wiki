@@ -75,13 +75,13 @@ player_one = Player(""Yoshi"", ""Super Blooper"")
 
 > *Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.*
 
-Trace through your code with the following input:
-player_one = Player(""Yoshi"", ""Super Blooper"")
-Verify that player_one.character is ""Yoshi"", player_one.kart is ""Super Blooper"", and player_one.items is an empty list.
+- Trace through your code with the following input:
+- player_one = Player(""Yoshi"", ""Super Blooper"")
+- Verify that player_one.character is ""Yoshi"", player_one.kart is ""Super Blooper"", and player_one.items is an empty list.
 
 ## 6: E-valuate
 
 > *Evaluate the performance of your algorithm and state any strong/weak or future potential work.*
 
-Time Complexity: O(1) because the operations inside the constructor run in constant time.
-Space Complexity: O(1) as we are only storing a few attributes for a single object.
+- Time Complexity: O(1) because the operations inside the constructor run in constant time.
+- Space Complexity: O(1) as we are only storing a few attributes for a single object.
