@@ -1,6 +1,6 @@
-*[[Unit 5 Session 1]] (Click for link to problem statements)*
+**[[Unit 5 Session 1]] (Click for link to problem statements)**
 
-*[[TIP102 Unit 5 Session 1 Standard]] (Click for link to problem statements)*
+**[[TIP102 Unit 5 Session 1 Standard]] (Click for link to problem statements)**
 
 ## Problem Highlights
 
@@ -70,13 +70,13 @@ print(player_one.get_player())  # Output: ""Yoshi driving the Dolphin Dasher""
 
 > Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-Trace through your code with the following input:
-player_one.kart = ""Dolphin Dasher""
-Verify that the output of get_player() is ""Yoshi driving the Dolphin Dasher"".
+- Trace through your code with the following input:
+- player_one.kart = ""Dolphin Dasher""
+- Verify that the output of get_player() is ""Yoshi driving the Dolphin Dasher"".
 
 ## 6: E-valuate
 
 > Evaluate the performance of your algorithm and state any strong/weak or future potential work.
 
-Time Complexity: O(1) because updating an attribute runs in constant time.
-Space Complexity: O(1) as we are only modifying an existing attribute."
+- Time Complexity: O(1) because updating an attribute runs in constant time.
+- Space Complexity: O(1) as we are only modifying an existing attribute.
