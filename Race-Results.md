@@ -74,13 +74,13 @@ def print_results(race_results):
 
 > Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-Trace through your code with the following input:
-race_results = [peach, mario, luigi]
-Verify that the output is ""1. Peach"", ""2. Mario"", ""3. Luigi"".
+- Trace through your code with the following input:
+- race_results = [peach, mario, luigi]
+- Verify that the output is ""1. Peach"", ""2. Mario"", ""3. Luigi"".
 
 ## 6: E-valuate
 
 > Evaluate the performance of your algorithm and state any strong/weak or future potential work.
 
-Time Complexity: O(N) where N is the number of players in the race_results list.
-Space Complexity: O(1) since the function uses a constant amount of extra space regardless of input size."
+- Time Complexity: O(N) where N is the number of players in the race_results list.
+- Space Complexity: O(1) since the function uses a constant amount of extra space regardless of input size."
