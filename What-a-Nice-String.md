@@ -60,72 +60,37 @@ This problem is a variation on searching for patterns within strings, suitable f
 > **Implement** the code to solve the algorithm.
 
 ```python
-def is_nice(sub):
-    """ Check if the substring 'sub' is nice, i.e., contains both uppercase and lowercase of each letter. """
-    lower_count = {}
-    upper_count = {}
-    
-    # Count lowercase and uppercase letters
-    for char in sub:
-        if 'a' <= char <= 'z':
-            if char in lower_count:
-                lower_count[char] += 1
-            else:
-                lower_count[char] = 1
-        elif 'A' <= char <= 'Z':
-            if char in upper_count:
-                upper_count[char] += 1
-            else:
-                upper_count[char] = 1
-    
-    # Check if for every lowercase letter there is an uppercase version and vice versa
-    for char in lower_count:
-        upper_char = char.upper()
-        if upper_char not in upper_count:
-            return False
-    
-    for char in upper_count:
-        lower_char = char.lower()
-        if lower_char not in lower_count:
-            return False
-
-    return True
-
-def longest_nice(ss):
-    """ Recursive function to find the longest nice substring in 'ss'. """
-    if len(ss) < 2:
-        return ""
-    if is_nice(ss):
-        return ss
-    mid = len(ss) // 2
-    left = longest_nice(ss[:mid])
-    right = longest_nice(ss[mid:])
-    if len(left) >= len(right):
-        return left
-    else:
-        return right
-
-def longest_nice_substring(s):
-    """ Main function to initialize the recursive search for the longest nice substring. """
+def longestNiceSubstringRec(s: str) -> str:
     if len(s) < 2:
-        return ""
-    return longest_nice(s)
+      return ''
+
+    seen = set(s)
+
+    for i, c in enumerate(s):
+      if c.swapcase() not in seen:
+        prefix = longestNiceSubstring(s[:i])
+        suffix = longestNiceSubstring(s[i + 1:])
+        return max(prefix, suffix, key=len)
+
+    return s
 ```
 
-Alternative solution taking advantage of Python:
+Alternative solution without recursion:
 
 ```python
-def is_nice(s):
-    return set(s.lower()) == set(s.upper()) and set(s.lower()) == set([char.lower() for char in s if char.isalpha()])
-
-def longest_nice_substring(s):
-    if not s:
-        return ""
-    if is_nice(s):
-        return s
-    left = longest_nice_substring(s[:len(s)//2])
-    right = longest_nice_substring(s[len(s)//2:])
-    return max(left, right, key=len)
+def longestNiceSubstring(s: str) -> str:
+    n = len(s)
+    ans = ''
+    for i in range(n):
+        lower = upper = 0
+        for j in range(i, n):
+            if s[j].islower():
+                lower |= 1 << (ord(s[j]) - ord('a'))
+            else:
+                upper |= 1 << (ord(s[j]) - ord('A'))
+            if lower == upper and len(ans) < j - i + 1:
+                ans = s[i : j + 1]
+    return ans
 ```
 
 ## 5: R-eview
