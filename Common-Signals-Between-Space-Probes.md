@@ -24,7 +24,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**Note:** Like many interview questions, this problem can be solved in many ways. If you chose to approach this using sets, check out the [[Common-Signals-Between-Space-Probes-II]] solution guide.
+**Note:** Like many interview questions, this problem can be solved in many ways. If you chose to approach this using sets, check out the [[Common Signals Between Space Probes II]] solution guide.
 
 **General Idea:** Use dictionaries to store the frequency of each element in both arrays and then count the occurrences of elements from one array in the other.
 
