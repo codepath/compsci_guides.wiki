@@ -35,7 +35,7 @@ For this problem, we can begin by reading through the given code and translating
 5. If all checks pass, return `True`.
 ```
 
-Once we understand the code, add function calls using happy and edge cases to find example input where the current code does not match the expected output.
+Once we understand the existing code, add function calls using happy and edge cases to find example input where the current code does not match the expected output.
 
 Then, we can add `print()` statements and use the Stack Trace to debug.
 
