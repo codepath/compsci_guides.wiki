@@ -1,34 +1,73 @@
-*[[Unit 5 Session 2]] (Click for link to problem statements)*
+**[[Unit 5 Session 2]] (Click for link to problem statements)**
 
-## U-nderstand
+**[[TIP102 Unit 5 Session 2 Standard]] (Click for link to problem statements)**
+
+## Problem Highlights
+
+* 💡 **Difficulty:** Medium
+* ⏰ **Time to complete**: 15-20 mins
+* 🛠️ **Topics**: Linked Lists, Deep Copy
+    
+## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
+> - Established a set (2-3) of test cases to verify their own solution later.
+> - Established a set (1-2) of edge cases to verify their solution handles complexities.
+> - Have fully understood the problem and have no clarifying questions.
+> - Have you verified any Time/Space Constraints for this problem?
 
-- What happens if the original linked list is empty (`head` is `None`)?
-  - The function should correctly handle this by returning `None`, indicating that the copied list is also empty.
+- What happens if the original linked list is empty?
+    - The function should return `None` as the head of the new linked list.
+- Does the new linked list share any nodes with the original linked list?
+    - No, the new linked list should be a completely independent copy.
 
-## P-lan
+~~~
+HAPPY CASE
+Input: head = Node(""Mario"") -> Node(""Daisy"") -> Node(""Luigi"")
+Output: head of new linked list with same values and structure but different nodes.
+Explanation: A new linked list is created with the same values and structure as the original, but it is a deep copy.
+
+EDGE CASE
+Input: head = None
+Output: None
+Explanation: When the original linked list is empty, the function returns None.
+~~~
+    
+## 2: M-atch
+
+> **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
+
+For Linked List problems, we want to consider the following approaches:
+
+- Deep copying of linked lists
+- Iterative traversal to replicate node values and structure
+
+## 3: P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Create a new linked list that is a complete copy of the original list, ensuring that no nodes from the original list are reused.
+**General Idea:** Traverse the original linked list, creating a new node for each node in the original list, and link these nodes together to form a new linked list.
 
-```markdown
-1) Begin with a mock head node to simplify the process of adding new nodes to the new linked list.
-2) Traverse the original linked list node by node.
-3) For each node in the original list, create a new node with the same value and link it to the new list.
-4) Continue until all nodes in the original list have been copied.
-5) Return the next node after the mock head as the head of the new linked list.
-```
+~~~
+1) Create a mock node to serve as the starting point for the new linked list.
+2) Initialize a pointer `current_new` to the mock node and a pointer `current_original` to the head of the original linked list.
+3) Traverse the original linked list:
+    a) Create a new node with the same value as the current original node.
+    b) Append this new node to the end of the new linked list.
+    c) Move both the new list pointer and the original list pointer to their respective next nodes.
+4) Return the `next` of the mock node, which is the head of the newly copied linked list.
+~~~
 
 **⚠️ Common Mistakes**
 
-- Neglecting to handle the case where the original list might be empty, which should result in an empty new list.
-- Incorrectly linking the new nodes or not properly advancing the pointers, which could lead to an incomplete copy or a list that doesn't end properly.
+- Forgetting to return the head of the new linked list.
+- Accidentally sharing nodes between the original and copied linked lists, leading to unintended side effects.
 
-## I-mplement
+## 4: I-mplement
 
-```python
+> **Implement** the code to solve the algorithm.
+
+~~~
 def copy_ll(head):
     # Mock node to start the new linked list
     mock_head = Node(0)
@@ -50,4 +89,31 @@ def copy_ll(head):
     
     # The head of the new singly linked list
     return mock_head.next
+~~~
+ 
+## 5: R-eview
+
+> **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
+
+- Verify that the new linked list has the same values and structure as the original but does not share any nodes with it.
+
+Example:
+```python
+head = Node(""Mario"")
+head.next = Node(""Daisy"")
+head.next.next = Node(""Luigi"")
+
+# Copy the linked list
+copy = copy_ll(head)
+
+# Modify the original linked list to ensure the copy remains unchanged
+head.value = ""Peach""
+print_linked_list(head)  # Expected Output: ""Peach -> Daisy -> Luigi""
+print_linked_list(copy)  # Expected Output: ""Mario -> Daisy -> Luigi""
 ```
+
+## 6: E-valuate
+
+> Evaluate the performance of your algorithm and state any strong/weak or future potential work.
+- Time Complexity: O(N) because we need to traverse all nodes in the linked list to copy them.
+- Space Complexity: O(N) for the space required to store the new nodes in the copied linked list.

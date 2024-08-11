@@ -1,6 +1,8 @@
-*Originally from [[Unit 6 Session 2]] (Click for link to problem statements)*
+**Originally from [[Unit 6 Session 2]] (Click for link to problem statements)**
 
-*Reviewed in [[Unit 10 Session 2]]*
+**Reviewed in [[Unit 10 Session 2]]**
+
+**[[TIP102 Unit 5 Session 2 Advanced]] (Click for link to problem statements)**
 
 ## Problem Highlights
 

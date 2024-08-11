@@ -15,3 +15,11 @@
 
 #### Problem Set Version 2 (Solutions Only)
 
+1. [[Words Containing Character]]
+2. [[HulkSmash]]
+3. [[Encode]]
+4. [[Good Samaritan]]
+5. [[Heist]]
+6. [[Smaller Than]]
+7. [[Diagonal]]
+8. [[Defuse the Bomb]]
