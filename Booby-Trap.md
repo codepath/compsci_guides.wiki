@@ -3,8 +3,10 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Q
-  - What is the desired outcome? To determine if it's possible to remove exactly one letter from the code so that the frequency of all remaining letters is equal.
-  - What input is provided? A string `code` consisting of only lowercase English letters.
+  - What is the desired outcome? 
+    - To determine if it's possible to remove exactly one letter from the code so that the frequency of all remaining letters is equal.
+  - What input is provided? 
+    - A string `code` consisting of only lowercase English letters.
 
 ## P-lan
 
