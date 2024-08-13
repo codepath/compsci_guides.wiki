@@ -18,6 +18,8 @@
 3) For each location, add the corresponding number of treasures to `total`.
 4) After the loop, return the value of `total`.
 
+```
+
 **⚠️ Common Mistakes**
 
 - Forgetting to handle empty dictionaries, which should return a total of 0.
