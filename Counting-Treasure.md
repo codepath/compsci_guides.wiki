@@ -5,7 +5,8 @@
 - Q
   - What is the desired outcome? 
     - To find the total number of treasures buried on the island.
-  - What input is provided? A dictionary where keys are location names and values are the number of treasures at those locations.
+  - What input is provided? 
+    - A dictionary where keys are location names and values are the number of treasures at those locations.
 
 ## P-lan
 
