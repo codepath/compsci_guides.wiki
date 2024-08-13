@@ -3,8 +3,10 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Q
-  - What is the desired outcome? To find the indices of two distinct locations such that the sum of the gold amounts at these locations equals the target.
-  - What input is provided? An array `gold_amounts` of integers representing the gold amounts at each location, and an integer `target`.
+  - What is the desired outcome? 
+    - To find the indices of two distinct locations such that the sum of the gold amounts at these locations equals the target.
+  - What input is provided? 
+    - An array `gold_amounts` of integers representing the gold amounts at each location, and an integer `target`.
 
 ## P-lan
 
