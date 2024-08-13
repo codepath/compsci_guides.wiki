@@ -3,8 +3,10 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Q
-  - What is the desired outcome? To find all integers in the array that appear exactly twice.
-  - What input is provided? An integer array `chests` where each integer is in the range `[1, n]` and appears either once or twice.
+  - What is the desired outcome? 
+    - To find all integers in the array that appear exactly twice.
+  - What input is provided? 
+    - An integer array `chests` where each integer is in the range `[1, n]` and appears either once or twice.
 
 ## P-lan
 
