@@ -47,3 +47,4 @@ treasure_map2 = {
     "Lagoon": 15,
     "Island Peak": 5
 }
+```
