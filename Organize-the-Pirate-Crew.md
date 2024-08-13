@@ -3,8 +3,10 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Q
-  - What is the desired outcome? To organize the pirates into groups such that each pirate is in a group of size specified by `group_sizes[i]`.
-  - What input is provided? An array `group_sizes` where `group_sizes[i]` indicates the size of the group pirate `i` should be in.
+  - What is the desired outcome? 
+    - To organize the pirates into groups such that each pirate is in a group of size specified by `group_sizes[i]`.
+  - What input is provided? 
+    - An array `group_sizes` where `group_sizes[i]` indicates the size of the group pirate `i` should be in.
 
 ## P-lan
 
