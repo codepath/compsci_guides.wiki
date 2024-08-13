@@ -12,7 +12,7 @@
 
 **General Idea:** Use a dictionary to count the occurrences of each integer in the array, then identify which integers appear exactly twice.
 
-```
+```markdown
 1) Initialize a dictionary `count` to keep track of the occurrence of each integer.
 2) Iterate through the `chests` array:
    - If the integer is already in the dictionary, increment its count.
