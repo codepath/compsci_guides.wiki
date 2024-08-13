@@ -3,8 +3,10 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Q
-  - What is the desired outcome? To determine if the message contains every letter of the English alphabet at least once.
-  - What input is provided? A string containing lowercase English letters and whitespace.
+  - What is the desired outcome? 
+    - To determine if the message contains every letter of the English alphabet at least once.
+  - What input is provided? 
+    - A string containing lowercase English letters and whitespace.
 
 ## P-lan
 
