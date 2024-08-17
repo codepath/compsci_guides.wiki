@@ -1,4 +1,3 @@
-```
 ## Problem Highlights
 
 * 💡 **Difficulty:** Medium
@@ -126,4 +125,3 @@ Assume `N` represents the number of nodes in the linked list.
 
 - **Time Complexity**: `O(N)` because each node is visited exactly once during cycle detection and removal.
 - **Space Complexity**: `O(1)` because the algorithm uses a constant amount of extra space for pointers.
-```
