@@ -17,3 +17,5 @@
 2. [[200 Points for Gryffindor]]
 3. [[Target Practice]]
 4. [[Turn Back Time]]
+5. [[Mirror, Mirror]]
+6. [[Magic Loop]]
