@@ -26,13 +26,13 @@
    3. Move the corresponding pointer inward (left or right) based on which square was larger.
    4. Decrement the position in the result list.
 4. Return the result list, which contains the squared engagements in sorted order.
+```
 
 **⚠️ Common Mistakes**
 
 - Confusing the order of the squares when placing them in the result list.
 - Not considering edge cases such as an empty list or a list with only one element.
 - Failing to account for the fact that negative numbers, when squared, can become larger than positive numbers in the list.
-```
 
 ## I-mplement
 
