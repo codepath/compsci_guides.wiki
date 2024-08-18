@@ -6,19 +6,19 @@
 * ⏰ **Time to complete**: 20 mins
 * 🛠️ **Topics**: Linked List, Iteration
 * 📺 **Non-TIP101 Version**: [[Reverse Linked List]]
-    
+
 ## 1: U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+>
+> * Established a set (2-3) of test cases to verify their own solution later.
+> * Established a set (1-2) of edge cases to verify their solution handles complexities.
+> * Have fully understood the problem and have no clarifying questions.
 
-- What should be returned if the linked list is empty?
-    - None, since there are no nodes to reverse.
+* What should be returned if the linked list is empty?
+  * None, since there are no nodes to reverse.
 
-```
+```markdown
 HAPPY CASE
 Input: head = [1, 2, 3, 4, 5]
 Output: [5, 4, 3, 2, 1]
@@ -34,14 +34,14 @@ Input: head = []
 Output: None
 Explanation: The list is empty, so the reversed list is also None.
 ```
-    
+
 ## 2: M-atch
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
 
 For Linked List problems, we want to consider the following approaches:
 
-- Iterating through the linked list and reversing the pointers at each node.
+* Iterating through the linked list and reversing the pointers at each node.
 
 ## 3: P-lan
 
@@ -49,27 +49,27 @@ For Linked List problems, we want to consider the following approaches:
 
 **General Idea:** Iterate through the linked list and reverse the pointers at each node. Use three pointers to track the previous, current, and next nodes.
 
-```
-1) Initialize previous to None (this will be the new head of the reversed list).
-2) Initialize current to head (start with the head of the original list).
-3) While current is not None:
-    a) Store the next node in a temporary variable next_node.
-    b) Reverse the current node's pointer by setting current.next to previous.
-    c) Move the previous pointer to the current node.
-    d) Move the current pointer to the next_node.
-4) Return previous (this will be the new head of the reversed list).
+```mardkown
+1. Initialize previous to None (this will be the new head of the reversed list).
+2. Initialize current to head (start with the head of the original list).
+3. While current is not None:
+    a. Store the next node in a temporary variable next_node.
+    b. Reverse the current node's pointer by setting current.next to previous.
+    c. Move the previous pointer to the current node.
+    d. Move the current pointer to the next_node.
+4. Return previous (this will be the new head of the reversed list).
 ```
 
 **⚠️ Common Mistakes**
 
-- Forgetting to handle the case where the linked list is empty.
-- Incorrectly updating the pointers, leading to losing references to nodes.
+* Forgetting to handle the case where the linked list is empty.
+* Incorrectly updating the pointers, leading to losing references to nodes.
 
 ## 4: I-mplement
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def reverse(head):
     previous = None  # This will eventually become the new head of the reversed list
     current = head  # Start with the head of the original list
@@ -82,17 +82,17 @@ def reverse(head):
 
     return previous  # At the end, 'previous' will be the new head of the reversed list
 ```
- 
+
 ## 5: R-eview
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Trace through your code with an input to check for the expected output.
-- Example: Trace with head = [1, 2, 3, 4, 5]
-    - previous = None, current = 1
-    - Reverse current.next to point to previous (None), move previous to 1, move current to 2
-    - Continue until current is None
-    - Return previous (5)
+* Trace through your code with an input to check for the expected output.
+* Example: Trace with head = [1, 2, 3, 4, 5]
+  * previous = None, current = 1
+  * Reverse current.next to point to previous (None), move previous to 1, move current to 2
+  * Continue until current is None
+  * Return previous (5)
 
 ## 6: E-valuate
 
