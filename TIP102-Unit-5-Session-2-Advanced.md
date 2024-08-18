@@ -17,6 +17,5 @@
 2. [[Get it Out of Here!]]
 3. [[Partition List Around Value]]
 4. [[Middle Match]]
-5. [[Symmetrical]]
-6. [[Delete N Nodes after M Nodes]]
-
+5. [[Put it in Reverse]]
+6. [[Symmetrical]]

@@ -5,17 +5,18 @@
 * 💡 **Difficulty:** Easy
 * ⏰ **Time to complete**: 10 mins
 * 🛠️ **Topics**: Linked List, In-place Operations
-    
-## 1: U-nderstand
- 
-> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- Q: Does the linked list handle different data types?
-    - A: The function assumes the list contains comparable data types that support the operations used.
+## 1: U-nderstand
+
+> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
+>
+> * Established a set (2-3) of test cases to verify their own solution later.
+> * Established a set (1-2) of edge cases to verify their solution handles complexities.
+> * Have fully understood the problem and have no clarifying questions.
+> * Have you verified any Time/Space Constraints for this problem?
+
+* Q: Does the linked list handle different data types?
+* A: The function assumes the list contains comparable data types that support the operations used.
 
 ```markdown
 HAPPY CASE
@@ -28,10 +29,10 @@ Input: head = None
 Output: None
 Explanation: An empty list remains empty when reversed.
 ```
-    
+
 ## 2: M-atch
 
-> **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
+> **Match** what this problem looks like to known categories of problems, e.g. Linked List or Two Pointers, and strategies or patterns in those categories.
 
 The problem of reversing a singly linked list in place is fundamental in manipulating data structures, especially linked lists.  There is no special trick to it, we will just need to carefully keep track of our pointers as we go.
 
@@ -50,10 +51,10 @@ The problem of reversing a singly linked list in place is fundamental in manipul
 3) Return `previous` as it will be the new head of the reversed list after the loop completes.
 ```
 
-**⚠️ Common Mistakes**
+### ⚠️ Common Mistakes
 
-- Losing reference to the rest of the list while reversing pointers.
-- Returning the wrong node as the head of the reversed list.
+* Losing reference to the rest of the list while reversing pointers.
+* Returning the wrong node as the head of the reversed list.
 
 ## 4: I-mplement
 
@@ -82,8 +83,8 @@ def reverse(head):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Test the function with varying lengths of lists, including the edge case of an empty list.
-- Ensure that the function does not use extra space beyond the necessary pointers.
+* Test the function with varying lengths of lists, including the edge case of an empty list.
+* Ensure that the function does not use extra space beyond the necessary pointers.
 
 ## 6: E-valuate
 
@@ -91,4 +92,3 @@ def reverse(head):
 
 * **Time Complexity**: `O(n)` where `n` is the length of the linked list. Each node in the list is visited once to reverse its pointer.
 * **Space Complexity**: `O(1)` because the space used is constant, involving only a few pointer variables, regardless of the size of the input list.
-
