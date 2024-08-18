@@ -24,13 +24,13 @@
    2. Otherwise, push the current character onto the stack.
 3. After iterating through the post, the stack will contain the cleaned characters.
 4. Convert the stack back into a string and return it as the cleaned post.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to check for both lowercase and uppercase letter pairs.
 - Not handling edge cases like an empty string or a string with no removable pairs.
 - Incorrectly manipulating the stack, leading to incorrect results.
-```
 
 ## I-mplement
 
