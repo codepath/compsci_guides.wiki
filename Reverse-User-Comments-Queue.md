@@ -24,13 +24,13 @@
 3. Initialize an empty list to hold the reversed comments.
 4. Pop elements from the stack one by one, appending each to the reversed comments list.
 5. Once the stack is empty, return the reversed comments list.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to pop all elements from the stack before returning the reversed list.
 - Not handling the input correctly, such as modifying the input list instead of creating a new one.
 - Confusing the order in which comments are pushed onto the stack and then popped off.
-```
 
 ## I-mplement
 
