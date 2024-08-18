@@ -9,7 +9,7 @@
 3. [[Delete Duplicates in a Linked List]]
 4. [[Does it Cycle?]]
 5. [[Remove Nth Node From End of List]]
-6. [[Add Two Numbers Represented by Linked Lists]]
+6. [[Careful Reverse]]
 
 #### Problem Set Version 2 (Solutions Only)
 
