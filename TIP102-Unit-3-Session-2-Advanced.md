@@ -8,7 +8,7 @@
 2. [[Build the Tallest Skyscraper]]
 3. [[Dream Corridor Design]]
 4. [[Dream Building Layout]]
-5. [[Designing a Balanced Room]
+5. [[Designing a Balanced Room]]
 6. [[Time to Complete Each Dream Design]]
 7. [[Next Greater Element]]
 
