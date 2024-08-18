@@ -60,7 +60,7 @@ For Linked List problems, we want to consider the following approaches:
 4. Return previous (this will be the new head of the reversed list).
 ```
 
-**⚠️ Common Mistakes**
+### ⚠️ Common Mistakes
 
 * Forgetting to handle the case where the linked list is empty.
 * Incorrectly updating the pointers, leading to losing references to nodes.
