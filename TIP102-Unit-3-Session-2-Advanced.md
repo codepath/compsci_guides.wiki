@@ -15,7 +15,7 @@
 
 #### Problem Set Version 2 (Solutions Only)
 
-1. [[Score of Mystical Market Chains]
+1. [[Score of Mystical Market Chains]]
 2. [[Arrange Magical Orbs]]
 3. [[Matching of Buyers with Sellers]]
 4. [[Maximum Value from Removing Rare Items]]
