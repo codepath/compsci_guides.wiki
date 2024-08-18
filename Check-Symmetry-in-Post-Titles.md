@@ -24,13 +24,13 @@
       1. If they don't match, return `False`.
       2. If they do match, move both pointers towards the center.
 3. If all characters match, return `True`.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to skip non-alphanumeric characters.
 - Not converting characters to lowercase before comparison.
 - Not handling edge cases where the title is empty or contains only non-alphanumeric characters.
-```
 
 ## I-mplement
 
