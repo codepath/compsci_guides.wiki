@@ -4,21 +4,21 @@
 
 #### Problem Set Version 1 (Solutions Only)
 
-1. [[Manage Performance Stage Changes]]
-2. [[Queue of Performance Requests]]
-3. [[Collecting Points at Festival Booths]]
-4. [[Festival Booth Navigation]]
-5. [[Merge Performance Schedules]]
-6. [[Next Greater Event]]
-7. [[Sort Performances by Type]]
+1. [[Blueprint Approval Process]]
+2. [[Build the Tallest Skyscraper]]
+3. [[Dream Corridor Design]]
+4. [[Dream Building Layout]]
+5. [[Designing a Balanced Room]
+6. [[Time to Complete Each Dream Design]]
+7. [[Next Greater Element]]
 
 
 #### Problem Set Version 2 (Solutions Only)
 
-1. [[Final Costs After a Supply Discount]]
-2. [[Find First Symmetrical Landmark Name]]
-3. [[Terrain Elevation Match]]
-4. [[Find the Expedition Log Concatenation Value]]
-5. [[Number of Explorers Unable to Gather Supplies]]
-6. [[Count Balanced Terrain Subsections]]
-7. [[Check if a Signal Occurs as a Prefix in Any Transmission]]
+1. [[Score of Mystical Market Chains]
+2. [[Arrange Magical Orbs]]
+3. [[Matching of Buyers with Sellers]]
+4. [[Maximum Value from Removing Rare Items]]
+5. [[Strongest Magical Artifacts]]
+6. [[Enchanted Boats]]
+7. [[Market Token Value]]
