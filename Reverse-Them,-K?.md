@@ -5,17 +5,18 @@
 * 💡 **Difficulty:** Medium
 * ⏰ **Time to complete**: 20 mins
 * 🛠️ **Topics**: Linked Lists, Reversal
-    
-## 1: U-nderstand
- 
-> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- Q: What happens when k is 0 or the list is empty?
-    - A: If k is 0, the list remains unchanged. If the list is empty, return `None`.
+## 1: U-nderstand
+
+> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
+>
+> * Established a set (2-3) of test cases to verify their own solution later.
+> * Established a set (1-2) of edge cases to verify their solution handles complexities.
+> * Have fully understood the problem and have no clarifying questions.
+> * Have you verified any Time/Space Constraints for this problem?
+
+* Q: What happens when k is 0 or the list is empty?
+* A: If k is 0, the list remains unchanged. If the list is empty, return `None`.
 
 ```markdown
 HAPPY CASE
@@ -35,7 +36,7 @@ Explanation: k exceeds the list's length, so the entire list is reversed.
 
 This is a linked list reversal problem, which often involves modifying node pointers:
 
-- Focus on reversing a specific section of a linked list and reconnecting it properly with the rest of the list.
+* Focus on reversing a specific section of a linked list and reconnecting it properly with the rest of the list.
 
 ## 3: P-lan
 
@@ -49,10 +50,10 @@ This is a linked list reversal problem, which often involves modifying node poin
 3) Connect the reversed section's end to the next unreversed node.
 ```
 
-**⚠️ Common Mistakes**
+### ⚠️ Common Mistakes
 
-- Not handling the case where k is 0 or the list is empty, which should return the head unchanged.
-- Forgetting to reconnect the reversed portion with the rest of the list, which could result in losing part of the list.
+* Not handling the case where k is 0 or the list is empty, which should return the head unchanged.
+* Forgetting to reconnect the reversed portion with the rest of the list, which could result in losing part of the list.
 
 ## 4: I-mplement
 
@@ -87,8 +88,8 @@ def reverse_first_k(head, k):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Trace through your code with an input to check for the expected output
-- Catch possible edge cases and off-by-one errors
+* Trace through your code with an input to check for the expected output
+* Catch possible edge cases and off-by-one errors
 
 ## 6: E-valuate
 
