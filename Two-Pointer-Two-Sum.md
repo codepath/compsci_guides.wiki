@@ -6,6 +6,10 @@
 * ⏰ **Time to complete**: 10 mins
 * 🛠️ **Topics**: Arrays, Two-Pointer Technique
     
+## U-nderstand
+
+> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
+
 - Q: What is the input to the function?
   - A: The input is a sorted list of integers `nums` and an integer `target`.
 
