@@ -7,12 +7,23 @@
 * 🛠️ **Topics**: 2D Arrays, Matrix traversal
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What is the input to the function?
+  - A: The input is a 2D matrix `vegetable_patch` where each element represents a spot in the garden.
+
+- Q: What is the expected output of the function?
+  - A: The function should return an integer representing the total number of carrots (`'c'`) that are ready to harvest in the vegetable patch.
+
+- Q: How are the carrots represented in the matrix?
+  - A: Carrots that are ready to harvest are represented by the character `'c'`.
+
+- Q: What should the function return if there are no carrots ready to harvest?
+  - A: The function should return `0` if there are no carrots (`'c'`) in the matrix.
+
+- Q: Can the matrix be empty or have rows of varying lengths?
+  - A: The problem assumes the matrix is not empty and that all rows have the same number of columns (i.e., the matrix is well-formed).
 
 - The function `print_catchphrase()` should take a single parameter, character, and print the corresponding catchphrase based on the given character. If the character does not match any in the table, it should print a default message.
 
