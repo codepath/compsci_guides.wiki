@@ -7,12 +7,27 @@
 * 🛠️ **Topics**: Arrays, Conditionals, Iteration
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What is the input to the function?
+  - A: The input is a single integer `n`.
+
+- Q: What is the expected output of the function?
+  - A: The function should return a list of strings, where each string represents a number or a specific word ("Hulk", "Smash", "HulkSmash") depending on divisibility rules.
+
+- Q: What are the specific rules for the output?
+  - A: 
+    - If the index `i` is divisible by `3` and `5`, the output should be "HulkSmash".
+    - If the index `i` is divisible by `3`, the output should be "Hulk".
+    - If the index `i` is divisible by `5`, the output should be "Smash".
+    - Otherwise, the output should be the index `i` itself as a string.
+
+- Q: What should the function return if `n` is 1?
+  - A: The function should return a list with a single element, `"1"`.
+
+- Q: Are there any constraints on the input?
+  - A: The input `n` is assumed to be a positive integer.
 
 -The function `hulk_smash()` should take an integer `n` and return a 1-indexed string array `answer` where:
 
