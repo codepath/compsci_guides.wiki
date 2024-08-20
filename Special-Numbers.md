@@ -20,8 +20,8 @@
 ```
 HAPPY CASE
 Input: nums = [3, 6, 7, 7, 0]
-Output: 3
-Explanation: There are exactly three numbers that are greater than or equal to 3.
+Output: 4
+Explanation: There are exactly four numbers that are greater than or equal to 3.
 
 EDGE CASE
 Input: nums = [0, 0, 0, 0]
