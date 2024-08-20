@@ -21,7 +21,8 @@
 3) Iterate through the list from the second element:
   a) If the current element is different from the previous one, place it at the j-th position.
   b) Increment j.
-4) Return j as the new length of the list.
+4) Trim all elements after the j-th index.
+5) Return j as the new length of the list.
 ```
 
 **⚠️ Common Mistakes**
