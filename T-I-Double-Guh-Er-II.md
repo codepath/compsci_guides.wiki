@@ -7,12 +7,20 @@
 * 🛠️ **Topics**: Strings, Substring Replacement
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What is the input to the function?
+  - A: The input is a string `word` that may contain substrings "t", "i", "gg", or "er" that need to be removed.
+
+- Q: What is the expected output of the function?
+  - A: The function should return a new string with the substrings "t", "i", "gg", and "er" removed.
+
+- Q: How should the function handle case sensitivity?
+  - A: The function should be case insensitive, meaning "T", "I", "GG", and "ER" should also be removed if present.
+
+- Q: What if the string is empty or does not contain any of the specified substrings?
+  - A: If the string is empty, the function should return an empty string. If none of the specified substrings are present, the function should return the original string, converted to lowercase.
 
 - The function `tiggerfy()` should take a string word and return a new string with the substrings t, i, gg, and er removed. The function should be case insensitive.
 
