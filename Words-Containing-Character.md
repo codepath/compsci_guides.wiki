@@ -7,12 +7,23 @@
 * 🛠️ **Topics**: Arrays, Strings, Iteration
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What is the input to the function?
+  - A: The input is a list of strings `words` and a character `x`.
+
+- Q: What is the expected output of the function?
+  - A: The function should return a list of indices representing the words in `words` that contain the character `x`.
+
+- Q: Should the function be case-sensitive?
+  - A: Yes, the function should be case-sensitive, meaning it distinguishes between uppercase and lowercase characters.
+
+- Q: What should the function return if no words contain the character `x`?
+  - A: If no words contain the character `x`, the function should return an empty list.
+
+- Q: Are there any constraints on the input?
+  - A: The character `x` is assumed to be a single character, and the list `words` can contain any number of strings.
 
 - The function `words_with_char()` should take a list of strings words and a character x, and return a list of indices representing the words that contain the character x.
 
