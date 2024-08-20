@@ -6,13 +6,17 @@
 * ⏰ **Time to complete**: 10 mins
 * 🛠️ **Topics**: Arrays, Two-Pointer Technique
     
-## U-nderstand
- 
-> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+- Q: What is the input to the function?
+  - A: The input is a sorted list of integers `nums` and an integer `target`.
+
+- Q: What is the expected output of the function?
+  - A: The function should return a list containing the indices of the two numbers that add up to `target`.
+
+- Q: What assumptions can be made about the input?
+  - A: It can be assumed that there is exactly one solution, and no element can be used twice. The input list is sorted in ascending order.
+
+- Q: What should the function return if the input list is empty?
+  - A: Since the problem guarantees a solution, the list should not be empty, and the function is expected to return a valid pair of indices.
 
 - The function `two_sum()` should return the indices of two numbers in the sorted list nums that add up to the given target.
 
