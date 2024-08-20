@@ -6,13 +6,20 @@
 * ⏰ **Time to complete**: 10 mins
 * 🛠️ **Topics**: Strings, Two-Pointer Technique
     
-## U-nderstand
- 
-> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+- Q: What is the input to the function?
+  - A: The input is a string `s` containing only lowercase alphabetic characters.
+
+- Q: What is the expected output of the function?
+  - A: The function should return `True` if the string `s` is a palindrome, and `False` otherwise.
+
+- Q: What is a palindrome?
+  - A: A palindrome is a string that reads the same forward and backward. For example, "radar" is a palindrome.
+
+- Q: What should the function return if the string is empty?
+  - A: An empty string is considered a palindrome, so the function should return `True`.
+
+- Q: Are there any constraints on the input?
+  - A: The string contains only lowercase alphabetic characters, and there are no spaces or special characters.
 
 - The function `is_palindrome()` should check if a given string reads the same backward as forward. Only lowercase alphabetic characters are considered.
 
