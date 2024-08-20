@@ -44,6 +44,9 @@ def remove_duplicates(nums):
         if nums[i] != nums[i-1]:
             nums[j] = nums[i]
             j += 1
+     
+    nums[:] = nums[:j]
+
             
     return j  # The new length after removing duplicates
 ```
