@@ -6,13 +6,17 @@
 * ⏰ **Time to complete**: 10 mins
 * 🛠️ **Topics**: Arrays, Sorting, Two-Pointer Technique
     
-## U-nderstand
- 
-> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+- Q: What is the input to the function?
+  - A: The input is an integer array `nums`.
+
+- Q: What is the expected output of the function?
+  - A: The function should return a list of all unique triplets `[nums[i], nums[j], nums[k]]` such that `i != j`, `i != k`, and `j != k`, and `nums[i] + nums[j] + nums[k] == 0`.
+
+- Q: How should the function handle duplicates?
+  - A: The solution set must not contain duplicate triplets. The function should ensure that the same triplet is not added more than once.
+
+- Q: What if the array is empty or contains fewer than three elements?
+  - A: If the array is empty or contains fewer than three elements, the function should return an empty list.
 
 - The function `three_sum()` should return all unique triplets from the array nums such that the sum of the triplets equals zero.
 
