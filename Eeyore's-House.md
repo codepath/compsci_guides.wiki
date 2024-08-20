@@ -9,12 +9,23 @@
 * 🛠️ **Topics**: Arrays, Nested Loops, Modulo Operation
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What is the input to the function?
+  - A: The input consists of two integer arrays `pile1` and `pile2`, and a positive integer `k`.
+
+- Q: What is the expected output of the function?
+  - A: The function should return the number of good pairs `(i, j)` where `pile1[i]` is divisible by `pile2[j] * k`.
+
+- Q: How is a good pair defined?
+  - A: A pair `(i, j)` is called good if `pile1[i] % (pile2[j] * k) == 0`.
+
+- Q: What should the function return if there are no good pairs?
+  - A: The function should return `0` if no good pairs are found.
+
+- Q: Can the arrays be empty or have elements that are zero?
+  - A: The problem assumes the arrays are non-empty and contain positive integers, as stick lengths cannot be zero.
 
 - The function `good_pairs()` should take two integer arrays pile1 and pile2, and a positive integer k, returning the number of good pairs. A pair (i, j) is good if `pile1[i]` is divisible by `pile2[j] * k`.
 
