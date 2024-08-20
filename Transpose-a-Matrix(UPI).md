@@ -4,7 +4,7 @@
 
 * 💡 **Difficulty:** Easy
 * ⏰ **Time to complete**: 10 mins
-* 🛠️ **Topics**: String Manipulation
+* 🛠️ **Topics**: Matrix, 2D Array Manipulation
     
 ## U-nderstand
 
