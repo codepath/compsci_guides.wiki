@@ -7,12 +7,25 @@
 * 🛠️ **Topics**: Arrays, Sorting
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What is the input to the function?
+  - A: The input consists of two arrays: `meals`, which contains the number of meals in each pack, and `capacity`, which contains the maximum capacity of each box.
+
+- Q: What is the expected output of the function?
+  - A: The function should return the minimum number of boxes needed to redistribute all the meals.
+
+- Q: Can meals from the same pack be split across multiple boxes?
+  - A: Yes, meals from the same pack can be distributed into different boxes.
+
+- Q: What should the function return if there are more meals than the total capacity of all boxes?
+  - A: The problem assumes that the total capacity is sufficient to hold all the meals, so the function should return a valid number of boxes in this context.
+
+- Q: Are the input arrays guaranteed to have the same length?
+  - A: The problem does not specify that the arrays must have the same length, but typically `capacity` will have enough boxes to hold all the meals, even if they are distributed.
+
+## P-lan
 
 - The function `minimum_boxes()` should take in two lists, meals and capacity, and return the minimum number of boxes needed to hold all the meals using the least number of boxes possible.
 
