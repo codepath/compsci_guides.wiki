@@ -7,12 +7,27 @@
 * 🛠️ **Topics**: Matrices, Diagonals
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What is the input to the function?
+  - A: The input is an `n x n` matrix `grid`.
+
+- Q: What is the expected output of the function?
+  - A: The function should return an integer representing the sum of all elements on the primary diagonal and the secondary diagonal, excluding any element that is counted twice.
+
+- Q: What are the primary and secondary diagonals?
+  - A: 
+    - The primary diagonal consists of elements from the top-left to the bottom-right of the matrix (i.e., `grid[i][i]` for all `i`).
+    - The secondary diagonal consists of elements from the top-right to the bottom-left of the matrix (i.e., `grid[i][n-1-i]` for all `i`).
+
+- Q: What if the matrix has only one element?
+  - A: If the matrix is `1 x 1`, the function should return the value of that single element.
+
+- Q: How should the function handle the center element in an odd-sized matrix?
+  - A: In an odd-sized matrix, the center element is part of both diagonals, so it should only be counted once.
+
+## P-lan
 
 - The function `diagonal_sum()` should take a 2D n x n matrix grid and return the sum of the primary and secondary diagonals. The center element should be counted only once if it is part of both diagonals.
 
