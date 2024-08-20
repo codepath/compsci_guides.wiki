@@ -7,12 +7,20 @@
 * 🛠️ **Topics**: Arrays, Matrix Manipulation
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What is the input to the function?
+  - A: The input consists of two `n x m` matrices `matrix1` and `matrix2`.
+
+- Q: What is the expected output of the function?
+  - A: The function should return an `n x m` matrix `sum_matrix`, where each element is the sum of the corresponding elements from `matrix1` and `matrix2`.
+
+- Q: What should the function return if the matrices are empty?
+  - A: If the input matrices are empty, the function should return an empty matrix.
+
+- Q: Are the matrices guaranteed to have the same dimensions?
+  - A: Yes, the problem assumes that both matrices have the same dimensions.
 
 - The function add_matrices() should take two matrices of the same dimensions and return a new matrix where each element is the sum of the corresponding elements in the two input matrices.
 
