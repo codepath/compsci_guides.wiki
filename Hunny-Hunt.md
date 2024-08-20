@@ -7,12 +7,20 @@
 * 🛠️ **Topics**: Lists, Linear Search, Iteration
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What is the input to the function?
+  - A: The input is a list `items` and a `target` value that needs to be found in the list.
+  
+- Q: What is the expected output of the function?
+  - A: The function should return the first index of `target` in the list `items`, and `-1` if `target` is not found.
+
+- Q: Are there any constraints or special conditions?
+  - A: The function should not use any built-in functions and should handle all types of elements that might be in the list.
+
+- Q: What if the list is empty?
+  - A: If the list is empty, the function should return `-1`.
 
 - The function `linear_search()` should take a list of items and a `target` value, returning the first index of target in `items`. If target is not found, it should return -1. Built-in functions should not be used.
 
