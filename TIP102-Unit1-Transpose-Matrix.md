@@ -4,87 +4,50 @@
 
 * 💡 **Difficulty:** Easy
 * ⏰ **Time to complete**: 10 mins
-* 🛠️ **Topics**: Matrix, 2D Array Manipulation
+* 🛠️ **Topics**: String Manipulation
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- The function transpose() should return the transpose of a given 2D matrix.
-The transpose of a matrix is obtained by swapping rows and columns.
+- Q: What is the input to the function?
+  - A: The input is a string `sentence` containing words separated by spaces.
 
-```
-HAPPY CASE
-Input: 
-[    [1, 2, 3],
-    [4, 5, 6],
-    [7, 8, 9]
-]
-Expected Output: 
-[    [1, 4, 7],
-    [2, 5, 8],
-    [3, 6, 9]
-]
+- Q: What is the expected output of the function?
+  - A: The function should return a string where the order of the words in the input `sentence` is reversed.
 
-Input: 
-[    [1, 2, 3],
-    [4, 5, 6]
-]
-Expected Output: 
-[    [1, 4],
-    [2, 5],
-    [3, 6]
-]
+- Q: How should the function handle a sentence with only one word?
+  - A: If the sentence contains only one word, the function should return the original string.
 
-EDGE CASE
-Input: [[]]
-Expected Output: []
-
-Input: []
-Expected Output: []
-```
+- Q: What if the sentence is empty?
+  - A: If the sentence is empty, the function should return an empty string.
 
 ## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Create a new matrix where the rows are swapped with the columns of the original matrix.
+**General Idea:** Split the sentence into words, reverse the order of the words, and then join them back together into a single string.
 
-```
-1. If the input matrix is empty or the first row is empty, return an empty list.
-2. Determine the number of rows and columns in the input matrix.
-3. Initialize a new matrix with dimensions swapped (columns become rows and rows become columns).
-4. Iterate through the input matrix, and for each element, place it in the corresponding position in the transposed matrix.
-5. Return the transposed matrix.
+```markdown
+1) Use the `split()` method to divide the sentence into a list of words.
+2) Reverse the order of the words using list slicing.
+3) Join the reversed list of words back into a string using the `join()` method, separating the words by spaces.
+4) Return the resulting reversed sentence.
 ```
 
 **⚠️ Common Mistakes**
 
-- Forgetting to handle edge cases where the matrix is empty.
-- Incorrectly initializing the dimensions of the transposed matrix.
+- Forgetting to handle cases where the sentence is empty.
+- Not correctly reversing the list of words.
+- Returning the list of words instead of a string after reversing.
 
-## I-mplement
-
-> **Implement** the code to solve the algorithm.
-
-```
-def transpose(matrix):
-    if not matrix or not matrix[0]:
-        return []
-
-    rows = len(matrix)
-    cols = len(matrix[0])
-    
-    # Initialize the transposed matrix with the flipped dimensions
-    transposed_matrix = [[0] * rows for _ in range(cols)]
-    
-    for i in range(rows):
-        for j in range(cols):
-            transposed_matrix[j][i] = matrix[i][j]
-    
-    return transposed_matrix
+```python
+def reverse_sentence(sentence):
+    # Split the sentence into words
+    words = sentence.split()
+    # Reverse the list of words
+    reversed_words = words[::-1]
+    # Join the reversed list back into a sentence
+    reversed_sentence = ' '.join(reversed_words)
+    return reversed_sentence
 ```
