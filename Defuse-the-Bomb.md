@@ -7,12 +7,26 @@
 * 🛠️ **Topics**: Arrays 
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What is the input to the function?
+  - A: The input consists of a circular array `code` of integers and an integer `k` representing the decryption key.
+
+- Q: What is the expected output of the function?
+  - A: The function should return a new array where each element is replaced according to the rules defined by `k`.
+
+- Q: How is the replacement done?
+  - A: 
+    - If `k > 0`, each element at index `i` is replaced by the sum of the next `k` elements.
+    - If `k < 0`, each element at index `i` is replaced by the sum of the previous `k` elements.
+    - If `k == 0`, each element is replaced by `0`.
+
+- Q: How does the circular nature of the array affect the replacement?
+  - A: The array is treated as circular, meaning the element after the last one is the first one, and the element before the first one is the last one.
+
+- Q: What should the function return if `k == 0`?
+  - A: If `k == 0`, the function should return an array of zeros of the same length as `code`.
 
 - The function `defuse()` should take a circular array code and an integer k, returning a new array where each element is replaced based on the value of k.
 
