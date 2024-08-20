@@ -9,14 +9,23 @@
 ## U-nderstand
 
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What is the input to the function?
+  - A: The input is an `m x n` 2D integer matrix `accounts` where `accounts[i][j]` represents the amount of money the `i`th customer has in the `j`th bank.
+
+- Q: What is the expected output of the function?
+  - A: The function should return a list `[i, w]` where `i` is the 0-based index of the wealthiest customer and `w` is their total wealth.
+
+- Q: How is the wealth of a customer calculated?
+  - A: A customer's wealth is calculated by summing all the amounts in their row (i.e., `sum(accounts[i])`).
+
+- Q: What if multiple customers have the same wealth?
+  - A: If multiple customers have the same wealth, the function can return the index of any one of them.
+
+- Q: Are there any constraints on the matrix?
+  - A: The problem assumes that the matrix is not empty and that all customers have at least one bank account.
 
 - The function `wealthiest_customer()` should take a 2D integer matrix accounts and return a list `[i, w]` where `i` is the index of the wealthiest customer and `w` is their total wealth.
-
-
 
 ```
 HAPPY CASE
