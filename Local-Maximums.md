@@ -7,12 +7,23 @@
 * 🛠️ **Topics**: Arrays, Matrix Manipulation, Sliding Window
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What is the input to the function?
+  - A: The input is an `n x n` integer matrix `grid`.
+
+- Q: What is the expected output of the function?
+  - A: The function should return an `(n - 2) x (n - 2)` matrix `local_maxes` where each element represents the maximum value found in the `3 x 3` submatrix centered around each element `(i+1, j+1)` in `grid`.
+
+- Q: How do we determine the size of the output matrix?
+  - A: The output matrix `local_maxes` will be of size `(n - 2) x (n - 2)` because the `3 x 3` submatrix cannot be centered around the outermost rows and columns.
+
+- Q: What if the input matrix is smaller than `3 x 3`?
+  - A: The function assumes that `n >= 3`, so it does not handle cases where the grid is smaller than `3 x 3`.
+
+- Q: What should the function return if the input grid has the minimum size of `3 x 3`?
+  - A: For a `3 x 3` grid, the output will be a `1 x 1` matrix containing the maximum value of the entire grid.
 
 - The function `local_maximums()` should take an n x n integer matrix grid and return an (n-2) x (n-2) integer matrix local_maxes where each element is the largest value in every contiguous 3 x 3 sub-matrix of grid.
 
