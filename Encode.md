@@ -7,12 +7,20 @@
 * 🛠️ **Topics**: Arrays, String Manipulation, Indexing
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What is the input to the function?
+  - A: The input is a string `message` and an integer array `indices` of the same length as `message`.
+
+- Q: What is the expected output of the function?
+  - A: The function should return a new string where each character from `message` is placed at the position specified by `indices`.
+
+- Q: What does the `indices` array represent?
+  - A: The `indices` array indicates the target position for each character in the `message`. The character at index `i` in `message` will move to the position `indices[i]` in the output string.
+
+- Q: Are there any constraints on the input?
+  - A: The length of `message` and `indices` are guaranteed to be equal, and each index in `indices` is unique and within the bounds of the string.
 
 - The function `shuffle()` should take a string message and an integer array indices and return a shuffled version of the string where each character in message is moved to the position specified by indices.
 
