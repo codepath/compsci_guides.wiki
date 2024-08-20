@@ -7,12 +7,23 @@
 * 🛠️ **Topics**: Arrays, Nested Loops
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What is the input to the function?
+  - A: The input is a list of integers `nums`.
+
+- Q: What is the expected output of the function?
+  - A: The function should return a list where each element corresponds to the count of numbers in `nums` that are smaller than the respective element.
+
+- Q: How is the count determined?
+  - A: For each element `nums[i]`, count how many elements `nums[j]` (where `j != i`) are smaller than `nums[i]`.
+
+- Q: Can there be duplicate elements in `nums`?
+  - A: Yes, the list `nums` can contain duplicate elements.
+
+- Q: What if the list is empty?
+  - A: If the list is empty, the function should return an empty list.
 
 -The function `smaller_than_current()` should take a list of integers, nums, and return a list where each element represents the count of numbers in nums that are smaller than the corresponding element, excluding itself.
 
