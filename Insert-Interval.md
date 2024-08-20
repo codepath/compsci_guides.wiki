@@ -7,12 +7,23 @@
 * 🛠️ **Topics**: Arrays, Sorting, Merging Intervals
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What is the input to the function?
+  - A: The input consists of a list of non-overlapping intervals `intervals`, sorted in ascending order, and a new interval `new_interval` that needs to be inserted.
+
+- Q: What is the expected output of the function?
+  - A: The function should return a new list of intervals where the `new_interval` has been inserted and any overlapping intervals have been merged.
+
+- Q: What does it mean for intervals to overlap?
+  - A: Two intervals `[a, b]` and `[c, d]` overlap if `b >= c` and `a <= d`. Overlapping intervals should be merged into a single interval.
+
+- Q: What if the new interval does not overlap with any existing interval?
+  - A: If the new interval does not overlap with any existing interval, it should be inserted in its correct position based on the start time.
+
+- Q: What should the function return if `intervals` is empty?
+  - A: If `intervals` is empty, the function should return a list containing just the `new_interval`.
 
 - The function insert_interval() should insert a new interval into a list of non-overlapping intervals and merge any overlapping intervals.
 
