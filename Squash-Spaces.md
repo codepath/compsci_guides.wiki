@@ -9,12 +9,20 @@
 * 🛠️ **Topics**: Strings, Two-Pointer Technique
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What is the input to the function?
+  - A: The input is a string `s` that may contain spaces between words, including leading and trailing spaces.
+
+- Q: What is the expected output of the function?
+  - A: The function should return a new string where consecutive spaces are reduced to a single space, and the string is trimmed of any leading or trailing spaces.
+
+- Q: How should the function handle a string with no spaces?
+  - A: If there are no spaces in the string, the function should return the original string.
+
+- Q: What should the function return if the string contains only spaces?
+  - A: The function should return an empty string.
 
 - The function `squash_spaces()` should reduce consecutive spaces in the input string to a single space while trimming any leading or trailing spaces.
 
