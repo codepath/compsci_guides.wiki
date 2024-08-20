@@ -9,12 +9,23 @@
 * 🛠️ **Topics**: Lists, Iteration, Conditionals
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What is the input to the function?
+  - A: The input is a list of strings `operations` where each string is either "bouncy", "flouncy", "trouncy", or "pouncy".
+
+- Q: What is the expected output of the function?
+  - A: The function should return the final value of the variable `tigger` after performing all the operations.
+
+- Q: What are the initial conditions or constraints?
+  - A: Initially, the value of `tigger` is `1`. The list `operations` can contain any number of strings, including none.
+
+- Q: How should operations be interpreted?
+  - A: "bouncy" and "flouncy" increment the value of `tigger` by 1, while "trouncy" and "pouncy" decrement the value of `tigger` by 1.
+
+- Q: What if the list is empty?
+  - A: If the list is empty, the value of `tigger` remains `1`.
 
 - The function `final_value_after_operations()` should take a list of strings operations and return the final value of the variable tigger after performing all the operations. The initial value of tigger is 1.
 
