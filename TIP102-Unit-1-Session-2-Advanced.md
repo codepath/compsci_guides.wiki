@@ -3,7 +3,7 @@
 ### [🔗 Problem Statements](https://courses.codepath.org/courses/tip102/unit/1#!session_one)
 
 #### Problem Set Version 1 (Solutions Only)
-1. [[Reversing a String]]
+1. [[Transpose a Matrix(UPI)]]
 2. [[Two-Pointer Reverse List]]
 3. [[Remove Duplicates]]
 4. [[Sort Array by Parity]]
