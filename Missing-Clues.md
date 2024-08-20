@@ -7,12 +7,25 @@
 * 🛠️ **Topics**: Arrays, Sorting, Ranges
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What is the input to the function?
+  - A: The input consists of two integers `lower` and `upper`, and an array `clues` of unique integers that are within the range `[lower, upper]`.
+
+- Q: What is the expected output of the function?
+  - A: The function should return a list of ranges that represent the missing numbers within the range `[lower, upper]` that are not present in `clues`.
+
+- Q: How should the ranges be represented?
+  - A: Each range should be represented as a list of two elements `[start, end]`, where `start` and `end` are inclusive.
+
+- Q: What if no numbers are missing?
+  - A: If no numbers are missing, the function should return an empty list.
+
+- Q: How should the function handle cases where all numbers within the range `[lower, upper]` are missing?
+  - A: If all numbers are missing, the function should return a single range that covers `[lower, upper]`.
+
+## P-lan
 
 - The function `find_missing_clues()` should take an array clues, and two integers lower and upper, and return a list of ranges that cover all the missing numbers in the range [lower, upper] that are not in clues.
 
