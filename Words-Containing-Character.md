@@ -68,7 +68,7 @@ Expected Output: []
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def words_with_char(words, x):
     indices = []
     
