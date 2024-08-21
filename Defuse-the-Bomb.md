@@ -52,7 +52,7 @@ Expected Output: [5]
 
 **General Idea:** Depending on the value of k, either sum the next k elements or the previous k elements for each element in the array. Use modulo arithmetic to handle the circular nature of the array.
 
-```
+```markdown
 1. Initialize `result` as a list of zeros with the same length as `code`.
 2. If `k == 0`, return `result`.
 3. Iterate through each element in `code`:
