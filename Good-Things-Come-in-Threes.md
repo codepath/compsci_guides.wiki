@@ -41,7 +41,7 @@ Explanation: An empty array requires no operations.
 
 **General Idea:** Define a function that iterates through the array, calculates the remainder when each element is divided by 3, and accumulates the number of operations needed based on the remainder.
 
-```
+```markdown
 1. Define the function `make_divisible_by_3(nums)`.
 2. Initialize a variable `operations` to 0.
 3. Use a for loop to iterate through each number in `nums`.
@@ -61,7 +61,7 @@ Explanation: An empty array requires no operations.
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def make_divisible_by_3(nums):
     operations = 0
     for num in nums:
