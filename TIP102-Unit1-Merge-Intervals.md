@@ -41,7 +41,7 @@ Expected Output: [[1, 5]]
 
 **General Idea:** Sort the intervals by their starting points, then iterate through them to merge overlapping intervals.
 
-```
+```markdown
 1. If the intervals list is empty, return an empty list.
 2. Sort the intervals based on the starting point using a lambda function.
 3. Initialize a list `merged` and add the first interval.
