@@ -52,7 +52,7 @@ Expected Output: []
 
 **General Idea:** Iterate through the list of words and check if the character x is present in each word. If it is, append the index of that word to the result list.
 
-```
+```markdown
 1. Initialize an empty list `indices` to store the result.
 2. Iterate through the list `words` using an index `i`.
     a. If the character `x` is in the word at index `i`, append `i` to `indices`.
