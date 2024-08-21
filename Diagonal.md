@@ -58,7 +58,7 @@ Expected Output: 5
 
 **General Idea:** Iterate through the matrix to sum the elements on the primary diagonal and the secondary diagonal, avoiding double counting the center element if n is odd.
 
-```
+```markdown
 1. Initialize `total_sum` to 0.
 2. Get the size of the matrix `n`.
 3. Iterate through the matrix with index `i` from 0 to `n-1`.
