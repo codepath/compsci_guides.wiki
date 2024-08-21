@@ -46,7 +46,7 @@ Expected Output: 0
 
 **General Idea:** Use a ranged for loop to iterate through the list, checking each element against the target.
 
-```
+```markdown
 1. Define the function `linear_search(items, target)`.
 2. Iterate through the list using a ranged for loop based on the length of `items`.
 3. For each index, check if the current element matches the target.
