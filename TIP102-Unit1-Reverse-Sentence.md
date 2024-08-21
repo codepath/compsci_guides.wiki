@@ -38,7 +38,7 @@ Expected Output: "E D C B A"
 
 **General Idea:** To to manipulate the string by breaking it down into its component words, reversing the order of these words, and then reconstructing the sentence with the words in the new order. 
 
-```
+```markdown
 1. Split the sentence into a list of words using `split()`.
 2. Reverse the list of words using slicing.
 3. Join the reversed list back into a single string using `join()`.
@@ -54,7 +54,7 @@ Expected Output: "E D C B A"
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def reverse_sentence(sentence):
     # Split the sentence into words
     words = sentence.split()
