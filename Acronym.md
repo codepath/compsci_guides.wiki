@@ -38,7 +38,7 @@ Expected Output: True
 
 **General Idea:** Define a function that checks if the given string s can be formed by concatenating the first characters of each string in the list words.
 
-```
+```markdown
 1. Define the function `is_acronym(words, s)`.
 2. Check if the length of `s` is different from the length of `words`. If yes, return `False`.
 3. Initialize an empty string `acronym` to store the constructed acronym.
@@ -56,7 +56,7 @@ Expected Output: True
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def is_acronym(words, s):
     # Check if lengths are different
     if len(s) != len(words):
