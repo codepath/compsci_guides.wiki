@@ -6,68 +6,62 @@
 * ⏰ **Time to complete**: 10 mins
 * 🛠️ **Topics**: Arrays, Two-pointer technique
     
+*[[Unit 1 Session 2]] (Click for link to problem statements)*
+
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- The function `remove_dupes()` should take a sorted array and remove duplicates in place, modifying the original array.
-Return the length of the modified array, where each element appears only once.
+- Q: What is the input to the function?
+  - A: The input is a list `lst` containing elements that need to be reversed.
 
-```
-HAPPY CASE
-Input: [""honey"", ""haycorns"", ""thistle"", ""extract of malt"", ""thistle""]
-Expected Output: 4
-Modified Array: [""honey"", ""haycorns"", ""thistle"", ""extract of malt"", ...]
+- Q: What is the expected output of the function?
+  - A: The function should return the same list with its elements reversed.
 
-EDGE CASE
-Input: [""honey"", ""haycorns"", ""extract of malt"", ""thistle""]
-Expected Output: 4
-Modified Array: [""honey"", ""haycorns"", ""extract of malt"", ""thistle""]
+- Q: Should the reversal be done in-place?
+  - A: Yes, the reversal should be done in-place, meaning the original list should be modified without using extra space for another list.
 
-Input: []
-Expected Output: 0
-Modified Array: []
-```
-   
+- Q: Can the list contain any data types?
+  - A: The problem assumes the list contains elements that can be swapped, typically integers or strings.
+
+- Q: What should the function return if the list is empty?
+  - A: If the list is empty, the function should return the empty list.
+
 ## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Use two pointers to track the position of unique elements in the sorted array. One pointer will iterate through the array to find unique elements, while the other will maintain the position for placing unique elements.
+**General Idea:** Use the two-pointer approach to reverse the list in-place. One pointer starts at the beginning (`left`) and the other starts at the end (`right`). Swap the elements at these pointers and then move the pointers towards each other until they meet.
 
-```
-1. If the input array `items` is empty, return 0.
-2. Initialize a pointer `i` to 0 to track the last unique element's position.
-3. Loop through the array starting from index 1:
-   a. If the current element is different from the last unique element (items[i]), increment `i` and update items[i] with the current element.
-4. Return `i + 1` to get the length of the modified array
+```markdown
+1) Initialize two pointers: `left` at the start of the list and `right` at the end of the list.
+2) While `left` is less than `right`:
+   - Swap the elements at `lst[left]` and `lst[right]`.
+   - Move the `left` pointer one step to the right.
+   - Move the `right` pointer one step to the left.
+3) Return the modified list after all elements have been swapped.
 ```
 
 **⚠️ Common Mistakes**
 
-- Not handling the empty array case.
-- Incorrectly updating the index for unique elements.
+- Forgetting to move the pointers after swapping, which can lead to an infinite loop.
+- Incorrectly swapping elements, leading to an incorrect reversal.
+- Assuming the list is not modified in-place when it should be.
 
 ## I-mplement
 
-> **Implement** the code to solve the algorithm.
-
+```python
+def reverse_list(lst):
+    left = 0
+    right = len(lst) - 1
+    
+    while left < right:
+        # Swap elements at left and right pointers
+        lst[left], lst[right] = lst[right], lst[left]
+        
+        # Move pointers towards each other
+        left += 1
+        right -= 1
+    
+    return lst
 ```
-def remove_dupes(items):
-    if not items:
-        return 0
-    
-    i = 0  # Pointer for the position of the last unique element
-    
-    for j in range(1, len(items)):
-        if items[j] != items[i]:
-            i += 1
-            items[i] = items[j]
-    
-    return i + 1
-```
- 
