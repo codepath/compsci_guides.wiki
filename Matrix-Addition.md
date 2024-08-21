@@ -51,7 +51,7 @@ Expected Output: [[2]]
 
 **General Idea:** Iterate through both matrices and sum the corresponding elements to create a new matrix.
 
-```
+```markdown
 1. Get the dimensions of the matrices (rows and columns).
 2. Initialize a new sum matrix with the same dimensions, filled with zeros.
 3. Loop through each row and column:
