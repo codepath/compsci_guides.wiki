@@ -37,7 +37,7 @@ Expected Output: []
 
 **General Idea:** Define a function that iterates through both lists to find elements unique to each list, and then combines these elements into a new list.
 
-```
+```markdown
 1. Define the function `exclusive_elements(lst1, lst2)`.
 2. Initialize two empty lists: `exclusive_lst1` and `exclusive_lst2`.
 3. Use a for loop to iterate through each item in `lst1`.
@@ -56,7 +56,7 @@ Expected Output: []
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def exclusive_elements(lst1, lst2):
     exclusive_lst1 = []
     exclusive_lst2 = []
