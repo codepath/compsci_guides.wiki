@@ -49,7 +49,7 @@ Expected Output: [0, 0] or [1, 0]
 
 **General Idea:** Traverse each customer's accounts, sum their wealth, and track the maximum wealth and the corresponding customer index.
 
-```
+```markdown
 1. Initialize `max_wealth` to 0 and `wealthiest_index` to 0.
 2. Iterate through each customer in `accounts`.
     a. Calculate the sum of wealth for the current customer.
