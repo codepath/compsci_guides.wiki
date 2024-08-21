@@ -62,16 +62,21 @@ Example: []
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Define a function that uses conditionals to match the input character to a predefined set of catchphrases, printing the appropriate message.
+**General Idea:** Traverse the 2D matrix `vegetable_patch` to count the number of carrots (represented by the character `'c'`). Use a nested loop to iterate over each row and each column in the matrix, checking each element for the presence of a carrot.
 
-```markdown
-1. Initialize a counter for carrots.
-2. Iterate over each row in the matrix.
-3. Iterate over each element in the row.
-4. Check if the element is 'c'.
-5. Increment the counter if the element is 'c'.
-6. Return the counter
-```
+1) Initialize a counter `carrot_count` to keep track of the number of carrots.
+2) Get the number of rows (`n`) in the matrix and the number of columns (`m`) in each row.
+3) Iterate over each row in the matrix using a loop variable `row`.
+4) For each row, iterate over each column using a loop variable `col`.
+5) Check if the element at position `[row][col]` is `'c'`.
+6) If it is, increment the `carrot_count`.
+7) After all rows and columns have been checked, return the value of `carrot_count`.
+
+**⚠️ Common Mistakes**
+
+- Incorrectly indexing the matrix, leading to out-of-bounds errors.
+- Forgetting to check all elements in the matrix, missing potential carrots.
+- Confusing row and column indices, leading to incorrect checks.
 
 **⚠️ Common Mistakes**
 
@@ -92,10 +97,10 @@ def harvest(vegetable_patch):
     m = len(vegetable_patch[0])
     
     # Traverse the 2D matrix
-    for i in range(n):
-        for j in range(m):
+    for row in range(n):
+        for col in range(m):
             # Check if the current element is 'c'
-            if vegetable_patch[i][j] == 'c':
+            if vegetable_patch[row][col] == 'c':
                 # Increment the carrot counter
                 carrot_count += 1
     
