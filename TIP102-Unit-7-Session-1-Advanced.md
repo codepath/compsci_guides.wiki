@@ -8,7 +8,7 @@
 2. [[Reversing Deli Orders]]
 3. [[Sharing the Coffee]]
 4. [[Super Sandwich]]
-5. [[Super SandwichII]]
+5. [[Super Sandwich II]]
 6. [[Ternary Expression]]
 
 #### Problem Set Version 2 (Solutions Only)
