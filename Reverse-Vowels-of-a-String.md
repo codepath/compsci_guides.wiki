@@ -42,7 +42,7 @@ A string with no vowels should return the same string.
 
 **General Idea:** The solution to reversing vowels in a string involves using the two-pointers technique. Convert the string to a list to allow in-place modifications, then initialize two pointers at the start and end of the list. Traverse inward, swapping vowels when found, and keep non-vowel characters in place. Finally, convert the modified list back to a string and return it. This approach ensures an efficient reversal of vowels while maintaining the original order of non-vowel characters.
 
-```
+```markdown
 1.Convert the input string to a list to allow mutable operations.
 2. Initialize two pointers: left at the start of the list and right at the end of the list.
 3. Use a set to store vowels for quick lookup.
@@ -63,7 +63,7 @@ Move both pointers inward.
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def reverse_vowels(s):
     vowels = set(""aeiouAEIOU"")
     s_list = list(s)
