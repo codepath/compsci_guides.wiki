@@ -17,5 +17,5 @@
 2. [[Finding the Longest Sequence of Trident Gems]]
 3. [[Last Building Standing]]
 4. [[Merging Missions]]
-5. [[Merging MissionsII]]
+5. [[Merging Missions II]]
 6. [[Decoding Ancient Atlantean Scrolls]]
