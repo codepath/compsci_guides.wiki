@@ -59,7 +59,7 @@ Explanation: The only operation decrements tigger to 0.
 
 **General Idea:** Initialize tigger to 1, then iterate through the list of operations to modify tigger based on the operation type.
 
-```
+```markdown
 1. Define the function `final_value_after_operations(operations)`.
 2. Initialize the variable `tigger` to 1.
 3. Iterate through the list of `operations`.
