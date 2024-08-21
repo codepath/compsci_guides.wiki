@@ -47,7 +47,7 @@ Expected Output: True
 
 **General Idea:** Use two pointers to compare characters from both ends of the string and move towards the center.
 
-```
+```markdown
 1. Initialize two pointers: one at the beginning (left) and one at the end (right) of the string.
 2. While the left pointer is less than the right pointer:
    a. If the characters at both pointers do not match, return False.
@@ -64,7 +64,7 @@ Expected Output: True
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def is_palindrome(s):
     # Initialize two pointers
     left = 0
