@@ -101,7 +101,7 @@ Expected Output:
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def local_maximums(grid):
     n = len(grid)
     local_maxes = []
