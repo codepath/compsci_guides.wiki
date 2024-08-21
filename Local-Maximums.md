@@ -81,7 +81,7 @@ Expected Output:
 
 **General Idea:** Iterate over each possible center of a 3 x 3 sub-matrix and find the maximum value within that sub-matrix. The resulting matrix will be of size (n-2) x (n-2).
 
-```
+```markdown
 1. Initialize an empty list `local_maxes` to store the result.
 2. Iterate through the matrix from row `1` to `n-2` (inclusive).
     a. For each row, initialize an empty list `row` to store the maximums of the current row.
