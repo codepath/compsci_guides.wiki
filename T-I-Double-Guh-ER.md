@@ -35,7 +35,7 @@ Expected Output: "Hunny"
 
 **General Idea:** Define a function that iterates through the string and builds a new string excluding the specified characters.
 
-```
+```markdown
 1. Define the function `tiggerfy(s)`.
 2. Define the characters to remove as a string `remove_chars = "tiger"`.
 3. Initialize an empty string `result` to store the modified string.
@@ -54,7 +54,7 @@ Expected Output: "Hunny"
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def tiggerfy(s):
     # Define the characters to remove
     remove_chars = "tiger"
