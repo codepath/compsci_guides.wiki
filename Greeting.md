@@ -35,7 +35,7 @@ Expected Output: Welcome to The Hundred Acre Wood ! My name is Christopher Robin
 
 **General Idea:** Define a function that takes a parameter and prints a formatted string using that parameter.
 
-```
+```markdown
 1. Define the function `greeting(name)`.
 2. Use the `print()` function to display the string "Welcome to The Hundred Acre Wood {name}! My name is Christopher Robin." using the provided name.
 ```
@@ -49,7 +49,7 @@ Expected Output: Welcome to The Hundred Acre Wood ! My name is Christopher Robin
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def greeting(name):
     print(f"Welcome to The Hundred Acre Wood {name}! My name is Christopher Robin.")
 ```
