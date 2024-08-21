@@ -25,6 +25,4 @@
 7. [[Finding the Longest Winning Streak]]
 8. [[Weaving Spells]]
 9. [[Weaving Spells II]]
-10. [[Up and Down]]
-11. [[Running Sum]]
-12. [[Shuffle]]
+
