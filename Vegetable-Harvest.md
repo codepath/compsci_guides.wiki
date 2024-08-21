@@ -64,6 +64,7 @@ Example: []
 
 **General Idea:** Traverse the 2D matrix `vegetable_patch` to count the number of carrots (represented by the character `'c'`). Use a nested loop to iterate over each row and each column in the matrix, checking each element for the presence of a carrot.
 
+```markdown
 1) Initialize a counter `carrot_count` to keep track of the number of carrots.
 2) Get the number of rows (`n`) in the matrix and the number of columns (`m`) in each row.
 3) Iterate over each row in the matrix using a loop variable `row`.
@@ -71,6 +72,7 @@ Example: []
 5) Check if the element at position `[row][col]` is `'c'`.
 6) If it is, increment the `carrot_count`.
 7) After all rows and columns have been checked, return the value of `carrot_count`.
+```
 
 **⚠️ Common Mistakes**
 
