@@ -62,7 +62,7 @@ Expected Output: [0]
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def sort_by_parity(nums):
     left = 0
     right = len(nums) - 1
