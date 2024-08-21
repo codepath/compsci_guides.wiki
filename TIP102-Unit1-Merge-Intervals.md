@@ -7,12 +7,20 @@
 * 🛠️ **Topics**: Arrays, Sorting, Interval Merging
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What is the input to the function?
+  - A: The input is an array of intervals, where each interval is represented as `[starti, endi]`.
+
+- Q: What is the expected output of the function?
+  - A: The function should return an array of merged intervals, where all overlapping intervals have been merged into a single interval.
+
+- Q: How should intervals be merged?
+  - A: Intervals that overlap should be merged into one interval that starts at the minimum of the starting points and ends at the maximum of the ending points.
+
+- Q: What should the function return if the input array is empty?
+  - A: If the input array is empty, the function should return an empty array.
 
 - The function merge_intervals() should take a list of intervals and return a new list where all overlapping intervals are merged.
 Overlapping intervals are defined as intervals where one interval starts before another ends.
@@ -55,7 +63,7 @@ Expected Output: [[1, 5]]
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def merge_intervals(intervals):
     if not intervals:
         return []
