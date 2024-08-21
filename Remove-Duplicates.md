@@ -9,12 +9,23 @@
 * 🛠️ **Topics**: Arrays, Two-pointer technique
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What is the input to the function?
+  - A: The input is a sorted array `items` containing elements that may have duplicates.
+
+- Q: What is the expected output of the function?
+  - A: The function should return the length of the array after removing duplicates, with the duplicates removed in-place.
+
+- Q: Should the original array be modified?
+  - A: Yes, the function should modify the original array in-place to remove duplicates.
+
+- Q: Can additional arrays or data structures be used?
+  - A: No, the problem requires that no additional arrays or data structures be used.
+
+- Q: What if the array is empty?
+  - A: If the array is empty, the function should return 0.
 
 - The function `remove_dupes()` should take a sorted array and remove duplicates in place, modifying the original array.
 Return the length of the modified array, where each element appears only once.
