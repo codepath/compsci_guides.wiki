@@ -38,7 +38,7 @@ Expected Output: 2
 
 **General Idea:** Define a function that iteratively extracts each digit of the number using modulus and floor division, summing the digits until the number is reduced to zero.
 
-```
+```markdown
 1. Define the function `sum_of_digits(num)`.
 2. Initialize a variable `total_sum` to store the sum of the digits.
 3. Use a while loop to iterate as long as `num` is greater than zero.
@@ -57,7 +57,7 @@ Expected Output: 2
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def sum_of_digits(num):
     total_sum = 0
     while num > 0:
