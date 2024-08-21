@@ -70,7 +70,7 @@ Explanation: The array is already non-decreasing, so no modification is needed.
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def non_decreasing(nums):
     n = len(nums)
     count = 0  # Count of violations
