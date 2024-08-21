@@ -51,7 +51,7 @@ Explanation: No missing ranges as there are no numbers missing between -1 and -1
 
 **General Idea:** Sort the clues array and then identify the gaps between consecutive elements, as well as the gaps between the lower bound and the first element, and the last element and the upper bound.
 
-```
+```markdown
 1. Define the function `find_missing_clues(clues, lower, upper)`.
 2. Sort the `clues` array.
 3. Initialize an empty list `missing_ranges`.
