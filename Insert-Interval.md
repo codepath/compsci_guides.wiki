@@ -47,7 +47,7 @@ Expected Output: [[5, 7]]
 
 **General Idea:** Iterate through the existing intervals and handle them based on their relation to the new interval.
 
-```
+```markdown
 1. Initialize an empty list `merged` to store the resulting intervals.
 2. Initialize an index `i` to 0 and get the length `n` of `intervals`.
 3. Add all intervals that end before the new interval starts to `merged`.
@@ -68,7 +68,7 @@ Expected Output: [[5, 7]]
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def insert_interval(intervals, new_interval):
     merged = []
     i = 0
