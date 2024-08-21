@@ -7,12 +7,20 @@
 * 🛠️ **Topics**: Arrays, Two-pointer technique
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What is the input to the function?
+  - A: The input is an integer array `height` of length `n`, where each element represents the height of a vertical line at that position.
+
+- Q: What is the expected output of the function?
+  - A: The function should return the maximum amount of honey a container formed by two lines and the x-axis can store.
+
+- Q: How is the amount of honey determined?
+  - A: The amount of honey is determined by the area of the container, which is calculated as the width between the two lines multiplied by the height of the shorter line.
+
+- Q: What should the function return if the input array is empty or has less than two lines?
+  - A: If the array has fewer than two lines, the function should return 0 because no container can be formed.
 
 - The function `most_honey()` should take an integer array representing the heights of vertical lines and return the maximum amount of honey (area) that can be contained between two lines.
 The area is determined by the distance between the two lines and the height of the shorter line.
