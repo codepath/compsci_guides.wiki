@@ -65,7 +65,7 @@ Expected Output: [0, 0, 0, 0]
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def print_catchphrase(character):
     if character == ""Pooh"":
         print(""Oh bother!"")
