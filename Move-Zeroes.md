@@ -38,7 +38,7 @@ Expected Output: [1, 2, 3]
 
 **General Idea:** Use a loop to iterate through the list and separate non-zero elements from zero elements. Append non-zero elements first followed by all zero elements.
 
-```
+```markdown
 1. Define the function `move_zeroes(nums)`.
 2. Initialize an empty list `result` to store the final result.
 3. Initialize a counter `zero_count` to keep track of the number of zeroes in the list.
@@ -58,7 +58,7 @@ Expected Output: [1, 2, 3]
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def move_zeroes(nums):
     result = []
     zero_count = 0
