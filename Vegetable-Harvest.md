@@ -82,7 +82,7 @@ Example: []
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def harvest(vegetable_patch):
     # Initialize the carrot counter
     carrot_count = 0
