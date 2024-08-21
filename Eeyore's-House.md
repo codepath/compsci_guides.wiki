@@ -70,7 +70,7 @@ Expected Output: 0
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def good_pairs(pile1, pile2, k):
     # Initialize the counter for good pairs
     count = 0
