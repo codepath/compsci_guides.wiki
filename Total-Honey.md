@@ -35,7 +35,7 @@ Expected Output: 0
 
 **General Idea:** Define a function that initializes a sum variable to 0, iterates through the list, adds each element to the sum variable, and returns the sum.
 
-```
+```markdown
 1. Define the function `sum_honey(hunny_jars)`.
 2. Initialize a variable `total_honey` to 0.
 3. Iterate through each element in `hunny_jars`.
@@ -52,7 +52,7 @@ Expected Output: 0
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def sum_honey(hunny_jars):
     # Initialize the sum variable to 0
     total_honey = 0
