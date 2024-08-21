@@ -44,7 +44,7 @@ Expected Output: [0, 1]
 
 **General Idea:** Use two pointers, one starting at the beginning of the list and the other at the end, to find the two numbers that sum to the target.
 
-```
+```markdown
 1. Initialize two pointers: left at 0 and right at the last index of the list.
 2. While left is less than right:
    a. Calculate the sum of the elements at the left and right pointers.
@@ -63,7 +63,7 @@ Expected Output: [0, 1]
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def two_sum(nums, target):
     # Initialize two pointers
     left = 0
