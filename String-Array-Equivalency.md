@@ -35,7 +35,7 @@ Expected Output: True
 
 **General Idea:** Use string methods to concatenate the elements of both arrays and compare the resulting strings.
 
-```
+```markdown
 1. Define the function `are_equivalent(word1, word2)`.
 2. Concatenate all elements in `word1` to form `concatenated_word1`.
 3. Concatenate all elements in `word2` to form `concatenated_word2`.
@@ -51,7 +51,7 @@ Expected Output: True
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def are_equivalent(word1, word2):
     # Concatenate all elements in word1 and word2
     concatenated_word1 = ''.join(word1)
