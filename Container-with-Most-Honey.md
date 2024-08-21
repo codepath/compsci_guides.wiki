@@ -41,7 +41,7 @@ Expected Output: 1
 
 **General Idea:** Use the two-pointer technique to maximize the area. Start with pointers at both ends of the array and move them inward based on the heights.
 
-```
+```markdown
 1. Initialize two pointers: `left` at the start (0) and `right` at the end (len(height) - 1) of the array.
 2. Initialize `max_honey` to 0.
 3. While `left` is less than `right`:
