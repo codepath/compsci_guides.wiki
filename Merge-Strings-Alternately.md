@@ -36,7 +36,7 @@ Expected Output: ""eeyore""
 
 **General Idea:** Define a function that uses a loop to merge characters from both strings alternately and handles any remaining characters after the loop.
 
-```
+```markdown
 1. Define the function `merge_alternately(word1, word2)`.
 2. Initialize two pointers `i` and `j` to 0 and an empty list `result` to store the merged characters.
 3. Use a while loop to iterate until the end of either string:
@@ -56,7 +56,7 @@ Expected Output: ""eeyore""
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def merge_alternately(word1, word2):
     # Initialize pointers and the result string
     i, j = 0, 0
