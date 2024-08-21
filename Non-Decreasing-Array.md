@@ -63,7 +63,7 @@ Explanation: The array is already non-decreasing, so no modification is needed.
 
 **⚠️ Common Mistakes**
 
--Not properly checking if modifying either nums[i] or nums[i + 1] resolves the violation.
+- Not properly checking if modifying either nums[i] or nums[i + 1] resolves the violation.
 - Forgetting to return False if more than one modification is needed.
 
 ## I-mplement
