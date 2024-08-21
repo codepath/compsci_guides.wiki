@@ -51,7 +51,7 @@ Expected Output: 3
 
 **General Idea:**  To minimize the number of boxes used, sort the boxes by their capacities in descending order and start filling the largest boxes first.
 
-```
+```markdown
 1. Sort the `capacity` array in descending order.
 2. Calculate the total number of meals by summing up the `meals` array.
 3. Initialize a counter `box_count` to 0.
