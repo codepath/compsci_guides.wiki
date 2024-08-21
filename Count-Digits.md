@@ -35,7 +35,7 @@ Expected Output: 20
 
 **General Idea:** Use a loop to divide the number by 10 repeatedly until it becomes 0, while counting the number of iterations.
 
-```
+```markdown
 1. Define the function `count_digits(n)`.
 2. Handle the special case when `n` is 0, directly returning 1.
 3. Initialize a counter variable `count` to 0.
@@ -53,7 +53,7 @@ Expected Output: 20
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def count_digits(n):
     # Special case for 0
     if n == 0:
