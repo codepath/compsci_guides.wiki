@@ -76,7 +76,7 @@ Expected Output: 5
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def diagonal_sum(grid):
     n = len(grid)
     total_sum = 0
