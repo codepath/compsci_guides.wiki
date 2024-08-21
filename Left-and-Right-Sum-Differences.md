@@ -38,7 +38,7 @@ Expected Output: [0, 0, 0, 0]
 
 **General Idea:** Calculate the prefix sums for the left and right sides of each index and then compute the differences.
 
-```
+```markdown
 1. Initialize arrays `left_sum` and `right_sum` with zeros, both of length `n` (length of `nums`).
 2. Initialize an array `answer` with zeros, also of length `n`.
 3. Calculate `left_sum`:
@@ -62,7 +62,7 @@ Expected Output: [0, 0, 0, 0]
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def left_right_difference(nums):
     n = len(nums)
     left_sum = [0] * n
