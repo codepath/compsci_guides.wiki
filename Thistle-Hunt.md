@@ -32,7 +32,7 @@ Expected Output: []
 
 **General Idea:** Define a function that iterates through the list and records the indices where the value is "thistle".
 
-```
+```markdown
 1. Define the function `locate_thistles(items)`.
 2. Initialize an empty list `indices` to store the indices.
 3. Iterate through the list using a range to get both index and item.
@@ -50,7 +50,7 @@ Expected Output: []
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def locate_thistles(items):
     # Initialize an empty list to store the indices
     indices = []
