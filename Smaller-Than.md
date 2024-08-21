@@ -46,7 +46,7 @@ Expected Output: [0, 0, 0, 0]
 
 **General Idea:** Iterate through the list using nested loops to compare each element with all other elements to count how many are smaller.
 
-```
+```markdown
 1. Initialize an empty list `result`.
 2. For each index `i` in `nums`, do the following:
    - Initialize a counter `count` to 0.
