@@ -38,7 +38,7 @@ Expected Output: []
 
 **General Idea:** Convert one list to a set for O(1) average time complexity checks and iterate through the other list to find common elements.
 
-```
+```markdown
 1. Convert `lst2` to a set called `set2` for faster lookups.
 2. Initialize an empty list `result` to store common elements.
 3. Iterate through each element in `lst1`:
@@ -55,7 +55,7 @@ Expected Output: []
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def common_elements(lst1, lst2):
     set2 = set(lst2)
     result = []
