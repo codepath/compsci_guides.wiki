@@ -35,7 +35,7 @@ Expected Output: 0
 
 **General Idea:** Define a function that iterates through the list, counts how many elements are less than the threshold, and returns the count.
 
-```
+```markdown
 1. Define the function `count_less_than(race_times, threshold)`.
 2. Initialize a variable `count` to 0.
 3. Iterate through each element in `race_times`.
@@ -52,7 +52,7 @@ Expected Output: 0
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def count_less_than(race_times, threshold):
     # Initialize the count variable to 0
     count = 0
