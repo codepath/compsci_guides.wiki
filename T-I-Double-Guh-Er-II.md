@@ -46,7 +46,7 @@ Explanation: No specified substrings are present in `Choir`, so it remains uncha
 
 **General Idea:** Convert the string to lowercase to ensure case insensitivity, then iteratively replace each specified substring with an empty string.
 
-```
+```markdown
 1. Define the function `tiggerfy(word)`.
 2. Convert the `word` to lowercase to handle case insensitivity.
 3. Replace the substrings `t`, `i`, `gg`, and `er` with an empty string in the `word`.
