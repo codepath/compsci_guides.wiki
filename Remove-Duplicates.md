@@ -69,7 +69,7 @@ Modified Array: []
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def remove_dupes(items):
     if not items:
         return 0
