@@ -44,7 +44,7 @@ Expected Output: [[0, 0, 0]]
 
 **General Idea:** Sort the array, then use a loop with a two-pointer approach to find the triplets that sum to zero.
 
-```
+```markdown
 1. Sort the input array `nums`.
 2. Initialize an empty list `result` to store the unique triplets.
 3. Loop through the array with index `i` from 0 to len(nums) - 2:
@@ -67,7 +67,7 @@ Expected Output: [[0, 0, 0]]
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def three_sum(nums):
     nums.sort()
     result = []
