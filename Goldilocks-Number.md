@@ -43,7 +43,7 @@ Explanation: Only one number exists in the list, so it cannot be neither the min
 **General Idea:** Check if the length of the list is less than or equal to 2. If so, return -1 since no valid number can exist.
 Identify the minimum and maximum values in the list. Iterate through the list and return the first number that is neither the minimum nor the maximum. If no such number is found, return -1.
 
-```
+```markdown
 1.Define the function goldilocks_approved(nums).
 2. Check if the length of nums is less than or equal to 2. If true, return -1.
 3. Determine the minimum and maximum values in nums.
@@ -61,7 +61,7 @@ If the current number is neither the minimum nor the maximum, return it.
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def goldilocks_approved(nums):
     if len(nums) <= 2:
         return -1
