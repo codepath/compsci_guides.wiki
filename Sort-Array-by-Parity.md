@@ -44,7 +44,7 @@ Expected Output: [0]
 
 **General Idea:** Use the two-pointer technique to rearrange the elements in the array, where one pointer moves from the beginning and the other from the end. Swap elements if necessary based on their parity.
 
-```
+```markdown
 1. Initialize two pointers: `left` at the start (0) and `right` at the end (len(nums) - 1) of the array.
 2. While `left` is less than `right`:
    a. If the element at `left` is odd and the element at `right` is even, swap them.
