@@ -80,7 +80,7 @@ Expected Output: []
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def hulk_smash(n):
     answer = []
     
