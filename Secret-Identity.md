@@ -42,7 +42,7 @@ Expected Output: ['Batman', 'Superman', 'The Riddler']
 
 **General Idea:**  Iterate through the list and remove any instances of secret_identity.
 
-```
+```markdown
 1. Define the function `remove_name(people, secret_identity)`.
 2. Initialize an index variable `i` to 0.
 3. Use a while loop to iterate through `people`:
@@ -60,7 +60,7 @@ Expected Output: ['Batman', 'Superman', 'The Riddler']
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def remove_name(people, secret_identity):
     i = 0
     while i < len(people):
