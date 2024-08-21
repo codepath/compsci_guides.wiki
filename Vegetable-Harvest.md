@@ -64,7 +64,7 @@ Example: []
 
 **General Idea:** Define a function that uses conditionals to match the input character to a predefined set of catchphrases, printing the appropriate message.
 
-```
+```markdown
 1. Initialize a counter for carrots.
 2. Iterate over each row in the matrix.
 3. Iterate over each element in the row.
