@@ -52,7 +52,7 @@ Expected Output: 0
 
 **General Idea:** Iterate through each stick in pile1 and for each stick, iterate through each stick in pile2. Check if pile1[i] is divisible by pile2[j] * k. Count the number of such good pairs.
 
-```
+```markdown
 1. Initialize a counter `count` to 0.
 2. Iterate through each stick in `pile1` using index `i`.
 3. For each stick in `pile1`, iterate through each stick in `pile2` using index `j`.
