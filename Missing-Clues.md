@@ -70,7 +70,7 @@ Incorrectly handling the edge cases where lower or upper are within the clues ar
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def find_missing_clues(clues, lower, upper):
     missing_ranges = []
     clues.sort()
