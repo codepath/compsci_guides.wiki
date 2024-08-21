@@ -1,3 +1,5 @@
+*[[TIP102 Unit 7 Session 1 Standard]] (Click for link to problem statements)*
+
 ## Problem 1: Counting Iron Man's Suits
 
 Tony Stark, aka Iron Man, has designed many different suits over the years. Given a list of strings `suits` where each string is a suit in Stark's collection, count the total number of suits in the list. 
