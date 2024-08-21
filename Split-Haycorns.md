@@ -32,7 +32,7 @@ Expected Output: [1]
 
 **General Idea:** Define a function that iterates through numbers from 1 to `quantity` and checks if they are divisors of `quantity`.
 
-```
+```markdown
 1. Define the function `split_haycorns(quantity)`.
 2. Initialize an empty list `divisors` to store the divisors.
 3. Iterate through all numbers from 1 to `quantity` (inclusive).
@@ -50,7 +50,7 @@ Expected Output: [1]
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def split_haycorns(quantity):
     # Initialize an empty list to store the divisors
     divisors = []
