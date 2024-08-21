@@ -38,7 +38,7 @@ Expected Output: []
 
 **General Idea:** Define a function that uses a while loop to continuously find and remove the minimum element from the list, appending each removed element to a new list until the original list is empty.
 
-```
+```markdown
 1. Define the function `delete_minimum_elements(hunny_jar_sizes)`.
 2. Initialize an empty list `removed_elements` to store the removed elements.
 3. Use a while loop to iterate as long as `hunny_jar_sizes` is not empty.
@@ -58,7 +58,7 @@ Expected Output: []
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def delete_minimum_elements(hunny_jar_sizes):
     removed_elements = []
     
