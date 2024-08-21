@@ -46,7 +46,7 @@ Expected Output: ""
 
 **General Idea:** Use two pointers to traverse the string, appending characters to the result list while skipping consecutive spaces.
 
-```
+```markdown
 1. Initialize two pointers: i and j, both set to 0.
 2. Create an empty result list to store characters.
 3. While i is less than the length of the string:
@@ -66,7 +66,7 @@ Expected Output: ""
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def squash_spaces(s):
     # Initialize two pointers
     i = 0
