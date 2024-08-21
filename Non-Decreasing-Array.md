@@ -49,7 +49,7 @@ Explanation: The array is already non-decreasing, so no modification is needed.
 
 **General Idea:** Iterate through the array and count violations of the non-decreasing condition. If there is more than one violation, return False. If a violation occurs, check if modifying either of the involved elements can resolve it.
 
-```
+```markdown
 1. Define the function `non_decreasing(nums)`.
 2. Initialize a variable `count` to 0 to track violations.
 3. Iterate through the array from the first to the second-to-last element:
