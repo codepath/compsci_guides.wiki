@@ -39,7 +39,7 @@ Expected Output: 0
 
 **General Idea:** Iterate through the gain array while maintaining the current altitude and updating the highest altitude encountered.
 
-```
+```markdown
 1. Initialize `current_altitude` to 0 (starting point altitude).
 2. Initialize `highest_altitude` to 0.
 3. Iterate through each value `g` in `gain`:
@@ -57,7 +57,7 @@ Expected Output: 0
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def highest_altitude(gain):
     current_altitude = 0
     highest_altitude = 0
