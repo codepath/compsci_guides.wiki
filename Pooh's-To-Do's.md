@@ -39,7 +39,7 @@ Pooh's To Dos:
 
 **General Idea:** Define a function that prints each task with its corresponding number in the list.
 
-```
+```markdown
 1. Define the function `print_todo_list(tasks)`.
 2. Print the header "Pooh's To Dos:".
 3. Iterate over the range of indices from 1 to len(tasks).
@@ -54,7 +54,7 @@ Pooh's To Dos:
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def print_todo_list(tasks):
     # Print the header
     print("Pooh's To Dos:")
