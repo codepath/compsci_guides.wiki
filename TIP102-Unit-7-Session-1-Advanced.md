@@ -9,7 +9,7 @@
 3. [[Sharing the Coffee]]
 4. [[Super Sandwich]]
 5. [[Super SandwichII]]
-6. [[Ternary Expression]
+6. [[Ternary Expression]]
 
 #### Problem Set Version 2 (Solutions Only)
 
