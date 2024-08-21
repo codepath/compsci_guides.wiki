@@ -35,7 +35,7 @@ Expected Output: None
 
 **General Idea:** Define a function that checks if the provided index is valid and returns the corresponding element if it is, or None if it isn't.
 
-```
+```markdown
 1. Define the function `get_item(items, x)`.
 2. Check if `x` is within the valid range of indices for `items`.
 3. If `x` is valid, return the element at index `x`.
@@ -51,7 +51,7 @@ Expected Output: None
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def get_item(items, x):
     # Check if x is within the valid range
     if 0 <= x < len(items):
