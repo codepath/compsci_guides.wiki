@@ -66,7 +66,7 @@ Expected Output: [0, 0] or [1, 0]
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def wealthiest_customer(accounts):
     max_wealth = 0
     wealthiest_index = 0
