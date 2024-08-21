@@ -38,7 +38,7 @@ Expected Output: Sorry! I don't know 's catchphrase!
 
 **General Idea:** Define a function that uses conditionals to match the input character to a predefined set of catchphrases, printing the appropriate message.
 
-```
+```markdown
 1. Define the function `print_catchphrase(character)`.
 2. Use conditional statements to check the value of `character`.
 3. Print the corresponding catchphrase if the character matches one from the table.
@@ -54,7 +54,7 @@ Expected Output: Sorry! I don't know 's catchphrase!
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def print_catchphrase(character):
     if character == "Pooh":
         print("Oh bother!")
