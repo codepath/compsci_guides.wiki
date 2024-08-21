@@ -30,47 +30,55 @@
 ```
 HAPPY CASE
 Input: 
-[    [9,9,8,1],
+[   
+    [9,9,8,1],
     [5,6,2,6],
     [8,2,6,4],
     [6,2,2,2]
 ]
 Expected Output: 
-[    [9,9],
+[   
+    [9,9],
     [8,6]
 ]
 
 Input: 
-[    [1,1,1,1,1],
+[   
+    [1,1,1,1,1],
     [1,1,1,1,1],
     [1,1,2,1,1],
     [1,1,1,1,1],
     [1,1,1,1,1]
 ]
 Expected Output: 
-[    [2,2,2],
+[   
+    [2,2,2],
     [2,2,2],
     [2,2,2]
 ]
 
 EDGE CASE
 Input: 
-[    [0,0,0],
+[    
+    [0,0,0],
     [0,0,0],
     [0,0,0]
 ]
 Expected Output: 
-[    [0]
+[    
+     [0]
 ]
 
 Input: 
-[    [1,2,3,4],
+[    
+    [1,2,3,4],
     [5,6,7,8],
     [9,10,11,12],
     [13,14,15,16]
 ]
 Expected Output: 
-[    [11,12],
+[    
+    [11,12],
     [15,16]
 ]
 ```
@@ -79,7 +87,7 @@ Expected Output:
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Iterate over each possible center of a 3 x 3 sub-matrix and find the maximum value within that sub-matrix. The resulting matrix will be of size (n-2) x (n-2).
+**General Idea:** Iterate over each possible center of a 3 x 3 sub-matrix and find the maximum value within that sub-matrix. The resulting matrix will be of size `(n-2)` x `(n-2)`.
 
 ```markdown
 1. Initialize an empty list `local_maxes` to store the result.
