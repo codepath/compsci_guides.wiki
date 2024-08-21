@@ -31,7 +31,7 @@
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def welcome():
     print("Welcome to The Hundred Acre Wood!")
 ```
