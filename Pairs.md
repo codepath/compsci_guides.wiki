@@ -35,7 +35,7 @@ Expected Output: True
 
 **General Idea:** Define a function that iterates through the list and checks if each number is even.
 
-```
+```markdown
 1. Define the function `can_pair(item_quantities)`.
 2. Iterate through each quantity in the list `item_quantities`.
 3. Check if the quantity is odd using the modulo operator (`quantity % 2 != 0`).
@@ -52,7 +52,7 @@ Expected Output: True
 > **Implement** the code to solve the algorithm.
 
 
-```
+```python
 def can_pair(item_quantities):
     # Iterate through each quantity in the list
     for quantity in item_quantities:
