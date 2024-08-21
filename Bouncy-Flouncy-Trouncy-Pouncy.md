@@ -78,7 +78,7 @@ Explanation: The only operation decrements tigger to 0.
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def final_value_after_operations(operations):
     # Initialize tigger to 1
     tigger = 1
