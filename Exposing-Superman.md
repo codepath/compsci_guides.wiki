@@ -38,7 +38,7 @@ Expected Output: -1
 
 **General Idea:** Use two arrays to track the number of people each person trusts and the number of people who trust each person. Identify the person who trusts no one and is trusted by everyone else.
 
-```
+```markdown
 1. If `n` is 1, return 1 since the only person must be Superman.
 2. Initialize two arrays `trust_counts` and `trusted_by_counts` of size `n + 1` with all elements set to 0.
 3. Iterate through the `trust` array:
@@ -57,7 +57,7 @@ Expected Output: -1
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def expose_superman(trust, n):
     if n == 1:
         return 1  # If there's only one person, they are Superman by default.
