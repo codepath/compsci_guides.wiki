@@ -35,7 +35,7 @@ Expected Output: []
 
 **General Idea:** Define a function that iterates through the list, multiplies each element by 2, and stores the results in a new list which is then returned.
 
-```
+```markdown
 1. Define the function `doubled(hunny_jars)`.
 2. Initialize an empty list `doubled_jars` to store the doubled values.
 3. Iterate through each element in `hunny_jars`.
@@ -52,7 +52,7 @@ Expected Output: []
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def doubled(hunny_jars):
     # Create a new list to store the doubled values
     doubled_jars = []
