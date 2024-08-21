@@ -35,7 +35,7 @@ Expected Output: 0
 
 **General Idea:**  Iterate through the list of strings, check the length of each string, and count those with even lengths.
 
-```
+```markdown
 1. Define the function `count_evens(lst)`.
 2. Initialize a counter variable `count` to 0.
 3. Loop through each string in `lst`.
@@ -51,7 +51,7 @@ Expected Output: 0
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def count_evens(lst):
     count = 0
     for string in lst:
