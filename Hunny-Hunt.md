@@ -63,7 +63,7 @@ Expected Output: 0
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def linear_search(items, target):
     # Iterate through the list with a ranged for loop
     for index in range(len(items)):
