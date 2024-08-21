@@ -62,7 +62,7 @@ Expected Output: 1
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def most_honey(height):
     left = 0
     right = len(height) - 1
