@@ -47,14 +47,14 @@ Expected Output: ""
 **General Idea:** Use two pointers to traverse the string, appending characters to the result list while skipping consecutive spaces.
 
 ```markdown
-1. Initialize two pointers: i and j, both set to 0.
-2. Create an empty result list to store characters.
-3. While i is less than the length of the string:
-   a. Skip leading spaces by incrementing i.
-   b. If i is out of bounds, break the loop.
-   c. Append the current non-space character to the result.
-   d. Increment i and skip consecutive spaces.
-4. Convert the result list back to a string and return it after stripping any leading/trailing spaces
+1. Initialize two pointers: `i` and `j`, both set to 0.
+2. Create an empty `result` list to store characters.
+3. While `i` is less than the length of the string:
+   a. Skip leading spaces by incrementing `i`.
+   b. If `i` is out of bounds, break the loop.
+   c. Append the current non-space character to the `result`.
+   d. Increment `i` and skip consecutive spaces.
+4. Convert the `result` list back to a string and return it after stripping any leading/trailing spaces
 ```
 
 **⚠️ Common Mistakes**
