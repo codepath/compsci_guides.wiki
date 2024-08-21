@@ -61,7 +61,7 @@ Expected Output: []
 
 **General Idea:** Iterate from 1 to n, applying the given rules to determine the string to append to the result list.
 
-```
+```markdown
 1. Initialize an empty list `answer`.
 2. Iterate through the range from 1 to `n` (inclusive).
     a. If the current number is divisible by 3 and 5, append ""HulkSmash"" to `answer`.
