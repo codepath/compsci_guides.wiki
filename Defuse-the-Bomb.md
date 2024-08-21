@@ -74,7 +74,7 @@ Expected Output: [5]
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def defuse(code, k):
     n = len(code)
     result = [0] * n
