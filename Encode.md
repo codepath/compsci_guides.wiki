@@ -60,7 +60,7 @@ Expected Output: ""a""
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def shuffle(message, indices):
     # Initialize a list to store the shuffled characters
     shuffled_message = [''] * len(message)
