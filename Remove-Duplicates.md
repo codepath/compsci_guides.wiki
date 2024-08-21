@@ -52,7 +52,7 @@ Modified Array: []
 
 **General Idea:** Use two pointers to track the position of unique elements in the sorted array. One pointer will iterate through the array to find unique elements, while the other will maintain the position for placing unique elements.
 
-```
+```markdown
 1. If the input array `items` is empty, return 0.
 2. Initialize a pointer `i` to 0 to track the last unique element's position.
 3. Loop through the array starting from index 1:
