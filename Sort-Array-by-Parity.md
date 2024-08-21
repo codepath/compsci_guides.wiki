@@ -7,12 +7,23 @@
 * 🛠️ **Topics**: Arrays, Two-pointer technique
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What is the input to the function?
+  - A: The input is an integer array `nums`.
+
+- Q: What is the expected output of the function?
+  - A: The function should return the array `nums` with all even integers moved to the beginning followed by all odd integers.
+
+- Q: Should the order of the even or odd integers be preserved?
+  - A: The problem does not require preserving the order of the even or odd integers, so any valid output that separates evens and odds is acceptable.
+
+- Q: Can the function modify the input array in-place?
+  - A: Yes, the function can modify the input array in-place and should return the modified array.
+
+- Q: What should the function return if the input array is empty?
+  - A: If the array is empty, the function should return an empty array.
 
 - The function `sort_by_parity()` should take an integer array and rearrange the elements such that all even integers come before all odd integers.
 The function can return any arrangement that satisfies this condition.
