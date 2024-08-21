@@ -1,14 +1,14 @@
 *[[TIP102 Unit 7 Session 1 Standard]] (Click for link to problem statements)*
 
-## Problem 2: Counting the Castle Walls
+## Problem 3: Reversing a Scroll
 
-In a faraway kingdom, a castle is surrounded by multiple defensive walls, where each wall is nested within another. Given a list of lists `walls` where each list `[]` represents a wall, write a recursive function `count_walls()` that returns the total number of walls. 
+A wizard is deciphering an ancient scroll and needs to reverse the letters in a word to reveal a hidden message. Write a recursive function to reverse the letters in a given `scroll` and return the reversed `scroll`. Assume `scroll` only contains alphabetic characters.
 
 ## Problem Highlights
 
-* 💡 **Difficulty:** Medium
-* ⏰ **Time to complete**: 15-20 mins
-* 🛠️ **Topics**: Recursion, Nested Lists
+* 💡 **Difficulty:** Easy
+* ⏰ **Time to complete**: 10-15 mins
+* 🛠️ **Topics**: Recursion, String Manipulation
     
 ## 1: U-nderstand
  
@@ -19,69 +19,76 @@ In a faraway kingdom, a castle is surrounded by multiple defensive walls, where 
 > - Have you verified any Time/Space Constraints for this problem?
 
 - Q: What is the main task in this problem?
-    - A: The task is to count the total number of walls, where each wall is represented as a nested list.
-- Q: What should the function return for an empty list of walls?
-    - A: The function should return 1, representing the outermost wall.
+    - A: The task is to reverse a string using a recursive function.
+- Q: Can the string be empty?
+    - A: Yes, if the string is empty, the function should return an empty string.
 
 ~~~
 HAPPY CASE
-Input: [""outer"", [""inner"", [""keep"", []]]]
-Output: 4
-Explanation: The list represents four walls: ""outer"", ""inner"", ""keep"", and the empty list representing the innermost part.
+Input: ""cigam""
+Output: ""magic""
+Explanation: The string ""cigam"" reversed is ""magic"".
+
+Input: ""lleps""
+Output: ""spell""
+Explanation: The string ""lleps"" reversed is ""spell"".
 
 EDGE CASE
-Input: []
-Output: 1
-Explanation: Even an empty list represents a single wall, so the count is 1.
+Input: """"
+Output: """"
+Explanation: An empty string should return an empty string.
 ~~~
     
 ## 2: M-atch
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
 
-For **Counting Nested Structures**, we want to consider the following approaches:
+For **Reversing a String**, we want to consider the following approaches:
 
-- **Recursive Counting**: Recursively traverse each nested list and count it as one wall.
+- **Recursive Reversal**: Recursively reduce the string by one character, reversing the rest and appending the first character at the end.
 
 ## 3: P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
 **General Idea:**
-- The number of walls can be counted by considering each list as one wall, and then recursively counting the walls within it.
+- Reverse the string by taking the first character, calling the function recursively on the rest of the string, and then appending the first character to the result of the recursive call.
 
 Recursive Approach:
 ~~~
-1) Base case: If the list `walls` is empty, return 1 to represent the current wall.
-2) Recursive case: Return 1 (for the current wall) plus the result of the recursive call on the nested list `walls[1]`.
+1) Base case: If the string `scroll` is empty, return the empty string.
+2) Recursive case: 
+   a) Call the function recursively on the substring `scroll[1:]`.
+   b) Append the first character `scroll[0]` to the result of the recursive call.
+   c) Return the reversed string.
 ~~~
 
 **⚠️ Common Mistakes**
 
-- Not correctly accounting for the base case of an empty list.
-- Incorrectly indexing into the list or misunderstanding the nested structure.
+- Not handling the base case correctly, which can lead to infinite recursion.
+- Incorrectly managing string slicing, which could result in errors or missed characters.
 
 ## 4: I-mplement
 
 > **Implement** the code to solve the algorithm.
 
 ```python
-def count_walls(walls):
-    if not walls:
-        return 1
-    return 1 + count_walls(walls[1])
+def reverse_scroll(scroll):
+    if len(scroll) == 0:
+        return scroll
+    return reverse_scroll(scroll[1:]) + scroll[0]
 ```
  
 ## 5: R-eview
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Trace through the `count_walls` function with the input `[""outer"", [""inner"", [""keep"", []]]]`. The function should return 4 after recursively counting each nested list.
-- Test the function with an edge case like `[]`. The function should return 1, representing the single outer wall.
+- Trace through the `reverse_scroll` function with the input `""cigam""`. The function should return `""magic""` after recursively reversing each letter.
+- Test the function with edge cases like an empty string `""""`. The function should return `""""`, correctly handling the base case.
 
 ## 6: E-valuate
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(N)` where `N` is the depth of the nested structure. The function processes each level of nesting, leading to linear time complexity.
-* **Space Complexity**: `O(N)` due to the recursion stack. The depth of recursion is proportional to the depth of the nested list.
+* **Time Complexity**: `O(N)` where `N` is the length of the string. The function processes each character exactly once.
+* **Space Complexity**: `O(N)` due to the recursion stack. The depth of recursion is proportional to the length of the string.
