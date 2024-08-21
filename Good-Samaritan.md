@@ -70,7 +70,7 @@ Expected Output: 3
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def minimum_boxes(meals, capacity):
     # Sort the capacity array in descending order
     capacity.sort(reverse=True)
