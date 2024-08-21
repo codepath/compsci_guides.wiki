@@ -43,7 +43,7 @@ Expected Output: ""a""
 
 **General Idea:**  Initialize an empty list of the same length as the message, then place each character in the new list at the index specified by indices. Finally, join the list into a string.
 
-```
+```markdown
 1. Initialize a list `shuffled_message` with empty strings of the same length as `message`.
 2. Iterate through each character in `message` using its index `i`.
     a. Place the character `message[i]` at the position `indices[i]` in `shuffled_message`.
