@@ -62,7 +62,7 @@ Explanation: No specified substrings are present in `Choir`, so it remains uncha
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def tiggerfy(word):
     # Convert the word to lowercase to handle case insensitivity
     word_lower = word.lower()
