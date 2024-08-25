@@ -34,7 +34,7 @@ Explanation: The entire string is harmonious because both 'B' and 'b' appear.
 
 EDGE CASE
 Input: notes = "c"
-Output: ""
+Output: "
 Explanation: A single note cannot be harmonious.
 
 Input: notes = "aAbBcCdDeEfFgG"
