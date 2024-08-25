@@ -65,7 +65,7 @@ def make_smallest_watchlist(watchlist):
     return ''.join(watchlist)
 
 # Example usage
-print(make_smallest_watchlist(""egcfe""))  # Output: ""efcfe""
-print(make_smallest_watchlist(""abcd""))   # Output: ""abba""
-print(make_smallest_watchlist(""seven""))  # Output: ""neven""
+print(make_smallest_watchlist("egcfe"))  # Output: "efcfe"
+print(make_smallest_watchlist("abcd"))   # Output: "abba"
+print(make_smallest_watchlist("seven"))  # Output: "neven"
 ~~~

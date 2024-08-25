@@ -25,9 +25,9 @@ In a faraway kingdom, a castle is surrounded by multiple defensive walls, where 
 
 ~~~
 HAPPY CASE
-Input: [""outer"", [""inner"", [""keep"", []]]]
+Input: ["outer", ["inner", ["keep", []]]]
 Output: 4
-Explanation: The list represents four walls: ""outer"", ""inner"", ""keep"", and the empty list representing the innermost part.
+Explanation: The list represents four walls: "outer", "inner", "keep", and the empty list representing the innermost part.
 
 EDGE CASE
 Input: []
@@ -76,7 +76,7 @@ def count_walls(walls):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Trace through the `count_walls` function with the input `[""outer"", [""inner"", [""keep"", []]]]`. The function should return 4 after recursively counting each nested list.
+- Trace through the `count_walls` function with the input `["outer", ["inner", ["keep", []]]]`. The function should return 4 after recursively counting each nested list.
 - Test the function with an edge case like `[]`. The function should return 1, representing the single outer wall.
 
 ## 6: E-valuate

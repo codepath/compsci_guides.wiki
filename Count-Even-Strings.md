@@ -18,10 +18,10 @@
 
 ```
 HAPPY CASE
-Input: lst = [""na"", ""nana"", ""nanana"", ""batman"", ""!""]
+Input: lst = ["na", "nana", "nanana", "batman", "!"]
 Expected Output: 4
 
-Input: lst = [""you"", ""either"", ""die"", ""a"", ""hero"", ""or"", ""you"", ""live"", ""long"", ""enough"", ""to"", ""see"", ""yourself"", ""become"", ""the"", ""villain""]
+Input: lst = ["you", "either", "die", "a", "hero", "or", "you", "live", "long", "enough", "to", "see", "yourself", "become", "the", "villain"]
 Expected Output: 9
 
 EDGE CASE

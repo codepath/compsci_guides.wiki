@@ -35,7 +35,7 @@ def reverse_only_letters(s):
         if c.isalpha():
             letters.append(c)
     
-    result = ""
+    result = "
     letters_index = len(letters) - 1  # Start from the end of the letters list
     
     for c in s:

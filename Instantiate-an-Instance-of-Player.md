@@ -19,13 +19,13 @@
 
 ~~~
 HAPPY CASE
-Input: Instantiate Player with ""Yoshi"" as character and ""Super Blooper"" as kart
-Output: Player's character is ""Yoshi"", kart is ""Super Blooper"", and items list is empty.
+Input: Instantiate Player with "Yoshi" as character and "Super Blooper" as kart
+Output: Player's character is "Yoshi", kart is "Super Blooper", and items list is empty.
 Explanation: We correctly initialize the Player object with the provided values and an empty items list.
 
 EDGE CASE
 Input: Instantiate Player with an empty string for character and kart
-Output: Player's character is """", kart is """", and items list is empty.
+Output: Player's character is "", kart is "", and items list is empty.
 Explanation: We check if the object initializes correctly with empty strings.
 ~~~
     
@@ -49,7 +49,7 @@ For class instantiation problems, we want to consider the following approaches:
 2) Inside the constructor, set `self.character` to the character parameter.
 3) Set `self.kart` to the kart parameter.
 4) Initialize `self.items` as an empty list.
-5) Instantiate `player_one` with ""Yoshi"" as the character and ""Super Blooper"" as the kart.
+5) Instantiate `player_one` with "Yoshi" as the character and "Super Blooper" as the kart.
 ~~~
 
 **⚠️ Common Mistakes**
@@ -68,7 +68,7 @@ class Player():
                 self.kart = kart
         self.items = []
 
-player_one = Player(""Yoshi"", ""Super Blooper"")
+player_one = Player("Yoshi", "Super Blooper")
 ```
 
 ## 5: R-eview
@@ -76,8 +76,8 @@ player_one = Player(""Yoshi"", ""Super Blooper"")
 > *Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.*
 
 - Trace through your code with the following input:
-- player_one = Player(""Yoshi"", ""Super Blooper"")
-- Verify that player_one.character is ""Yoshi"", player_one.kart is ""Super Blooper"", and player_one.items is an empty list.
+- player_one = Player("Yoshi", "Super Blooper")
+- Verify that player_one.character is "Yoshi", player_one.kart is "Super Blooper", and player_one.items is an empty list.
 
 ## 6: E-valuate
 

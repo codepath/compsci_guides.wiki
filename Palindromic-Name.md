@@ -25,20 +25,20 @@ Queen Ada is superstitious and believes her children will only have good fortune
 
 ~~~
 HAPPY CASE
-Input: ""eve""
+Input: "eve"
 Output: True
-Explanation: The string ""eve"" reads the same forward and backward, so it is a palindrome.
+Explanation: The string "eve" reads the same forward and backward, so it is a palindrome.
 
-Input: ""ling""
+Input: "ling"
 Output: False
-Explanation: The string ""ling"" does not read the same forward and backward, so it is not a palindrome.
+Explanation: The string "ling" does not read the same forward and backward, so it is not a palindrome.
 
 EDGE CASE
-Input: """"
+Input: ""
 Output: True
 Explanation: An empty string is considered a palindrome by definition.
 
-Input: ""a""
+Input: "a"
 Output: True
 Explanation: A single character string is always a palindrome.
 ~~~
@@ -92,8 +92,8 @@ def is_palindrome(name):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Trace through the `is_palindrome` function with the input `""eve""`. The function should return `True` after comparing the first and last characters and recursively checking the middle portion.
-- Test the function with edge cases like an empty string `""""`. The function should return `True`, correctly identifying the base case.
+- Trace through the `is_palindrome` function with the input `"eve"`. The function should return `True` after comparing the first and last characters and recursively checking the middle portion.
+- Test the function with edge cases like an empty string `""`. The function should return `True`, correctly identifying the base case.
 
 ## 6: E-valuate
 

@@ -23,14 +23,14 @@
 
 ~~~
 HAPPY CASE
-Input: set_player(""Peach"") 
-Output: ""Character updated""
-Explanation: ""Peach"" is a valid character, so the `character` attribute is updated.
+Input: set_player("Peach") 
+Output: "Character updated"
+Explanation: "Peach" is a valid character, so the `character` attribute is updated.
 
 EDGE CASE
-Input: set_player(""Link"") 
-Output: ""Invalid character""
-Explanation: ""Link"" is not a valid character, so the `character` attribute is not updated.
+Input: set_player("Link") 
+Output: "Invalid character"
+Explanation: "Link" is not a valid character, so the `character` attribute is not updated.
 ~~~
     
 ## 2: M-atch
@@ -52,8 +52,8 @@ For setter method problems, we want to consider the following approaches:
 1) Create a method `set_player(self, name)` in the `Player` class.
 2) Define a list `valid_characters` containing the allowed character names.
 3) Check if `name` is in `valid_characters`.
-4) If `name` is valid, update `self.character` to `name` and print ""Character updated"".
-5) If `name` is not valid, print ""Invalid character"".
+4) If `name` is valid, update `self.character` to `name` and print "Character updated".
+5) If `name` is not valid, print "Invalid character".
 ~~~
 
 **⚠️ Common Mistakes**
@@ -73,18 +73,18 @@ class Player():
         self.items = []
 
     def set_player(self, name):
-        valid_characters = [""Mario"", ""Luigi"", ""Peach"", ""Yoshi"", ""Toad"", ""Wario"", ""Donkey Kong"", ""Bowser""]
+        valid_characters = ["Mario", "Luigi", "Peach", "Yoshi", "Toad", "Wario", "Donkey Kong", "Bowser"]
         if name in valid_characters:
             self.character = name
-            print(""Character updated"")
+            print("Character updated")
         else:
-            print(""Invalid character"")
+            print("Invalid character")
 
 # Example 1:
-player_one.set_player(""Peach"")  # Output: ""Character updated""
+player_one.set_player("Peach")  # Output: "Character updated"
 
 # Example 2:
-player_one.set_player(""Link"")  # Output: ""Invalid character""
+player_one.set_player("Link")  # Output: "Invalid character"
 ``` 
 
 ## 5: R-eview
@@ -92,10 +92,10 @@ player_one.set_player(""Link"")  # Output: ""Invalid character""
 > Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 Trace through your code with the following input:
-- player_one.set_player(""Peach"")
-- Verify that player_one.character is now ""Peach"" and the output is ""Character updated"".
-- player_one.set_player(""Link"")
-- Verify that player_one.character remains unchanged and the output is ""Invalid character"".
+- player_one.set_player("Peach")
+- Verify that player_one.character is now "Peach" and the output is "Character updated".
+- player_one.set_player("Link")
+- Verify that player_one.character remains unchanged and the output is "Invalid character".
 
 ## 6: E-valuate
 

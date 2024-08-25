@@ -18,7 +18,7 @@
     - The `greet_player` method.
 
 - What should the `greet_player` method return?
-    - A string in the format: `""{self.name}: Hey there, {player_name}! How's it going, {self.catchphrase}?""`
+    - A string in the format: `"{self.name}: Hey there, {player_name}! How's it going, {self.catchphrase}?"`
 
 - How do we create a new instance of the `Villager` class?
     - By calling the `Villager` constructor with the appropriate parameters for the new villager.
@@ -26,22 +26,22 @@
 ~~~
 HAPPY CASE
 Input: 
-bones = Villager(""Bones"", ""Dog"", ""yip yip"")
-print(bones.greet_player(""Tram""))
+bones = Villager("Bones", "Dog", "yip yip")
+print(bones.greet_player("Tram"))
 
 Output: 
-""Bones: Hey there, Tram! How's it going, yip yip?""
+"Bones: Hey there, Tram! How's it going, yip yip?"
 
 Explanation: 
 The `Villager` object `bones` is instantiated correctly and the `greet_player` method returns the expected greeting.
 
 EDGE CASE
 Input: 
-villager = Villager("""", """", """")
-print(villager.greet_player(""""))
+villager = Villager("", "", "")
+print(villager.greet_player(""))
 
 Output: 
-"": Hey there, ! How's it going, ?""
+": Hey there, ! How's it going, ?"
 
 Explanation: 
 Even with empty string attributes, the `Villager` object should handle the method call without errors, though the output will be empty as per the input values.
@@ -90,13 +90,13 @@ class Villager:
         self.furniture = []
 
     def greet_player(self, player_name):
-        return f""{self.name}: Hey there, {player_name}! How's it going, {self.catchphrase}?""
+        return f"{self.name}: Hey there, {player_name}! How's it going, {self.catchphrase}?"
 
 # Create an instance of Villager for Bones
-bones = Villager(""Bones"", ""Dog"", ""yip yip"")
+bones = Villager("Bones", "Dog", "yip yip")
 
 # Call the greet_player method and print the result
-player_name = ""Tram"" # Replace with your actual name
+player_name = "Tram" # Replace with your actual name
 print(bones.greet_player(player_name))
 ~~~
  

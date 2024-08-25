@@ -26,15 +26,15 @@
 
 ```
 HAPPY CASE
-Input: message = ""evil"", indices = [3,1,2,0]
-Expected Output: ""lvie""
+Input: message = "evil", indices = [3,1,2,0]
+Expected Output: "lvie"
 
-Input: message = ""findme"", indices = [0,1,2,3,4,5]
-Expected Output: ""findme""
+Input: message = "findme", indices = [0,1,2,3,4,5]
+Expected Output: "findme"
 
 EDGE CASE
-Input: message = ""a"", indices = [0]
-Expected Output: ""a""
+Input: message = "a", indices = [0]
+Expected Output: "a"
 ```
     
 ## P-lan

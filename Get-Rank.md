@@ -23,12 +23,12 @@
 
 ~~~
 HAPPY CASE
-Input: my_player = Player(""Luigi"", ""Super Blooper"", mario)
+Input: my_player = Player("Luigi", "Super Blooper", mario)
 Output: 3
 Explanation: Luigi is third in the race, with Mario and Peach ahead of him.
 
 EDGE CASE
-Input: my_player = Player(""Peach"", ""Daytripper"")
+Input: my_player = Player("Peach", "Daytripper")
 Output: 1
 Explanation: Peach is first in the race, with no one ahead of her.
 ~~~

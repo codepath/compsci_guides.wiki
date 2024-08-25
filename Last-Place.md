@@ -22,8 +22,8 @@
 ~~~
 HAPPY CASE
 Input: Linked List: mario -> peach -> luigi -> daisy
-Output: ""Daisy""
-Explanation: The last node in the linked list is ""Daisy"".
+Output: "Daisy"
+Explanation: The last node in the linked list is "Daisy".
 
 EDGE CASE
 Input: Linked List: None
@@ -70,7 +70,7 @@ class Node:
 def print_linked_list(head):
     current = head
     while current:
-        print(current.player_name, end="" -> "" if current.next else ""\n"")
+        print(current.player_name, end=" -> " if current.next else "\n")
         current = current.next
 
 def last_place(head):

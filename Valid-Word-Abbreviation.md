@@ -19,24 +19,24 @@
 
 ```
 HAPPY CASE 1
-Input: word = ""substitution"", abbr = ""s10n""
+Input: word = "substitution", abbr = "s10n"
 Output: True
-Explanation: ""s10n"" can be expanded to ""substitution"" by replacing ""ubstitutio"" with its length 10.
+Explanation: "s10n" can be expanded to "substitution" by replacing "ubstitutio" with its length 10.
 
 HAPPY CASE 2
-Input: word = ""internationalization"", abbr = ""i18n""
+Input: word = "internationalization", abbr = "i18n"
 Output: True
-Explanation: ""i18n"" can be expanded to ""internationalization"" by replacing ""nternationalizatio"" with its length 18.
+Explanation: "i18n" can be expanded to "internationalization" by replacing "nternationalizatio" with its length 18.
 
 EDGE CASE 1
-Input: word = ""substitution"", abbr = ""s010n""
+Input: word = "substitution", abbr = "s010n"
 Output: False
 Explanation: Leading zeros are not allowed in the abbreviation.
 
 EDGE CASE 2
-Input: word = ""apple"", abbr = ""a2e""
+Input: word = "apple", abbr = "a2e"
 Output: False
-Explanation: ""a2e"" would expand to ""appe"" which does not match ""apple"".
+Explanation: "a2e" would expand to "appe" which does not match "apple".
 ```
     
 ## 2: M-atch
@@ -107,7 +107,7 @@ def valid_word_abbreviation(word, abbr):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Trace through your code with an input to check for the expected output.
-- Example: Trace with word = ""substitution"", abbr = ""s10n""
+- Example: Trace with word = "substitution", abbr = "s10n"
     - word_ptr = 0, abbr_ptr = 0
     - 's' matches 's', move both pointers
     - abbr_ptr points to '1', calculate num = 10, move word_ptr by 10

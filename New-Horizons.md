@@ -26,16 +26,16 @@
 ~~~
 HAPPY CASE
 Input: 
-apollo = Villager(""Apollo"", ""Eagle"", ""pah"")
+apollo = Villager("Apollo", "Eagle", "pah")
 print(apollo.name) 
 print(apollo.species) 
 print(apollo.catchphrase) 
 print(apollo.furniture) 
 
 Output: 
-""Apollo""
-""Eagle""
-""pah""
+"Apollo"
+"Eagle"
+"pah"
 []
 
 Explanation: 
@@ -43,16 +43,16 @@ The `Villager` object is instantiated correctly with the given attributes, and t
 
 EDGE CASE
 Input: 
-villager = Villager("""", """", """")
+villager = Villager("", "", "")
 print(villager.name) 
 print(villager.species) 
 print(villager.catchphrase) 
 print(villager.furniture) 
 
 Output: 
-""""
-""""
-""""
+""
+""
+""
 []
 
 Explanation: 
@@ -101,7 +101,7 @@ class Villager:
         self.furniture = []
 
 # Instantiate the Villager class
-apollo = Villager(""Apollo"", ""Eagle"", ""pah"")
+apollo = Villager("Apollo", "Eagle", "pah")
 ~~~
  
 ## 5: R-eview

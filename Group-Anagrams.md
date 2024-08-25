@@ -26,14 +26,14 @@ Run through a set of example cases:
 
 ```markdown
 HAPPY CASE
-Input: ["",""]
-Output: [["",""]]
+Input: [","]
+Output: [[","]]
 
 EDGE CASE
 Input: strs = ["a"]
 Output: ["a"]
 
-Input: strs = [""]
+Input: strs = ["]
 Output: []
 ```   
     
@@ -97,7 +97,7 @@ class Solution {
     List<List<String>> ans = new ArrayList<>();
     public List<List<String>> groupAnagrams(String[] strs) {
         // clasify word
-        String sum = "";
+        String sum = ";
         char[] num;
         // loop through the list group the same word and put to map
         for(String str : strs){

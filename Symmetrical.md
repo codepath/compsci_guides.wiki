@@ -27,7 +27,7 @@ Output: True
 Explanation: The linked list reads the same forwards and backwards.
 
 EDGE CASE
-Input: head = Node("Bitterling") -> Node(""Carp"") -> Node("Koi")
+Input: head = Node("Bitterling") -> Node("Carp") -> Node("Koi")
 Output: False
 Explanation: The linked list does not read the same forwards and backwards.
 ```

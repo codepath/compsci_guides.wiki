@@ -24,7 +24,7 @@ Output: 5
 Explanation: The string "hello" has 5 characters.
 
 EDGE CASE
-Input: ""
+Input: "
 Output: 0
 Explanation: An empty string has 0 characters.
 ```
@@ -59,7 +59,7 @@ This problem is a fundamental example of using recursion to solve simple computa
 
 ```python
 def string_length(s):
-    if s == "":
+    if s == ":
         return 0
     else:
         return 1 + string_length(s[1:])

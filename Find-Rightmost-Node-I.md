@@ -59,10 +59,10 @@ This problem matches a common tree traversal pattern, specifically finding a spe
 
 ```python
 def right_most(root):
-    """
+    ""
     Return the value of the rightmost node in the binary tree rooted at `root`.
     If the tree is empty, return None.
-    """
+    ""
     if root is None:
         return None
     # If there's no right child, the current node is the rightmost node

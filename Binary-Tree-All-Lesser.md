@@ -58,10 +58,10 @@ This problem is a typical recursive traversal problem, where the task is to veri
 
 ```python
 def is_lesser(root, val):
-    """
+    ""
     Return True if all nodes in the binary tree rooted at `root` have values less than `val`.
     If the tree is empty, return False.
-    """
+    ""
     if root is None:
         return False  # An empty tree should return False according to the specification
 

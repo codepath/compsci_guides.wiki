@@ -19,15 +19,15 @@
 
 ```
 HAPPY CASE
-Input: word1 = ""wol"", word2 = ""oze""
-Expected Output: ""woozle""
+Input: word1 = "wol", word2 = "oze"
+Expected Output: "woozle"
 
-Input: word1 = ""hfa"", word2 = ""eflump""
-Expected Output: ""heffalump""
+Input: word1 = "hfa", word2 = "eflump"
+Expected Output: "heffalump"
 
 EDGE CASE
-Input: word1 = ""eyre"", word2 = ""eo""
-Expected Output: ""eeyore""
+Input: word1 = "eyre", word2 = "eo"
+Expected Output: "eeyore"
 ```
    
 ## P-lan

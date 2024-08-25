@@ -29,20 +29,20 @@
 
 ```
 HAPPY CASE
-Input: words = [""batman"", ""superman""], x = ""a""
+Input: words = ["batman", "superman"], x = "a"
 Expected Output: [0, 1]
 
-Input: words = [""black panther"", ""hulk"", ""black widow"", ""thor""], x = ""a""
+Input: words = ["black panther", "hulk", "black widow", "thor"], x = "a"
 Expected Output: [0, 2]
 
 EDGE CASE
-Input: words = [""star-lord"", ""gamora"", ""groot"", ""rocket""], x = ""z""
+Input: words = ["star-lord", "gamora", "groot", "rocket"], x = "z"
 Expected Output: []
 
-Input: words = ["""", ""superman"", """"], x = ""a""
+Input: words = ["", "superman", ""], x = "a"
 Expected Output: [1]
 
-Input: words = ["""", """", """"], x = ""a""
+Input: words = ["", "", ""], x = "a"
 Expected Output: []
 ```
     

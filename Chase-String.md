@@ -22,12 +22,12 @@
 ~~~
 HAPPY CASE
 Input: dog -> cat -> mouse -> cheese
-Output: ""Spike chases Tom chases Jerry chases Gouda""
-Explanation: The values of the nodes are concatenated with ""chases"" as the separator.
+Output: "Spike chases Tom chases Jerry chases Gouda"
+Explanation: The values of the nodes are concatenated with "chases" as the separator.
 
 EDGE CASE
 Input: (empty list)
-Output: """"
+Output: ""
 Explanation: The list is empty, so the function returns an empty string.
 ~~~
     
@@ -44,13 +44,13 @@ For Linked List problems, we want to consider the following approaches:
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Traverse the linked list to collect the values of the nodes in a list, then join the values with ""chases"" as the separator.
+**General Idea:** Traverse the linked list to collect the values of the nodes in a list, then join the values with "chases" as the separator.
 
 ~~~
 1) Initialize an empty list to store the node values.
 2) Traverse the linked list from the head to the end.
 3) Append each node's value to the list.
-4) Join the values in the list with ""chases"" as the separator.
+4) Join the values in the list with "chases" as the separator.
 5) Return the resulting string.
 ~~~
 
@@ -75,19 +75,19 @@ def chase_list(head):
     while current:
         values.append(current.value)
         current = current.next
-    return "" chases "".join(values)
+    return " chases ".join(values)
 
 # Example usage
-dog = Node(""Spike"")
-cat = Node(""Tom"")
-mouse = Node(""Jerry"")
-cheese = Node(""Gouda"")
+dog = Node("Spike")
+cat = Node("Tom")
+mouse = Node("Jerry")
+cheese = Node("Gouda")
 
 dog.next = cat
 cat.next = mouse
 mouse.next = cheese
 
-print(chase_list(dog))  # Output: ""Spike chases Tom chases Jerry chases Gouda""
+print(chase_list(dog))  # Output: "Spike chases Tom chases Jerry chases Gouda"
 ```
 
 ## 5: R-eview

@@ -22,7 +22,7 @@
 ~~~
 HAPPY CASE
 Input: bob.friends = [stitches, raymond, fauna], marshal.friends = [raymond, ankha, fauna]
-Output: [""Raymond"", ""Fauna""]
+Output: ["Raymond", "Fauna"]
 Explanation: Bob and Marshal have two mutual friends: Raymond and Fauna.
 
 EDGE CASE

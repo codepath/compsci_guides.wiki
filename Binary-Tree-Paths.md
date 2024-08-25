@@ -156,7 +156,7 @@ class Solution:
         # Create a helper function to recursively progress through the nodes.       
         def dfs(node, s):
             # Collect the values and build string
-            if s != "":
+            if s != ":
                 s += "->"
             s += str(node.val)
 
@@ -174,7 +174,7 @@ class Solution:
         res = []
 
         # Call helper function to build results
-        dfs(root, "") 
+        dfs(root, ") 
 
         # Return results
         return res
@@ -185,7 +185,7 @@ class Solution {
         // Create results array
         List<String> answer = new ArrayList<String>();
         // Call helper function to build results
-        if (root != null) searchBT(root, "", answer);
+        if (root != null) searchBT(root, ", answer);
         // Return results
         return answer;
     }

@@ -78,7 +78,7 @@ For Strings/Arrays, some things we should consider are:
 ```python
 def word_freq(book, word):
     # Check edge case if book is None or empty array/list
-    if book is None or word is None or len(book) == 0 or word == "":
+    if book is None or word is None or len(book) == 0 or word == ":
         return -1
 
     # Initialize a counter to count all occurrences of the word
@@ -100,7 +100,7 @@ def word_freq(book, word):
 static int wordFreq(String[] book, String word)
 {
  // Check edge case if either parameter is null or empty
- if (book == null || word == null || book.length == 0 || word.equals("")) {
+ if (book == null || word == null || book.length == 0 || word.equals(")) {
   return -1;
  }
 

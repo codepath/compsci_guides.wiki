@@ -20,16 +20,16 @@
 ```
 Example 1:
 HAPPY CASE
-Input: ""robin""
-Output: ""ribon""
+Input: "robin"
+Output: "ribon"
 
 Example 2:
-Input: ""BATgirl""
-Output: ""BiTgArl""
+Input: "BATgirl"
+Output: "BiTgArl"
 
 Example 3:
-Input: ""batman""
-Output: ""batman"" (no change as there is only one vowel)
+Input: "batman"
+Output: "batman" (no change as there is only one vowel)
 
 Edge Cases:
 Empty string input should return an empty string.
@@ -65,7 +65,7 @@ Move both pointers inward.
 
 ```python
 def reverse_vowels(s):
-    vowels = set(""aeiouAEIOU"")
+    vowels = set("aeiouAEIOU")
     s_list = list(s)
     left, right = 0, len(s) - 1
     

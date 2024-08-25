@@ -17,25 +17,25 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - What is the task?
-    - Create a simple linked list where a node representing ""Tom"" points to a node representing ""Jerry"".
+    - Create a simple linked list where a node representing "Tom" points to a node representing "Jerry".
 
 ~~~
 HAPPY CASE
-Input: Node(""Tom"") -> Node(""Jerry"")
+Input: Node("Tom") -> Node("Jerry")
 Output:
 Tom
 <__main__.Node object at 0x...>
 Jerry
 Jerry
 None
-Explanation: The ""Tom"" node points to the ""Jerry"" node, and ""Jerry"" is the last node in the list, so its `next` is `None`.
+Explanation: The "Tom" node points to the "Jerry" node, and "Jerry" is the last node in the list, so its `next` is `None`.
 
 EDGE CASE
-Input: Node(""Tom"") -> None
+Input: Node("Tom") -> None
 Output:
 Tom
 None
-Explanation: If ""Tom"" has no next node, its `next` should be `None`.
+Explanation: If "Tom" has no next node, its `next` should be `None`.
 ~~~
     
 ## 2: M-atch
@@ -51,11 +51,11 @@ For linked list problems, we want to consider the following approaches:
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Create two nodes, one for ""Tom"" and one for ""Jerry"", and link them by setting the `next` attribute of ""Tom"" to point to ""Jerry"".
+**General Idea:** Create two nodes, one for "Tom" and one for "Jerry", and link them by setting the `next` attribute of "Tom" to point to "Jerry".
 
 ~~~
-1) Create a node `cat` with the value ""Tom"".
-2) Create another node `mouse` with the value ""Jerry"".
+1) Create a node `cat` with the value "Tom".
+2) Create another node `mouse` with the value "Jerry".
 3) Set `cat.next` to point to `mouse`.
 4) Test the linked list by printing the values and references.
 ~~~
@@ -76,8 +76,8 @@ class Node:
         self.next = next
 
 # Create the linked list nodes
-cat = Node(""Tom"")
-mouse = Node(""Jerry"")
+cat = Node("Tom")
+mouse = Node("Jerry")
 
 # Link the nodes
 cat.next = mouse
@@ -88,8 +88,8 @@ cat.next = mouse
 > Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 Trace through your code with the following input:
-- cat = Node(""Tom"")
-- mouse = Node(""Jerry"")
+- cat = Node("Tom")
+- mouse = Node("Jerry")
 - Verify that cat.next correctly points to mouse and mouse.next is None.
 
 ## 6: E-valuate

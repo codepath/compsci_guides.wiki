@@ -18,14 +18,14 @@
 
 ```
 HAPPY CASE
-Input: word1 = [""bat"", ""man""], word2 = [""b"", ""atman""]
+Input: word1 = ["bat", "man"], word2 = ["b", "atman"]
 Expected Output: True
 
-Input: word1 = [""cat"", ""wom"", ""an""], word2 = [""catwoman""]
+Input: word1 = ["cat", "wom", "an"], word2 = ["catwoman"]
 Expected Output: True
 
 EDGE CASE
-Input: word1 = [""hello""], word2 = [""hello""]
+Input: word1 = ["hello"], word2 = ["hello"]
 Expected Output: True
 ```
 

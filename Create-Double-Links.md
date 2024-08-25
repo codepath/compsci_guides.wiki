@@ -21,12 +21,12 @@
 
 ~~~
 HAPPY CASE
-Input: head = Node(""Isabelle""), tail = Node(""K.K. Slider"")
+Input: head = Node("Isabelle"), tail = Node("K.K. Slider")
 Output: head.next = tail, tail.prev = head
 Explanation: The `next` pointer of the head points to the tail, and the `prev` pointer of the tail points to the head.
 
 EDGE CASE
-Input: head = Node(""Isabelle"")
+Input: head = Node("Isabelle")
 Output: head.next = None, head.prev = None
 Explanation: If there is only one node, both `next` and `prev` pointers should be `None`.
 ~~~
@@ -68,8 +68,8 @@ class Node:
         self.prev = prev
 
 # Create the nodes
-head = Node(""Isabelle"")
-tail = Node(""K.K. Slider"")
+head = Node("Isabelle")
+tail = Node("K.K. Slider")
 
 # Link the nodes to form a doubly linked list
 head.next = tail
@@ -84,8 +84,8 @@ tail.prev = head
 
 Example:
 ```python
-print(head.value, ""<->"", head.next.value)
-print(tail.prev.value, ""<->"", tail.value)
+print(head.value, "<->", head.next.value)
+print(tail.prev.value, "<->", tail.value)
 
 
 Expected Output:

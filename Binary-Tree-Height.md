@@ -58,10 +58,10 @@ This problem falls under tree traversal and depth calculation, common in many ap
 
 ```python
 def height(root):
-    """
+    ""
     Returns the height of the binary tree rooted at `root`.
     Assumes the tree is balanced.
-    """
+    ""
     if root is None:
         return 0  # An empty tree has a height of 0
 

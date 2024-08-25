@@ -14,7 +14,7 @@
   - A: A dictionary containing the artist's schedule details or a message indicating the artist was not found.
 
 - Q: What should be returned if the artist is not in the schedule?
-  - A: A dictionary with a single key-value pair: `{""message"": ""Artist not found""}`.
+  - A: A dictionary with a single key-value pair: `{"message": "Artist not found"}`.
 
 ## P-lan
 
@@ -25,7 +25,7 @@
 ```markdown
 1) Check if `artist` is a key in `festival_schedule`.
    - If true, return the value (schedule details) corresponding to the `artist`.
-   - If false, return the dictionary `{""message"": ""Artist not found""}`.
+   - If false, return the dictionary `{"message": "Artist not found"}`.
 ```
 
 **⚠️ Common Mistakes**
@@ -41,5 +41,5 @@ def get_artist_info(artist, festival_schedule):
     if artist in festival_schedule:
         return festival_schedule[artist]
     else:
-        return {""message"": ""Artist not found""}
+        return {"message": "Artist not found"}
 ```

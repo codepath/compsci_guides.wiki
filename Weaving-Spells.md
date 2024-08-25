@@ -94,7 +94,7 @@ def weave_spells(spell_a, spell_b):
 def print_linked_list(head):
     current = head
     while current:
-        print(current.value, end="" -> "" if current.next else ""\n"")
+        print(current.value, end=" -> " if current.next else "\n")
         current = current.next
 ```
  

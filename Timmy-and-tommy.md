@@ -23,9 +23,9 @@
 ~~~
 HAPPY CASE
 Input: 
-tom_nook = Node(""Tom Nook"")
-tommy = Node(""Tommy"")
-timmy = Node(""Timmy"", tommy)
+tom_nook = Node("Tom Nook")
+tommy = Node("Tommy")
+timmy = Node("Timmy", tommy)
 tom_nook.next = timmy
 print(tom_nook.value) # Output: Tom Nook
 print(tom_nook.next.value) # Output: Timmy
@@ -39,10 +39,10 @@ The linked list is correctly updated to include `timmy` between `tom_nook` and `
 
 EDGE CASE
 Input: 
-node1 = Node(""Node 1"")
-node2 = Node(""Node 2"")
+node1 = Node("Node 1")
+node2 = Node("Node 2")
 node1.next = node2
-new_node = Node(""New Node"", node2)
+new_node = Node("New Node", node2)
 node1.next = new_node
 print(node1.value) # Output: Node 1
 print(node1.next.value) # Output: New Node
@@ -70,10 +70,10 @@ For Linked List problems, we want to consider the following approaches:
 
 ~~~
 1) Define the `Node` class with `__init__` method to initialize `value` and `next` attributes.
-2) Create an instance of `Node` for `tom_nook` with value ""Tom Nook"".
-3) Create an instance of `Node` for `tommy` with value ""Tommy"".
+2) Create an instance of `Node` for `tom_nook` with value "Tom Nook".
+3) Create an instance of `Node` for `tommy` with value "Tommy".
 4) Link `tom_nook` to `tommy` using the `next` attribute.
-5) Create an instance of `Node` for `timmy` with value ""Timmy"" and `next` pointing to `tommy`.
+5) Create an instance of `Node` for `timmy` with value "Timmy" and `next` pointing to `tommy`.
 6) Update the `next` attribute of `tom_nook` to point to `timmy`.
 ~~~
 
@@ -93,12 +93,12 @@ class Node:
         self.next = next
 
 # From previous problem
-tom_nook = Node(""Tom Nook"")
-tommy = Node(""Tommy"")
+tom_nook = Node("Tom Nook")
+tommy = Node("Tommy")
 tom_nook.next = tommy
 
 # Create and insert the new node
-timmy = Node(""Timmy"", tommy)
+timmy = Node("Timmy", tommy)
 tom_nook.next = timmy
 ~~~
  

@@ -21,8 +21,8 @@
 
 ~~~
 HAPPY CASE
-Input: koopa_troopa = Node(""Koopa Troopa"") -> Node(""Toadette"") -> Node(""Waluigi"")
-Output: koopa_troopa = Node(""Koopa Troopa"") <-> Node(""Toadette"") <-> Node(""Waluigi"")
+Input: koopa_troopa = Node("Koopa Troopa") -> Node("Toadette") -> Node("Waluigi")
+Output: koopa_troopa = Node("Koopa Troopa") <-> Node("Toadette") <-> Node("Waluigi")
 Explanation: The singly linked list is converted into a doubly linked list by updating the `prev` pointers.
 
 EDGE CASE
@@ -72,9 +72,9 @@ class Node:
         self.next = next
         self.prev = prev
 
-koopa_troopa = Node(""Koopa Troopa"")
-toadette = Node(""Toadette"")
-waluigi = Node(""Waluigi"")
+koopa_troopa = Node("Koopa Troopa")
+toadette = Node("Toadette")
+waluigi = Node("Waluigi")
 koopa_troopa.next = toadette
 toadette.next = waluigi
 
@@ -96,8 +96,8 @@ while current:
 
 Example:
 ```python
-print_linked_list(koopa_troopa)  # Expected Output: ""Koopa Troopa -> Toadette -> Waluigi""
-print_linked_list_backwards(waluigi)  # Expected Output: ""Waluigi -> Toadette -> Koopa Troopa""
+print_linked_list(koopa_troopa)  # Expected Output: "Koopa Troopa -> Toadette -> Waluigi"
+print_linked_list_backwards(waluigi)  # Expected Output: "Waluigi -> Toadette -> Koopa Troopa"
 ```
 
 ## 6: E-valuate

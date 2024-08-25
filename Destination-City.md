@@ -117,7 +117,7 @@ class Solution {
                 return dest; 
             }
         }
-        return "";
+        return ";
     }
 }
 ```

@@ -57,9 +57,9 @@ This problem is essentially a tree traversal and matching problem, involving che
 
 ```python
 def is_subtree(root, sub_root):
-    """
+    ""
     Determine if `sub_root` is a subtree of `root`.
-    """
+    ""
     if not sub_root:
         return True  # An empty subtree is a subtree of any tree
     if not root:
@@ -70,9 +70,9 @@ def is_subtree(root, sub_root):
     return is_subtree(root.left, sub_root) or is_subtree(root.right, sub_root)
 
 def is_same_tree(s, t):
-    """
+    ""
     Helper function to determine if two trees are identical.
-    """
+    ""
     if not s and not t:
         return True
     if not s or not t:

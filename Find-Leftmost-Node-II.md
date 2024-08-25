@@ -59,10 +59,10 @@ This problem involves a straightforward tree traversal to locate the leftmost no
 
 ```python
 def left_most(root):
-    """
+    ""
     Return the value of the leftmost node in the binary tree rooted at `root`.
     If the tree is empty, return None.
-    """
+    ""
     if root is None:
         return None
     # Traverse down to the leftmost child

@@ -83,18 +83,18 @@ class Node:
         self.next = next
 
 # From previous problem
-tom_nook = Node(""Tom Nook"")
-tommy = Node(""Tommy"")
+tom_nook = Node("Tom Nook")
+tommy = Node("Tommy")
 tom_nook.next = tommy
 
-timmy = Node(""Timmy"", tom_nook)
+timmy = Node("Timmy", tom_nook)
 
 # Disconnect tom_nook from the rest of the list
 timmy.next = tommy
 tom_nook.next = None
 
 # Create Saharah
-saharah = Node(""Saharah"")
+saharah = Node("Saharah")
 tommy.next = saharah
 ```
 

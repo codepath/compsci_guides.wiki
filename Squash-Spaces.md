@@ -37,7 +37,7 @@ Expected Output: "With great power comes great responsibility."
 
 EDGE CASE
 Input: "       "
-Expected Output: ""
+Expected Output: "
 ```
     
 ## P-lan

@@ -26,12 +26,12 @@ Poseidon, the ruler of Atlantis, has a map that shows various chambers hidden de
 
 ~~~
 HAPPY CASE
-Input: [""Atlantis"", [""Coral Cave"", [""Pearl Chamber""]]]
+Input: ["Atlantis", ["Coral Cave", ["Pearl Chamber"]]]
 Output: {'Atlantis': {'Coral Cave': 'Pearl Chamber'}}
 Explanation: The nested list is converted into a nested dictionary, where each section is a key and its subsection is the value.
 
 EDGE CASE
-Input: [""Atlantis""]
+Input: ["Atlantis"]
 Output: 'Atlantis'
 Explanation: If there is only one section, it should simply be returned as a string.
 ~~~
@@ -77,8 +77,8 @@ def map_chambers(sections):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Trace through the `map_chambers` function with the input `[""Atlantis"", [""Coral Cave"", [""Pearl Chamber""]]]`. The function should return `{'Atlantis': {'Coral Cave': 'Pearl Chamber'}}` after recursively converting the list to a nested dictionary.
-- Test the function with edge cases like `[""Atlantis""]`. The function should return `""Atlantis""`, correctly identifying the base case.
+- Trace through the `map_chambers` function with the input `["Atlantis", ["Coral Cave", ["Pearl Chamber"]]]`. The function should return `{'Atlantis': {'Coral Cave': 'Pearl Chamber'}}` after recursively converting the list to a nested dictionary.
+- Test the function with edge cases like `["Atlantis"]`. The function should return `"Atlantis"`, correctly identifying the base case.
 
 ## 6: E-valuate
 

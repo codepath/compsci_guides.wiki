@@ -29,11 +29,11 @@ Tony Stark, aka Iron Man, has designed many different suits over the years. Give
 
 ~~~
 HAPPY CASE
-Input: [""Mark I"", ""Mark II"", ""Mark III""]
+Input: ["Mark I", "Mark II", "Mark III"]
 Output: 3
 Explanation: There are three suits in the list.
 
-Input: [""Mark I"", ""Mark I"", ""Mark III"", ""Mark IV""]
+Input: ["Mark I", "Mark I", "Mark III", "Mark IV"]
 Output: 4
 Explanation: There are four suits in the list.
 
@@ -42,7 +42,7 @@ Input: []
 Output: 0
 Explanation: The list is empty, so the count should be 0.
 
-Input: [""Mark I""]
+Input: ["Mark I"]
 Output: 1
 Explanation: There is only one suit in the list.
 ~~~
@@ -108,8 +108,8 @@ def count_suits_recursive(suits):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Trace through the `count_suits_iterative` function with the input `[""Mark I"", ""Mark II"", ""Mark III""]`. The `count` should be incremented three times.
-- Trace through the `count_suits_recursive` function with the input `[""Mark I"", ""Mark II"", ""Mark III""]`. The function should return 3 after three recursive calls.
+- Trace through the `count_suits_iterative` function with the input `["Mark I", "Mark II", "Mark III"]`. The `count` should be incremented three times.
+- Trace through the `count_suits_recursive` function with the input `["Mark I", "Mark II", "Mark III"]`. The function should return 3 after three recursive calls.
 
 ## 6: E-valuate
 

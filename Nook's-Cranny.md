@@ -23,8 +23,8 @@
 ~~~
 HAPPY CASE
 Input: 
-tom_nook = Node(""Tom Nook"")
-tommy = Node(""Tommy"")
+tom_nook = Node("Tom Nook")
+tommy = Node("Tommy")
 tom_nook.next = tommy
 print(tom_nook.value) # Output: Tom Nook
 print(tom_nook.next.value) # Output: Tommy
@@ -36,7 +36,7 @@ The linked list is created correctly, with `tom_nook` pointing to `tommy`.
 
 EDGE CASE
 Input: 
-node1 = Node(""Node 1"")
+node1 = Node("Node 1")
 print(node1.value) # Output: Node 1
 print(node1.next) # Output: None
 
@@ -61,8 +61,8 @@ For Linked List problems, we want to consider the following approaches:
 
 ~~~
 1) Define the `Node` class with `__init__` method to initialize `value` and `next` attributes.
-2) Create an instance of `Node` for `tom_nook` with value ""Tom Nook"".
-3) Create an instance of `Node` for `tommy` with value ""Tommy"".
+2) Create an instance of `Node` for `tom_nook` with value "Tom Nook".
+3) Create an instance of `Node` for `tommy` with value "Tommy".
 4) Link `tom_nook` to `tommy` using the `next` attribute.
 ~~~
 
@@ -82,8 +82,8 @@ class Node:
         self.next = next
 
 # Create the nodes
-tom_nook = Node(""Tom Nook"")
-tommy = Node(""Tommy"")
+tom_nook = Node("Tom Nook")
+tommy = Node("Tommy")
 
 # Link the nodes
 tom_nook.next = tommy

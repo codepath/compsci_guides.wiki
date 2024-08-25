@@ -18,17 +18,17 @@
 
 ```
 HAPPY CASE
-Input: words = [""christopher"", ""robin"", ""milne""], s = ""crm""
+Input: words = ["christopher", "robin", "milne"], s = "crm"
 Expected Output: True
 
-Input: words = [""pooh"", ""bear""], s = ""pb""
+Input: words = ["pooh", "bear"], s = "pb"
 Expected Output: True
 
 EDGE CASE
-Input: words = [""bear"", ""pooh""], s = ""pb""
+Input: words = ["bear", "pooh"], s = "pb"
 Expected Output: False
 
-Input: words = [], s = """"
+Input: words = [], s = ""
 Expected Output: True
 ```
 
@@ -62,7 +62,7 @@ def is_acronym(words, s):
     if len(s) != len(words):
         return False
     
-    acronym = """"
+    acronym = ""
     
     # Iterate through each word in words and build the acronym
     for word in words:

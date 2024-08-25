@@ -45,7 +45,7 @@ def best_set(votes):
 
     # Step 3: Find the artist with the highest vote count
     max_votes = 0
-    winner = ""
+    winner = "
     for artist, count in vote_count.items():
         if count > max_votes:
             max_votes = count

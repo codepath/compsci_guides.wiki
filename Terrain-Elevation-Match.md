@@ -52,5 +52,5 @@ def terrain_elevation_match(terrain):
     return elevation
 
 # Example usage
-print(terrain_elevation_match(""IDID""))  # Output: [0, 4, 1, 3, 2]
-print(terrain_elevation_match(""III""))   # Output: [0, 1, 2, 3]
+print(terrain_elevation_match("IDID"))  # Output: [0, 4, 1, 3, 2]
+print(terrain_elevation_match("III"))   # Output: [0, 1, 2, 3]

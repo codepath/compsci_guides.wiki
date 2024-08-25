@@ -99,7 +99,7 @@ def merge_missions(mission1, mission2):
 def print_linked_list(head):
     current = head
     while current:
-        print(current.value, end="" -> "" if current.next else ""\n"")
+        print(current.value, end=" -> " if current.next else "\n")
         current = current.next
 ```
  

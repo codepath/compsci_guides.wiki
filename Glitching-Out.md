@@ -82,7 +82,7 @@ class SongNode:
 def print_linked_list(node):
     current = node
     while current:
-        print((current.song, current.artist), end=" -> " if current.next else "")
+        print((current.song, current.artist), end=" -> " if current.next else ")
         current = current.next
     print()
 

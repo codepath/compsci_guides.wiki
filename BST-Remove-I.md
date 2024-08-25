@@ -58,9 +58,9 @@ This problem is a classic node deletion scenario in a binary search tree, which 
 
 ```python
 def remove_bst(root, key):
-    """
+    ""
     Remove a node with a given key from the BST and return the new root.
-    """
+    ""
     if not root:
         return None
 
@@ -84,9 +84,9 @@ def remove_bst(root, key):
     return root
 
 def find_min(node):
-    """
+    ""
     Find the smallest value in the BST.
-    """
+    ""
     current = node
     while current.left is not None:
         current = current.left

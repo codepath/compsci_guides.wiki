@@ -64,7 +64,7 @@ This problem is a classic case for the divide and conquer approach:
 
 ```python
 def count_frequency(nums, num, start, end):
-    """ Counts how many times 'num' appears in 'nums' between 'start' and 'end' inclusive. """
+    "" Counts how many times 'num' appears in 'nums' between 'start' and 'end' inclusive. ""
     count = 0
     for i in range(start, end + 1):
         if nums[i] == num:
@@ -72,7 +72,7 @@ def count_frequency(nums, num, start, end):
     return count
 
 def find_majority(nums, left, right):
-    """ Recursively finds the majority element in nums between left and right indices. """
+    "" Recursively finds the majority element in nums between left and right indices. ""
     # Base case: single element, the majority element is trivially the element itself
     if left == right:
         return nums[left]
@@ -97,7 +97,7 @@ def find_majority(nums, left, right):
         return right_majority
 
 def majority_element(nums):
-    """ Uses divide and conquer to find the majority element in nums. """
+    "" Uses divide and conquer to find the majority element in nums. ""
     return find_majority(nums, 0, len(nums) - 1)
 ```
 

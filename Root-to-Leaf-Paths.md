@@ -86,7 +86,7 @@ def dfs(node, path, paths):
     
     # Append current node value to path
     if path:
-        path += ""->"" + str(node.val)
+        path += "->" + str(node.val)
     else:
         path = str(node.val)
     
@@ -100,7 +100,7 @@ def dfs(node, path, paths):
 
 def binary_tree_paths(root):
     paths = []
-    dfs(root, """", paths)
+    dfs(root, "", paths)
     return paths
 ```
  

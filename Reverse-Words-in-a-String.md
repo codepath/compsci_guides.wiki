@@ -70,14 +70,14 @@ class Solution:
     def reverseWords(self, s: str) -> str:
         # Tokenize the input string to create a separate array 
         arr = []
-        temp = ""
+        temp = "
         for c in s:
             if c != " ":
                 temp += c 
-            elif temp != "":
+            elif temp != ":
                 arr.append(temp)
-                temp = ""
-        if temp != "":
+                temp = "
+        if temp != ":
             arr.append(temp)
 
         # Return a joined string version of the reversed array
@@ -93,13 +93,13 @@ class Solution {
     public String reverseWords(String s) {
         // Tokenize the input string to create a separate array
         ArrayList<String> arr = new ArrayList<>();
-        String temp = "";
+        String temp = ";
         for (char c : s.toCharArray()) {
             if (c != ' ') {
                 temp += c;
             } else if (!temp.isEmpty()) {
                 arr.add(temp);
-                temp = "";
+                temp = ";
             }
         }
         if (!temp.isEmpty()) {
@@ -124,7 +124,7 @@ class Solution {
 class Solution:
     def reverseWords(self, s: str) -> str:
         # Tokenize the input string to create a separate array 
-        arr = [token for token in s.split() if token != ""]
+        arr = [token for token in s.split() if token != "]
         
         # Return a joined string version of the reversed array
         return " ".join(reversed(arr))

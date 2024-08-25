@@ -38,7 +38,7 @@ Input: cat, meow
 Output: false
 
 EDGE CASE
-Input: "CATDOG", ""
+Input: "CATDOG", "
 Output: True
 ```   
     

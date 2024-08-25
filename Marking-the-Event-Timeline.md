@@ -74,6 +74,6 @@ def mark_event_timeline(event, timeline):
     return []
 
 # Example usage
-print(mark_event_timeline(""abc"", ""ababc""))     # Output: [0, 2]
-print(mark_event_timeline(""abca"", ""aabcaca""))  # Output: [3, 0, 1]
+print(mark_event_timeline("abc", "ababc"))     # Output: [0, 2]
+print(mark_event_timeline("abca", "aabcaca"))  # Output: [3, 0, 1]
 ~~~

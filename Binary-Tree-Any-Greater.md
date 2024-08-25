@@ -58,9 +58,9 @@ This problem is a tree search challenge where the goal is to find if any node co
 
 ```python
 def contains_greater(node, value):
-    """
+    ""
     Checks if any node in the binary tree rooted at `node` contains a value greater than `value`.
-    """
+    ""
     if node is None:
         return False
 

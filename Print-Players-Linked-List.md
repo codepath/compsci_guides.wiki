@@ -17,17 +17,17 @@
 - What is the input to the function?
     - The head of a linked list.
 - What is the output of the function?
-    - A string of linked list values separated by `""->""`.
+    - A string of linked list values separated by `"->"`.
 
 ~~~
 HAPPY CASE
 Input: A linked list with nodes `isabelle -> saharah -> cj`
-Output: `""Isabelle -> Saharah -> C.J.""`
-Explanation: The values of the nodes are concatenated with the `""->""` separator.
+Output: `"Isabelle -> Saharah -> C.J."`
+Explanation: The values of the nodes are concatenated with the `"->"` separator.
 
 EDGE CASE
 Input: An empty linked list.
-Output: `""""`
+Output: `""`
 Explanation: There are no values to concatenate, so the result is an empty string.
 ~~~
     
@@ -45,7 +45,7 @@ For Linked List problems, we want to consider the following approaches:
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** We need to traverse the linked list, collect the values of each node, and concatenate them with the `""->""` separator.
+**General Idea:** We need to traverse the linked list, collect the values of each node, and concatenate them with the `"->"` separator.
 
 ~~~
 1) Initialize an empty list to hold the node values.
@@ -53,7 +53,7 @@ For Linked List problems, we want to consider the following approaches:
 3) While the current node is not None:
     a) Append the value of the current node to the list of values.
     b) Move to the next node.
-4) Join the list of values with the `""->""` separator.
+4) Join the list of values with the `"->"` separator.
 5) Return the resulting string.
 ~~~
 
@@ -78,17 +78,17 @@ def print_list(head):
     while current:
         values.append(str(current.value))
         current = current.next
-    return "" -> "".join(values)
+    return " -> ".join(values)
 
 # Example Usage:
-isabelle = Node(""Isabelle"")
-saharah = Node(""Saharah"")
-cj = Node(""C.J."")
+isabelle = Node("Isabelle")
+saharah = Node("Saharah")
+cj = Node("C.J.")
 
 isabelle.next = saharah
 saharah.next = cj
 
-print(print_list(isabelle))  # Output: ""Isabelle -> Saharah -> C.J.""
+print(print_list(isabelle))  # Output: "Isabelle -> Saharah -> C.J."
 ```
 
 ## 5: R-eview
@@ -96,8 +96,8 @@ print(print_list(isabelle))  # Output: ""Isabelle -> Saharah -> C.J.""
 > *Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.*
 
 - Initial list: isabelle -> saharah -> cj
-- Collected values: [""Isabelle"", ""Saharah"", ""C.J.""]
-- Final output: ""Isabelle -> Saharah -> C.J.""
+- Collected values: ["Isabelle", "Saharah", "C.J."]
+- Final output: "Isabelle -> Saharah -> C.J."
 
 ## 6: E-valuate
 

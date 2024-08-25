@@ -21,12 +21,12 @@
 
 ~~~
 HAPPY CASE
-Input: list1 = Node(""Phoenix"", Node(""Dragon"", Node(""Phoenix"")))
+Input: list1 = Node("Phoenix", Node("Dragon", Node("Phoenix")))
 Output: True
 Explanation: The linked list reads the same forwards and backwards.
 
 HAPPY CASE
-Input: list2 = Node(""Werewolf"", Node(""Vampire"", Node(""Griffin"")))
+Input: list2 = Node("Werewolf", Node("Vampire", Node("Griffin")))
 Output: False
 Explanation: The linked list does not read the same forwards and backwards.
 
@@ -36,7 +36,7 @@ Output: True
 Explanation: An empty list is considered a palindrome.
 
 EDGE CASE
-Input: head = Node(""Phoenix"")
+Input: head = Node("Phoenix")
 Output: True
 Explanation: A single-node list is considered a palindrome.
 ~~~

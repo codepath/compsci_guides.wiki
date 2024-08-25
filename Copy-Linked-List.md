@@ -23,7 +23,7 @@
 
 ~~~
 HAPPY CASE
-Input: head = Node(""Mario"") -> Node(""Daisy"") -> Node(""Luigi"")
+Input: head = Node("Mario") -> Node("Daisy") -> Node("Luigi")
 Output: head of new linked list with same values and structure but different nodes.
 Explanation: A new linked list is created with the same values and structure as the original, but it is a deep copy.
 
@@ -99,17 +99,17 @@ def copy_ll(head):
 
 Example:
 ```python
-head = Node(""Mario"")
-head.next = Node(""Daisy"")
-head.next.next = Node(""Luigi"")
+head = Node("Mario")
+head.next = Node("Daisy")
+head.next.next = Node("Luigi")
 
 # Copy the linked list
 copy = copy_ll(head)
 
 # Modify the original linked list to ensure the copy remains unchanged
-head.value = ""Peach""
-print_linked_list(head)  # Expected Output: ""Peach -> Daisy -> Luigi""
-print_linked_list(copy)  # Expected Output: ""Mario -> Daisy -> Luigi""
+head.value = "Peach"
+print_linked_list(head)  # Expected Output: "Peach -> Daisy -> Luigi"
+print_linked_list(copy)  # Expected Output: "Mario -> Daisy -> Luigi"
 ```
 
 ## 6: E-valuate

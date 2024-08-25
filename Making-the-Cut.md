@@ -21,13 +21,13 @@
 
 ~~~
 HAPPY CASE
-Input: head = Node(""Daisy"") -> Node(""Mario"") -> Node(""Toad"") -> Node(""Yoshi""), n = 3
-Output: [""Daisy"", ""Mario"", ""Toad""]
+Input: head = Node("Daisy") -> Node("Mario") -> Node("Toad") -> Node("Yoshi"), n = 3
+Output: ["Daisy", "Mario", "Toad"]
 Explanation: The function returns the values of the first 3 nodes.
 
 EDGE CASE
-Input: head = Node(""Daisy"") -> Node(""Mario""), n = 5
-Output: [""Daisy"", ""Mario""]
+Input: head = Node("Daisy") -> Node("Mario"), n = 5
+Output: ["Daisy", "Mario"]
 Explanation: Since `n` is greater than the length of the linked list, the function returns the values of all nodes.
 ~~~
     
@@ -75,7 +75,7 @@ class Node:
 def print_linked_list(head):
     current = head
     while current:
-        print(current.value, end="" -> "" if current.next else ""\n"")
+        print(current.value, end=" -> " if current.next else "\n")
         current = current.next
 
 def top_n_finishers(head, n):
@@ -99,13 +99,13 @@ def top_n_finishers(head, n):
 
 Example:
 ```python
-head = Node(""Daisy"", Node(""Mario"", Node(""Toad"", Node(""Yoshi""))))
+head = Node("Daisy", Node("Mario", Node("Toad", Node("Yoshi"))))
 
 # Test with n = 3
-print(top_n_finishers(head, 3))  # Expected Output: [""Daisy"", ""Mario"", ""Toad""]
+print(top_n_finishers(head, 3))  # Expected Output: ["Daisy", "Mario", "Toad"]
 
 # Test with n = 5
-print(top_n_finishers(head, 5))  # Expected Output: [""Daisy"", ""Mario"", ""Toad"", ""Yoshi""]
+print(top_n_finishers(head, 5))  # Expected Output: ["Daisy", "Mario", "Toad", "Yoshi"]
 ```
 
 ## 6: E-valuate

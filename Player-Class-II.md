@@ -19,18 +19,18 @@
 
 ~~~
 HAPPY CASE
-Input: Player(""Yoshi"", ""Super Blooper"")
+Input: Player("Yoshi", "Super Blooper")
 Output: 
-    - character: ""Yoshi""
-    - kart: ""Super Blooper""
+    - character: "Yoshi"
+    - kart: "Super Blooper"
     - items: []
 Explanation: The properties of the `Player` object are correctly initialized.
 
 EDGE CASE
-Input: Player("""", """")
+Input: Player("", "")
 Output: 
-    - character: """"
-    - kart: """"
+    - character: ""
+    - kart: ""
     - items: []
 Explanation: Even with empty strings as inputs, the properties should be correctly initialized.
 ~~~
@@ -75,9 +75,9 @@ class Player:
         self.items = []
 
 # Example usage
-player_one = Player(""Yoshi"", ""Super Blooper"")
-print(player_one.character)  # Output: ""Yoshi""
-print(player_one.kart)  # Output: ""Super Blooper""
+player_one = Player("Yoshi", "Super Blooper")
+print(player_one.character)  # Output: "Yoshi"
+print(player_one.kart)  # Output: "Super Blooper"
 print(player_one.items)  # Output: []
 ```
 
@@ -85,9 +85,9 @@ print(player_one.items)  # Output: []
 
 > Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 Trace through your code with an input to check for the expected output:
-- Create a Player object with ""Yoshi"" as the character and ""Super Blooper"" as the kart.
-- Verify that the character property is ""Yoshi"".
-- Verify that the kart property is ""Super Blooper"".
+- Create a Player object with "Yoshi" as the character and "Super Blooper" as the kart.
+- Verify that the character property is "Yoshi".
+- Verify that the kart property is "Super Blooper".
 - Verify that the items property is an empty list.
 
 ## 6: E-valuate

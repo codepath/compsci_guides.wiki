@@ -21,13 +21,13 @@
 
 ~~~
 HAPPY CASE
-Input: A linked list with nodes ""Carp"" -> ""Dace"" -> ""Cherry Salmon"", new_fish = ""Rainbow Trout""
-Output: ""Carp -> Dace -> Cherry Salmon -> Rainbow Trout""
-Explanation: The new fish ""Rainbow Trout"" is added to the end of the list.
+Input: A linked list with nodes "Carp" -> "Dace" -> "Cherry Salmon", new_fish = "Rainbow Trout"
+Output: "Carp -> Dace -> Cherry Salmon -> Rainbow Trout"
+Explanation: The new fish "Rainbow Trout" is added to the end of the list.
 
 EDGE CASE
-Input: An empty linked list, new_fish = ""Rainbow Trout""
-Output: ""Rainbow Trout""
+Input: An empty linked list, new_fish = "Rainbow Trout"
+Output: "Rainbow Trout"
 Explanation: The list is empty, so the new fish becomes the head of the list.
 ~~~
     
@@ -75,7 +75,7 @@ class Node:
 def print_linked_list(head):
     current = head
     while current:
-        print(current.fish_name, end="" -> "" if current.next else ""\n"")
+        print(current.fish_name, end=" -> " if current.next else "\n")
         current = current.next
 
 def restock(head, new_fish):
@@ -92,19 +92,19 @@ def restock(head, new_fish):
     return head
 
 # Example Usage:
-fish_list = Node(""Carp"", Node(""Dace"", Node(""Cherry Salmon"")))
-print_linked_list(restock(fish_list, ""Rainbow Trout""))  # Output: ""Carp -> Dace -> Cherry Salmon -> Rainbow Trout""
+fish_list = Node("Carp", Node("Dace", Node("Cherry Salmon")))
+print_linked_list(restock(fish_list, "Rainbow Trout"))  # Output: "Carp -> Dace -> Cherry Salmon -> Rainbow Trout"
 
 empty_list = None
-print_linked_list(restock(empty_list, ""Rainbow Trout""))  # Output: ""Rainbow Trout""
+print_linked_list(restock(empty_list, "Rainbow Trout"))  # Output: "Rainbow Trout"
 ```
 
 ## 5: R-eview
 > Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Initial list: ""Carp"" -> ""Dace"" -> ""Cherry Salmon""
-- After adding ""Rainbow Trout"": ""Carp"" -> ""Dace"" -> ""Cherry Salmon"" -> ""Rainbow Trout""
-- When the list is empty: ""Rainbow Trout""
+- Initial list: "Carp" -> "Dace" -> "Cherry Salmon"
+- After adding "Rainbow Trout": "Carp" -> "Dace" -> "Cherry Salmon" -> "Rainbow Trout"
+- When the list is empty: "Rainbow Trout"
 
 ## 6: E-valuate
 > Evaluate the performance of your algorithm and state any strong/weak or future potential work.

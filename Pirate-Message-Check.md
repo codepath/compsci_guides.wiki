@@ -32,6 +32,6 @@
 ```python
 def can_trust_message(message):
     alphabet_set = set('abcdefghijklmnopqrstuvwxyz')
-    message_set = set(message.replace(" ", ""))
+    message_set = set(message.replace(" ", "))
     return alphabet_set.issubset(message_set)
 ```

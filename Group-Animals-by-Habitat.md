@@ -62,6 +62,6 @@ def group_animals_by_habitat(habitats):
     return result
 
 # Example usage
-print(group_animals_by_habitat(""ababcbacadefegdehijhklij""))  # Output: [9,7,8]
-print(group_animals_by_habitat(""eccbbbbdec""))                # Output: [10]
+print(group_animals_by_habitat("ababcbacadefegdehijhklij"))  # Output: [9,7,8]
+print(group_animals_by_habitat("eccbbbbdec"))                # Output: [10]
 ~~~

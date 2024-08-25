@@ -23,7 +23,7 @@
 
 ~~~
 HAPPY CASE
-Input: node = Node(""Rainbow Road"") in a list where the full sequence is ""Yoshi Falls <-> Moo Moo Farm <-> Rainbow Road <-> DK Mountain""
+Input: node = Node("Rainbow Road") in a list where the full sequence is "Yoshi Falls <-> Moo Moo Farm <-> Rainbow Road <-> DK Mountain"
 Output: 4
 Explanation: The function calculates the length of the entire doubly linked list.
 
@@ -94,10 +94,10 @@ def get_length(node):
 
 Example:
 ```python
-yoshi_falls = Node(""Yoshi Falls"")
-moo_moo_farm = Node(""Moo Moo Farm"")
-rainbow_road = Node(""Rainbow Road"")
-dk_mountain = Node(""DK Mountain"")
+yoshi_falls = Node("Yoshi Falls")
+moo_moo_farm = Node("Moo Moo Farm")
+rainbow_road = Node("Rainbow Road")
+dk_mountain = Node("DK Mountain")
 yoshi_falls.next = moo_moo_farm
 moo_moo_farm.next = rainbow_road
 rainbow_road.next = dk_mountain

@@ -47,7 +47,7 @@ def is_prefix_of_signal(transmission, searchSignal):
     return -1
 
 # Example usage
-print(is_prefix_of_signal(""i love eating burger"", ""burg""))  # Output: 4
-print(is_prefix_of_signal(""this problem is an easy problem"", ""pro""))  # Output: 2
-print(is_prefix_of_signal(""i am tired"", ""you""))  # Output: -1
+print(is_prefix_of_signal("i love eating burger", "burg"))  # Output: 4
+print(is_prefix_of_signal("this problem is an easy problem", "pro"))  # Output: 2
+print(is_prefix_of_signal("i am tired", "you"))  # Output: -1
 ~~~

@@ -75,10 +75,10 @@ To partition a list of nums (matchsticks) into k-buckets (4 sides in our case), 
 
 ```python
 def makesquare(self, nums):
-    """
+    ""
     :type nums: List[int]
     :rtype: bool
-    """
+    ""
     target, rem = divmod(sum(nums), 4)
     if rem:
         return False

@@ -19,13 +19,13 @@
 
 ~~~
 HAPPY CASE
-Input: head = Node(""shake tree"") -> Node(""dig fossils"") -> Node(""catch bugs""), task = ""check turnip prices""
-Output: Node(""check turnip prices"") -> Node(""shake tree"") -> Node(""dig fossils"") -> Node(""catch bugs"")
+Input: head = Node("shake tree") -> Node("dig fossils") -> Node("catch bugs"), task = "check turnip prices"
+Output: Node("check turnip prices") -> Node("shake tree") -> Node("dig fossils") -> Node("catch bugs")
 Explanation: The new task is added to the front of the task list.
 
 EDGE CASE
-Input: head = None, task = ""start new task""
-Output: Node(""start new task"")
+Input: head = None, task = "start new task"
+Output: Node("start new task")
 Explanation: When the initial task list is empty, the new task becomes the head.
 ~~~
     
@@ -68,7 +68,7 @@ class Node:
 def print_linked_list(head):
     current = head
     while current:
-        print(current.value, end="" -> "" if current.next else ""\n"")
+        print(current.value, end=" -> " if current.next else "\n")
         current = current.next
 
 def add_task(head, task):
@@ -86,14 +86,14 @@ def add_task(head, task):
 
 Example:
 ```python
-task_1 = Node(""shake tree"")
-task_2 = Node(""dig fossils"")
-task_3 = Node(""catch bugs"")
+task_1 = Node("shake tree")
+task_2 = Node("dig fossils")
+task_3 = Node("catch bugs")
 task_1.next = task_2
 task_2.next = task_3
 
 # Linked List: shake tree -> dig fossils -> catch bugs
-print_linked_list(add_task(task_1, ""check turnip prices""))
+print_linked_list(add_task(task_1, "check turnip prices"))
 
 Expected Output: check turnip prices -> shake tree -> dig fossils -> catch bugs
 ```

@@ -72,9 +72,9 @@ For Array/Strings, common solution patterns include:
 ```python
 class Solution:
     def sortColors(self, nums: List[int]) -> None:
-        """
+        ""
         Do not return anything, modify nums in-place instead.
-        """
+        ""
         # Create left, middle, and right pointers.
         l, mid, r = 0, 0, len(nums) - 1
 

@@ -50,7 +50,7 @@ def arrange_guest_arrival_order(arrival_pattern):
     return ''.join(guest_order)
 
 # Example usage
-print(arrange_guest_arrival_order(""IDID""))  # Output: ""13254""
-print(arrange_guest_arrival_order(""III""))   # Output: ""1234""
-print(arrange_guest_arrival_order(""DDI""))   # Output: ""3214""
+print(arrange_guest_arrival_order("IDID"))  # Output: "13254"
+print(arrange_guest_arrival_order("III"))   # Output: "1234"
+print(arrange_guest_arrival_order("DDI"))   # Output: "3214"
 ~~~

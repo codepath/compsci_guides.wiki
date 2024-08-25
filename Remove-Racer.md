@@ -23,17 +23,17 @@
 
 ~~~
 HAPPY CASE
-Input: head = Node(""Daisy"") -> Node(""Mario"") -> Node(""Toad"") -> Node(""Mario""), racer = ""Mario""
-Output: head = Node(""Daisy"") -> Node(""Toad"") -> Node(""Mario"")
-Explanation: The first node with value ""Mario"" is removed from the list.
+Input: head = Node("Daisy") -> Node("Mario") -> Node("Toad") -> Node("Mario"), racer = "Mario"
+Output: head = Node("Daisy") -> Node("Toad") -> Node("Mario")
+Explanation: The first node with value "Mario" is removed from the list.
 
 EDGE CASE
-Input: head = Node(""Daisy"") -> Node(""Mario"") -> Node(""Toad""), racer = ""Yoshi""
-Output: head = Node(""Daisy"") -> Node(""Mario"") -> Node(""Toad"")
-Explanation: Since ""Yoshi"" is not found in the list, the original list is returned unchanged.
+Input: head = Node("Daisy") -> Node("Mario") -> Node("Toad"), racer = "Yoshi"
+Output: head = Node("Daisy") -> Node("Mario") -> Node("Toad")
+Explanation: Since "Yoshi" is not found in the list, the original list is returned unchanged.
 
 EDGE CASE
-Input: head = None, racer = ""Mario""
+Input: head = None, racer = "Mario"
 Output: None
 Explanation: When the linked list is empty, the function returns `None`.
 ~~~
@@ -80,7 +80,7 @@ class Node:
 def print_linked_list(head):
     current = head
     while current:
-        print(current.value, end="" -> "" if current.next else ""\n"")
+        print(current.value, end=" -> " if current.next else "\n")
         current = current.next
 
 def remove_racer(head, racer):
@@ -112,15 +112,15 @@ def remove_racer(head, racer):
 
 Example:
 ```python
-head = Node(""Daisy"", Node(""Mario"", Node(""Toad"", Node(""Mario""))))
+head = Node("Daisy", Node("Mario", Node("Toad", Node("Mario"))))
 
 # Linked List: Daisy -> Mario -> Toad -> Mario
-print_linked_list(remove_racer(head, ""Mario""))
-# Expected Output: ""Daisy -> Toad -> Mario""
+print_linked_list(remove_racer(head, "Mario"))
+# Expected Output: "Daisy -> Toad -> Mario"
 
 # Linked List: Daisy -> Toad -> Mario
-print_linked_list(remove_racer(head, ""Yoshi""))
-# Expected Output: ""Daisy -> Toad -> Mario""
+print_linked_list(remove_racer(head, "Yoshi"))
+# Expected Output: "Daisy -> Toad -> Mario"
 ```
 
 ## 6: E-valuate

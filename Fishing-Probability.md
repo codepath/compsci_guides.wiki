@@ -21,12 +21,12 @@
 
 ~~~
 HAPPY CASE
-Input: A linked list with nodes ""Carp"" -> ""Dace"" -> ""Cherry Salmon"", fish_name = ""Dace""
+Input: A linked list with nodes "Carp" -> "Dace" -> "Cherry Salmon", fish_name = "Dace"
 Output: 0.33
-Explanation: The probability of catching ""Dace"" is 1/3, which is 0.33 when rounded down to the nearest hundredth.
+Explanation: The probability of catching "Dace" is 1/3, which is 0.33 when rounded down to the nearest hundredth.
 
 EDGE CASE
-Input: An empty linked list, fish_name = ""Dace""
+Input: An empty linked list, fish_name = "Dace"
 Output: 0.00
 Explanation: There are no fish to catch, so the probability is 0.00.
 ~~~
@@ -79,7 +79,7 @@ class Node:
 def print_linked_list(head):
     current = head
     while current:
-        print(current.fish_name, end="" -> "" if current.next else ""\n"")
+        print(current.fish_name, end=" -> " if current.next else "\n")
         current = current.next
 
 def fish_chances(head, fish_name):
@@ -100,20 +100,20 @@ def fish_chances(head, fish_name):
     return round(probability, 2)
 
 # Example Usage:
-fish_list = Node(""Carp"", Node(""Dace"", Node(""Cherry Salmon"")))
-print(fish_chances(fish_list, ""Dace""))          # Output: 0.33
-print(fish_chances(fish_list, ""Rainbow Trout"")) # Output: 0.00
+fish_list = Node("Carp", Node("Dace", Node("Cherry Salmon")))
+print(fish_chances(fish_list, "Dace"))          # Output: 0.33
+print(fish_chances(fish_list, "Rainbow Trout")) # Output: 0.00
 
 empty_list = None
-print(fish_chances(empty_list, ""Dace""))         # Output: 0.00
+print(fish_chances(empty_list, "Dace"))         # Output: 0.00
 ```
 
 ## 5: R-eview
 > Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Initial list: ""Carp"" -> ""Dace"" -> ""Cherry Salmon""
-- Probability of ""Dace"": 1/3 = 0.33
-- Probability of ""Rainbow Trout"": 0/3 = 0.00
+- Initial list: "Carp" -> "Dace" -> "Cherry Salmon"
+- Probability of "Dace": 1/3 = 0.33
+- Probability of "Rainbow Trout": 0/3 = 0.00
 - When the list is empty: 0.00
 
 ## 6: E-valuate

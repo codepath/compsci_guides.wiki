@@ -26,18 +26,18 @@ In the mystical city of Atlantis, ancient scrolls have been discovered that cont
 
 ~~~
 HAPPY CASE
-Input: ""3[Coral2[Shell]]""
-Output: ""CoralShellShellCoralShellShellCoralShellShell""
-Explanation: The string ""CoralShellShell"" is repeated 3 times.
+Input: "3[Coral2[Shell]]"
+Output: "CoralShellShellCoralShellShellCoralShellShell"
+Explanation: The string "CoralShellShell" is repeated 3 times.
 
-Input: ""2[Poseidon3[Sea]]""
-Output: ""PoseidonSeaSeaSeaPoseidonSeaSeaSea""
-Explanation: The string ""PoseidonSeaSeaSea"" is repeated 2 times.
+Input: "2[Poseidon3[Sea]]"
+Output: "PoseidonSeaSeaSeaPoseidonSeaSeaSea"
+Explanation: The string "PoseidonSeaSeaSea" is repeated 2 times.
 
 EDGE CASE
-Input: ""4[Fish]""
-Output: ""FishFishFishFish""
-Explanation: The string ""Fish"" is repeated 4 times without any nested encoding.
+Input: "4[Fish]"
+Output: "FishFishFishFish"
+Explanation: The string "Fish" is repeated 4 times without any nested encoding.
 ~~~
     
 ## 2: M-atch
@@ -79,7 +79,7 @@ Recursive Approach:
 ```python
 def decode_scroll_recursive(scroll):
     def helper(index):
-        decoded_string = """"
+        decoded_string = ""
         while index < len(scroll):
             if scroll[index].isdigit():
                 # Extract the full number (could be multiple digits)
@@ -111,8 +111,8 @@ def decode_scroll_recursive(scroll):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Trace through the `decode_scroll_recursive` function with the input `""3[Coral2[Shell]]""`. The function should return `""CoralShellShellCoralShellShellCoralShellShell""` after correctly decoding the nested structure.
-- Test the function with edge cases like `""4[Fish]""`. The function should return `""FishFishFishFish""`.
+- Trace through the `decode_scroll_recursive` function with the input `"3[Coral2[Shell]]"`. The function should return `"CoralShellShellCoralShellShellCoralShellShell"` after correctly decoding the nested structure.
+- Test the function with edge cases like `"4[Fish]"`. The function should return `"FishFishFishFish"`.
 
 ## 6: E-valuate
 

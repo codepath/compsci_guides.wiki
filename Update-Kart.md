@@ -21,13 +21,13 @@
 
 ~~~
 HAPPY CASE
-Input: Update player_one's kart to ""Dolphin Dasher""
-Output: ""Yoshi driving the Dolphin Dasher""
+Input: Update player_one's kart to "Dolphin Dasher"
+Output: "Yoshi driving the Dolphin Dasher"
 Explanation: The `kart` attribute of `player_one` is updated successfully, and this change is reflected in the output.
 
 EDGE CASE
 Input: Update kart to an empty string
-Output: ""Yoshi driving the ""
+Output: "Yoshi driving the "
 Explanation: The kart is updated to an empty string, and the output reflects this.
 ~~~
     
@@ -48,7 +48,7 @@ For class attribute update problems, we want to consider the following approache
 
 ~~~
 1) Access `player_one.kart` using dot notation.
-2) Assign the new value ""Dolphin Dasher"" to `player_one.kart`.
+2) Assign the new value "Dolphin Dasher" to `player_one.kart`.
 3) Use the `get_player()` method to verify that the kart has been updated.
 ~~~
 
@@ -62,8 +62,8 @@ For class attribute update problems, we want to consider the following approache
 > **Implement** the code to solve the algorithm.
 
 ```python
-player_one.kart = ""Dolphin Dasher""
-print(player_one.get_player())  # Output: ""Yoshi driving the Dolphin Dasher""
+player_one.kart = "Dolphin Dasher"
+print(player_one.get_player())  # Output: "Yoshi driving the Dolphin Dasher"
 ```
 
 ## 5: R-eview
@@ -71,8 +71,8 @@ print(player_one.get_player())  # Output: ""Yoshi driving the Dolphin Dasher""
 > Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Trace through your code with the following input:
-- player_one.kart = ""Dolphin Dasher""
-- Verify that the output of get_player() is ""Yoshi driving the Dolphin Dasher"".
+- player_one.kart = "Dolphin Dasher"
+- Verify that the output of get_player() is "Yoshi driving the Dolphin Dasher".
 
 ## 6: E-valuate
 

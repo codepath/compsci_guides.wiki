@@ -14,7 +14,7 @@
   - A: A string providing the orbital period and number of moons for the planet, or a message indicating no data is available if the planet is not in the dictionary.
 
 - Q: Are there any constraints on the dictionary values?
-  - A: The dictionary values for each planet contain ""Orbital Period"" and ""Moons"" keys.
+  - A: The dictionary values for each planet contain "Orbital Period" and "Moons" keys.
 
 ## P-lan
 
@@ -24,7 +24,7 @@
 
 ```markdown
 1. Check if `planet_name` is a key in the `planets` dictionary.
-   - If true, extract the ""Orbital Period"" and ""Moons"" from the corresponding value.
+   - If true, extract the "Orbital Period" and "Moons" from the corresponding value.
    - Format and return the string with the planet's details.
 2. If false, return the message indicating no data is available.
 
@@ -36,9 +36,9 @@
 def planet_lookup(planets, planet_name):
     if planet_name in planets:
         planet_info = planets[planet_name]
-        orbital_period = planet_info[""Orbital Period""]
-        moons = planet_info[""Moons""]
-        return f""Planet {planet_name} has an orbital period of {orbital_period} Earth days and has {moons} moons.""
+        orbital_period = planet_info["Orbital Period"]
+        moons = planet_info["Moons"]
+        return f"Planet {planet_name} has an orbital period of {orbital_period} Earth days and has {moons} moons."
     else:
-        return ""Sorry, I have no data on that planet.""
+        return "Sorry, I have no data on that planet."
 ```

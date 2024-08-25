@@ -23,17 +23,17 @@
 
 ~~~
 HAPPY CASE
-Input: head = Node(""Slingshot"") -> Node(""Peaches"") -> Node(""Scarab Beetle""), item = ""Peaches""
-Output: Node(""Slingshot"") -> Node(""Scarab Beetle"")
-Explanation: The node with value ""Peaches"" is removed from the linked list.
+Input: head = Node("Slingshot") -> Node("Peaches") -> Node("Scarab Beetle"), item = "Peaches"
+Output: Node("Slingshot") -> Node("Scarab Beetle")
+Explanation: The node with value "Peaches" is removed from the linked list.
 
 EDGE CASE
-Input: head = Node(""Slingshot"") -> Node(""Peaches"") -> Node(""Scarab Beetle""), item = ""Triceratops Torso""
-Output: Node(""Slingshot"") -> Node(""Peaches"") -> Node(""Scarab Beetle"")
+Input: head = Node("Slingshot") -> Node("Peaches") -> Node("Scarab Beetle"), item = "Triceratops Torso"
+Output: Node("Slingshot") -> Node("Peaches") -> Node("Scarab Beetle")
 Explanation: The item is not found, so the list remains unchanged.
 
 EDGE CASE
-Input: head = None, item = ""Peaches""
+Input: head = None, item = "Peaches"
 Output: None
 Explanation: The linked list is empty, so the function returns None.
 ~~~
@@ -80,7 +80,7 @@ class Node:
 def print_linked_list(head):
     current = head
     while current:
-        print(current.value, end="" -> "" if current.next else ""\n"")
+        print(current.value, end=" -> " if current.next else "\n")
         current = current.next
 
 def delete_item(head, item):
@@ -113,18 +113,18 @@ def delete_item(head, item):
 
 Example:
 ```python
-slingshot = Node(""Slingshot"")
-peaches = Node(""Peaches"")
-beetle = Node(""Scarab Beetle"")
+slingshot = Node("Slingshot")
+peaches = Node("Peaches")
+beetle = Node("Scarab Beetle")
 slingshot.next = peaches
 peaches.next = beetle
 
 # Linked List: slingshot -> peaches -> beetle
-print_linked_list(delete_item(slingshot, ""Peaches""))
+print_linked_list(delete_item(slingshot, "Peaches"))
 # Expected Output: slingshot -> beetle
 
 # Linked List: slingshot -> beetle
-print_linked_list(delete_item(slingshot, ""Triceratops Torso""))
+print_linked_list(delete_item(slingshot, "Triceratops Torso"))
 # Expected Output: slingshot -> beetle
 ```
 

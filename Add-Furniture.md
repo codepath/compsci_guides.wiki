@@ -21,25 +21,25 @@
     - Validate the input `item_name` and add it to the `furniture` attribute if valid.
 
 - What constitutes a valid item name?
-    - It must be one of the following: `""acoustic guitar""`, `""ironwood kitchenette""`, `""rattan armchair""`, `""kotatsu""`, `""cacao tree""`.
+    - It must be one of the following: `"acoustic guitar"`, `"ironwood kitchenette"`, `"rattan armchair"`, `"kotatsu"`, `"cacao tree"`.
 
 ~~~
 HAPPY CASE
 Input: 
-alice = Villager(""Alice"", ""Koala"", ""guvnor"")
-alice.add_item(""acoustic guitar"")
+alice = Villager("Alice", "Koala", "guvnor")
+alice.add_item("acoustic guitar")
 print(alice.furniture)
 
 Output: 
-[""acoustic guitar""]
+["acoustic guitar"]
 
 Explanation: 
 The `item_name` is valid, so it is added to the `furniture` attribute of `alice`.
 
 EDGE CASE
 Input: 
-alice = Villager(""Alice"", ""Koala"", ""guvnor"")
-alice.add_item(""nintendo switch"")
+alice = Villager("Alice", "Koala", "guvnor")
+alice.add_item("nintendo switch")
 print(alice.furniture)
 
 Output: 
@@ -69,7 +69,7 @@ For Object-Oriented Programming problems, we want to consider the following appr
 1) Define the `add_item` method in the `Villager` class.
 2) Implement validation to check if `item_name` is in the list of valid items.
 3) If valid, add `item_name` to the `furniture` attribute.
-4) If invalid, print ""Invalid item"".
+4) If invalid, print "Invalid item".
 ~~~
 
 **⚠️ Common Mistakes**
@@ -91,11 +91,11 @@ class Villager:
         self.furniture = []
 
     def add_item(self, item_name):
-        valid_items = [""acoustic guitar"", ""ironwood kitchenette"", ""rattan armchair"", ""kotatsu"", ""cacao tree""]
+        valid_items = ["acoustic guitar", "ironwood kitchenette", "rattan armchair", "kotatsu", "cacao tree"]
         if item_name in valid_items:
             self.furniture.append(item_name)
         else:
-            print(""Invalid item"")
+            print("Invalid item")
 ~~~
  
 ## 5: R-eview

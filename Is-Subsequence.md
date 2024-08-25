@@ -37,7 +37,7 @@ Input: s = "axc", t = "ahbgdc"
 Output: false
 
 EDGE CASE
-Input: "", ""
+Input: ", "
 Output: true
 ```   
     

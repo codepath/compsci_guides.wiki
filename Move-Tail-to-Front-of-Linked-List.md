@@ -23,13 +23,13 @@
 
 ~~~
 HAPPY CASE
-Input: head = Node(""Daisy"") -> Node(""Mario"") -> Node(""Toad"") -> Node(""Peach"")
-Output: Node(""Peach"") -> Node(""Daisy"") -> Node(""Mario"") -> Node(""Toad"")
-Explanation: The tail of the linked list ""Peach"" is moved to the front.
+Input: head = Node("Daisy") -> Node("Mario") -> Node("Toad") -> Node("Peach")
+Output: Node("Peach") -> Node("Daisy") -> Node("Mario") -> Node("Toad")
+Explanation: The tail of the linked list "Peach" is moved to the front.
 
 EDGE CASE
-Input: head = Node(""Daisy"")
-Output: Node(""Daisy"")
+Input: head = Node("Daisy")
+Output: Node("Daisy")
 Explanation: When the linked list has only one node, it remains unchanged.
 
 EDGE CASE
@@ -82,7 +82,7 @@ class Node:
 def print_linked_list(head):
     current = head
     while current:
-        print(current.value, end="" -> "" if current.next else ""\n"")
+        print(current.value, end=" -> " if current.next else "\n")
         current = current.next
 
 def tail_to_head(head):
@@ -115,7 +115,7 @@ def tail_to_head(head):
 
 Example:
 ```python
-head = Node(""Daisy"", Node(""Mario"", Node(""Toad"", Node(""Peach""))))
+head = Node("Daisy", Node("Mario", Node("Toad", Node("Peach"))))
 # Linked List: Daisy -> Mario -> Toad -> Peach
 print_linked_list(tail_to_head(head))
 # Expected Output: Peach -> Daisy -> Mario -> Toad

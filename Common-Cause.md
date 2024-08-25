@@ -18,17 +18,17 @@
 
 ```
 HAPPY CASE
-Input: lst1 = [""super strength"", ""super speed"", ""x-ray vision""], lst2 = [""super speed"", ""time travel"", ""dimensional travel""]
-Expected Output: [""super speed""]
+Input: lst1 = ["super strength", "super speed", "x-ray vision"], lst2 = ["super speed", "time travel", "dimensional travel"]
+Expected Output: ["super speed"]
 
-Input: lst1 = [""apple"", ""banana"", ""cherry""], lst2 = [""banana"", ""cherry"", ""date""]
-Expected Output: [""banana"", ""cherry""]
+Input: lst1 = ["apple", "banana", "cherry"], lst2 = ["banana", "cherry", "date"]
+Expected Output: ["banana", "cherry"]
 
 EDGE CASE
-Input: lst1 = [""super strength"", ""super speed"", ""x-ray vision""], lst2 = [""martial arts"", ""stealth"", ""master detective""]
+Input: lst1 = ["super strength", "super speed", "x-ray vision"], lst2 = ["martial arts", "stealth", "master detective"]
 Expected Output: []
 
-Input: lst1 = [], lst2 = [""time travel""]
+Input: lst1 = [], lst2 = ["time travel"]
 Expected Output: []
 ```
     

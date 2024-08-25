@@ -10,7 +10,7 @@
   - A: The output is an integer representing the total power score of the magical item chain.
 - Q: What are the rules for calculating the score?
   - A: 
-    - The symbol `""()""` represents a basic magical item with a power score of 1.
+    - The symbol `"()"` represents a basic magical item with a power score of 1.
     - A chain `AB`, where `A` and `B` are balanced chains, has a total power score of `A + B`.
     - A chain `(A)`, where `A` is a balanced chain, has a power score of `2 * A`.
 
@@ -54,7 +54,7 @@ def score_of_mystical_market_chains(chain):
     return stack.pop()  # The final result is the only element left in the stack
 
 # Example usage
-print(score_of_mystical_market_chains(""()""))  # Output: 1
-print(score_of_mystical_market_chains(""(())""))  # Output: 2
-print(score_of_mystical_market_chains(""()()""))  # Output: 2
+print(score_of_mystical_market_chains("()"))  # Output: 1
+print(score_of_mystical_market_chains("(())"))  # Output: 2
+print(score_of_mystical_market_chains("()()"))  # Output: 2
 ~~~

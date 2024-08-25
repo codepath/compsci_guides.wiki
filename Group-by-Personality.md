@@ -25,30 +25,30 @@
 ~~~
 HAPPY CASE
 Input: 
-isabelle = Villager(""Isabelle"", ""Dog"", ""Normal"", ""what's up?"")
-bob = Villager(""Bob"", ""Cat"", ""Lazy"", ""pthhhpth"")
-stitches = Villager(""Stitches"", ""Cub"", ""Lazy"", ""stuffin'"")
+isabelle = Villager("Isabelle", "Dog", "Normal", "what's up?")
+bob = Villager("Bob", "Cat", "Lazy", "pthhhpth")
+stitches = Villager("Stitches", "Cub", "Lazy", "stuffin'")
 townies = [isabelle, bob, stitches]
-personality_type = ""Lazy""
+personality_type = "Lazy"
 result = of_personality_type(townies, personality_type)
 
 Output: 
-[""Bob"", ""Stitches""]
+["Bob", "Stitches"]
 
 Explanation: 
-The function iterates through the `townies` list and collects names of villagers with the ""Lazy"" personality.
+The function iterates through the `townies` list and collects names of villagers with the "Lazy" personality.
 
 EDGE CASE
 Input: 
 townies = [isabelle, bob, stitches]
-personality_type = ""Cranky""
+personality_type = "Cranky"
 result = of_personality_type(townies, personality_type)
 
 Output: 
 []
 
 Explanation: 
-No villagers have the ""Cranky"" personality, so the function returns an empty list.
+No villagers have the "Cranky" personality, so the function returns an empty list.
 ~~~
     
 ## 2: M-atch

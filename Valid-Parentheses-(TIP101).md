@@ -20,27 +20,27 @@
 
 ```
 HAPPY CASE 1
-Input: s = ""()""
+Input: s = "()"
 Output: True
 Explanation: The input string has properly matched and ordered brackets.
 
 HAPPY CASE 2
-Input: s = ""()[]{}""
+Input: s = "()[]{}"
 Output: True
 Explanation: The input string has properly matched and ordered brackets of different types.
 
 HAPPY CASE 3
-Input: s = ""(]""
+Input: s = "(]"
 Output: False
 Explanation: The input string has mismatched brackets.
 
 HAPPY CASE 4
-Input: s = ""([)]""
+Input: s = "([)]"
 Output: False
 Explanation: The input string has brackets that are not closed in the correct order.
 
 EDGE CASE
-Input: s = """"
+Input: s = ""
 Output: True
 Explanation: An empty string is considered valid.
 ```
@@ -103,7 +103,7 @@ def is_valid(s):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Trace through your code with an input to check for the expected output.
-- Example: Trace with s = ""([)]""
+- Example: Trace with s = "([)]"
     - Stack becomes ['(']
     - Stack becomes ['(', '[']
     - Pop '[' from stack and compare with ')', mismatch, return False

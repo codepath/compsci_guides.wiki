@@ -46,7 +46,7 @@ def get_winner(votes):
 
     # Step 3: Find the suggestion with the highest count
     max_votes = 0
-    winner = ""
+    winner = "
     for suggestion, count in vote_count.items():
         if count > max_votes:
             max_votes = count

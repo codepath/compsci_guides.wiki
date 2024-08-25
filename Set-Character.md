@@ -25,26 +25,26 @@
 ~~~
 HAPPY CASE
 Input: 
-bones = Villager(""Bones"", ""Dog"", ""Lazy"", ""yip yip"")
-bones.set_catchphrase(""soar high"")
-print(bones.greet_player(""Samia""))
+bones = Villager("Bones", "Dog", "Lazy", "yip yip")
+bones.set_catchphrase("soar high")
+print(bones.greet_player("Samia"))
 
 Output: 
 Catchphrase updated
-""Bones: Hey there, Samia! How's it going, soar high?""
+"Bones: Hey there, Samia! How's it going, soar high?"
 
 Explanation: 
-The `catchphrase` attribute of `bones` is successfully updated to `""soar high""`, and the `greet_player` method returns the expected greeting.
+The `catchphrase` attribute of `bones` is successfully updated to `"soar high"`, and the `greet_player` method returns the expected greeting.
 
 EDGE CASE
 Input: 
-bones = Villager(""Bones"", ""Dog"", ""Lazy"", ""yip yip"")
-bones.set_catchphrase(""#?!"")
-print(bones.greet_player(""Samia""))
+bones = Villager("Bones", "Dog", "Lazy", "yip yip")
+bones.set_catchphrase("#?!")
+print(bones.greet_player("Samia"))
 
 Output: 
 Invalid catchphrase
-""Bones: Hey there, Samia! How's it going, yip yip?""
+"Bones: Hey there, Samia! How's it going, yip yip?"
 
 Explanation: 
 The `catchphrase` attribute of `bones` is not updated because the input is invalid, and the `greet_player` method reflects the original catchphrase.
@@ -69,8 +69,8 @@ For Object-Oriented Programming problems, we want to consider the following appr
 1) Define the `set_catchphrase` method in the `Villager` class.
 2) Implement validation to check if `new_catchphrase` is less than 20 characters long.
 3) Check if all characters in `new_catchphrase` are alphabetic or whitespace.
-4) If valid, update the `catchphrase` attribute and print ""Catchphrase updated"".
-5) If invalid, print ""Invalid catchphrase"".
+4) If valid, update the `catchphrase` attribute and print "Catchphrase updated".
+5) If invalid, print "Invalid catchphrase".
 ~~~
 
 **⚠️ Common Mistakes**
@@ -96,12 +96,12 @@ class Villager:
         if len(new_catchphrase) < 20:
             for c in new_catchphrase:
                 if not (c.isalpha() or c.isspace()):
-                    print(""Invalid catchphrase"")
+                    print("Invalid catchphrase")
                     return
             self.catchphrase = new_catchphrase
-            print(""Catchphrase updated"")
+            print("Catchphrase updated")
         else:
-            print(""Invalid catchphrase"")
+            print("Invalid catchphrase")
 ~~~
  
 ## 5: R-eview

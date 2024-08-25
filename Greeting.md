@@ -25,7 +25,7 @@ Input: "Winnie the Pooh"
 Expected Output: Welcome to The Hundred Acre Wood Winnie the Pooh! My name is Christopher Robin.
 
 EDGE CASE
-Input: "" (empty string)
+Input: " (empty string)
 Expected Output: Welcome to The Hundred Acre Wood ! My name is Christopher Robin.
 ```
     

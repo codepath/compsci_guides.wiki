@@ -25,13 +25,13 @@ You're working at a deli, and need to count the layers of a sandwich to make sur
 
 ~~~
 HAPPY CASE
-Input: [""bread"", [""lettuce"", [""tomato"", [""bread""]]]]
+Input: ["bread", ["lettuce", ["tomato", ["bread"]]]]
 Output: 4
-Explanation: The sandwich has four layers: ""bread"", ""lettuce"", ""tomato"", and another ""bread"".
+Explanation: The sandwich has four layers: "bread", "lettuce", "tomato", and another "bread".
 
-Input: [""bread"", [""cheese"", [""ham"", [""mustard"", [""bread""]]]]]
+Input: ["bread", ["cheese", ["ham", ["mustard", ["bread"]]]]]
 Output: 5
-Explanation: The sandwich has five layers: ""bread"", ""cheese"", ""ham"", ""mustard"", and another ""bread"".
+Explanation: The sandwich has five layers: "bread", "cheese", "ham", "mustard", and another "bread".
 
 EDGE CASE
 Input: []
@@ -80,7 +80,7 @@ def count_layers(sandwich):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Trace through the `count_layers` function with the input `[""bread"", [""lettuce"", [""tomato"", [""bread""]]]]`. The function should return 4 after recursively counting each nested list.
+- Trace through the `count_layers` function with the input `["bread", ["lettuce", ["tomato", ["bread"]]]]`. The function should return 4 after recursively counting each nested list.
 - Test the function with an edge case like `[]`. The function should return 0, correctly identifying that there are no layers.
 
 ## 6: E-valuate

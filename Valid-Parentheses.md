@@ -70,7 +70,7 @@ For brackets problems, we want to consider the following approaches:
 ```python
 class Solution:
     def isValid(self, s):
-        if s == "":
+        if s == ":
             return True
 
         # Create a Stack which will store the brackets.

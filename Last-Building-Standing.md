@@ -55,7 +55,7 @@ Explanation: With only one building, it remains standing.
 
 For **Finding the Last Building Standing**, we want to consider the following approaches:
 
-- **Recursive Elimination**: This problem is a variation of the well-known ""Josephus problem,"" where recursive elimination is used to determine the last remaining element in a circle.
+- **Recursive Elimination**: This problem is a variation of the well-known "Josephus problem," where recursive elimination is used to determine the last remaining element in a circle.
 
 ## 3: P-lan
 

@@ -32,7 +32,7 @@ def remove_vowels(s):
     # Define the vowels to remove
     vowels = "aeiouAEIOU"
     # Initialize an empty string to build the result
-    result = ""
+    result = "
     # Iterate through each character in the input string
     for char in s:
         # If the character is not a vowel, add it to the result string

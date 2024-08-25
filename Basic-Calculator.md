@@ -199,7 +199,7 @@ public class Solution {
             }
         }
         
-        if (!curNum.equals("")) {
+        if (!curNum.equals(")) {
             runningResult += (curOp == '-') ? -Integer.parseInt(curNum) : Integer.parseInt(curNum);
         }
         

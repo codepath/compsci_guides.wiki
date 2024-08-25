@@ -57,9 +57,9 @@ This problem involves navigating through a binary search tree (BST) to find the 
 
 ```python
 def inorder_predecessor(root, current):
-    """
+    ""
     Find the in-order predecessor of a given node in a BST.
-    """
+    ""
     predecessor = None
     while root:
         if current.val > root.val:
@@ -74,9 +74,9 @@ def inorder_predecessor(root, current):
     return predecessor
 
 def find_rightmost(node):
-    """
+    ""
     Find the rightmost (largest) node starting from the given node.
-    """
+    ""
     while node.right:
         node = node.right
     return node

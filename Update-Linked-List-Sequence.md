@@ -21,13 +21,13 @@
 
 ~~~
 HAPPY CASE
-Input: head = Node(""Shy Guy"") -> Node(""Diddy Kong"") -> Node(""Dry Bones"")
-Output: Node(""Shy Guy"") -> Node(""Link"") -> Node(""Diddy Kong"") -> Node(""Toad"") -> Node(""Dry Bones"")
-Explanation: The nodes ""Link"" and ""Toad"" are correctly inserted in the list.
+Input: head = Node("Shy Guy") -> Node("Diddy Kong") -> Node("Dry Bones")
+Output: Node("Shy Guy") -> Node("Link") -> Node("Diddy Kong") -> Node("Toad") -> Node("Dry Bones")
+Explanation: The nodes "Link" and "Toad" are correctly inserted in the list.
 
 EDGE CASE
-Input: head = Node(""Shy Guy"")
-Output: Node(""Shy Guy"")
+Input: head = Node("Shy Guy")
+Output: Node("Shy Guy")
 Explanation: The list contains only one node, and no new nodes are added.
 ~~~
     
@@ -47,9 +47,9 @@ For Linked List problems, we want to consider the following approaches:
 **General Idea:** Insert new nodes into the existing linked list by updating the `next` pointers of the relevant nodes.
 
 ~~~
-1) Create the new nodes ""Link"" and ""Toad"".
-2) Update the `next` pointer of the node ""Shy Guy"" to point to ""Link"", and update the `next` pointer of ""Link"" to point to ""Diddy Kong"".
-3) Update the `next` pointer of the node ""Diddy Kong"" to point to ""Toad"", and update the `next` pointer of ""Toad"" to point to ""Dry Bones"".
+1) Create the new nodes "Link" and "Toad".
+2) Update the `next` pointer of the node "Shy Guy" to point to "Link", and update the `next` pointer of "Link" to point to "Diddy Kong".
+3) Update the `next` pointer of the node "Diddy Kong" to point to "Toad", and update the `next` pointer of "Toad" to point to "Dry Bones".
 4) Print the linked list to verify the order.
 ~~~
 
@@ -72,18 +72,18 @@ class Node:
 def print_linked_list(head):
     current = head
     while current:
-        print(current.value, end="" -> "" if current.next else ""\n"")
+        print(current.value, end=" -> " if current.next else "\n")
         current = current.next
 
-shy_guy = Node(""Shy Guy"")
-diddy_kong = Node(""Diddy Kong"")
-dry_bones = Node(""Dry Bones"")
+shy_guy = Node("Shy Guy")
+diddy_kong = Node("Diddy Kong")
+dry_bones = Node("Dry Bones")
 shy_guy.next = diddy_kong
 diddy_kong.next = dry_bones
 
 # Add code to update the list here
-link = Node(""Link"")
-toad = Node(""Toad"")
+link = Node("Link")
+toad = Node("Toad")
 
 # Insert Link after Shy Guy
 link.next = shy_guy.next
@@ -102,9 +102,9 @@ diddy_kong.next = toad
 
 Example:
 ```python
-print(""Current List:"")
+print("Current List:")
 print_linked_list(shy_guy)
-# Expected Output: ""Shy Guy -> Link -> Diddy Kong -> Toad -> Dry Bones""
+# Expected Output: "Shy Guy -> Link -> Diddy Kong -> Toad -> Dry Bones"
 ```
 
 ## 6: E-valuate

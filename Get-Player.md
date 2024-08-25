@@ -19,13 +19,13 @@
 
 ~~~
 HAPPY CASE
-Input: Create Player with ""Yoshi"" and ""Super Blooper"", another with ""Bowser"" and ""Pirahna Prowler""
-Output: ""Match: Yoshi driving the Super Blooper vs Bowser driving the Pirahna Prowler""
+Input: Create Player with "Yoshi" and "Super Blooper", another with "Bowser" and "Pirahna Prowler"
+Output: "Match: Yoshi driving the Super Blooper vs Bowser driving the Pirahna Prowler"
 Explanation: The `get_player()` method correctly formats the details of each player, and these details are used in the final print statement.
 
 EDGE CASE
 Input: Create Player with empty strings for character and kart
-Output: ""Match:  driving the  vs  driving the ""
+Output: "Match:  driving the  vs  driving the "
 Explanation: The `get_player()` method handles cases with empty strings gracefully, producing an empty output for character and kart.
 ~~~
     
@@ -46,8 +46,8 @@ For class method problems, we want to consider the following approaches:
 
 ~~~
 1) Define the `get_player()` method within the `Player` class.
-2) Inside `get_player()`, use an f-string to format the output as ""<character> driving the <kart>"".
-3) Create a new instance `player_two` with ""Bowser"" as the character and ""Pirahna Prowler"" as the kart.
+2) Inside `get_player()`, use an f-string to format the output as "<character> driving the <kart>".
+3) Create a new instance `player_two` with "Bowser" as the character and "Pirahna Prowler" as the kart.
 4) Use the `get_player()` method for both `player_one` and `player_two` to print the match statement.
 ~~~
 
@@ -68,10 +68,10 @@ class Player():
         self.items = []
 
         def get_player(self):
-                return f""{self.character} driving the {self.kart}""
+                return f"{self.character} driving the {self.kart}"
 
-player_two = Player(""Bowser"", ""Pirahna Prowler"")
-print(f""Match: {player_one.get_player()} vs {player_two.get_player()}"")
+player_two = Player("Bowser", "Pirahna Prowler")
+print(f"Match: {player_one.get_player()} vs {player_two.get_player()}")
 ```
 
 ## 5: R-eview
@@ -79,9 +79,9 @@ print(f""Match: {player_one.get_player()} vs {player_two.get_player()}"")
 > Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Trace through your code with the following input:
-- player_one = Player(""Yoshi"", ""Super Blooper"")
-- player_two = Player(""Bowser"", ""Pirahna Prowler"")
-- Verify that the output is ""Match: Yoshi driving the Super Blooper vs Bowser driving the Pirahna Prowler"".
+- player_one = Player("Yoshi", "Super Blooper")
+- player_two = Player("Bowser", "Pirahna Prowler")
+- Verify that the output is "Match: Yoshi driving the Super Blooper vs Bowser driving the Pirahna Prowler".
 
 ## 6: E-valuate
 

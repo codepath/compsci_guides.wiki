@@ -31,25 +31,25 @@
 
 -The function `hulk_smash()` should take an integer `n` and return a 1-indexed string array `answer` where:
 
-`answer[i] == ""HulkSmash""` if `i` is divisible by 3 and 5.
-`answer[i] == ""Hulk""` if `i` is divisible by 3.
-`answer[i] == ""Smash""` if `i` is divisible by 5.
+`answer[i] == "HulkSmash"` if `i` is divisible by 3 and 5.
+`answer[i] == "Hulk"` if `i` is divisible by 3.
+`answer[i] == "Smash"` if `i` is divisible by 5.
 `answer[i] == i (as a string)` if none of the above conditions are true.
 
 ```
 HAPPY CASE
 Input: 3
-Expected Output: [""1"", ""2"", ""Hulk""]
+Expected Output: ["1", "2", "Hulk"]
 
 Input: 5
-Expected Output: [""1"", ""2"", ""Hulk"", ""4"", ""Smash""]
+Expected Output: ["1", "2", "Hulk", "4", "Smash"]
 
 Input: 15
-Expected Output: [""1"", ""2"", ""Hulk"", ""4"", ""Smash"", ""Hulk"", ""7"", ""8"", ""Hulk"", ""Smash"", ""11"", ""Hulk"", ""13"", ""14"", ""HulkSmash""]
+Expected Output: ["1", "2", "Hulk", "4", "Smash", "Hulk", "7", "8", "Hulk", "Smash", "11", "Hulk", "13", "14", "HulkSmash"]
 
 EDGE CASE
 Input: 1
-Expected Output: [""1""]
+Expected Output: ["1"]
 
 Input: 0
 Expected Output: []
@@ -64,9 +64,9 @@ Expected Output: []
 ```markdown
 1. Initialize an empty list `answer`.
 2. Iterate through the range from 1 to `n` (inclusive).
-    a. If the current number is divisible by 3 and 5, append ""HulkSmash"" to `answer`.
-    b. If the current number is divisible by 3, append ""Hulk"" to `answer`.
-    c. If the current number is divisible by 5, append ""Smash"" to `answer`.
+    a. If the current number is divisible by 3 and 5, append "HulkSmash" to `answer`.
+    b. If the current number is divisible by 3, append "Hulk" to `answer`.
+    c. If the current number is divisible by 5, append "Smash" to `answer`.
     d. If none of the above conditions are true, append the current number (as a string) to `answer`.
 3. Return `answer`.
 ```
@@ -86,11 +86,11 @@ def hulk_smash(n):
     
     for i in range(1, n + 1):
         if i % 3 == 0 and i % 5 == 0:
-            answer.append(""HulkSmash"")
+            answer.append("HulkSmash")
         elif i % 3 == 0:
-            answer.append(""Hulk"")
+            answer.append("Hulk")
         elif i % 5 == 0:
-            answer.append(""Smash"")
+            answer.append("Smash")
         else:
             answer.append(str(i))
     

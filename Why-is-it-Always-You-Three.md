@@ -17,7 +17,7 @@
 - What does the problem ask for?
     - The problem asks to create a linked list using a single assignment statement.
 - What should the structure of the linked list look like?
-    - The linked list should contain three nodes: ""Harry"", ""Ron"", and ""Hermione"", linked in that order.
+    - The linked list should contain three nodes: "Harry", "Ron", and "Hermione", linked in that order.
 
 ~~~
 HAPPY CASE
@@ -46,9 +46,9 @@ For **Linked List** problems involving **Constructor Nesting**, we want to consi
 **General Idea:** We will use the `Node` constructor to create the linked list. By nesting the constructors, the linked list will be created in a single assignment statement.
 
 ~~~
-1) Create the last node first: Node(""Hermione"")
-2) Use this node as the `next` for the second node: Node(""Ron"", Node(""Hermione""))
-3) Finally, use the second node as the `next` for the first node: Node(""Harry"", Node(""Ron"", Node(""Hermione"")))
+1) Create the last node first: Node("Hermione")
+2) Use this node as the `next` for the second node: Node("Ron", Node("Hermione"))
+3) Finally, use the second node as the `next` for the first node: Node("Harry", Node("Ron", Node("Hermione")))
 ~~~
 
 ## 4: I-mplement
@@ -62,14 +62,14 @@ class Node:
         self.next = next
 
 # Single assignment statement to create the linked list
-head = Node(""Harry"", Node(""Ron"", Node(""Hermione"")))
+head = Node("Harry", Node("Ron", Node("Hermione")))
 ~~~
 
 ## 5: R-eview
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- **Example**: Call `print_linked_list(head)` to verify that the linked list outputs as expected: ""Harry -> Ron -> Hermione"".
+- **Example**: Call `print_linked_list(head)` to verify that the linked list outputs as expected: "Harry -> Ron -> Hermione".
 
 ## 6: E-valuate
 

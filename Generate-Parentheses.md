@@ -32,7 +32,7 @@ Output: ["()"]
 
 EDGE CASE 
 Input: n = 0
-Output:  [""]
+Output:  ["]
 ```   
     
 ## 2: M-atch
@@ -71,10 +71,10 @@ From the problem's description, recursion seems like the way to go. However, thi
 ```python
 class Solution:
     def generateParenthesis(self, n):
-        """
+        ""
         :type n: int
         :rtype: List[str]
-        """
+        ""
         OPEN = '('
         CLOSE = ')'
         
@@ -103,7 +103,7 @@ class Solution:
 class Solution {
     public List<String> generateParenthesis(int n) {
         List<String> result = new ArrayList<String>();
-        generateParenthesis(n, n, result, "");
+        generateParenthesis(n, n, result, ");
         return result;
     }
     private void generateParenthesis(int left, int right, List<String> result, 

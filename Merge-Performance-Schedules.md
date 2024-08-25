@@ -59,7 +59,7 @@ def merge_schedules(schedule1, schedule2):
     return ''.join(merged_schedule)
 
 # Example usage
-print(merge_schedules(""abc"", ""pqr""))  # Output: ""apbqcr""
-print(merge_schedules(""ab"", ""pqrs""))  # Output: ""apbqrs""
-print(merge_schedules(""abcd"", ""pq""))  # Output: ""apbqcd""
+print(merge_schedules("abc", "pqr"))  # Output: "apbqcr"
+print(merge_schedules("ab", "pqrs"))  # Output: "apbqrs"
+print(merge_schedules("abcd", "pq"))  # Output: "apbqcd"
 ~~~

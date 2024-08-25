@@ -5,9 +5,9 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Q: What is the input to the problem?
-  - A: The input is a string `votes` where each character represents a volunteer's group affiliation: 'C' for ""Cat Lovers"" and 'D' for ""Dog Lovers"".
+  - A: The input is a string `votes` where each character represents a volunteer's group affiliation: 'C' for "Cat Lovers" and 'D' for "Dog Lovers".
 - Q: What is the output?
-  - A: The output is the name of the group (""Cat Lovers"" or ""Dog Lovers"") that will ultimately announce victory and decide which pet receives extra treats.
+  - A: The output is the name of the group ("Cat Lovers" or "Dog Lovers") that will ultimately announce victory and decide which pet receives extra treats.
 - Q: What rules govern the voting process?
   - A: In each round, volunteers can ban an opposing group member's vote or announce victory if all remaining voters are from the same group.
 
@@ -15,7 +15,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Use two queues to simulate the voting rounds. One queue tracks the positions of the ""Cat Lovers"" and the other for ""Dog Lovers"". In each round, compare the front of each queue. The volunteer whose position comes earlier in the string gets to ban the other, and the loser is delayed by adding their index plus the length of the string to the end of the queue.
+**General Idea:** Use two queues to simulate the voting rounds. One queue tracks the positions of the "Cat Lovers" and the other for "Dog Lovers". In each round, compare the front of each queue. The volunteer whose position comes earlier in the string gets to ban the other, and the loser is delayed by adding their index plus the length of the string to the end of the queue.
 
 ```markdown
 1. Initialize two queues, `cat_queue` and `dog_queue`, to hold the indices of the 'C' and 'D' volunteers, respectively.
@@ -24,7 +24,7 @@
    1. Compare the front positions of both queues.
    2. The volunteer whose position is earlier bans the other (i.e., removes them from the queue).
    3. The winner of this round re-enters the queue at a position that simulates moving to the end of the voting sequence (index + len(votes)).
-4. If `cat_queue` is empty, return ""Dog Lovers""; if `dog_queue` is empty, return ""Cat Lovers"".
+4. If `cat_queue` is empty, return "Dog Lovers"; if `dog_queue` is empty, return "Cat Lovers".
 ```
 
 **⚠️ Common Mistakes**
@@ -61,10 +61,10 @@ def predictAdoption_victory(votes):
             dog_queue.append(dog_index + len(votes))
     
     # Determine the winner
-    return ""Cat Lovers"" if cat_queue else ""Dog Lovers""
+    return "Cat Lovers" if cat_queue else "Dog Lovers"
 
 # Example usage
-print(predictAdoption_victory(""CD""))    # Output: ""Cat Lovers""
-print(predictAdoption_victory(""CDD""))   # Output: ""Dog Lovers""
+print(predictAdoption_victory("CD"))    # Output: "Cat Lovers"
+print(predictAdoption_victory("CDD"))   # Output: "Dog Lovers"
 ~~~
 ```

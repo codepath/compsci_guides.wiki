@@ -2,7 +2,7 @@
 
 ## Problem 7: Counting Vibranium Deposits
 
-In Wakanda, vibranium is the most precious resource, and it is found in several deposits. Each deposit is represented by a character in a string (e.g., `""V""` for vibranium, `""G""` for gold, etc.)
+In Wakanda, vibranium is the most precious resource, and it is found in several deposits. Each deposit is represented by a character in a string (e.g., `"V"` for vibranium, `"G"` for gold, etc.)
 
 Given a string `resources`, write a recursive function `count_deposits()` that returns the total number of distinct *vibranium* deposits in `resources`.
 
@@ -27,20 +27,20 @@ Given a string `resources`, write a recursive function `count_deposits()` that r
 
 ~~~
 HAPPY CASE
-Input: ""VVVVV""
+Input: "VVVVV"
 Output: 5
 Explanation: There are five 'V' characters in the string.
 
-Input: ""VXVYGA""
+Input: "VXVYGA"
 Output: 2
 Explanation: There are two 'V' characters in the string.
 
 EDGE CASE
-Input: """"
+Input: ""
 Output: 0
 Explanation: The string is empty, so the count is 0.
 
-Input: ""GXGXA""
+Input: "GXGXA"
 Output: 0
 Explanation: There are no 'V' characters in the string.
 ~~~
@@ -91,8 +91,8 @@ def count_deposits(resources):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Trace through the `count_deposits` function with the input `""VVVVV""`. The function should return 5 after five recursive calls.
-- Trace through the function with the input `""VXVYGA""`. The function should return 2 after recursively counting the 'V' characters.
+- Trace through the `count_deposits` function with the input `"VVVVV"`. The function should return 5 after five recursive calls.
+- Trace through the function with the input `"VXVYGA"`. The function should return 2 after recursively counting the 'V' characters.
 
 ## 6: E-valuate
 

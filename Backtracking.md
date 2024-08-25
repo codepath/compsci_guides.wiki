@@ -40,10 +40,10 @@ from typing import List  # type annotations require Python 3.6+
 
 def combination_sum(k: int, n: int) -> List[List[int]]:
     def search(solutions: List[List[int]], sol: List[int], k: int, n: int) -> None:
-        """
+        ""
         Use backtracking to derive solutions based on the sub-solution/solution `sol`,
         and then add them to the `solutions` list.
-        """
+        ""
         sum_sol = sum(sol)
 
         # Check whether `sol` is a valid solution. If so, add it to our solutions set.

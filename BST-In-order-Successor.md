@@ -56,9 +56,9 @@ This problem is primarily a tree navigation problem, specifically dealing with t
 
 ```python
 def inorder_successor(root, node):
-    """
+    ""
     Find the in-order successor of a given node in a binary search tree.
-    """
+    ""
     if node.right:
         # The successor is the leftmost node of the right subtree
         return find_min(node.right)
@@ -76,9 +76,9 @@ def inorder_successor(root, node):
     return successor
 
 def find_min(node):
-    """
+    ""
     Find the smallest node in a subtree.
-    """
+    ""
     while node.left:
         node = node.left
     return node

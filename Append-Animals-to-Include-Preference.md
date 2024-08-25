@@ -52,7 +52,7 @@ def append_animals(available, preferred):
     return len_preferred - j
 
 # Example usage
-print(append_animals(""catsdogs"", ""cows""))   # Output: 2
-print(append_animals(""rabbit"", ""r""))        # Output: 0
-print(append_animals(""fish"", ""bird""))       # Output: 4
+print(append_animals("catsdogs", "cows"))   # Output: 2
+print(append_animals("rabbit", "r"))        # Output: 0
+print(append_animals("fish", "bird"))       # Output: 4
 ~~~

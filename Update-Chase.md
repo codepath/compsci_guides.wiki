@@ -23,7 +23,7 @@
 HAPPY CASE
 Input: cat -> mouse -> dog
 Output: cat -> mouse -> cheese
-Explanation: The `dog` node is removed, and a new node `cheese` with value ""Gouda"" is added to the end of the list.
+Explanation: The `dog` node is removed, and a new node `cheese` with value "Gouda" is added to the end of the list.
 
 EDGE CASE
 Input: cat -> mouse
@@ -70,17 +70,17 @@ class Node:
         self.next = next
 
 # Existing code
-cat = Node(""Tom"")
-mouse = Node(""Jerry"")
+cat = Node("Tom")
+mouse = Node("Jerry")
 cat.next = mouse
 
-dog = Node(""Spike"")
+dog = Node("Spike")
 dog.next = cat
 
 # New code
 dog.next = None  # notice that the node is not deleted, but is no longer connected to the rest of the list
 
-cheese = Node(""Gouda"")
+cheese = Node("Gouda")
 mouse.next = cheese
 ```
 

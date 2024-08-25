@@ -29,8 +29,8 @@
 ```python
 def compress_string(myStr):
     if not myStr:
-        return ""
-    result = ""
+        return "
+    result = "
     count = 1
     current_char = myStr[0]
     for i in range(1, len(myStr)):

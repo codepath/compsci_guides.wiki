@@ -23,7 +23,7 @@ Output: "vengeancedarknessbatman"
 
 EDGE CASE
 Input: []
-Output: ""
+Output: "
 ```
     
 ## P-lan
@@ -50,7 +50,7 @@ Output: ""
 
 ```
 def concatenate(words):
-    concatenated = ""  # Initialize an empty string to store the result
+    concatenated = "  # Initialize an empty string to store the result
     
     # Iterate through each word in the list and add it to the result string
     for word in words:

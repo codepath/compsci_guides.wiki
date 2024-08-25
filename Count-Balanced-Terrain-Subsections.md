@@ -59,6 +59,6 @@ def count_balanced_terrain_subsections(terrain):
     return count
 
 # Example usage
-print(count_balanced_terrain_subsections(""00110011""))  # Output: 6
-print(count_balanced_terrain_subsections(""10101""))     # Output: 4
+print(count_balanced_terrain_subsections("00110011"))  # Output: 6
+print(count_balanced_terrain_subsections("10101"))     # Output: 4
 ~~~

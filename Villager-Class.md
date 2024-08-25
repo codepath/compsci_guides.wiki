@@ -21,7 +21,7 @@
 
 ~~~
 HAPPY CASE
-Input: (""Apollo"", ""Eagle"", ""pah"")
+Input: ("Apollo", "Eagle", "pah")
 Output: 
 Apollo
 Eagle
@@ -30,7 +30,7 @@ pah
 Explanation: The constructor correctly initializes the properties.
 
 EDGE CASE
-Input: ("""", """", """")
+Input: ("", "", "")
 Output: 
 (empty string)
 (empty string)
@@ -81,7 +81,7 @@ class Villager:
         self.furniture = []
 
 # Example Usage:
-apollo = Villager(""Apollo"", ""Eagle"", ""pah"")
+apollo = Villager("Apollo", "Eagle", "pah")
 print(apollo.name)       # Output: Apollo
 print(apollo.species)    # Output: Eagle
 print(apollo.catchphrase) # Output: pah

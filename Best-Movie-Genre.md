@@ -37,10 +37,10 @@
 
 ```python
 def most_popular_genre(movies):
-    """
+    ""
     Returns the genre with the highest average rating from a list of dictionaries representing movies.
     Each dictionary contains the movie's title, genre, and rating.
-    """
+    ""
     genre_ratings = {}
     genre_counts = {}
     for movie in movies:

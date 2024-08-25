@@ -20,24 +20,24 @@
 
 ```
 HAPPY CASE
-Input: strs = [""eat"", ""tea"", ""tan"", ""ate"", ""nat"", ""bat""]
-Output: [[""eat"", ""tea"", ""ate""], [""tan"", ""nat""], [""bat""]]
-Explanation: ""eat"", ""tea"", and ""ate"" are anagrams and form one group, ""tan"" and ""nat"" form another, and ""bat"" is on its own.
+Input: strs = ["eat", "tea", "tan", "ate", "nat", "bat"]
+Output: [["eat", "tea", "ate"], ["tan", "nat"], ["bat"]]
+Explanation: "eat", "tea", and "ate" are anagrams and form one group, "tan" and "nat" form another, and "bat" is on its own.
 
 HAPPY CASE
-Input: strs = [""abc"", ""bca"", ""cab"", ""xyz"", ""zyx""]
-Output: [[""abc"", ""bca"", ""cab""], [""xyz"", ""zyx""]]
-Explanation: ""abc"", ""bca"", and ""cab"" are anagrams and form one group, while ""xyz"" and ""zyx"" form another.
+Input: strs = ["abc", "bca", "cab", "xyz", "zyx"]
+Output: [["abc", "bca", "cab"], ["xyz", "zyx"]]
+Explanation: "abc", "bca", and "cab" are anagrams and form one group, while "xyz" and "zyx" form another.
 
 EDGE CASE
-Input: strs = [""""]
-Output: [[""""]]
+Input: strs = [""]
+Output: [[""]]
 Explanation: The only string is an empty string, which forms a group by itself.
 
 EDGE CASE
-Input: strs = [""a""]
-Output: [[""a""]]
-Explanation: The only string is ""a"", which forms a group by itself.
+Input: strs = ["a"]
+Output: [["a"]]
+Explanation: The only string is "a", which forms a group by itself.
 ```
     
 ## 2: M-atch
@@ -100,7 +100,7 @@ def group_anagrams(strs):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Trace through your code with an input to check for the expected output.
-- Example: Trace with `strs = [""eat"", ""tea"", ""tan"", ""ate"", ""nat"", ""bat""]`
+- Example: Trace with `strs = ["eat", "tea", "tan", "ate", "nat", "bat"]`
     - `anagrams_dict = {('a', 'e', 't'): ['eat'], ('a', 'e', 't'): ['eat', 'tea'], ...}`
     - `answer = [['eat', 'tea', 'ate'], ['tan', 'nat'], ['bat']]`
 

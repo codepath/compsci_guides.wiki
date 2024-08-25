@@ -97,7 +97,7 @@ class Solution:
         
     # Reverse the array and join the elements into a string
     arr.reverse()
-    return "-" + "".join(arr) if negative_flag else "".join(arr) 
+    return "-" + ".join(arr) if negative_flag else ".join(arr) 
 ```
     
 ## 5: R-eview

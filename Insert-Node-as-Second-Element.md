@@ -21,13 +21,13 @@
 
 ~~~
 HAPPY CASE
-Input: head = Node(""banana"") -> Node(""blue shell"") -> Node(""bullet bill""), val = ""red shell""
-Output: Node(""banana"") -> Node(""red shell"") -> Node(""blue shell"") -> Node(""bullet bill"")
-Explanation: The node with value ""red shell"" is correctly inserted as the second node.
+Input: head = Node("banana") -> Node("blue shell") -> Node("bullet bill"), val = "red shell"
+Output: Node("banana") -> Node("red shell") -> Node("blue shell") -> Node("bullet bill")
+Explanation: The node with value "red shell" is correctly inserted as the second node.
 
 EDGE CASE
-Input: head = Node(""banana""), val = ""red shell""
-Output: Node(""banana"") -> Node(""red shell"")
+Input: head = Node("banana"), val = "red shell"
+Output: Node("banana") -> Node("red shell")
 Explanation: The new node is inserted as the second element after the single existing node.
 ~~~
     
@@ -83,13 +83,13 @@ def add_second(head, val):
 
 Example:
 ```python
-head = Node(""banana"")
-head.next = Node(""blue shell"")
-head.next.next = Node(""bullet bill"")
+head = Node("banana")
+head.next = Node("blue shell")
+head.next.next = Node("bullet bill")
 
-new_head = add_second(head, ""red shell"")
+new_head = add_second(head, "red shell")
 print_linked_list(new_head)
-# Expected Output: ""banana -> red shell -> blue shell -> bullet bill""
+# Expected Output: "banana -> red shell -> blue shell -> bullet bill"
 ```
 
 ## 6: E-valuate

@@ -23,13 +23,13 @@
 
 ~~~
 HAPPY CASE
-Input: Nodes with values ""K.K. Slider"", ""Harriet"", ""Saharah"", ""Isabelle""
-Output: ""K.K. Slider -> Harriet -> Saharah -> Isabelle""
+Input: Nodes with values "K.K. Slider", "Harriet", "Saharah", "Isabelle"
+Output: "K.K. Slider -> Harriet -> Saharah -> Isabelle"
 Explanation: The nodes are linked in the correct order.
 
 EDGE CASE
-Input: A single node with value ""Isabelle""
-Output: ""Isabelle""
+Input: A single node with value "Isabelle"
+Output: "Isabelle"
 Explanation: The list contains only one node.
 ~~~
     
@@ -49,10 +49,10 @@ For Linked List problems, we want to consider the following approaches:
 **General Idea:** Create nodes and link them using their `next` pointers to form the desired linked list.
 
 ~~~
-1) Create the node `kk_slider` with the value ""K.K. Slider"".
-2) Create the node `harriet` with the value ""Harriet"".
-3) Create the node `saharah` with the value ""Saharah"".
-4) Create the node `isabelle` with the value ""Isabelle"".
+1) Create the node `kk_slider` with the value "K.K. Slider".
+2) Create the node `harriet` with the value "Harriet".
+3) Create the node `saharah` with the value "Saharah".
+4) Create the node `isabelle` with the value "Isabelle".
 5) Set `kk_slider.next` to `harriet`.
 6) Set `harriet.next` to `saharah`.
 7) Set `saharah.next` to `isabelle`.
@@ -77,13 +77,13 @@ class Node:
 def print_linked_list(head):
     current = head
     while current:
-        print(current.value, end="" -> "" if current.next else ""\n"")
+        print(current.value, end=" -> " if current.next else "\n")
         current = current.next
 
-kk_slider = Node(""K.K. Slider"")
-harriet = Node(""Harriet"")
-saharah = Node(""Saharah"")
-isabelle = Node(""Isabelle"")
+kk_slider = Node("K.K. Slider")
+harriet = Node("Harriet")
+saharah = Node("Saharah")
+isabelle = Node("Isabelle")
 
 # Link the nodes to form the linked list
 kk_slider.next = harriet
@@ -91,7 +91,7 @@ harriet.next = saharah
 saharah.next = isabelle
 
 # Example Usage:
-print_linked_list(kk_slider)  # Output: ""K.K. Slider -> Harriet -> Saharah -> Isabelle""
+print_linked_list(kk_slider)  # Output: "K.K. Slider -> Harriet -> Saharah -> Isabelle"
 ```
 
 ## 5: R-eview

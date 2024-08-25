@@ -72,7 +72,7 @@ class Node:
 def print_linked_list(head):
     current = head
     while current:
-        print(current.player, end="" -> "" if current.next else ""\n"")
+        print(current.player, end=" -> " if current.next else "\n")
         current = current.next
 
 def increment_rank(head, target):

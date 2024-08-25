@@ -23,7 +23,7 @@
 
 ~~~
 HAPPY CASE
-Input: arr = [Player(""Mario"", ""Mushmellow""), Player(""Luigi"", ""Standard LG""), Player(""Peach"", ""Bumble V"")]
+Input: arr = [Player("Mario", "Mushmellow"), Player("Luigi", "Standard LG"), Player("Peach", "Bumble V")]
 Output: A linked list with nodes for Mario -> Luigi -> Peach
 Explanation: The array is converted into a linked list where each Player instance is a node.
 
@@ -84,7 +84,7 @@ class Node:
 def print_linked_list(head):
     current = head
     while current:
-        print(current.value.character, end="" -> "" if current.next else ""\n"")
+        print(current.value.character, end=" -> " if current.next else "\n")
         current = current.next
 
 def arr_to_ll(arr):
@@ -108,15 +108,15 @@ def arr_to_ll(arr):
 
 Example:
 ```python
-mario = Player(""Mario"", ""Mushmellow"")
-luigi = Player(""Luigi"", ""Standard LG"")
-peach = Player(""Peach"", ""Bumble V"")
+mario = Player("Mario", "Mushmellow")
+luigi = Player("Luigi", "Standard LG")
+peach = Player("Peach", "Bumble V")
 
 # Convert array to linked list and print
-print_linked_list(arr_to_ll([mario, luigi, peach]))  # Expected Output: ""Mario -> Luigi -> Peach""
+print_linked_list(arr_to_ll([mario, luigi, peach]))  # Expected Output: "Mario -> Luigi -> Peach"
 
 # Test with a single element
-print_linked_list(arr_to_ll([peach]))  # Expected Output: ""Peach""
+print_linked_list(arr_to_ll([peach]))  # Expected Output: "Peach"
 ```
 
 ## 6: E-valuate

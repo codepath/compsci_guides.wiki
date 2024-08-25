@@ -37,11 +37,11 @@
 from collections import defaultdict
 
 def sort_performers(performer_names, performance_times):
-    """
+    ""
     :type performer_names: List[str]
     :type performance_times: List[int]
     :rtype: List[str]
-    """
+    ""
     # Step 1: Create a dictionary mapping performance times to lists of performer names
     performance_dict = defaultdict(list)
     for name, time in zip(performer_names, performance_times):

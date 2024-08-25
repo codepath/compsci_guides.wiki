@@ -18,29 +18,29 @@
     - By directly assigning a new value to the `catchphrase` attribute.
 
 - What should be the new value of the `catchphrase` attribute for `bones`?
-    - The new value should be `""ruff it up""`.
+    - The new value should be `"ruff it up"`.
 
 ~~~
 HAPPY CASE
 Input: 
-bones = Villager(""Bones"", ""Dog"", ""yip yip"")
-bones.catchphrase = ""ruff it up""
-print(bones.greet_player(""Samia""))
+bones = Villager("Bones", "Dog", "yip yip")
+bones.catchphrase = "ruff it up"
+print(bones.greet_player("Samia"))
 
 Output: 
-""Bones: Hey there, Samia! How's it going, ruff it up?""
+"Bones: Hey there, Samia! How's it going, ruff it up?"
 
 Explanation: 
-The `catchphrase` attribute of `bones` is successfully updated to `""ruff it up""`, and the `greet_player` method returns the expected greeting.
+The `catchphrase` attribute of `bones` is successfully updated to `"ruff it up"`, and the `greet_player` method returns the expected greeting.
 
 EDGE CASE
 Input: 
-villager = Villager("""", """", """")
-villager.catchphrase = ""hello""
-print(villager.greet_player(""""))
+villager = Villager("", "", "")
+villager.catchphrase = "hello"
+print(villager.greet_player(""))
 
 Output: 
-"": Hey there, ! How's it going, hello?""
+": Hey there, ! How's it going, hello?"
 
 Explanation: 
 Even with empty string attributes initially, the `catchphrase` attribute can be updated, and the method should handle the output accordingly.
@@ -86,16 +86,16 @@ class Villager:
         self.furniture = []
 
     def greet_player(self, player_name):
-        return f""{self.name}: Hey there, {player_name}! How's it going, {self.catchphrase}?""
+        return f"{self.name}: Hey there, {player_name}! How's it going, {self.catchphrase}?"
 
 # Create an instance of Villager for Bones
-bones = Villager(""Bones"", ""Dog"", ""yip yip"")
+bones = Villager("Bones", "Dog", "yip yip")
 
 # Update the catchphrase attribute
-bones.catchphrase = ""ruff it up""
+bones.catchphrase = "ruff it up"
 
 # Call the greet_player method and print the result
-player_name = ""Tram"" # Replace with your actual name
+player_name = "Tram" # Replace with your actual name
 print(bones.greet_player(player_name))
 ~~~
  

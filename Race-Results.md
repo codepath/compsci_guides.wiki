@@ -23,7 +23,7 @@
 
 ~~~
 HAPPY CASE
-Input: race_results = [Player(""Peach"", ""Daytripper""), Player(""Mario"", ""Standard Kart M""), Player(""Luigi"", ""Super Blooper"")]
+Input: race_results = [Player("Peach", "Daytripper"), Player("Mario", "Standard Kart M"), Player("Luigi", "Super Blooper")]
 Output: 
 1. Peach
 2. Mario
@@ -54,7 +54,7 @@ For list enumeration problems, we want to consider the following approaches:
 ~~~
 1) Create a function `print_results(race_results)`.
 2) Loop through `race_results` using `enumerate()` to get both the index (starting at 1) and the `Player` object.
-3) Print each player's position in the format ""<place>. <character>"".
+3) Print each player's position in the format "<place>. <character>".
 ~~~
 
 **⚠️ Common Mistakes**
@@ -69,7 +69,7 @@ For list enumeration problems, we want to consider the following approaches:
 ```python
 def print_results(race_results):
     for place, racer in enumerate(race_results, start=1):
-        print(f""{place}. {racer.character}"")
+        print(f"{place}. {racer.character}")
 ```
 
 # 5: R-eview
@@ -78,7 +78,7 @@ def print_results(race_results):
 
 - Trace through your code with the following input:
 - race_results = [peach, mario, luigi]
-- Verify that the output is ""1. Peach"", ""2. Mario"", ""3. Luigi"".
+- Verify that the output is "1. Peach", "2. Mario", "3. Luigi".
 
 ## 6: E-valuate
 

@@ -21,8 +21,8 @@
 
 ~~~
 HAPPY CASE
-Input: tail = Node(""Saharah"", prev=Node(""K.K. Slider"", prev=Node(""Isabelle"")))
-Output: ""Saharah K.K. Slider Isabelle""
+Input: tail = Node("Saharah", prev=Node("K.K. Slider", prev=Node("Isabelle")))
+Output: "Saharah K.K. Slider Isabelle"
 Explanation: The function prints the values of the linked list from the tail to the head.
 
 EDGE CASE
@@ -74,7 +74,7 @@ def print_reverse(tail):
     current = tail
     while current:
         if current.prev:
-            print(current.value, end="" "")
+            print(current.value, end=" ")
         else:
             print(current.value)
         current = current.prev
@@ -88,9 +88,9 @@ def print_reverse(tail):
 
 Example:
 ```python
-isabelle = Node(""Isabelle"")
-kk_slider = Node(""K.K. Slider"")
-saharah = Node(""Saharah"")
+isabelle = Node("Isabelle")
+kk_slider = Node("K.K. Slider")
+saharah = Node("Saharah")
 isabelle.next = kk_slider
 kk_slider.next = saharah
 saharah.prev = kk_slider
@@ -98,7 +98,7 @@ kk_slider.prev = isabelle
 
 # Linked List: Isabelle <-> K.K. Slider <-> Saharah
 print_reverse(saharah)
-# Expected Output: ""Saharah K.K. Slider Isabelle""
+# Expected Output: "Saharah K.K. Slider Isabelle"
 ```
 
 ## 6: E-valuate

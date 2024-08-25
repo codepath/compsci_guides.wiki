@@ -25,17 +25,17 @@ A wizard is deciphering an ancient scroll and needs to reverse the letters in a 
 
 ~~~
 HAPPY CASE
-Input: ""cigam""
-Output: ""magic""
-Explanation: The string ""cigam"" reversed is ""magic"".
+Input: "cigam"
+Output: "magic"
+Explanation: The string "cigam" reversed is "magic".
 
-Input: ""lleps""
-Output: ""spell""
-Explanation: The string ""lleps"" reversed is ""spell"".
+Input: "lleps"
+Output: "spell"
+Explanation: The string "lleps" reversed is "spell".
 
 EDGE CASE
-Input: """"
-Output: """"
+Input: ""
+Output: ""
 Explanation: An empty string should return an empty string.
 ~~~
     
@@ -83,8 +83,8 @@ def reverse_scroll(scroll):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Trace through the `reverse_scroll` function with the input `""cigam""`. The function should return `""magic""` after recursively reversing each letter.
-- Test the function with edge cases like an empty string `""""`. The function should return `""""`, correctly handling the base case.
+- Trace through the `reverse_scroll` function with the input `"cigam"`. The function should return `"magic"` after recursively reversing each letter.
+- Test the function with edge cases like an empty string `""`. The function should return `""`, correctly handling the base case.
 
 ## 6: E-valuate
 

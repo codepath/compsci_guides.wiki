@@ -44,7 +44,7 @@ Basic Function Definition and String Manipulation.
 ```
 Copy code
 1. Define the function `welcome()`.
-2. Use the `print()` function to display the string ""Welcome to The Hundred Acre Wood!"".
+2. Use the `print()` function to display the string "Welcome to The Hundred Acre Wood!".
 ```
 
 **⚠️ Common Mistakes**

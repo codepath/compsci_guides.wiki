@@ -25,20 +25,20 @@ In the kingdom's grand tournament, knights compete in a series of challenges. A 
 
 ~~~
 HAPPY CASE
-Input: ""SSOSSS""
+Input: "SSOSSS"
 Output: 3
 Explanation: The longest streak of consecutive `S` is three, found at the end of the string.
 
-Input: ""SOSOSOSO""
+Input: "SOSOSOSO"
 Output: 1
 Explanation: The longest streak of consecutive `S` is only one.
 
 EDGE CASE
-Input: """"
+Input: ""
 Output: 0
 Explanation: An empty string has no challenges, so the longest streak is `0`.
 
-Input: ""OOOOOO""
+Input: "OOOOOO"
 Output: 0
 Explanation: There are no successful challenges, so the longest streak is `0`.
 ~~~
@@ -82,7 +82,7 @@ def longest_streak(challenges, current_length=0, max_length=0):
         return max_length
     
     # If the current challenge is a success
-    if challenges[0] == ""S"":
+    if challenges[0] == "S":
         current_length += 1
         max_length = max(max_length, current_length)
     else:
@@ -96,8 +96,8 @@ def longest_streak(challenges, current_length=0, max_length=0):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Trace through the `longest_streak` function with the input `""SSOSSS""`. The function should return `3` after processing the entire string.
-- Test the function with edge cases like an empty string `""""` or a string with no `S` characters. The function should return `0` for both cases.
+- Trace through the `longest_streak` function with the input `"SSOSSS"`. The function should return `3` after processing the entire string.
+- Test the function with edge cases like an empty string `""` or a string with no `S` characters. The function should return `0` for both cases.
 
 ## 6: E-valuate
 

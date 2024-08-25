@@ -56,6 +56,6 @@ def min_changes_to_make_balanced(schedule):
     return len(stack) + close_needed
 
 # Example usage
-print(min_changes_to_make_balanced(""())""))   # Output: 1
-print(min_changes_to_make_balanced(""(((""))   # Output: 3
+print(min_changes_to_make_balanced("())"))   # Output: 1
+print(min_changes_to_make_balanced("((("))   # Output: 3
 ~~~

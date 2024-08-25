@@ -57,10 +57,10 @@ This problem is a fundamental tree traversal challenge where the goal is to find
 
 ```python
 def tree_min(node):
-    """
+    ""
     Returns the node with the least value in the binary tree rooted at `node`.
     If the tree is empty, return None.
-    """
+    ""
     if node is None:
         return float('inf')  # Treat empty node as maximum possible value
 

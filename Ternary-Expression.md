@@ -26,22 +26,22 @@ Given a string `expression` representing arbitrarily nested ternary expressions,
 
 ~~~
 HAPPY CASE
-Input: ""T?2:3""
-Output: ""2""
+Input: "T?2:3"
+Output: "2"
 Explanation: If True, then result is 2; otherwise result is 3.
 
-Input: ""F?1:T?4:5""
-Output: ""4""
-Explanation: The conditional expressions group right-to-left, and the result is ""4"".
+Input: "F?1:T?4:5"
+Output: "4"
+Explanation: The conditional expressions group right-to-left, and the result is "4".
 
-Input: ""T?T?F:5:3""
-Output: ""F""
-Explanation: The conditional expressions group right-to-left, and the result is ""F"".
+Input: "T?T?F:5:3"
+Output: "F"
+Explanation: The conditional expressions group right-to-left, and the result is "F".
 
 EDGE CASE
-Input: ""F?9:T?F:0""
-Output: ""0""
-Explanation: The conditional expressions group right-to-left, and the result is ""0"".
+Input: "F?9:T?F:0"
+Output: "0"
+Explanation: The conditional expressions group right-to-left, and the result is "0".
 ~~~
     
 ### 2: M-atch
@@ -113,8 +113,8 @@ def evaluate_ternary_expression_recursive(expression):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Trace through the `evaluate_ternary_expression_recursive` function with the input `""T?2:3""`. The function should return `""2""` after evaluating the ternary expression.
-- Test the function with edge cases like `""F?1:T?4:5""`. The function should return `""4""` after correctly grouping and evaluating the expression right-to-left.
+- Trace through the `evaluate_ternary_expression_recursive` function with the input `"T?2:3"`. The function should return `"2"` after evaluating the ternary expression.
+- Test the function with edge cases like `"F?1:T?4:5"`. The function should return `"4"` after correctly grouping and evaluating the expression right-to-left.
 
 ### 6: E-valuate
 

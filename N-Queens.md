@@ -83,7 +83,7 @@ class Solution:
         def create_board(state):
             board = []
             for row in state:
-                board.append("".join(row))
+                board.append(".join(row))
             return board
         
         def backtrack(row, diagonals, anti_diagonals, cols, state):

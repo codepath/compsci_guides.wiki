@@ -31,8 +31,8 @@ Input: "cbbd"
 Output: "bb"
 
 EDGE CASE (Empty String)
-Input: ""
-Output: ""
+Input: "
+Output: "
 ```   
     
 ## 2: M-atch
