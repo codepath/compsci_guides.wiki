@@ -1,24 +1,24 @@
-## Problem Highlights
+# Problem Highlights
 
 * 🔗 **Leetcode Link:** [Sqrt(x)](https://leetcode.com/problems/sqrtx/)
 * 💡 **Difficulty:** Easy
 * ⏰ **Time to complete**: 15 mins
-* 🛠️ **Topics**: Sorted Range, Binary Search 
+* 🛠️ **Topics**: Sorted Range, Binary Search
 * 🗒️ **Similar Questions**: [Binary Search](https://leetcode.com/problems/binary-search/), [First Bad Version](https://leetcode.com/problems/first-bad-version/), [Search in a Sorted Array of Unknown Size](https://leetcode.com/problems/search-in-a-sorted-array-of-unknown-size/)
-    
-## 1: U-nderstand
- 
-> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> 
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- Will there be negative numbers?
-    - No, the number is always positive 
-- What is the space and time complexity?
-    - We want O(logn) time and O(1) space. 
+## 1: U-nderstand
+
+> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
+>
+> * Established a set (2-3) of test cases to verify their own solution later.
+> * Established a set (1-2) of edge cases to verify their solution handles complexities.
+> * Have fully understood the problem and have no clarifying questions.
+> * Have you verified any Time/Space Constraints for this problem?
+
+* Will there be negative numbers?
+  * No, the number is always positive
+* What is the space and time complexity?
+  * We want O(logn) time and O(1) space.
 
 ```markdown
 HAPPY CASE
@@ -33,31 +33,30 @@ Explanation: The square root of 8 is 2.82842..., and since we round it down to t
 EDGE CASE
 Input: n = 0
 Output: 0
-```   
-    
+```
+
 ## 2: M-atch
 
-<!-- See https://docs.google.com/document/d/1hYT1hoOJ6pFIt8A5q-PIZmYP7pB4WqlzyUJgFx9x2mY/edit#heading=h.ya2de4n4zsds for list of algorithms based on question type-->
+<!-* See https://docs.google.com/document/d/1hYT1hoOJ6pFIt8A5q-PIZmYP7pB4WqlzyUJgFx9x2mY/edit#heading=h.ya2de4n4zsds for list of algorithms based on question type-->
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
 
 For Array problems, we want to consider the following approaches:
 
-- Sort. 
-    - The range of possible numbers are already sorted.
-- Two pointer solutions (left and right pointer variables). 
-    - We can have a left and right pointer to create a mid point where we can decide whether or not the number is too large or too small so that we can eliminate half the number of possible values.
-- Storing the elements of the array in a HashMap or a Set. 
-    - A HashMap or Set just complicates our code.
-- Traversing the array with a sliding window. Similar to the two pointer solution. 
-    - A sliding window doesn't really help us here.
+* Sort.
+  * The range of possible numbers are already sorted.
+* Two pointer solutions (left and right pointer variables).
+  * We can have a left and right pointer to create a mid point where we can decide whether or not the number is too large or too small so that we can eliminate half the number of possible values.
+* Storing the elements of the array in a HashMap or a Set.
+  * A HashMap or Set just complicates our code.
+* Traversing the array with a sliding window. Similar to the two pointer solution.
+  * A sliding window doesn't really help us here.
 
 ## 3: P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
 **General Idea:** We can have a left and right pointer to create a mid point where we can decide whether or not the number exist in the left half or right half, with each iteration until we find our number or we exhaust our list. Binary Search
-
 
 ```markdown
 1. Initialize left and right pointers
@@ -66,11 +65,11 @@ For Array problems, we want to consider the following approaches:
     b. Check if mid point is less than or greater than our target
         i. If mid point is equal to our target then return our mid point
         ii. If mid point is less than our target, then we move the left pointer up to mid point + 1, because everything left of the mid point would be even further away from our target.
-        iii. If mid point is greater than our target, then we move the right pointer down to mid point - 1, because everything to the right of mid point is invalid. 
+        iii. If mid point is greater than our target, then we move the right pointer down to mid point * 1, because everything to the right of mid point is invalid. 
 3. Return the right pointer for the closes number to square for our target as it is the last remaining valid number.
 ```
 
-**⚠️ Common Mistakes**
+### ⚠️ Common Mistakes
 
 * We want to ask for space/time complexity. Yes this is an easy problem if we had O(n) time. But the interviewer wants to solve this problem in O(logn) time.
 
@@ -97,12 +96,13 @@ class Solution:
                 # If mid point is less than our target, then we move the left pointer up to mid point + 1, because everything left of the mid point would be even further away from our target
                 l = mid + 1
             else:
-                # If mid point is greater than our target, then we move the right pointer down to mid point - 1, because everything to the right of mid point is invalid. 
-                r = mid - 1
+                # If mid point is greater than our target, then we move the right pointer down to mid point * 1, because everything to the right of mid point is invalid. 
+                r = mid * 1
                 
         # Return the right pointer for the closes number to square for our target as it is the last remaining valid number.
         return r
 ```
+
 ```java
 class Solution {
     public int mySqrt(int x) {
@@ -121,7 +121,7 @@ class Solution {
             // If mid point is equal to our target then return our mid point
             if(x/mid==mid)  return mid;
 
-            // mid point is greater than our target, then we move the right pointer down to mid point - 1, because everything to the right of mid point is invalid. 
+            // mid point is greater than our target, then we move the right pointer down to mid point * 1, because everything to the right of mid point is invalid. 
             else if(x/mid<mid)   high=mid-1;
 
             // mid point is less than our target, then we move the left pointer up to mid point + 1, because everything left of the mid point would be even further away from our target
@@ -132,13 +132,13 @@ class Solution {
     }
 }
 ```
-    
+
 ## 5: R-eview
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Trace through your code with an input to check for the expected output
-- Catch possible edge cases and off-by-one errors
+* Trace through your code with an input to check for the expected output
+* Catch possible edge cases and off-by-one errors
 
 ## 6: E-valuate
 
@@ -146,5 +146,5 @@ class Solution {
 
 Assume `N` represents the number of items in the array.
 
-* **Time Complexity**: `O(logN)` because we can eliminate half the possible versions with each check.
+* **Time Complexity**: `O(log N)` because we can eliminate half the possible versions with each check.
 * **Space Complexity**: `O(1)` because we only need two pointers to do the job.

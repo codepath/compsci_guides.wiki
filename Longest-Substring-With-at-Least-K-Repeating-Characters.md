@@ -37,7 +37,7 @@ Input: s = "abcde", k = 2
 Output: 0
 Explanation: No character repeats 2 times.
 
-Input: s = "", k = 3
+Input: s = ", k = 3
 Output: 0
 Explanation: The string is empty, so return 0.
 ```
