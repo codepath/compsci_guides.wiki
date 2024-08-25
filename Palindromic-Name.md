@@ -34,7 +34,7 @@ Output: False
 Explanation: The string "ling" does not read the same forward and backward, so it is not a palindrome.
 
 EDGE CASE
-Input: ""
+Input: "
 Output: True
 Explanation: An empty string is considered a palindrome by definition.
 
@@ -93,7 +93,7 @@ def is_palindrome(name):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Trace through the `is_palindrome` function with the input `"eve"`. The function should return `True` after comparing the first and last characters and recursively checking the middle portion.
-- Test the function with edge cases like an empty string `""`. The function should return `True`, correctly identifying the base case.
+- Test the function with edge cases like an empty string `"`. The function should return `True`, correctly identifying the base case.
 
 ## 6: E-valuate
 

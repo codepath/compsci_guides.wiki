@@ -58,9 +58,9 @@ This problem aligns with tree traversal techniques, particularly depth-first sea
 
 ```python
 def size(root):
-    ""
+    "
     Calculate the number of nodes in the binary tree rooted at `root`.
-    ""
+    "
     if root is None:
         return 0
     return 1 + size(root.left) + size(root.right)

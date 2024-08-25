@@ -25,7 +25,7 @@ Explanation: We correctly initialize the Player object with the provided values 
 
 EDGE CASE
 Input: Instantiate Player with an empty string for character and kart
-Output: Player's character is "", kart is "", and items list is empty.
+Output: Player's character is ", kart is ", and items list is empty.
 Explanation: We check if the object initializes correctly with empty strings.
 ~~~
     

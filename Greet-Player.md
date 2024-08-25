@@ -37,8 +37,8 @@ The `Villager` object `bones` is instantiated correctly and the `greet_player` m
 
 EDGE CASE
 Input: 
-villager = Villager("", "", "")
-print(villager.greet_player(""))
+villager = Villager(", ", ")
+print(villager.greet_player("))
 
 Output: 
 ": Hey there, ! How's it going, ?"

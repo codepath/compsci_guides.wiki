@@ -41,7 +41,7 @@ def rearrange_animal_names(s):
     stack = []
     for char in s:
         if char == ')':
-            rev = ""
+            rev = "
             while stack and stack[-1] != '(':
                 rev += stack.pop()
             if stack:

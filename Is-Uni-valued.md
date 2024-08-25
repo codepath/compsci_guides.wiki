@@ -57,9 +57,9 @@ This problem is a tree property validation challenge, often used in scenarios as
 
 ```markdown
 def is_univalued_helper(node, value):
-    ""
+    "
     Helper function to determine if the current node and all its descendants have the same value.
-    ""
+    "
     if not node:
         return True
 
@@ -69,9 +69,9 @@ def is_univalued_helper(node, value):
     return is_univalued_helper(node.left, value) and is_univalued_helper(node.right, value)
 
 def is_univalued(root):
-    ""
+    "
     Check if a binary tree is uni-valued, i.e., all nodes contain the same value.
-    ""
+    "
     if not root:
         return True
 

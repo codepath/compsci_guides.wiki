@@ -36,7 +36,7 @@ Output: 2
 Explanation: There are two 'V' characters in the string.
 
 EDGE CASE
-Input: ""
+Input: "
 Output: 0
 Explanation: The string is empty, so the count is 0.
 

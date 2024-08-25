@@ -35,9 +35,9 @@ The `catchphrase` attribute of `bones` is successfully updated to `"ruff it up"`
 
 EDGE CASE
 Input: 
-villager = Villager("", "", "")
+villager = Villager(", ", ")
 villager.catchphrase = "hello"
-print(villager.greet_player(""))
+print(villager.greet_player("))
 
 Output: 
 ": Hey there, ! How's it going, hello?"

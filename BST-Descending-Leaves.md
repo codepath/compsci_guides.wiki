@@ -59,10 +59,10 @@ This is a leaf collection problem that involves tree traversal and sorting. The 
 
 ```python
 def collect_leaves_descending(root, leaves):
-    ""
+    "
     Helper function to collect leaf nodes' values from the BST rooted at `root` in descending order.
     The values are collected directly into the list `leaves`.
-    ""
+    "
     if root is None:
         return
 
@@ -77,9 +77,9 @@ def collect_leaves_descending(root, leaves):
     collect_leaves_descending(root.left, leaves)
 
 def descending_leaves(root):
-    ""
+    "
     Return a list of leaf values in descending order from the BST rooted at `root`.
-    ""
+    "
     leaves = []
     collect_leaves_descending(root, leaves)
     return leaves

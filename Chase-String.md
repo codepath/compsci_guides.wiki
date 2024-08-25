@@ -27,7 +27,7 @@ Explanation: The values of the nodes are concatenated with "chases" as the separ
 
 EDGE CASE
 Input: (empty list)
-Output: ""
+Output: "
 Explanation: The list is empty, so the function returns an empty string.
 ~~~
     

@@ -59,10 +59,10 @@ This is a binary search tree (BST) search problem, which typically utilizes the 
 
 ```python
 def find_bst(root, value):
-    ""
+    "
     Search for a node with the given `value` in the binary search tree rooted at `root`.
     Return True if the value is found, otherwise return False.
-    ""
+    "
     if root is None:
         return False
     if root.val == value:

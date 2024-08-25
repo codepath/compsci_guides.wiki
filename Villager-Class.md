@@ -30,7 +30,7 @@ pah
 Explanation: The constructor correctly initializes the properties.
 
 EDGE CASE
-Input: ("", "", "")
+Input: (", ", ")
 Output: 
 (empty string)
 (empty string)

@@ -58,9 +58,9 @@ This is a tree traversal problem where the task is to count nodes based on a spe
 
 ```python
 def count_odds(node):
-    ""
+    "
     Recursive function to count the number of nodes with odd values.
-    ""
+    "
     if not node:
         return 0
 

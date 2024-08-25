@@ -30,8 +30,8 @@ Output: "Coffee Sandwich Bagel"
 Explanation: The words "Bagel Sandwich Coffee" are reversed to "Coffee Sandwich Bagel".
 
 EDGE CASE
-Input: ""
-Output: ""
+Input: "
+Output: "
 Explanation: An empty string returns an empty string.
 ~~~
     
@@ -69,7 +69,7 @@ Recursive Approach:
 ```python
 def reverse_helper(words):
     if len(words) == 0:  # Base case: no words left to process
-        return ""
+        return "
     if len(words) == 1:  # Base case: only one word left
         return words[0]
     # Recursive case: reverse the rest and append the first word at the end
@@ -85,7 +85,7 @@ def reverse_orders(orders):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Trace through the `reverse_orders` function with the input `"Bagel Sandwich Coffee"`. The function should return `"Coffee Sandwich Bagel"` after reversing the order of words.
-- Test the function with edge cases like an empty string `""`. The function should return `""`, correctly handling the base case.
+- Test the function with edge cases like an empty string `"`. The function should return `"`, correctly handling the base case.
 
 ## 6: E-valuate
 

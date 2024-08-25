@@ -34,7 +34,7 @@ Output: 1
 Explanation: The longest streak of consecutive `S` is only one.
 
 EDGE CASE
-Input: ""
+Input: "
 Output: 0
 Explanation: An empty string has no challenges, so the longest streak is `0`.
 
@@ -97,7 +97,7 @@ def longest_streak(challenges, current_length=0, max_length=0):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Trace through the `longest_streak` function with the input `"SSOSSS"`. The function should return `3` after processing the entire string.
-- Test the function with edge cases like an empty string `""` or a string with no `S` characters. The function should return `0` for both cases.
+- Test the function with edge cases like an empty string `"` or a string with no `S` characters. The function should return `0` for both cases.
 
 ## 6: E-valuate
 

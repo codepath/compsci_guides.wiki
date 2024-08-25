@@ -58,10 +58,10 @@ This problem aligns with tree traversal problems that involve aggregating data f
 
 ```python
 def product_tree(root):
-    ""
+    "
     Compute the product of all node values in the binary tree rooted at `root`.
     If the tree is empty, return 1 since it's a neutral element for multiplication.
-    ""
+    "
     if root is None:
         return 1
     return root.val * product_tree(root.left) * product_tree(root.right)

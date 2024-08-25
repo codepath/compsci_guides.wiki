@@ -58,9 +58,9 @@ This is a tree traversal problem where the task is to check a property (evenness
 
 ```python
 def is_even_helper(node):
-    ""
+    "
     Helper function to determine if the current node and all its descendants have even values.
-    ""
+    "
     if not node:
         return True
 
@@ -72,9 +72,9 @@ def is_even_helper(node):
     return is_even_helper(node.left) and is_even_helper(node.right)
 
 def is_even(root):
-    ""
+    "
     Check if all nodes in the binary tree contain even values.
-    ""
+    "
     return is_even_helper(root)
 ```
 

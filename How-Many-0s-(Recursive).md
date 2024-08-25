@@ -64,7 +64,7 @@ This problem leverages binary search within a recursive strategy:
 
 ```python
 def find_first_one(lst, low, high):
-    "" Recursively find the index of the first '1' in the list using binary search. ""
+    " Recursively find the index of the first '1' in the list using binary search. "
     if low > high:
         return high + 1  # This handles the case when there are no '1's in the list.
 
@@ -79,7 +79,7 @@ def find_first_one(lst, low, high):
         return find_first_one(lst, mid + 1, high)
 
 def count_zeros(lst):
-    "" Uses the recursive binary search to find the first '1' and calculate the number of '0's. ""
+    " Uses the recursive binary search to find the first '1' and calculate the number of '0's. "
     if not lst:
         return 0
     n = len(lst)

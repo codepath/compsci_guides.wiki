@@ -59,10 +59,10 @@ This problem involves a tree search, commonly tackled with either depth-first se
 
 ```python
 def find(root, value):
-    ""
+    "
     Search for a node with the given `value` in the binary tree rooted at `root`.
     Return True if the value is found, otherwise return False.
-    ""
+    "
     if root is None:
         return False
     if root.val == value:

@@ -34,10 +34,10 @@
 
 ```python
 def team_with_best_average_score(games):
-    ""
+    "
     Returns the team with the highest average score from a list of dictionaries representing games.
     Each dictionary contains the team's name and the score they achieved in a game.
-    ""
+    "
     team_scores = {}
     for game in games:
         team = game['team_name']

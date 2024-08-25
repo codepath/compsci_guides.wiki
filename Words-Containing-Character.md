@@ -39,10 +39,10 @@ EDGE CASE
 Input: words = ["star-lord", "gamora", "groot", "rocket"], x = "z"
 Expected Output: []
 
-Input: words = ["", "superman", ""], x = "a"
+Input: words = [", "superman", "], x = "a"
 Expected Output: [1]
 
-Input: words = ["", "", ""], x = "a"
+Input: words = [", ", "], x = "a"
 Expected Output: []
 ```
     

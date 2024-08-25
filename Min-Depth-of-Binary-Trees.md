@@ -107,10 +107,10 @@ Approach #1: DFS
 #Approach 1: DFS
 
 def minDepth(self, root):
-    ""
+    "
     :type root: TreeNode
     :rtype: int
-    ""
+    "
     # a tree with no nodes has min depth 0
     if root == None:
         return 0
@@ -143,10 +143,10 @@ def minDepth(self, root):
 #Approach 2: BFS
 
 def minDepth(self, root):
-    ""
+    "
     :type root: TreeNode
     :rtype: int
-    ""
+    "
     # this helper function will find the depth of all leaf nodes in the tree
         # if the current node is not a leaf, it will continue traversal, incrementing the current depth we are at
     def minDepthHelper(node, cur_depth) -> int:

@@ -58,10 +58,10 @@ This is a search problem in a binary search tree, utilizing the BST properties t
 
 ```python
 def is_leaf_bst(root, value):
-    ""
+    "
     Search for a node with the given `value` in the binary search tree rooted at `root`
     and check if it is a leaf. A leaf is a node with no children.
-    ""
+    "
     if root is None:
         return False  # Node not found, so it's not a leaf
 

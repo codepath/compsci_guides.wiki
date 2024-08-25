@@ -79,7 +79,7 @@ Recursive Approach:
 ```python
 def decode_scroll_recursive(scroll):
     def helper(index):
-        decoded_string = ""
+        decoded_string = "
         while index < len(scroll):
             if scroll[index].isdigit():
                 # Extract the full number (could be multiple digits)

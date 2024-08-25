@@ -71,10 +71,10 @@ From the problem's description, recursion seems like the way to go. However, thi
 ```python
 class Solution:
     def generateParenthesis(self, n):
-        ""
+        "
         :type n: int
         :rtype: List[str]
-        ""
+        "
         OPEN = '('
         CLOSE = ')'
         
