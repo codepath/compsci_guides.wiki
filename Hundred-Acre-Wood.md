@@ -2,6 +2,13 @@
 
 *[[TIP102 Unit 1 Session 1 Standard]] (Click for link to problem statements)*
 
+## Problem Highlights
+
+* 💡 **Difficulty:** Easy
+* ⏰ **Time to complete**: 2 mins
+* 🛠️ **Topics**: Functions
+    
+
 ## U-nderstand
 
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
