@@ -4,7 +4,7 @@
 
 * 💡 **Difficulty:** Easy
 * ⏰ **Time to complete**: 5 mins
-* 🛠️ **Topics**: Functions, Strings, Paramters
+* 🛠️ **Topics**: Functions, Strings, Parameters
     
 ## U-nderstand
 
