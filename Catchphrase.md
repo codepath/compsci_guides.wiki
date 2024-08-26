@@ -7,12 +7,21 @@
 * 🛠️ **Topics**: Functions, Strings, Conditionals
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What should the function `print_catchphrase()` do?
+  - A: The function should accept a string `character` and print the corresponding catchphrase from a predefined set. If the character is not recognized, it should print a default message indicating that the catchphrase is unknown.
+
+- Q: What characters are expected, and what are their catchphrases?
+  - A: The expected characters and their catchphrases are:
+    - `"Pooh"`: `"Oh bother!"`
+    - `"Tigger"`: `"TTFN: Ta-ta for now!"`
+    - `"Eeyore"`: `"Thanks for noticing me."`
+    - `"Christopher Robin"`: `"Silly old bear."`
+  
+- Q: What should be done if the input character is not in the list?
+  - A: The function should print `"Sorry! I don't know <character>'s catchphrase!"`.
 
 - The function `print_catchphrase()` should take a single parameter, character, and print the corresponding catchphrase based on the given character. If the character does not match any in the table, it should print a default message.
 
