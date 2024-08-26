@@ -7,12 +7,17 @@
 * 🛠️ **Topics**: List Iterations, Loops
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What should the function `sum_honey()` do?
+  - A: The function should take a list of integers `hunny_jars` and return the sum of all elements in the list.
+  
+- Q: Can the built-in `sum()` function be used?
+  - A: No, the problem explicitly states that the `sum()` function should not be used.
+  
+- Q: What happens if the list is empty?
+  - A: The function should return `0` since there are no elements to add.
 
 - The function `sum_honey()` should take a list of integers, `hunny_jars`, and return the sum of all the elements in the list without using the built-in `sum()` function.
 
