@@ -7,12 +7,17 @@
 * 🛠️ **Topics**: Functions, Strings, Paramters
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What should the function `greeting()` do?
+  - A: The function should take a single string parameter `name` and print a specific greeting message incorporating the given `name`.
+  
+- Q: What should the output look like?
+  - A: The output should be a single line of text: `"Welcome to The Hundred Acre Wood <name>! My name is Christopher Robin."`
+  
+- Q: Are there any constraints on the input?
+  - A: The input will always be a string, representing the name of the person being greeted.
 
 - The function `greeting()` should take a single parameter, name, and print a specific greeting message that includes the provided name.
 
