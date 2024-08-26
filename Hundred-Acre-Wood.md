@@ -1,7 +1,9 @@
+# Hundred Acre Wood
+
 *[[TIP102 Unit 1 Session 1 Standard]] (Click for link to problem statements)*
 
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Q: What is the function supposed to do?
@@ -27,7 +29,7 @@
 - Adding extra spaces or characters in the string.
 ```
 
-## I-mplement 
+## I-mplement
 
 > **Implement** the code to solve the algorithm.
 
