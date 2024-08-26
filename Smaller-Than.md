@@ -66,16 +66,14 @@ Expected Output: [0, 0, 0, 0]
 > **Implement** the code to solve the algorithm.
 
 ```python
-def print_catchphrase(character):
-    if character == "Pooh":
-        print("Oh bother!")
-    elif character == "Tigger":
-        print("TTFN: Ta-ta for now!")
-    elif character == "Eeyore":
-        print("Thanks for noticing me.")
-    elif character == "Christopher Robin":
-        print("Silly old bear.")
-    else:
-        print(f"Sorry! I don't know {character}'s catchphrase!")
+def smaller_than_current(nums):
+    result = []
+    for i in range(len(nums)):
+        count = 0
+        for j in range(len(nums)):
+            if nums[j] < nums[i]:
+                count += 1
+        result.append(count)
+    return result
 ```
  
