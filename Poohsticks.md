@@ -7,12 +7,17 @@
 * 🛠️ **Topics**: List Iteration, Conditionals
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What should the function `count_less_than()` do?
+  - A: The function should accept a list of integers `race_times` and an integer `threshold`. It should return the number of elements in `race_times` that are less than `threshold`.
+
+- Q: What happens if all race times are greater than or equal to the threshold?
+  - A: The function should return `0` since there are no times less than the threshold.
+
+- Q: Should the function handle negative numbers in the `race_times` list?
+  - A: Yes, the function should work with any integer values in the `race_times` list, including negative numbers.
 
 - The function `count_less_than()` should take a list of integers `race_time`s and an integer `threshold` and return the count of elements in `race_times` that are strictly less than `threshold`.
 
