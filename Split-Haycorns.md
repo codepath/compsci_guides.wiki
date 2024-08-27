@@ -9,10 +9,11 @@
 ## U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What should the function return if `quantity` is 1?
+  - A: The function should return `[1]` since 1 can only be divided by itself.
+- Q: Should the function include both `1` and `quantity` as divisors?
+  - A: Yes, both `1` and `quantity` should be included as they are valid divisors.
 
 - The function `split_haycorns()` should take a positive integer `quantity` and return a list of all divisors of `quantity`.
 
