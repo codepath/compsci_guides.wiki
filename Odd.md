@@ -7,12 +7,13 @@
 * 🛠️ **Topics**: Functions, Lists, Loops
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What should the function return if the input list `nums` is empty?
+  - A: The function should return an empty list `[]`.
+- Q: How does the function determine if a number is odd?
+  - A: The function checks if a number is odd by using modulus division (`num % 2 != 0`).
 
 - The function `get_odds(nums)` should return a new list containing all the odd numbers from the input list nums.
 
@@ -37,7 +38,8 @@ Expected Output: []
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
 **General Idea:** Iterate through the nums list and use modulus division to check if each number is odd, then store the odd numbers in a new list.
-```
+
+```markdown
 1. Define the function `get_odds(nums)`.
 2. Initialize an empty list `odd_numbers` to store odd numbers.
 3. Use a loop to iterate through each number in `nums`.
@@ -55,7 +57,7 @@ Expected Output: []
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def get_odds(nums):
     # Initialize an empty list to store the odd numbers
     odd_numbers = []
