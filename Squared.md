@@ -7,12 +7,13 @@
 * 🛠️ **Topics**: List Manipulation, For Loops, Return Statements
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What should the function return if the input list `numbers` is empty?
+  - A: The function should return an empty list `[]`.
+- Q: How does the function handle each number in the list?
+  - A: The function squares each number and stores the result in a new list.
 
 - The function `squared()` should take a list of integers and return a new list where each integer is squared.
 
