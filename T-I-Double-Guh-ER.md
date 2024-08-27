@@ -9,10 +9,11 @@
 ## U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: Should the function be case-sensitive when removing letters?
+  - A: No, the function should remove both uppercase and lowercase occurrences of the letters `t`, `i`, `g`, `e`, and `r`.
+- Q: What if the input string does not contain any of the letters `t`, `i`, `g`, `e`, or `r`?
+  - A: The function should return the original string unchanged.
 
 - The function `tiggerfy()` should take a string s and return a new string with the letters t, i, g, e, and r removed.
 
