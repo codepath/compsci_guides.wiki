@@ -9,10 +9,11 @@
 ## U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What should the function do if the `year` is not 2005, 2008, or 2012?
+  - A: The function should print `"Christopher Nolan did not release a Batman movie in <year>."`, with `<year>` replaced by the given year.
+- Q: What if the `year` is one of the specified years?
+  - A: The function should print the corresponding movie title from the table.
 
 - The function `trilogy()` should accept an integer year and print the title of the Batman movie released that year based on a specified table.
 ```
