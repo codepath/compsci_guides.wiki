@@ -9,10 +9,11 @@
 ## U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What if the list `item_quantities` is empty?
+  - A: The function should return `True` because there are no quantities that are odd.
+- Q: What happens if one or more of the numbers in the list is odd?
+  - A: The function should return `False` since Rabbit only wants to own an even number of each item.
 
 - The function `can_pair()` should take a list of integers `item_quantities` and return `True` if every number in the list is even, otherwise return `False`.
 
