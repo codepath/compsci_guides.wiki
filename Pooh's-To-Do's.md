@@ -7,12 +7,17 @@
 * 🛠️ **Topics**: Functions, Strings, Conditionals
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What should the function `print_todo_list()` do?
+  - A: The function should accept a list of strings `tasks` and print each task on a new line with a numbered format, preceded by the header "Pooh's To Dos:".
+
+- Q: How should the tasks be numbered?
+  - A: The tasks should be numbered starting from 1 and each task should appear on a new line in the format `1. Task 1`, `2. Task 2`, etc.
+
+- Q: What happens if the list of tasks is empty?
+  - A: The function should only print the header "Pooh's To Dos:" and nothing else.
 
 - The function `print_todo_list(`) should take a list of strings `tasks` and print each task on a new line, prefixed with its position in the list.
 
