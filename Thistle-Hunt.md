@@ -9,10 +9,11 @@
 ## U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What should the function return if the list `items` does not contain any `"thistle"`?
+  - A: The function should return an empty list `[]`.
+- Q: Should the function be case-sensitive when searching for `"thistle"`?
+  - A: Yes, the function should be case-sensitive and only return indices of elements that exactly match `"thistle"`.
 
 - The function `locate_thistles()` should take a list of strings items and return a list of the indices where the value is "thistle".
 
