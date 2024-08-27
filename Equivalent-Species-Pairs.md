@@ -2,11 +2,11 @@
 
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
-- Q
+- Q: 
   - What is the desired outcome? 
     - To determine the number of equivalent species pairs in a list of observed species pairs.
   - What input is provided? 
-   - A list of lists `species_pairs` where each sublist contains two species.
+    - A list of lists `species_pairs` where each sublist contains two species.
 
 ## P-lan
 
