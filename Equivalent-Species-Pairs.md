@@ -5,6 +5,7 @@
 - Q: 
   - What is the desired outcome? 
     - To determine the number of equivalent species pairs in a list of observed species pairs.
+- Q: 
   - What input is provided? 
     - A list of lists `species_pairs` where each sublist contains two species.
 
@@ -20,6 +21,8 @@
 3) Calculate the number of equivalent pairs using the formula `c * (c - 1) // 2` for each pair count `c`.
 4) Return the total number of equivalent pairs.
 ```
+
+**Hint:** For a species pair that appears n times, the number of equivalent pairs that can be formed is given by the formula the formula : c * (c - 1) // 2
 
 **⚠️ Common Mistakes**
 
