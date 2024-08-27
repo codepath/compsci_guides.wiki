@@ -7,12 +7,13 @@
 * 🛠️ **Topics**: String Manipulation, For Loops, Print Statements
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What should the function print if `x` is 0?
+  - A: The function should print `"batman!"` since no `"na"` should be repeated.
+- Q: How does the function handle the repetition of `"na"`?
+  - A: The function repeats the string `"na"` `x` times and then appends `" batman!"` to it.
 
 - The function `nanana_batman()` should take an integer x and print the string "nanana batman!" where "na" is repeated x times.
 
@@ -32,7 +33,7 @@ Output: "batman!"
 
 **General Idea:** Define the function to iterate x times and build the string.
 
-```
+```markdown
 1. Define the function `nanana_batman(x)`.
 2. Initialize an empty string `na_string` to accumulate the "na" strings.
 3. Use a for loop to repeat "na" `x` times:
@@ -49,7 +50,7 @@ Output: "batman!"
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def nanana_batman(x):
     # Initialize an empty string to accumulate the "na"s
     na_string = "
