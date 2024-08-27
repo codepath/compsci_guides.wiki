@@ -7,12 +7,13 @@
 * 🛠️ **Topics**: Lists, Loops, Counting
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What should the function return if the list is empty?
+  - A: The function should return `0` since there are no numbers to count.
+- Q: How does the function handle the counting of odd and even numbers?
+  - A: The function increments counters for odd and even numbers as it iterates through the list.
 
 - The function `up_and_down(lst)` should return the difference between the number of odd numbers and the number of even numbers in the list.
 
