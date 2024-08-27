@@ -7,12 +7,17 @@
 * 🛠️ **Topics**: List Iteration, Loops, Return Statements
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What should the function `doubled()` do?
+  - A: The function should accept a list of integers `hunny_jars` and return a new list where each element is multiplied by two.
+
+- Q: Should the original list be modified?
+  - A: No, the function should return a new list and not modify the original list.
+
+- Q: What happens if the list is empty?
+  - A: The function should return an empty list.
 
 - The function `doubled()` should take a list of integers, `hunny_jars`, and return a new list where each element is multiplied by 2.
 
