@@ -7,12 +7,17 @@
 * 🛠️ **Topics**: Lists, In-place Modification, Iteration
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What does the function need to return?
+  - A: The function modifies the list in place to reflect the running sum of crimes stopped each month.
+- Q: Can I create a new list to store the running sum?
+  - A: No, the problem explicitly states that the list must be modified in place, and no new lists can be created.
+- Q: What is the expected input format?
+  - A: A list of integers representing the number of crimes stopped by Batman each month.
+- Q: What should be returned by the function?
+  - A: The function does not return anything; it modifies the input list in place.
 
 - The function `running_sum()` should take a list of integers `superhero_stats` and modify it in place to return the running sum. The modified list should reflect the cumulative sum such that `superhero_stats[i] = sum(superhero_stats[0]...superhero_stats[i])`.
 
@@ -38,7 +43,7 @@ Expected Output: []
 
 **General Idea:** Iterate through the list starting from the second element and modify each element to include the sum of itself and the previous element.
 
-```
+```markdown
 1. Define the function `running_sum(superhero_stats)`.
 2. If the list is empty, return immediately.
 3. Iterate through the list starting from index 1.
@@ -54,7 +59,7 @@ Expected Output: []
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def running_sum(superhero_stats):
     # Iterate through the list starting from the second element
     for i in range(1, len(superhero_stats)):
