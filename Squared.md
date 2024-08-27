@@ -33,7 +33,7 @@ Output: []
 
 **General Idea:** Define the function to iterate through the list and square each integer.
 
-```
+```markdown
 1. Define the function `squared(numbers)`.
 2. Initialize an empty list `squared_numbers` to store the squared values.
 3. Iterate through each number in `numbers`:
@@ -50,7 +50,7 @@ Output: []
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def squared(numbers):
     # Initialize an empty list to store the squared values
     squared_numbers = []
