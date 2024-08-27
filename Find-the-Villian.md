@@ -6,13 +6,15 @@
 * ⏰ **Time to complete**: 5 mins
 * 🛠️ **Topics**:  Functions, Lists, Loops
     
+
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What should the function return if the `villain` is not found in the `crowd`?
+  - A: The function should return an empty list `[]`.
+- Q: How does the function handle multiple occurrences of the `villain` in the `crowd`?
+  - A: The function should return a list of all indices where the `villain` is found.
 
 - The function `find_villain(crowd, villain`) should return a list of indices where the `villain` is found in the `crowd`.
 
@@ -35,7 +37,7 @@ Expected Output: []
 
 **General Idea:**  Iterate through the crowd list, checking each element against the villain, and store the indices where they match.
 
-```
+```markdown
 1. Define the function `find_villain(crowd, villain)`.
 2. Initialize an empty list `indices` to store matching indices.
 3. Use a loop to iterate through `crowd` with an index counter.
@@ -53,7 +55,7 @@ Expected Output: []
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def find_villain(crowd, villain):
     # Initialize an empty list to store the indices
     indices = []
