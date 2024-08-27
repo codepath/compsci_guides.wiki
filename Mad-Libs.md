@@ -6,13 +6,12 @@
 * ⏰ **Time to complete**: 5 mins
 * 🛠️ **Topics**: Functions, String Formatting
     
-## U-nderstand
- 
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What does the function do with the `verb` parameter?
+  - A: The function inserts the `verb` parameter into a specific sentence and prints it.
+- Q: How is the `verb` parameter incorporated into the sentence?
+  - A: The `verb` is placed in the sentence where `<verb>` is specified.
 
 - The function madlib() should accept a string parameter verb and print a specific sentence incorporating that verb.
 
