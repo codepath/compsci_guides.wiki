@@ -7,12 +7,17 @@
 * 🛠️ **Topics**: Lists, Iteration
     
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What is the function's input?
+  - A: The input is a list `cards` of `2n` elements in the form `[x1, x2, ..., xn, y1, y2, ..., yn]`.
+- Q: What should the function return?
+  - A: The function should return a list where the elements are shuffled to form `[x1, y1, x2, y2, ..., xn, yn]`.
+- Q: Can the input list have an odd number of elements?
+  - A: No, the problem statement specifies that the list will have `2n` elements, so the number of elements will always be even.
+- Q: Is it acceptable to create a new list to store the shuffled elements?
+  - A: Yes, the problem does not restrict the creation of a new list.
 
 - The function `shuffle()` should take a list of 2n elements in the format `[x1, x2, ..., xn, y1, y2, ..., yn]` and return a new list in the format `[x1, y1, x2, y2, ..., xn, yn]`.
 
