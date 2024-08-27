@@ -9,10 +9,11 @@
 ## U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+
+- Q: What should the function return if the list is empty?
+  - A: The function should return `None`.
+- Q: How does the function determine the last item in the list?
+  - A: The function uses negative indexing to access the last item in the list.
 
 - The function `get_last()` should accept a list of items and return the last item in the list. If the list is empty, it should return None.
 
