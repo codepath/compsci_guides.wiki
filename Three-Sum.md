@@ -14,8 +14,7 @@
   - A: The input is an integer array `nums`.
 
 - Q: What is the expected output of the function?
-  - A: The function should return a list of all unique triplets `[nums[i], nums[j], nums[k]]` such that `i != j`,
-       `i != k`, and `j != k`, and `nums[i] + nums[j] + nums[k] == 0`.
+  - A: The function should return a list of all unique triplets `[nums[i], nums[j], nums[k]]` such that `i != j`, `i != k`, and `j != k`, and `nums[i] + nums[j] + nums[k] == 0`.
 
 - Q: How should the function handle duplicates?
   - A: The solution set must not contain duplicate triplets. The function should ensure that the same triplet is not added more than once.
