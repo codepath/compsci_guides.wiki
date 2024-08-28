@@ -2,11 +2,10 @@
 
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
-- Q
-  - What is the desired outcome? 
-    - To find the species with the lowest population from a list of species.
-  - What input is provided? 
-    - A list of dictionaries `species_list`, where each dictionary contains the `name`, `habitat`, and `population` of a species.
+- Q: What is the desired outcome? 
+    - A: To find the species with the lowest population from a list of species.
+- Q: What input is provided? 
+    - A: A list of dictionaries `species_list`, where each dictionary contains the `name`, `habitat`, and `population` of a species.
 ```
 HAPPY CASE
 Input: species_list =
