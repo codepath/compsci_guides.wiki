@@ -32,7 +32,7 @@ Return the length of the modified array, where each element appears only once.
 
 ```
 HAPPY CASE
-Input: ["honey", "haycorns", "thistle", "extract of malt", "thistle"]
+Input: ["honey", "haycorns", "thistle", "thistle", "extract of malt"]
 Expected Output: 4
 Modified Array: ["honey", "haycorns", "thistle", "extract of malt", ...]
 
