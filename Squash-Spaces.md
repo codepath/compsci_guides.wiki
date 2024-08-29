@@ -47,14 +47,22 @@ Expected Output: "
 **General Idea:** Use two pointers to traverse the string, appending characters to the result list while skipping consecutive spaces.
 
 ```markdown
-1. Initialize two pointers: `i` and `j`, both set to 0.
-2. Create an empty `result` list to store characters.
-3. While `i` is less than the length of the string:
-   a. Skip leading spaces by incrementing `i`.
-   b. If `i` is out of bounds, break the loop.
-   c. Append the current non-space character to the `result`.
-   d. Increment `i` and skip consecutive spaces.
-4. Convert the `result` list back to a string and return it after stripping any leading/trailing spaces
+1. Initialize a pointer `ptr` to 0 (this will read through the input string).
+2. Create an empty list `output` to store the result characters.
+3. Skip initial spaces:
+  a. While `ptr` is less than the length of the string `s` and `s[ptr]` is a space:
+    i. Increment `ptr`.
+4. Iterate through the string `s` while `ptr` is less than the length of `s`:
+  a. If the current character is not a space:
+    i. Append `s[ptr]` to `output`. 
+  b. If the current character is a space:
+    i. Check if `output` is not empty and the last character in `output` is not a space.
+    ii. Also, ensure there is a non-space character following the current space.
+    iii. If both conditions are met, append a single space to `output`.
+  c. Increment `ptr` by 1.
+5. Convert the `output` list to a string:
+  a. Join the characters in the `output` list to form the final result string.
+6. Return the final result string.
 ```
 
 **⚠️ Common Mistakes**
@@ -68,27 +76,26 @@ Expected Output: "
 
 ```python
 def squash_spaces(s):
-    # Initialize two pointers
-    i = 0
-    n = len(s)
-    result = []
-    
-    # Iterate through the string
-    while i < n:
-        # Skip over any leading spaces
-        while i < n and s[i] == ' ':
-            i += 1
-        if i >= n:
-            break
-        
-        # Append the current non-space character
-        result.append(s[i])
-        i += 1
-        
-        # If the current character was a space, skip consecutive spaces
-        while i < n and s[i] == ' ':
-            i += 1
-    
-    # Convert list back to string and strip any leading/trailing spaces
-    return ''.join(result)
+    # Initialize pointers and the output list
+    ptr = 0
+    output = []
+
+    # Skip initial spaces
+    while ptr < len(s) and s[ptr] == ' ':
+        ptr += 1
+
+    while ptr < len(s):
+        if s[ptr] != ' ':
+            # Add non-space characters directly to output
+            output.append(s[ptr])
+        else:
+            # Add a space only if the last added character is not a space
+            # and there are more characters after the current one
+            if len(output) > 0 and output[-1] != ' ' and ptr + 1 < len(s) and s[ptr + 1] != ' ':
+                output.append(s[ptr])
+
+        ptr += 1
+
+    # Join list into a final string
+    return ''.join(output)
 ```
