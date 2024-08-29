@@ -14,7 +14,12 @@
 > - Have fully understood the problem and have no clarifying questions.
 > - Have you verified any Time/Space Constraints for this problem?
 
-- The function `goldilocks_approved()` should take a list of distinct positive integers nums and return any number from the list that is neither the minimum nor the maximum value in the array. If no such number exists, return -1.
+- Q: What is the input of the function?
+  - A: The function should take a list of distinct positive integers `nums`. 
+- Q: What is the output of the function?
+  - A: The function should return any number from the list that is neither the minimum nor the maximum value in the array.
+- Q: What if there are only minimums or maximums?
+  - A: If no such number exists, return `-1`.
 
 ```
 HAPPY CASES:
