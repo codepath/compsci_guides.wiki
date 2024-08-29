@@ -67,8 +67,10 @@ def is_balanced(code):
     return False
 ```
 
+```markdown
 Example Usage:
 code1 = "abcc"
 code2 = "aazz"
 print(is_balanced(code1))  # Output: True
 print(is_balanced(code2))  # Output: False
+```
