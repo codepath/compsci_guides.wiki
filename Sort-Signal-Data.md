@@ -40,7 +40,6 @@ Once we understand the existing code, add function calls using happy and edge ca
 
 Then, we can add `print()` statements and use the Stack Trace to debug.
 
-
 ## I-mplement
 
 ```python
