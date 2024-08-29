@@ -30,7 +30,7 @@
 ## I-mplement
 
 ```python
-def count_portal_pairs(portals, destination):
+def num_of_time_portals(portals, destination):
     # Create a dictionary to store the frequency of each portal string
     portal_count = {}
     
