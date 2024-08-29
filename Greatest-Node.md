@@ -48,14 +48,14 @@ For Linked List problems, we want to consider the following approaches:
 
 **General Idea:** Traverse the linked list, comparing each node's value to find the maximum.
 
-~~~
+```markdown
 1) If the head is `None`, return `None`.
 2) Initialize `max_val` to the value of the head node.
 3) Traverse the linked list starting from the second node.
 4) If the current node's value is greater than `max_val`, update `max_val`.
 5) Continue until all nodes have been visited.
 6) Return `max_val`.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -66,7 +66,7 @@ For Linked List problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-~~~
+```python
 def find_max(head):
     if not head:
         return None
@@ -79,7 +79,7 @@ def find_max(head):
         current = current.next
     
     return max_val
-~~~
+```
  
 ## 5: R-eview
 
