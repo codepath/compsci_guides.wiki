@@ -1,76 +1,99 @@
-## U-nderstand
+*[[Unit 3 Session 2]] (Click for link to problem statements)*
 
+## U-nderstand
+ 
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
-- Q
-  - What is the desired outcome? 
-    - To determine if it's possible to remove exactly one letter from the code so that the frequency of all remaining letters is equal.
-  - What input is provided? 
-    - A string `code` consisting of only lowercase English letters.
+- Q: What does it mean for the code to be balanced?
+  - A: The code is balanced if, after removing exactly one letter, all remaining letters have the same frequency.
+  
+- Q: Can the string be empty or consist of only one letter?
+  - A: No, the string must contain at least two letters since the task requires removing exactly one letter.
+
+- Q: What if all letters already have the same frequency?
+  - A: If all letters have the same frequency, removing one letter should make the frequencies still equal, so the function should return `True`.
+
+- Q: How do we handle cases with different frequencies?
+  - A: We need to check if removing one letter can equalize the frequencies of the remaining letters.
 
 ## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Calculate the frequency of each letter in the string and then analyze whether removing one letter can result in equal frequencies for all remaining letters.
+**General Idea:** We need to determine if we can remove exactly one letter from the string so that the remaining letters have equal frequencies. To achieve this, we'll use frequency dictionaries to track how often each letter appears and how often each frequency occurs.
 
 ```markdown
-1) Calculate the frequency of each character in the `code`.
-2) Calculate the frequency of these frequencies.
-3) If there are more than two different frequencies, it's impossible to balance the code by removing one letter.
-4) If there is exactly one frequency, the code is already balanced.
-5) If there are exactly two different frequencies, check the following conditions:
-   - One frequency should be exactly 1 more than the other, and it should appear only once.
-   - Or one frequency should be 1 and it should appear only once.
-6) Return `True` if any of the conditions hold; otherwise, return `False`.
+1) Create a frequency dictionary (`freq_dict`) to count how often each character appears in the code.
+2) Create a frequency of frequencies dictionary (`frequency_count`) to count how often each frequency appears in `freq_dict`.
+3) Determine the number of unique frequencies.
+4) If there are three or more unique frequencies, it's impossible to balance the code by removing just one letter, so return `False`.
+5) If there's only one unique frequency:
+    - If all characters are the same or have a frequency of 1, return `True`.
+6) If there are exactly two unique frequencies, check if removing one letter can balance the remaining letters:
+    - If one frequency is 1 and it occurs exactly once, return `True`.
+    - If the difference between the two frequencies is 1 and the higher frequency occurs exactly once, return `True`.
+7) If none of the conditions are met, return `False`.
 ```
 
 **⚠️ Common Mistakes**
 
-- Not considering edge cases where the string is already balanced.
-- Incorrectly handling cases with more than two different frequencies.
+- Forgetting to account for edge cases, such as when all characters have the same frequency or when only one character can be removed to achieve balance.
+- Misinterpreting the frequency dictionary or incorrectly comparing the frequencies.
 
 ## I-mplement
 
 ```python
 def is_balanced(code):
-    # Step 1: Calculate frequencies of each character
-    freq = {}
+    # Step 1: Create a frequency dictionary for characters
+    # freq_dict will store the frequency of each character in the string 'code'
+    freq_dict = {}
     for char in code:
-        if char in freq:
-            freq[char] += 1
+        if char in freq_dict:
+            freq_dict[char] += 1
         else:
-            freq[char] = 1
-    
-    # Step 2: Calculate frequencies of these frequencies
-    freq_of_freq = {}
-    for count in freq.values():
-        if count in freq_of_freq:
-            freq_of_freq[count] += 1
+            freq_dict[char] = 1
+
+    # Step 2: Create a frequency of frequencies dictionary
+    # frequency_count will store how many times each frequency occurs
+    frequency_count = {}
+    for val in freq_dict.values():
+        if val in frequency_count:
+            frequency_count[val] += 1
         else:
-            freq_of_freq[count] = 1
+            frequency_count[val] = 1
+
+    # dict_length stores the number of unique frequencies
+    dict_length = len(frequency_count)
     
-    # There can be at most two different frequencies to consider valid transformation
-    if len(freq_of_freq) > 2:
+    # If there are 3 or more different frequencies, it's impossible to balance by removing one character
+    if dict_length >= 3:
         return False
+
+    # If there's only one unique frequency
+    if dict_length == 1:
+        # Check if all characters are the same or if the frequency is 1, which is a special case
+        if len(freq_dict.keys()) == 1:
+            return True
+        # If all characters have the same frequency, we can remove one to potentially balance the string
+        return list(frequency_count.keys())[0] == 1
+
+    # If there are exactly two unique frequencies
+    for val, freq in frequency_count.items():
+        # Check if one of the frequencies is 1 and it occurs exactly once, allowing removal to balance the string
+        if val == 1 and freq == 1:
+            return True
+
+    # Extract the two unique frequencies for further checks
+    values = list(frequency_count.keys())
     
-    # Analyze the two cases where we might be able to equalize the frequencies
-    if len(freq_of_freq) == 1:
-        # All characters already have the same frequency
+    # Check if the difference between the two frequencies is 1 and the higher frequency occurs exactly once
+    if values[0] - values[1] == 1 and frequency_count[values[0]] == 1:
         return True
 
-    # If there are exactly two different frequencies, we need to check further conditions
-    f1, f2 = list(freq_of_freq.keys())
-    if (freq_of_freq[f1] == 1 and (f1 - 1 == f2 or f1 == 1)) or (freq_of_freq[f2] == 1 and (f2 - 1 == f1 or f2 == 1)):
+    # Check the reverse of the above condition
+    if values[1] - values[0] == 1 and frequency_count[values[1]] == 1:
         return True
-    
+
+    # If none of the conditions are met, it's impossible to balance by removing one character
     return False
-```
-
-```markdown
-Example Usage:
-code1 = "abcc"
-code2 = "aazz"
-print(is_balanced(code1))  # Output: True
-print(is_balanced(code2))  # Output: False
 ```
