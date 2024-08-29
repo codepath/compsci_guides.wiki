@@ -30,7 +30,7 @@ Input: nums = [2, 7, 11, 15], target = 9
 Expected Output: [0, 1]
 
 UNHAPPY CASE
-Input: nums = [2, 7, 11, 15, 7], target = 18
+Input: nums = [2, 7, 11, 15], target = 18
 Expected Output: [1, 2]
 
 EDGE CASE
