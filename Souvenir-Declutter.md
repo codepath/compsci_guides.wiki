@@ -37,7 +37,10 @@ def declutter(souvenirs, threshold):
             souvenir_count[souvenir] = 1
     
     # Filter souvenirs based on the threshold
-    decluttered_souvenirs = [souvenir for souvenir in souvenirs if souvenir_count[souvenir] < threshold]
+    decluttered_souvenirs = []
+    for souvenir in souvenirs:
+        if souvenir_count[souvenir] < threshold:
+            decluttered_souvenirs.append[souvenir]
     
     return decluttered_souvenirs
 ```
