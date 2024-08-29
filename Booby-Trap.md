@@ -1,4 +1,10 @@
-*[[Unit 3 Session 2]] (Click for link to problem statements)*
+*[[Unit 2 Session 1]] (Click for link to problem statements)*
+
+## Problem Highlights
+
+* 💡 **Difficulty:** Medium
+* ⏰ **Time to complete**: 15-20 mins
+* 🛠️ **Topics**: Strings, Frequency Dictionaries, Conditional Logic
 
 ## U-nderstand
  
