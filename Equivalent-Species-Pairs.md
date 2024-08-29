@@ -2,11 +2,11 @@
 
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
-- Q: 
-  - What is the desired outcome? 
+- Q:
+  - What is the desired outcome?
     - To determine the number of equivalent species pairs in a list of observed species pairs.
-- Q: 
-  - What input is provided? 
+- Q:
+  - What input is provided?
     - A list of lists `species_pairs` where each sublist contains two species.
 
 ## P-lan
@@ -22,9 +22,9 @@
 4) Return the total number of equivalent pairs.
 ```
 
-**Hint:** For a species pair that appears n times, the number of equivalent pairs that can be formed is given by the formula the formula : c * (c - 1) // 2
+**Hint:** For a species pair that appears `n` times, the number of equivalent pairs that can be formed is given by the formula the formula : `c * (c - 1) // 2`
 
-**⚠️ Common Mistakes**
+### ⚠️ Common Mistakes
 
 - Not correctly normalizing the species pairs before counting.
 
@@ -37,7 +37,7 @@ def num_equiv_species_pairs(species_pairs):
 
     # Normalize each species pair and count its occurrences
     for pair in species_pairs:
-        normalized = tuple(sorted(pair))
+        normalized = list(sorted(pair))
         if normalized in count:
             count[normalized] += 1
         else:
