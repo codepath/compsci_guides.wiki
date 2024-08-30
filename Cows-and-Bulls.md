@@ -16,35 +16,43 @@
 
 ```markdown
 1) Initialize `bulls` and `cows` to 0.
-2) Initialize two `Counter` objects `secret_count` and `guess_count`.
-3) First pass: Count the bulls and populate the `Counter` objects for non-bull characters.
+2) Initialize two frequency dictionaries `secret_count` and `guess_count`.
+3) First pass: Count the bulls and populate the dictionaries for non-bull characters.
 4) Second pass: Count the cows by finding the minimum count of matching characters in `secret_count` and `guess_count`.
 5) Return the result as a string in the format `"xAyB"`.
 ```
 
-**⚠️ Common Mistakes**
+### ⚠️ Common Mistakes
 
 - Miscounting cows by not properly excluding bull positions.
 
 ## I-mplement
 
 ```python
-from collections import Counter
-
 def get_hint(secret, guess):
     bulls = 0
     cows = 0
     
-    secret_count = Counter()
-    guess_count = Counter()
+    # Manually count the frequency of each character in secret and guess
+    secret_count = {}
+    guess_count = {}
     
-    # First pass to count bulls
+    # First pass to count bulls and populate the dictionaries
     for i in range(len(secret)):
         if secret[i] == guess[i]:
             bulls += 1
         else:
-            secret_count[secret[i]] += 1
-            guess_count[guess[i]] += 1
+            # Update the count for the character in secret
+            if secret[i] in secret_count:
+                secret_count[secret[i]] += 1
+            else:
+                secret_count[secret[i]] = 1
+            
+            # Update the count for the character in guess
+            if guess[i] in guess_count:
+                guess_count[guess[i]] += 1
+            else:
+                guess_count[guess[i]] = 1
     
     # Second pass to count cows
     for char in guess_count:
@@ -52,4 +60,5 @@ def get_hint(secret, guess):
             cows += min(secret_count[char], guess_count[char])
     
     return f"{bulls}A{cows}B"
+
 ```

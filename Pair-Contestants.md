@@ -31,27 +31,29 @@
 ## I-mplement
 
 ```python
-from collections import defaultdict
-
 def pair_contestants(scores, k):
-    remainder_count = defaultdict(int)
+    remainder_count = {}
 
     # Count the remainders
     for score in scores:
         remainder = score % k
-        remainder_count[remainder] += 1
+        if remainder in remainder_count:
+            remainder_count[remainder] += 1
+        else:
+            remainder_count[remainder] = 1
 
     # Check pairs
     for r in range(k):
         if r == 0:
-            if remainder_count[r] % 2 != 0:
+            if remainder_count.get(r, 0) % 2 != 0:
                 return False
         elif r * 2 == k:
-            if remainder_count[r] % 2 != 0:
+            if remainder_count.get(r, 0) % 2 != 0:
                 return False
         else:
-            if remainder_count[r] != remainder_count[k - r]:
+            if remainder_count.get(r, 0) != remainder_count.get(k - r, 0):
                 return False
 
     return True
+
 ```

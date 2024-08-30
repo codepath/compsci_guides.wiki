@@ -3,9 +3,9 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Q
-  - What is the desired outcome? 
+  - What is the desired outcome?
     - To count the number of non-empty subarrays where the sum of the elements is divisible by `k`.
-  - What input is provided? 
+  - What input is provided?
     - A list of integers `collection_sizes` and an integer `k`.
 
 ## P-lan
@@ -25,20 +25,17 @@
 4) Return `count`.
 ```
 
-**⚠️ Common Mistakes**
+### ⚠️ Common Mistakes
 
 - Not correctly handling negative prefix sums.
 
 ## I-mplement
 
 ```python
-from collections import defaultdict
-
 def count_divisible_collections(collection_sizes, k):
     prefix_sum = 0
     count = 0
-    prefix_count = defaultdict(int)
-    prefix_count[0] = 1
+    prefix_count = {0: 1}  # Initialize with 0: 1 to handle cases where the prefix sum itself is divisible by k
     
     for size in collection_sizes:
         prefix_sum += size
@@ -46,8 +43,9 @@ def count_divisible_collections(collection_sizes, k):
         
         if mod in prefix_count:
             count += prefix_count[mod]
-        
-        prefix_count[mod] += 1
+            prefix_count[mod] += 1
+        else:
+            prefix_count[mod] = 1
     
     return count
 ```

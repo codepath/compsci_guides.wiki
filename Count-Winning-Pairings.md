@@ -29,12 +29,10 @@
 ## I-mplement
 
 ```python
-from collections import defaultdict
-
 def count_winning_pairings(star_power):
     MOD = 10**9 + 7
-    powers_of_two = [1 << i for i in range(22)]  # [2^0, 2^1, ..., 2^21]
-    count = defaultdict(int)
+    powers_of_two = [2 ** i for i in range(22)]  # Compute powers of 2
+    count = {}
     total_pairs = 0
 
     for value in star_power:
@@ -42,7 +40,12 @@ def count_winning_pairings(star_power):
             complement = power - value
             if complement in count:
                 total_pairs = (total_pairs + count[complement]) % MOD
-        count[value] += 1
+        
+        if value in count:
+            count[value] += 1
+        else:
+            count[value] = 1
 
     return total_pairs
+
 ```
