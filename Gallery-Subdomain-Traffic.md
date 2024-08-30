@@ -3,9 +3,9 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Q
-  - What is the desired outcome? 
+  - What is the desired outcome?
     - To calculate the number of visits to each subdomain from a list of count-paired domains.
-  - What input is provided? 
+  - What input is provided?
     - An array of count-paired domains `cpdomains`.
 
 ## P-lan
@@ -21,27 +21,32 @@
 4) Convert the dictionary to a list of strings in the required format and return it.
 ```
 
-**⚠️ Common Mistakes**
+### ⚠️ Common Mistakes
 
 - Incorrectly parsing the domain to extract subdomains.
 
 ## I-mplement
 
 ```python
-from collections import defaultdict
-
 def subdomain_visits(cpdomains):
-    visit_count = defaultdict(int)
+    # Step 1: Use a regular dictionary to count visits
+    visit_count = {}
     
     for cpdomain in cpdomains:
+        # Step 2: Split the count and the domain
         count, domain = cpdomain.split()
         count = int(count)
         fragments = domain.split('.')
         
+        # Step 3: Create subdomains and count visits
         for i in range(len(fragments)):
             subdomain = '.'.join(fragments[i:])
-            visit_count[subdomain] += count
+            if subdomain in visit_count:
+                visit_count[subdomain] += count
+            else:
+                visit_count[subdomain] = count
     
+    # Step 4: Prepare the result list
     result = []
     for domain, count in visit_count.items():
         result.append(f"{count} {domain}")

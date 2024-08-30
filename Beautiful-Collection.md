@@ -29,16 +29,18 @@
 ## I-mplement
 
 ```python
-from collections import Counter
-
 def beauty_sum(collection):
     total_beauty = 0
     
     # Generate all substrings
     for i in range(len(collection)):
-        freq = Counter()
+        freq = {}
         for j in range(i, len(collection)):
-            freq[collection[j]] += 1
+            char = collection[j]
+            if char in freq:
+                freq[char] += 1
+            else:
+                freq[char] = 1
             
             # Calculate the beauty of the current substring
             max_freq = max(freq.values())
