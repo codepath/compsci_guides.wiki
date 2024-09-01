@@ -1,21 +1,25 @@
 *Part of [[TIP102 Unit 4]]*
-# Problem Set Needs to be Updated
+
 ### [🔗 Problem Statements](https://courses.codepath.org/courses/tip102/unit/4#!session_two)
 
 #### Problem Set Version 1 (Solutions Only)
 
-1. [[Wild Goose Chase]]
-2. [[Breaking the Cycle]]
-3. [[Prioritizing Suspects]]
-4. [[Puzzling it Out]]
-5. [[A New Perspective]]
-6. [[Adding Up the Evidence]]
+1. [[Planning Your Daily Work Schedule]]
+2. [[Minimizing Workload Gaps]]
+3. [[Expense Tacking and Categorization]]
+4. [[Analyzing Word Frequency]]
+5. [[Validating HTML Tags]]
+6. [[Task Prioritization with Limited Time]]
+7. [[Frequent Co-working Spaces]]
+8. [[Track Popular Destinations]]
 
 #### Problem Set Version 2 (Solutions Only)
 
-1. [[Measuring Loop Length]]
-2. [[Clearing the Path]]
-3. [[Removing Duplicate Markers]]
-4. [[Controlled Burns]]
-5. [[Geocaching]]
-6. [[Merging Trail Segments]]
+1. [[Track Podcast Episodes by Length]]
+2. [[Identify Longest Episode]]
+3. [[Find Most Frequent Episode Length]]
+4. [[Find Median Episode Length]]
+5. [[Find Unique Genres with Minimum Episode Length]]
+6. [[Find Recent Podcast Episodes]]
+7. [[Reorder Podcast Episodes]]
+8. [[Find Longest Consecutive Listen Gaps]]
