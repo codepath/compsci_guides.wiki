@@ -10,7 +10,7 @@
 5. [[Count the Tree Leaves]]
 6. [[Pruning Plans]]
 7. [[Foraging Berries]]
-8. [[Flower Fields ]]
+8. [[Flower Fields]]
 
 #### Problem Set Version 2 (Solutions Only)
 
