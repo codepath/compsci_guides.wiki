@@ -2,9 +2,9 @@
 
 ## Problem Highlights
 
-* 💡 **Difficulty:** Easy-Medium
-* ⏰ **Time to complete**: 15-20 mins
-* 🛠️ **Topics**: Trees, Binary Search Trees, Insertion
+* 💡 **Difficulty:** Medium
+* ⏰ **Time to complete**: 20-25 mins
+* 🛠️ **Topics**: Trees, Binary Trees, Recursion
     
 ## 1: U-nderstand
  
@@ -15,57 +15,51 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - What is the structure of the tree?
-    - The tree is a Binary Search Tree (BST) where each node represents an item in Ariel's collection.
-- What operation needs to be performed?
-    - The function needs to insert a new item into the BST while maintaining the BST properties.
+    - The tree is a binary tree, but not a binary search tree (BST).
+- How is the tree traversed?
+    - The tree must be traversed without leveraging the BST property, so both left and right subtrees need to be checked.
 - What should be returned?
-    - The function should return the root of the modified tree. If the item already exists, the original tree should be returned unmodified.
+    - The function should return `True` if the flower is found in the tree, and `False` otherwise.
 
 ~~~
 HAPPY CASE
-Input: 
-      grotto = TreeNode(""Snarfblat"", TreeNode(""Gadget"", TreeNode(""Dinglehopper""), TreeNode(""Gizmo"")), TreeNode(""Whatzit"", None, TreeNode(""Whozit""))), 
-      new_item = ""Thingamabob""
-Output: Updated BST with ""Thingamabob"" added in the correct position.
-Explanation: ""Thingamabob"" is added as the left child of ""Whatzit"".
+Input: [""Daisy"", ""Lily"", ""Tulip"", ""Rose"", ""Violet"", ""Lilac""], ""Lilac""
+Output: True
+Explanation: ""Lilac"" exists in the tree as a node.
 
 EDGE CASE
-Input: 
-      grotto = TreeNode(""Snarfblat"", TreeNode(""Gadget"", TreeNode(""Dinglehopper""), TreeNode(""Gizmo"")), TreeNode(""Whatzit"", None, TreeNode(""Whozit""))), 
-      new_item = ""Gizmo""
-Output: The original BST since ""Gizmo"" already exists in the tree.
-Explanation: No changes are made because ""Gizmo"" is already in the tree.
+Input: [""Daisy"", ""Lily"", ""Tulip"", ""Rose"", ""Violet"", ""Lilac""], ""Sunflower""
+Output: False
+Explanation: ""Sunflower"" does not exist in the tree, so the output is `False`.
 ~~~
     
 ## 2: M-atch
 
 > **Match** what this problem looks like to known categories of problems, e.g., Linked List or Dynamic Programming, and strategies or patterns in those categories.
 
-For **Binary Search Tree (BST)** problems, we want to consider the following approaches:
+For **Binary Tree** problems, we want to consider the following approaches:
 
-- **BST Insertion**: The problem requires inserting a new node into a BST, which involves finding the correct position to maintain the tree's ordered structure.
-- **Recursion**: A recursive approach can be used to traverse the tree and insert the new node at the correct position.
+- **Tree Traversal**: Since the tree is not a BST, a general traversal method like DFS (Depth-First Search) or BFS (Breadth-First Search) is necessary to check all nodes.
+- **Recursion**: Recursively explore both the left and right subtrees to ensure the target flower is found if it exists.
 
 ## 3: P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Traverse the BST to find the appropriate location for the new item based on its alphabetical order. Insert the new node while maintaining the BST properties.
+**General Idea:** Recursively traverse the entire binary tree and check every node to see if it matches the target flower name.
 
 ~~~
-1) If the current node (`grotto`) is `None`, create a new `TreeNode` with the given `new_item`.
-2) If `new_item` is equal to the current node's value, return the current node (no insertion needed as the item already exists).
-3) If `new_item` is less than the current node's value, recurse on the left subtree.
-4) If `new_item` is greater than the current node's value, recurse on the right subtree.
-5) After the recursive call, return the current node to link the updated subtree to the original tree.
-6) Return the root of the updated tree.
+1) If the current node is `None`, return `False`.
+2) Check if the current node's value matches the target flower name:
+    - If it does, return `True`.
+3) Recursively search the left and right subtrees.
+4) If either subtree contains the target flower, return `True`; otherwise, return `False`.
 ~~~
 
 **⚠️ Common Mistakes**
 
+- Not checking both left and right subtrees, which is necessary because the tree is not a BST.
 - Forgetting to handle the case where the tree is empty.
-- Not properly returning the updated root after insertion.
-- Not correctly handling the case where the item already exists in the tree.
 
 ## 4: I-mplement
 
@@ -78,18 +72,14 @@ class TreeNode:
         self.left = left
         self.right = right
 
-def add_treasure(grotto, new_item):
-    if not grotto:
-        return TreeNode(new_item)
+def non_bst_find_flower(root, name):
+    if root is None:
+        return False
     
-    if new_item == grotto.val:
-        return grotto  # Item already exists, return the original tree
-    elif new_item < grotto.val:
-        grotto.left = add_treasure(grotto.left, new_item)
-    else:  # new_item > grotto.val
-        grotto.right = add_treasure(grotto.right, new_item)
-    
-    return grotto
+    if root.val == name:
+        return True
+
+    return non_bst_find_flower(root.left, name) or non_bst_find_flower(root.right, name)
 ~~~
  
 ## 5: R-eview
@@ -98,34 +88,23 @@ def add_treasure(grotto, new_item):
 
 ~~~
 - Example 1:
-    - Input: 
-        `grotto = TreeNode(""Snarfblat"", TreeNode(""Gadget"", TreeNode(""Dinglehopper""), TreeNode(""Gizmo"")), TreeNode(""Whatzit"", None, TreeNode(""Whozit"")))`, 
-        `new_item = ""Thingamabob""`
+    - Input: `garden = TreeNode(""Daisy"", TreeNode(""Lily"", TreeNode(""Rose""), TreeNode(""Violet"")), TreeNode(""Tulip"", None, TreeNode(""Lilac"")))`, `name = ""Lilac""`
     - Execution: 
-        - Start at root ""Snarfblat"".
-        - ""Thingamabob"" > ""Snarfblat"", move to the right child ""Whatzit"".
-        - ""Thingamabob"" < ""Whatzit"", left child is `None`, insert ""Thingamabob"".
-    - Output: 
-    ```
-               Snarfblat
-            /             \
-        Gadget            Whatzit
-       /     \           /       \
-Dinglehopper Gizmo  Thingamabob  Whozit
-    ```
+        - Start at ""Daisy"", ""Lilac"" != ""Daisy"", check both left and right children.
+        - Check ""Lily"", ""Lilac"" != ""Lily"", check both left and right children.
+        - Check ""Tulip"", ""Lilac"" != ""Tulip"", move to the right child ""Lilac"".
+        - Found ""Lilac"", return `True`.
+    - Output: `True`
 ~~~
 
 ~~~
 - Example 2:
-    - Input: 
-        `grotto = TreeNode(""Snarfblat"", TreeNode(""Gadget"", TreeNode(""Dinglehopper""), TreeNode(""Gizmo"")), TreeNode(""Whatzit"", None, TreeNode(""Whozit"")))`, 
-        `new_item = ""Gizmo""`
+    - Input: `garden = TreeNode(""Daisy"", TreeNode(""Lily"", TreeNode(""Rose""), TreeNode(""Violet"")), TreeNode(""Tulip"", None, TreeNode(""Lilac"")))`, `name = ""Sunflower""`
     - Execution: 
-        - Start at root ""Snarfblat"".
-        - ""Gizmo"" < ""Snarfblat"", move to the left child ""Gadget"".
-        - ""Gizmo"" > ""Gadget"", move to the right child ""Gizmo"".
-        - ""Gizmo"" == ""Gizmo"", item already exists, return the original tree.
-    - Output: The original tree remains unchanged.
+        - Start at ""Daisy"", ""Sunflower"" != ""Daisy"", check both left and right children.
+        - Check ""Lily"", ""Sunflower"" != ""Lily"", check both left and right children.
+        - Check ""Tulip"", ""Sunflower"" != ""Tulip"", no match found, return `False`.
+    - Output: `False`
 ~~~
 
 ## 6: E-valuate
@@ -134,5 +113,14 @@ Dinglehopper Gizmo  Thingamabob  Whozit
 
 Assume `N` represents the number of nodes in the tree.
 
-* **Time Complexity**: `O(H)` where `H` is the height of the tree. For a balanced BST, `H` is `O(log N)`, so the insertion operation is `O(log N)`.
-* **Space Complexity**: `O(H)` due to the recursive call stack. In the worst case for a skewed tree, this could be `O(N)`.
+1. **Time Complexity of `non_bst_find_flower()`**:
+    - The time complexity is `O(N)`, where `N` is the number of nodes in the tree.
+    - **Explanation**: In the worst case, the function needs to check every node because the tree is not ordered, requiring an exhaustive search.
+
+2. **Time Complexity of `find_flower()` from Problem 2**:
+    - The time complexity is `O(H)`, where `H` is the height of the tree.
+    - **Explanation**: In a balanced BST, `H` is `O(log N)`, making the search more efficient by exploiting the BST property.
+
+3. **Unbalanced BST Search**:
+    - **Worst-Case Scenario**: If the BST is completely unbalanced (e.g., skewed like a linked list), the time complexity of `find_flower()` becomes `O(N)`.
+    - **Explanation**: In this scenario, the height `H` equals the number of nodes `N`, making the search process as inefficient as searching in a non-BST.
