@@ -2,9 +2,9 @@
 
 ## Problem Highlights
 
-* 💡 **Difficulty:** Medium
-* ⏰ **Time to complete**: 20-25 mins
-* 🛠️ **Topics**: Trees, Binary Search Trees, Inorder Traversal
+* 💡 **Difficulty:** Easy-Medium
+* ⏰ **Time to complete**: 15-20 mins
+* 🛠️ **Topics**: Trees, Binary Search Trees, Recursion
     
 ## 1: U-nderstand
  
@@ -15,22 +15,22 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - What is the structure of the tree?
-    - The tree is a Binary Search Tree (BST) where each node represents the size of a pearl.
+    - The tree is a Binary Search Tree (BST) where each node represents a houseplant in the collection.
 - What operation needs to be performed?
-    - The function needs to traverse the BST and return a sorted list of pearl sizes from smallest to largest.
+    - A new node with the given plant name should be inserted into the BST while maintaining the BST properties.
 - What should be returned?
-    - The function should return a list of pearl sizes sorted in ascending order.
+    - The function should return the root of the updated BST.
 
 ~~~
 HAPPY CASE
-Input: pearls = Pearl(3, Pearl(1, None, Pearl(2)), Pearl(5, Pearl(4), Pearl(8)))
-Output: [1, 2, 3, 4, 5, 8]
-Explanation: The pearls are sorted in ascending order using an inorder traversal.
+Input: [""FiddleLeafFig"", ""Monstera"", ""SnakePlant""], ""Aloe""
+Output: The updated BST with ""Aloe"" as the left child of ""Monstera"".
+Explanation: The tree is updated to include ""Aloe"" while maintaining the BST properties.
 
 EDGE CASE
-Input: pearls = None
-Output: []
-Explanation: An empty tree should return an empty list.
+Input: [], ""Aloe""
+Output: A new tree with ""Aloe"" as the root.
+Explanation: An empty tree should return a new tree with only the ""Aloe"" node.
 ~~~
     
 ## 2: M-atch
@@ -39,60 +39,51 @@ Explanation: An empty tree should return an empty list.
 
 For **Binary Search Tree (BST)** problems, we want to consider the following approaches:
 
-- **Inorder Traversal**: An inorder traversal of a BST returns the nodes in sorted order by value.
-- **Iterative Traversal**: Implement an iterative inorder traversal using a stack to simulate the recursion stack.
+- **Insertion in BST**: The problem requires inserting a new node into a BST, which involves finding the correct position to maintain the tree's ordered structure.
+- **Recursion**: A recursive approach can be used to traverse the tree and insert the new node at the correct position.
 
 ## 3: P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea (Iterative Approach):** Use a stack to perform an iterative inorder traversal, which simulates the recursive process of visiting nodes in the correct order.
+**General Idea:** Traverse the BST to find the appropriate location for the new node based on the plant's name. Insert the new node while maintaining the BST properties.
 
 ~~~
-1) Initialize an empty list `sorted_list` to store the sorted pearl sizes.
-2) Initialize an empty stack and set `current` to the root of the tree (`pearls`).
-3) While `current` is not `None` or the stack is not empty:
-    - Traverse the left subtree by pushing nodes onto the stack.
-    - Pop the top node from the stack, add its value to `sorted_list`.
-    - Set `current` to the right child of the popped node.
-4) Return `sorted_list`.
+1) If the current node (`collection`) is `None`, create a new `TreeNode` with the given plant name.
+2) If the new plant name is less than the current node's value, recurse on the left subtree.
+3) If the new plant name is greater than or equal to the current node's value, recurse on the right subtree.
+4) After the recursive call, return the current node to link the updated subtree to the original tree.
+5) Return the root of the updated tree.
 ~~~
 
 **⚠️ Common Mistakes**
 
-- Not correctly handling the case where the tree is empty.
-- Forgetting to move to the right subtree after processing the current node.
+- Forgetting to handle the case where the tree is empty.
+- Not properly returning the updated root after insertion.
 
 ## 4: I-mplement
 
 > **Implement** the code to solve the algorithm.
 
 ~~~python
-class Pearl:
-    def __init__(self, size, left=None, right=None):
-        self.val = size
+class TreeNode:
+    def __init__(self, value, left=None, right=None):
+        self.val = value
         self.left = left
         self.right = right
 
-def smallest_to_largest_iterative(pearls):
-    sorted_list = []
-    stack = []
-    current = pearls
+def add_plant(collection, name):
+    # Base case: If the tree is empty, create a new node with the plant name
+    if collection is None:
+        return TreeNode(name)
     
-    while current or stack:
-        # Go as left as possible
-        while current:
-            stack.append(current)
-            current = current.left
-        
-        # Process the node
-        current = stack.pop()
-        sorted_list.append(current.val)
-        
-        # Move to the right subtree
-        current = current.right
+    # Recursive case: Traverse the tree to find the correct insertion point
+    if name < collection.val:
+        collection.left = add_plant(collection.left, name)
+    else:
+        collection.right = add_plant(collection.right, name)
     
-    return sorted_list
+    return collection
 ~~~
  
 ## 5: R-eview
@@ -101,36 +92,25 @@ def smallest_to_largest_iterative(pearls):
 
 ~~~
 - Example 1:
-    - Input: `pearls = Pearl(3, Pearl(1, None, Pearl(2)), Pearl(5, Pearl(4), Pearl(8)))`
+    - Input: `collection = TreeNode(""FiddleLeafFig"", TreeNode(""Monstera""), TreeNode(""SnakePlant""))`, `name = ""Aloe""`
     - Execution: 
-        - Perform iterative inorder traversal.
-        - Visit nodes in the order 1 -> 2 -> 3 -> 4 -> 5 -> 8.
-    - Output: `[1, 2, 3, 4, 5, 8]`
+        - Start at ""FiddleLeafFig"", ""Aloe"" < ""FiddleLeafFig"", move to the left child ""Monstera"".
+        - ""Aloe"" < ""Monstera"", left child is `None`, insert ""Aloe"" as the left child.
+    - Output: The tree now has ""Aloe"" as the left child of ""Monstera"".
 ~~~
 
 ~~~
 - Example 2:
-    - Input: `pearls = None`
-    - Execution: The tree is empty, so return an empty list.
-    - Output: `[]`
+    - Input: `collection = None`, `name = ""Aloe""`
+    - Execution: Tree is empty, so ""Aloe"" becomes the root.
+    - Output: The tree now has a single node with ""Aloe"".
 ~~~
 
 ## 6: E-valuate
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-### Time Complexity:
+Assume `N` represents the number of nodes in the tree.
 
-- **Recursive Solution** (`smallest_to_largest_recursive`): `O(N)`
-    - **Explanation**: We visit each of the `N` nodes exactly once during the traversal.
-  
-- **Iterative Solution** (`smallest_to_largest_iterative`): `O(N)`
-    - **Explanation**: Similarly, we visit each of the `N` nodes exactly once, and the stack operations (push and pop) are performed `N` times.
-
-### Space Complexity:
-
-- **Recursive Solution** (`smallest_to_largest_recursive`): `O(H)`
-    - **Explanation**: The recursion stack will use space proportional to the height `H` of the tree. In a balanced tree, `H` is `O(log N)`, but in the worst case (skewed tree), it could be `O(N)`.
-
-- **Iterative Solution** (`smallest_to_largest_iterative`): `O(H)`
-    - **Explanation**: The stack will hold at most `H` nodes at any time, where `H` is the height of the tree. In a balanced tree, `H` is `O(log N)`, and in the worst case, it could be `O(N)`.
+* **Time Complexity**: `O(H)` where `H` is the height of the tree. In the worst case of a skewed tree, this could be `O(N)`.
+* **Space Complexity**: `O(H)` due to the recursive call stack. This could be `O(N)` in the worst case for a skewed tree.
