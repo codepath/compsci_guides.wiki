@@ -11,15 +11,11 @@
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- What happens if the linked list is empty?
-    - The function should return `None`.
-- What happens if all the values in the linked list are negative?
-    - The function should correctly identify the maximum value, even if it is negative.
+- Q: What happens if the linked list is empty?
+    A: - The function should return `None`.
+- Q: What happens if all the values in the linked list are negative?
+    A: - The function should correctly identify the maximum value, even if it is negative.
 
 ~~~
 HAPPY CASE
