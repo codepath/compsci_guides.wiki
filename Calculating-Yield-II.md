@@ -106,22 +106,29 @@ def calculate_yield(root):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Test with the examples given:
-    - Input 1: Tree structure:
-        ```
+- Input 1: Tree structure:
+
+```
           +
          / \ 
         -   *
       / \   / \
      4   2 10  2
-        ```
-    - Expected Output: 22
-    - Input 2: Tree structure with only one node:
-        ```
+
+Expected Output: 22
+```
+
+
+
+- Input 2: Tree structure with only one node:
+
+```
           5
-        ```
-    - Expected Output: 5
-    - Verify that the outputs match the expected results.
+
+Expected Output: 5
+```
+
+
 
 ## 6: E-valuate
 
