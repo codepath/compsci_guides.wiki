@@ -13,9 +13,9 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Q: What happens if the linked list is empty?
-    A: - The function should return `None`.
+    - A: The function should return `None`.
 - Q: What happens if all the values in the linked list are negative?
-    A: - The function should correctly identify the maximum value, even if it is negative.
+    - A: The function should correctly identify the maximum value, even if it is negative.
 
 ~~~
 HAPPY CASE
