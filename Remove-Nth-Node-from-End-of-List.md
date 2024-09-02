@@ -11,16 +11,11 @@
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> 
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- Can the input list be empty?
-  - Yes. Assume the input list will have anywhere from 0 node to 30 nodes.
-- Will the value of n be valid?
-  - Yes. Assume n will be between 1 and the number of nodes in the list.
+- Q: Can the input list be empty?
+  - A: Yes. Assume the input list will have anywhere from 0 node to 30 nodes.
+- Q: Will the value of n be valid?
+  - A: Yes. Assume n will be between 1 and the number of nodes in the list.
 
    
 ```markdown
