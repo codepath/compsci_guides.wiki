@@ -14,7 +14,7 @@
 #### Problem Set Version 2 (Solutions Only)
 
 1. [[Mapping a Haunted Hotel II]]
-2. [[Reversse Odd Levels of the Hotel]]
+2. [[Reverse Odd Levels of the Hotel]]
 3. [[Purging Unwanted Guests]]
 4. [[Kth Spookiest Room in the Hotel]]
 5. [[Lowest Common Ancestor of Youngest Children]]
