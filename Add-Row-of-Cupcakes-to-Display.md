@@ -25,27 +25,27 @@
 ```markdown
 HAPPY CASE
 Input: 
-display = build_tree([""Chocolate"", ""Vanilla"", ""Strawberry"", None, None, ""Chocolate"", ""Red Velvet""])
+display = build_tree(["Chocolate", "Vanilla", "Strawberry", None, None, "Chocolate", "Red Velvet"])
 Output: ['Chocolate', 'Vanilla', 'Strawberry', 'Mocha', 'Mocha', 'Mocha', 'Mocha', None, None, None, None, 'Chocolate', None, None, 'Red Velvet']
 Explanation: 
-* A row of ""Mocha"" is added at depth 3. The original subtrees are moved under the newly added nodes.
+* A row of "Mocha" is added at depth 3. The original subtrees are moved under the newly added nodes.
 
 Input: 
-display = build_tree([""Vanilla""])
+display = build_tree(["Vanilla"])
 Output: ['Mocha', 'Vanilla']
 Explanation: 
-* A new root ""Mocha"" is created, and ""Vanilla"" becomes the left subtree.
+* A new root "Mocha" is created, and "Vanilla" becomes the left subtree.
 
 EDGE CASE
-Input: display = None, flavor = ""Mocha"", depth = 1
+Input: display = None, flavor = "Mocha", depth = 1
 Output: ['Mocha']
 Explanation: 
-* The original tree is empty, so create a new tree with ""Mocha"" as the root.
+* The original tree is empty, so create a new tree with "Mocha" as the root.
 
-Input: display = build_tree([""Vanilla""]), flavor = ""Mocha"", depth = 2
+Input: display = build_tree(["Vanilla"]), flavor = "Mocha", depth = 2
 Output: ['Vanilla', 'Mocha', 'Mocha']
 Explanation: 
-* The original tree has only one node, so add ""Mocha"" nodes as the left and right children of ""Vanilla"".
+* The original tree has only one node, so add "Mocha" nodes as the left and right children of "Vanilla".
 ```
 
 ## 2: M-atch
@@ -146,8 +146,8 @@ def add_row(display, flavor, depth):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-* Trace through your code with the input `display = build_tree([""Chocolate"", ""Vanilla"", ""Strawberry"", None, None, ""Chocolate"", ""Red Velvet""])`, `flavor = ""Mocha""`, `depth = 3`:
-  * The BFS should correctly add a row of ""Mocha"" nodes at depth 3 and reassign the original subtrees accordingly.
+* Trace through your code with the input `display = build_tree(["Chocolate", "Vanilla", "Strawberry", None, None, "Chocolate", "Red Velvet"])`, `flavor = "Mocha"`, `depth = 3`:
+  * The BFS should correctly add a row of "Mocha" nodes at depth 3 and reassign the original subtrees accordingly.
 
 ## 6: E-valuate
 

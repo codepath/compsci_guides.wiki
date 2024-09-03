@@ -25,14 +25,14 @@
 
 ~~~
 HAPPY CASE
-Input: [""FiddleLeafFig"", ""Monstera"", ""SnakePlant""], ""Aloe""
-Output: The updated BST with ""Aloe"" as the left child of ""Monstera"".
-Explanation: The tree is updated to include ""Aloe"" while maintaining the BST properties.
+Input: ["FiddleLeafFig", "Monstera", "SnakePlant"], "Aloe"
+Output: The updated BST with "Aloe" as the left child of "Monstera".
+Explanation: The tree is updated to include "Aloe" while maintaining the BST properties.
 
 EDGE CASE
-Input: [], ""Aloe""
-Output: A new tree with ""Aloe"" as the root.
-Explanation: An empty tree should return a new tree with only the ""Aloe"" node.
+Input: [], "Aloe"
+Output: A new tree with "Aloe" as the root.
+Explanation: An empty tree should return a new tree with only the "Aloe" node.
 ~~~
     
 ## 2: M-atch
@@ -94,18 +94,18 @@ def add_plant(collection, name):
 
 ~~~
 - Example 1:
-    - Input: `collection = TreeNode(""FiddleLeafFig"", TreeNode(""Monstera""), TreeNode(""SnakePlant""))`, `name = ""Aloe""`
+    - Input: `collection = TreeNode("FiddleLeafFig", TreeNode("Monstera"), TreeNode("SnakePlant"))`, `name = "Aloe"`
     - Execution: 
-        - Start at ""FiddleLeafFig"", ""Aloe"" < ""FiddleLeafFig"", move to the left child ""Monstera"".
-        - ""Aloe"" < ""Monstera"", left child is `None`, insert ""Aloe"" as the left child.
-    - Output: The tree now has ""Aloe"" as the left child of ""Monstera"".
+        - Start at "FiddleLeafFig", "Aloe" < "FiddleLeafFig", move to the left child "Monstera".
+        - "Aloe" < "Monstera", left child is `None`, insert "Aloe" as the left child.
+    - Output: The tree now has "Aloe" as the left child of "Monstera".
 ~~~
 
 ~~~
 - Example 2:
-    - Input: `collection = None`, `name = ""Aloe""`
-    - Execution: Tree is empty, so ""Aloe"" becomes the root.
-    - Output: The tree now has a single node with ""Aloe"".
+    - Input: `collection = None`, `name = "Aloe"`
+    - Execution: Tree is empty, so "Aloe" becomes the root.
+    - Output: The tree now has a single node with "Aloe".
 ~~~
 
 ## 6: E-valuate

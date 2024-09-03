@@ -17,7 +17,7 @@
 - What is the structure of the tree?
     - The tree is a binary tree where each node represents a cichlid.
 - What operation needs to be performed?
-    - The function needs to find all ""lonely"" cichlids, which are nodes that are the only child of their parent.
+    - The function needs to find all "lonely" cichlids, which are nodes that are the only child of their parent.
 - What should be returned?
     - The function should return a list of values of all lonely cichlids.
 
@@ -109,9 +109,9 @@ def find_lonely_cichlids(root):
 - Example 1:
     - Input: `family_1 = Cichlid('A', Cichlid('B', None, Cichlid('D')), Cichlid('C'))`
     - Execution: 
-        - Start at root ""A"".
-        - ""B"" has only one child ""D"".
-        - Add ""D"" to the list of lonely cichlids.
+        - Start at root "A".
+        - "B" has only one child "D".
+        - Add "D" to the list of lonely cichlids.
     - Output: `['D']`
 ~~~
 
@@ -119,9 +119,9 @@ def find_lonely_cichlids(root):
 - Example 2:
     - Input: `family_2 = Cichlid('A', Cichlid('B', Cichlid('D')), Cichlid('C', Cichlid('E', Cichlid('F', None, Cichlid('G')))))`
     - Execution: 
-        - Start at root ""A"".
-        - ""F"" has only one child ""G"".
-        - Add ""G"" to the list of lonely cichlids.
+        - Start at root "A".
+        - "F" has only one child "G".
+        - Add "G" to the list of lonely cichlids.
     - Output: `['D', 'G']`
 ~~~
 

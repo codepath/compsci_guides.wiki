@@ -24,11 +24,11 @@
 
 ```markdown
 HAPPY CASE
-Input: cake_sections = [""Chocolate"", ""Vanilla"", ""Strawberry"", None, None, ""Chocolate"", ""Coffee""]
+Input: cake_sections = ["Chocolate", "Vanilla", "Strawberry", None, None, "Chocolate", "Coffee"]
 Output: 3
-Explanation: The longest path is from ""Chocolate"" -> ""Strawberry"" -> ""Coffee"".
+Explanation: The longest path is from "Chocolate" -> "Strawberry" -> "Coffee".
 
-Input: cake_sections = [""Vanilla""]
+Input: cake_sections = ["Vanilla"]
 Output: 1
 Explanation: The tree has only one node, so the maximum number of tiers is 1.
 
@@ -37,9 +37,9 @@ Input: cake_sections = []
 Output: 0
 Explanation: The tree is empty, so return 0.
 
-Input: cake_sections = [""Chocolate"", ""Vanilla"", ""Strawberry"", None, ""Raspberry""]
+Input: cake_sections = ["Chocolate", "Vanilla", "Strawberry", None, "Raspberry"]
 Output: 3
-Explanation: The longest path is from ""Chocolate"" -> ""Vanilla"" -> ""Raspberry"".
+Explanation: The longest path is from "Chocolate" -> "Vanilla" -> "Raspberry".
 ```
 
 ## 2: M-atch
@@ -105,7 +105,7 @@ def max_tiers(cake):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-* Trace through your code with the input `cake_sections = [""Chocolate"", ""Vanilla"", ""Strawberry"", None, None, ""Chocolate"", ""Coffee""]`:
+* Trace through your code with the input `cake_sections = ["Chocolate", "Vanilla", "Strawberry", None, None, "Chocolate", "Coffee"]`:
   * The longest path should be correctly identified as having a maximum of 3 tiers.
 
 ## 6: E-valuate

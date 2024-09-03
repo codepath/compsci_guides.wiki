@@ -16,8 +16,8 @@
 
 - What does each node in the binary tree represent?
     - Each node represents the age of a tree in a forest.
-- What is considered an ""old growth"" tree?
-    - A tree is considered ""old growth"" if its age (node value) is greater than a given `threshold`.
+- What is considered an "old growth" tree?
+    - A tree is considered "old growth" if its age (node value) is greater than a given `threshold`.
 - How should the function behave if the tree is empty?
     - The function should return 0 if the tree is empty.
 

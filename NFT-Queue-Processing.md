@@ -48,7 +48,7 @@ def process_nft_queue(nft_queue):
 
     while queue:
         nft = queue.popleft()  # Dequeue the first NFT
-        processing_order.append(nft[""name""])
+        processing_order.append(nft["name"])
 
     return processing_order
 ```

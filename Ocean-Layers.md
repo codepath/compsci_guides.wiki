@@ -21,12 +21,12 @@
 
 ~~~
 HAPPY CASE
-Input: Binary tree with nodes [""Sunlight"", ""Twilight"", ""Abyss"", ""Trenches"", ""Anglerfish"", ""Squid"", ""Giant Squid""]
+Input: Binary tree with nodes ["Sunlight", "Twilight", "Abyss", "Trenches", "Anglerfish", "Squid", "Giant Squid"]
 Output: 4
-Explanation: The longest path is [""Sunlight"", ""Twilight"", ""Abyss"", ""Trenches""], so the depth is 4.
+Explanation: The longest path is ["Sunlight", "Twilight", "Abyss", "Trenches"], so the depth is 4.
 
 EDGE CASE
-Input: Binary tree with only one node [""Sunlight""]
+Input: Binary tree with only one node ["Sunlight"]
 Output: 1
 Explanation: The tree has only the root, so the depth is 1.
 ~~~
@@ -88,9 +88,9 @@ def ocean_depth(root):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Test with the examples given:
-    - Input 1: Binary tree with nodes [""Sunlight"", ""Twilight"", ""Abyss"", ""Trenches"", ""Anglerfish"", ""Squid"", ""Giant Squid""]
+    - Input 1: Binary tree with nodes ["Sunlight", "Twilight", "Abyss", "Trenches", "Anglerfish", "Squid", "Giant Squid"]
     - Expected Output: 4
-    - Input 2: Binary tree with nodes [""Spray Zone"", ""Beach"", ""High Tide"", ""Middle Tide"", ""Low Tide""]
+    - Input 2: Binary tree with nodes ["Spray Zone", "Beach", "High Tide", "Middle Tide", "Low Tide"]
     - Expected Output: 4
     - Verify that the outputs match the expected results.
 

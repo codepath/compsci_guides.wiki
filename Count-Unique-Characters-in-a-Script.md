@@ -52,17 +52,17 @@ def count_unique_characters(script):
 Example Usage:
 
 script = {
-    ""Alice"": [""Hello there!"", ""How are you?""],
-    ""Bob"": [""Hi Alice!"", ""I'm good, thanks!""],
-    ""Charlie"": [""What's up?""]
+    "Alice": ["Hello there!", "How are you?"],
+    "Bob": ["Hi Alice!", "I'm good, thanks!"],
+    "Charlie": ["What's up?"]
 }
 print(count_unique_characters(script))  
 # Output: 3
 
 script_with_redundant_keys = {
-    ""Alice"": [""Hello there!""],
-    ""Alice"": [""How are you?""],
-    ""Bob"": [""Hi Alice!""]
+    "Alice": ["Hello there!"],
+    "Alice": ["How are you?"],
+    "Bob": ["Hi Alice!"]
 }
 print(count_unique_characters(script_with_redundant_keys))  
 # Output: 2

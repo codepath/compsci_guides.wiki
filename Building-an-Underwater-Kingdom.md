@@ -15,7 +15,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - What is the structure of the binary tree?
-    - The binary tree is structured as depicted in the diagram with ""Poseidon"" as the root, ""Atlantis"" and ""Oceania"" as the children, and ""Coral"", ""Pearl"", ""Kelp"", and ""Reef"" as the grandchildren.
+    - The binary tree is structured as depicted in the diagram with "Poseidon" as the root, "Atlantis" and "Oceania" as the children, and "Coral", "Pearl", "Kelp", and "Reef" as the grandchildren.
 
 ~~~
 HAPPY CASE
@@ -25,7 +25,7 @@ Explanation: The binary tree has been constructed according to the given structu
 
 EDGE CASE
 Input: A binary tree with no children
-Output: Just the root node ""Poseidon""
+Output: Just the root node "Poseidon"
 Explanation: The binary tree consists only of the root node, with no children or grandchildren.
 ~~~
     
@@ -45,11 +45,11 @@ For Tree Construction problems, we want to consider the following approaches:
 **General Idea:** Construct the binary tree by assigning children to each node according to the diagram provided.
 
 ~~~
-1) Start with the root node ""Poseidon"".
-2) Assign ""Atlantis"" as the left child of ""Poseidon"".
-3) Assign ""Oceania"" as the right child of ""Poseidon"".
-4) Assign ""Coral"" and ""Pearl"" as the left and right children of ""Atlantis"", respectively.
-5) Assign ""Kelp"" and ""Reef"" as the left and right children of ""Oceania"", respectively.
+1) Start with the root node "Poseidon".
+2) Assign "Atlantis" as the left child of "Poseidon".
+3) Assign "Oceania" as the right child of "Poseidon".
+4) Assign "Coral" and "Pearl" as the left and right children of "Atlantis", respectively.
+5) Assign "Kelp" and "Reef" as the left and right children of "Oceania", respectively.
 6) The binary tree is now constructed as depicted in the problem.
 ~~~
 
@@ -63,13 +63,13 @@ For Tree Construction problems, we want to consider the following approaches:
 > **Implement** the code to solve the algorithm.
 
 ~~~
-root = TreeNode(""Poseidon"")
-root.left = TreeNode(""Atlantis"")
-root.right = TreeNode(""Oceania"")
-root.left.left = TreeNode(""Coral"")
-root.left.right = TreeNode(""Pearl"")
-root.right.left = TreeNode(""Kelp"")
-root.right.right = TreeNode(""Reef"")
+root = TreeNode("Poseidon")
+root.left = TreeNode("Atlantis")
+root.right = TreeNode("Oceania")
+root.left.left = TreeNode("Coral")
+root.left.right = TreeNode("Pearl")
+root.right.left = TreeNode("Kelp")
+root.right.right = TreeNode("Reef")
 ~~~
  
 ## 5: R-eview
@@ -77,11 +77,11 @@ root.right.right = TreeNode(""Reef"")
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Trace through the tree structure to ensure all nodes are placed correctly:
-  - Root: ""Poseidon""
-  - Left child of ""Poseidon"": ""Atlantis""
-  - Right child of ""Poseidon"": ""Oceania""
-  - Children of ""Atlantis"": ""Coral"" (left), ""Pearl"" (right)
-  - Children of ""Oceania"": ""Kelp"" (left), ""Reef"" (right)
+  - Root: "Poseidon"
+  - Left child of "Poseidon": "Atlantis"
+  - Right child of "Poseidon": "Oceania"
+  - Children of "Atlantis": "Coral" (left), "Pearl" (right)
+  - Children of "Oceania": "Kelp" (left), "Reef" (right)
 
 ## 6: E-valuate
 

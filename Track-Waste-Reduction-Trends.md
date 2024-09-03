@@ -7,7 +7,7 @@
 - Q: What is the goal of the problem?
   - A: The goal is to determine if there is a trend of reducing food waste over time, meaning that each subsequent day has a lower amount of food waste than the previous day.
 - Q: What are the inputs?
-  - A: The input is a sorted list of tuples, where each tuple contains a date (as a string in the format `""YYYY-MM-DD""`) and an integer representing the amount of food wasted on that date.
+  - A: The input is a sorted list of tuples, where each tuple contains a date (as a string in the format `"YYYY-MM-DD"`) and an integer representing the amount of food wasted on that date.
 - Q: What are the outputs?
   - A: The output is a boolean value: `True` if the food waste decreases every day compared to the previous day, and `False` otherwise.
 - Q: How should the trend be evaluated?
@@ -64,19 +64,19 @@ def track_waste_reduction_trends(waste_records):
 Example Usage:
 
 waste_records_1 = [
-    (""2024-08-01"", 150),
-    (""2024-08-02"", 120),
-    (""2024-08-03"", 100),
-    (""2024-08-04"", 80),
-    (""2024-08-05"", 60)
+    ("2024-08-01", 150),
+    ("2024-08-02", 120),
+    ("2024-08-03", 100),
+    ("2024-08-04", 80),
+    ("2024-08-05", 60)
 ]
 
 waste_records_2 = [
-    (""2024-08-01"", 150),
-    (""2024-08-02"", 180),
-    (""2024-08-03"", 150),
-    (""2024-08-04"", 140),
-    (""2024-08-05"", 120)
+    ("2024-08-01", 150),
+    ("2024-08-02", 180),
+    ("2024-08-03", 150),
+    ("2024-08-04", 140),
+    ("2024-08-05", 120)
 ]
 
 print(track_waste_reduction_trends(waste_records_1))  

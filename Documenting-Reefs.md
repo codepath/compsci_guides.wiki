@@ -23,13 +23,13 @@
 
 ~~~
 HAPPY CASE
-Input: Binary tree with nodes [""CoralA"", ""CoralB"", ""CoralD"", ""CoralE"", ""CoralC""]
-Output: [""CoralA"", ""CoralB"", ""CoralD"", ""CoralE"", ""CoralC""]
+Input: Binary tree with nodes ["CoralA", "CoralB", "CoralD", "CoralE", "CoralC"]
+Output: ["CoralA", "CoralB", "CoralD", "CoralE", "CoralC"]
 Explanation: The preorder traversal visits the nodes in the correct order.
 
 EDGE CASE
-Input: Binary tree with only one node [""CoralA""]
-Output: [""CoralA""]
+Input: Binary tree with only one node ["CoralA"]
+Output: ["CoralA"]
 Explanation: The tree only has a root, so the output is just the root's value.
 ~~~
     
@@ -90,8 +90,8 @@ def explore_reef(root):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Test with the example given:
-    - Input: Binary tree with nodes [""CoralA"", ""CoralB"", ""CoralD"", ""CoralE"", ""CoralC""]
-    - Expected Output: [""CoralA"", ""CoralB"", ""CoralD"", ""CoralE"", ""CoralC""]
+    - Input: Binary tree with nodes ["CoralA", "CoralB", "CoralD", "CoralE", "CoralC"]
+    - Expected Output: ["CoralA", "CoralB", "CoralD", "CoralE", "CoralC"]
     - Verify that the output matches the expected result.
 
 ## 6: E-valuate

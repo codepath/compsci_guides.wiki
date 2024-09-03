@@ -13,7 +13,7 @@
 - Q: How should the themes be tracked?
   - A: Track the occurrence of each theme using a dictionary and then extract the themes that have a count greater than one.
 - Q: Are there any assumptions about the input?
-  - A: The input list is well-formed with each scene containing a `""scene""` and `""theme""` key, and the values are strings.
+  - A: The input list is well-formed with each scene containing a `"scene"` and `"theme"` key, and the values are strings.
 
 ## P-lan
 
@@ -43,7 +43,7 @@ def identify_repeated_themes(scenes):
 
     # Count the occurrences of each theme
     for scene in scenes:
-        theme = scene[""theme""]
+        theme = scene["theme"]
         if theme in theme_count:
             theme_count[theme] += 1
         else:
@@ -59,11 +59,11 @@ def identify_repeated_themes(scenes):
 Example Usage:
 
 scenes = [
-    {""scene"": ""The hero enters the dark forest."", ""theme"": ""courage""},
-    {""scene"": ""A mysterious figure appears."", ""theme"": ""mystery""},
-    {""scene"": ""The hero faces his fears."", ""theme"": ""courage""},
-    {""scene"": ""An eerie silence fills the air."", ""theme"": ""mystery""},
-    {""scene"": ""The hero finds a hidden treasure."", ""theme"": ""discovery""}
+    {"scene": "The hero enters the dark forest.", "theme": "courage"},
+    {"scene": "A mysterious figure appears.", "theme": "mystery"},
+    {"scene": "The hero faces his fears.", "theme": "courage"},
+    {"scene": "An eerie silence fills the air.", "theme": "mystery"},
+    {"scene": "The hero finds a hidden treasure.", "theme": "discovery"}
 ]
 
 repeated_themes = identify_repeated_themes(scenes)
@@ -71,11 +71,11 @@ print(repeated_themes)
 # Output: ['courage', 'mystery']
 
 scenes = [
-    {""scene"": ""The spaceship lands on an alien planet."", ""theme"": ""exploration""},
-    {""scene"": ""A strange creature approaches."", ""theme"": ""danger""},
-    {""scene"": ""The crew explores the new world."", ""theme"": ""exploration""},
-    {""scene"": ""The crew encounters hostile forces."", ""theme"": ""conflict""},
-    {""scene"": ""The crew makes a narrow escape."", ""theme"": ""danger""}
+    {"scene": "The spaceship lands on an alien planet.", "theme": "exploration"},
+    {"scene": "A strange creature approaches.", "theme": "danger"},
+    {"scene": "The crew explores the new world.", "theme": "exploration"},
+    {"scene": "The crew encounters hostile forces.", "theme": "conflict"},
+    {"scene": "The crew makes a narrow escape.", "theme": "danger"}
 ]
 
 repeated_themes = identify_repeated_themes(scenes)

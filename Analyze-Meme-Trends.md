@@ -45,12 +45,12 @@ def find_trending_meme(memes, start_day, end_day):
     trending_meme = None
 
     for meme in memes:
-        reposts = meme[""reposts""][start_day:end_day + 1]
+        reposts = meme["reposts"][start_day:end_day + 1]
         average_reposts = sum(reposts) / len(reposts)
 
         if average_reposts > max_average:
             max_average = average_reposts
-            trending_meme = meme[""name""]
+            trending_meme = meme["name"]
 
     return trending_meme
 ```

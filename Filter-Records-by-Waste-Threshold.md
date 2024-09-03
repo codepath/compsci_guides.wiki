@@ -7,7 +7,7 @@
 - Q: What is the goal of the problem?
   - A: The goal is to filter a list of food waste records and return only those where the waste amount is greater than or equal to a given threshold.
 - Q: What are the inputs?
-  - A: The input is a list of tuples where each tuple consists of a date (as a string in the format `""YYYY-MM-DD""`) and an integer representing the amount of food waste on that date, and an integer threshold.
+  - A: The input is a list of tuples where each tuple consists of a date (as a string in the format `"YYYY-MM-DD"`) and an integer representing the amount of food waste on that date, and an integer threshold.
 - Q: What are the outputs?
   - A: The output is a list of tuples that meet or exceed the waste threshold.
 - Q: How should the filtering be done?
@@ -54,12 +54,12 @@ def filter_records_by_waste_threshold(waste_records, threshold):
 Example Usage:
 
 waste_records1 = [
-    (""2024-08-01"", 150),
-    (""2024-08-02"", 200),
-    (""2024-08-03"", 50),
-    (""2024-08-04"", 300),
-    (""2024-08-05"", 100),
-    (""2024-08-06"", 250)
+    ("2024-08-01", 150),
+    ("2024-08-02", 200),
+    ("2024-08-03", 50),
+    ("2024-08-04", 300),
+    ("2024-08-05", 100),
+    ("2024-08-06", 250)
 ]
 threshold1 = 150
 
@@ -68,11 +68,11 @@ print(result)
 # Output: [('2024-08-01', 150), ('2024-08-02', 200), ('2024-08-04', 300), ('2024-08-06', 250)]
 
 waste_records2 = [
-    (""2024-07-01"", 90),
-    (""2024-07-02"", 120),
-    (""2024-07-03"", 80),
-    (""2024-07-04"", 130),
-    (""2024-07-05"", 70)
+    ("2024-07-01", 90),
+    ("2024-07-02", 120),
+    ("2024-07-03", 80),
+    ("2024-07-04", 130),
+    ("2024-07-05", 70)
 ]
 threshold2 = 100
 

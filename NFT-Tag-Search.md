@@ -27,7 +27,7 @@
 1) Initialize an empty list called `matching_nfts` to store the names of NFTs that match the tag.
 2) For each `collection` in `nft_collections`:
    a) For each `nft` in `collection`:
-      i) If `tag` is in `nft[""tags""]`, append `nft[""name""]` to `matching_nfts`.
+      i) If `tag` is in `nft["tags"]`, append `nft["name"]` to `matching_nfts`.
 3) Return the `matching_nfts` list.
 
 **⚠️ Common Mistakes**
@@ -43,7 +43,7 @@ def search_nft_by_tag(nft_collections, tag):
     matching_nfts = []
     for collection in nft_collections:
         for nft in collection:
-            if tag in nft[""tags""]:
-                matching_nfts.append(nft[""name""])
+            if tag in nft["tags"]:
+                matching_nfts.append(nft["name"])
     return matching_nfts
 ```

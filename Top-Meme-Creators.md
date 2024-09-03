@@ -6,7 +6,7 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Q: What is the structure of the input?
-  - A: The input is a list of dictionaries, where each dictionary contains a `""creator""` key and a `""text""` key representing a meme.
+  - A: The input is a list of dictionaries, where each dictionary contains a `"creator"` key and a `"text"` key representing a meme.
 
 - Q: What is the output?
   - A: The output is a dictionary where the keys are creators' names and the values are the number of memes they have created.
@@ -14,8 +14,8 @@
 - Q: What should the function return if there are no memes?
   - A: The function should return an empty dictionary.
 
-- Q: Are there any constraints on the input, such as the presence of the `""creator""` key in each dictionary?
-  - A: It is assumed that each dictionary in the list will have a `""creator""` key with a corresponding value.
+- Q: Are there any constraints on the input, such as the presence of the `"creator"` key in each dictionary?
+  - A: It is assumed that each dictionary in the list will have a `"creator"` key with a corresponding value.
 
 ## P-lan
 
@@ -34,7 +34,7 @@
 **⚠️ Common Mistakes**
 
 - Forgetting to initialize the creator count correctly when encountering a creator for the first time.
-- Assuming that the `""creator""` key will always be present in the dictionaries without verifying.
+- Assuming that the `"creator"` key will always be present in the dictionaries without verifying.
 ```
 
 ## I-mplement
@@ -43,7 +43,7 @@
 def count_meme_creators(memes):
     creator_count = {}
     for meme in memes:
-        creator = meme[""creator""]
+        creator = meme["creator"]
         if creator in creator_count:
             creator_count[creator] += 1
         else:

@@ -6,7 +6,7 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Q: What is the structure of the input?
-  - A: The input is a list of dictionaries, where each dictionary represents an NFT and contains keys such as ""name"", ""creator"", and ""value"".
+  - A: The input is a list of dictionaries, where each dictionary represents an NFT and contains keys such as "name", "creator", and "value".
   
 - Q: What is the output?
   - A: The output is a list of names (strings) extracted from each dictionary in the input list.
@@ -39,6 +39,6 @@
 def extract_nft_names(nft_collection):
     nft_names = []
     for nft in nft_collection:
-        nft_names.append(nft[""name""])
+        nft_names.append(nft["name"])
     return nft_names
 ```

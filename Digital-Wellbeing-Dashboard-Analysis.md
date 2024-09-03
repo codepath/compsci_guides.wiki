@@ -5,13 +5,13 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Q: What is the structure of the input?
-  - A: The input is a dictionary where each key is a day of the week (e.g., `""Monday""`, `""Tuesday""`) and the value is another dictionary. This nested dictionary's keys represent app categories (e.g., `""Social Media""`, `""Entertainment""`) and its values represent the time spent (in minutes) on that category during that day.
+  - A: The input is a dictionary where each key is a day of the week (e.g., `"Monday"`, `"Tuesday"`) and the value is another dictionary. This nested dictionary's keys represent app categories (e.g., `"Social Media"`, `"Entertainment"`) and its values represent the time spent (in minutes) on that category during that day.
 
 - Q: What is the output?
   - A: The output is a dictionary with three keys:
-    1. `""total_category_usage""`: a dictionary showing the total time spent on each category across the entire week.
-    2. `""busiest_day""`: the day with the highest total usage.
-    3. `""most_used_category""`: the category with the highest total usage over the week.
+    1. `"total_category_usage"`: a dictionary showing the total time spent on each category across the entire week.
+    2. `"busiest_day"`: the day with the highest total usage.
+    3. `"most_used_category"`: the category with the highest total usage over the week.
 
 - Q: Are there any constraints on the input, such as valid day names?
   - A: It is assumed that the input contains valid day names and category names.
@@ -63,8 +63,8 @@ def analyze_weekly_usage(weekly_usage):
     most_used_category = max(total_category_usage, key=total_category_usage.get)
 
     return {
-        ""total_category_usage"": total_category_usage,
-        ""busiest_day"": busiest_day,
-        ""most_used_category"": most_used_category
+        "total_category_usage": total_category_usage,
+        "busiest_day": busiest_day,
+        "most_used_category": most_used_category
     }
 ```

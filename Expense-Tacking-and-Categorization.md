@@ -62,15 +62,15 @@ def calculate_expenses(expenses):
 ```markdown
 Example Usage:
 
-expenses = [(""Food"", 12.5), (""Transport"", 15.0), (""Accommodation"", 50.0),
-            (""Food"", 7.5), (""Transport"", 10.0), (""Food"", 10.0)]
+expenses = [("Food", 12.5), ("Transport", 15.0), ("Accommodation", 50.0),
+            ("Food", 7.5), ("Transport", 10.0), ("Food", 10.0)]
 print(calculate_expenses(expenses))  # Output: ({'Food': 30.0, 'Transport': 25.0, 'Accommodation': 50.0}, 'Accommodation')
 
-expenses_2 = [(""Entertainment"", 20.0), (""Food"", 15.0), (""Transport"", 10.0),
-              (""Entertainment"", 5.0), (""Food"", 25.0), (""Accommodation"", 40.0)]
+expenses_2 = [("Entertainment", 20.0), ("Food", 15.0), ("Transport", 10.0),
+              ("Entertainment", 5.0), ("Food", 25.0), ("Accommodation", 40.0)]
 print(calculate_expenses(expenses_2))  # Output: ({'Entertainment': 25.0, 'Food': 40.0, 'Transport': 10.0, 'Accommodation': 40.0}, 'Food')
 
-expenses_3 = [(""Utilities"", 100.0), (""Food"", 50.0), (""Transport"", 75.0),
-              (""Utilities"", 50.0), (""Food"", 25.0)]
+expenses_3 = [("Utilities", 100.0), ("Food", 50.0), ("Transport", 75.0),
+              ("Utilities", 50.0), ("Food", 25.0)]
 print(calculate_expenses(expenses_3))  # Output: ({'Utilities': 150.0, 'Food': 75.0, 'Transport': 75.0}, 'Utilities')
 ```

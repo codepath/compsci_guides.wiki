@@ -7,7 +7,7 @@
 - Q: What is the goal of the problem?
   - A: The goal is to calculate the total amount of food waste for each day based on the provided waste records and return a dictionary with dates and their corresponding total waste amounts.
 - Q: What are the inputs?
-  - A: The input is a dictionary where the keys are dates (strings in the format `""YYYY-MM-DD""`) and the values are lists of integers representing the amounts of food waste (in grams) recorded on those dates.
+  - A: The input is a dictionary where the keys are dates (strings in the format `"YYYY-MM-DD"`) and the values are lists of integers representing the amounts of food waste (in grams) recorded on those dates.
 - Q: What are the outputs?
   - A: The output is a dictionary where the keys are the same dates and the values are the total amount of food waste for those dates.
 - Q: How should the total waste be calculated?
@@ -57,9 +57,9 @@ def track_daily_food_waste(waste_records):
 Example Usage:
 
 waste_records1 = {
-    ""2024-08-01"": [200, 150, 50],
-    ""2024-08-02"": [300, 400],
-    ""2024-08-03"": [100]
+    "2024-08-01": [200, 150, 50],
+    "2024-08-02": [300, 400],
+    "2024-08-03": [100]
 }
 
 result = track_daily_food_waste(waste_records1)
@@ -67,9 +67,9 @@ print(result)
 # Output: {'2024-08-01': 400, '2024-08-02': 700, '2024-08-03': 100}
 
 waste_records2 = {
-    ""2024-07-01"": [120, 80],
-    ""2024-07-02"": [150, 200, 50],
-    ""2024-07-03"": [300, 100]
+    "2024-07-01": [120, 80],
+    "2024-07-02": [150, 200, 50],
+    "2024-07-03": [300, 100]
 }
 
 result = track_daily_food_waste(waste_records2)

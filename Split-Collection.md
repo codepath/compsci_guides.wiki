@@ -24,23 +24,23 @@
 ~~~
 HAPPY CASE
 Input: 
-    collection = TreeNode(""MoneyTree"", TreeNode(""Hoya"", TreeNode(""Aloe""), TreeNode(""Ivy"")), TreeNode(""Pilea"", TreeNode(""Orchid""), TreeNode(""ZZPlant"")))
-    target = ""Hoya""
+    collection = TreeNode("MoneyTree", TreeNode("Hoya", TreeNode("Aloe"), TreeNode("Ivy")), TreeNode("Pilea", TreeNode("Orchid"), TreeNode("ZZPlant")))
+    target = "Hoya"
 Output: 
-    Left Subtree: TreeNode(""Hoya"", TreeNode(""Aloe""), None)
-    Right Subtree: TreeNode(""MoneyTree"", TreeNode(""Ivy""), TreeNode(""Pilea"", TreeNode(""Orchid""), TreeNode(""ZZPlant"")))
+    Left Subtree: TreeNode("Hoya", TreeNode("Aloe"), None)
+    Right Subtree: TreeNode("MoneyTree", TreeNode("Ivy"), TreeNode("Pilea", TreeNode("Orchid"), TreeNode("ZZPlant")))
 Explanation: 
-    The original tree is split into two subtrees based on the target ""Hoya"".
+    The original tree is split into two subtrees based on the target "Hoya".
 
 EDGE CASE
 Input: 
-    collection = TreeNode(""MoneyTree"", TreeNode(""Hoya"", TreeNode(""Aloe""), TreeNode(""Ivy"")), TreeNode(""Pilea"", TreeNode(""Orchid""), TreeNode(""ZZPlant"")))
-    target = ""ZZPlant""
+    collection = TreeNode("MoneyTree", TreeNode("Hoya", TreeNode("Aloe"), TreeNode("Ivy")), TreeNode("Pilea", TreeNode("Orchid"), TreeNode("ZZPlant")))
+    target = "ZZPlant"
 Output: 
-    Left Subtree: TreeNode(""MoneyTree"", TreeNode(""Hoya"", TreeNode(""Aloe""), TreeNode(""Ivy"")), TreeNode(""Pilea"", TreeNode(""Orchid""), None))
+    Left Subtree: TreeNode("MoneyTree", TreeNode("Hoya", TreeNode("Aloe"), TreeNode("Ivy")), TreeNode("Pilea", TreeNode("Orchid"), None))
     Right Subtree: None
 Explanation: 
-    The target ""ZZPlant"" is the largest value in the tree, so all nodes belong to the left subtree.
+    The target "ZZPlant" is the largest value in the tree, so all nodes belong to the left subtree.
 ~~~
     
 ## 2: M-atch
@@ -109,30 +109,30 @@ def split_collection(collection, target):
 ~~~
 - Example 1:
     - Input: 
-        `collection = TreeNode(""MoneyTree"", TreeNode(""Hoya"", TreeNode(""Aloe""), TreeNode(""Ivy"")), TreeNode(""Pilea"", TreeNode(""Orchid""), TreeNode(""ZZPlant"")))`
-        `target = ""Hoya""`
+        `collection = TreeNode("MoneyTree", TreeNode("Hoya", TreeNode("Aloe"), TreeNode("Ivy")), TreeNode("Pilea", TreeNode("Orchid"), TreeNode("ZZPlant")))`
+        `target = "Hoya"`
     - Execution: 
-        - Start at root ""MoneyTree"".
-        - ""MoneyTree"" > ""Hoya"", split the left subtree ""Hoya"".
-        - ""Hoya"" <= ""Hoya"", split the right subtree ""Ivy"".
-        - Attach ""Ivy"" to the right of ""MoneyTree"".
+        - Start at root "MoneyTree".
+        - "MoneyTree" > "Hoya", split the left subtree "Hoya".
+        - "Hoya" <= "Hoya", split the right subtree "Ivy".
+        - Attach "Ivy" to the right of "MoneyTree".
     - Output: 
-        Left Subtree: ""Hoya -> Aloe""
-        Right Subtree: ""MoneyTree -> Ivy, Pilea -> Orchid, ZZPlant""
+        Left Subtree: "Hoya -> Aloe"
+        Right Subtree: "MoneyTree -> Ivy, Pilea -> Orchid, ZZPlant"
 ~~~
 
 ~~~
 - Example 2:
     - Input: 
-        `collection = TreeNode(""MoneyTree"", TreeNode(""Hoya"", TreeNode(""Aloe""), TreeNode(""Ivy"")), TreeNode(""Pilea"", TreeNode(""Orchid""), TreeNode(""ZZPlant"")))`
-        `target = ""ZZPlant""`
+        `collection = TreeNode("MoneyTree", TreeNode("Hoya", TreeNode("Aloe"), TreeNode("Ivy")), TreeNode("Pilea", TreeNode("Orchid"), TreeNode("ZZPlant")))`
+        `target = "ZZPlant"`
     - Execution: 
-        - Start at root ""MoneyTree"".
-        - ""MoneyTree"" <= ""ZZPlant"", split the right subtree ""Pilea"".
-        - ""Pilea"" <= ""ZZPlant"", split the right subtree ""ZZPlant"".
-        - Attach the resulting left subtree to ""Pilea"".
+        - Start at root "MoneyTree".
+        - "MoneyTree" <= "ZZPlant", split the right subtree "Pilea".
+        - "Pilea" <= "ZZPlant", split the right subtree "ZZPlant".
+        - Attach the resulting left subtree to "Pilea".
     - Output: 
-        Left Subtree: ""MoneyTree -> Hoya -> Aloe, Ivy, Pilea -> Orchid""
+        Left Subtree: "MoneyTree -> Hoya -> Aloe, Ivy, Pilea -> Orchid"
         Right Subtree: None
 ~~~
 

@@ -25,8 +25,8 @@
 
 ~~~
 HAPPY CASE
-Input: [(3, ""Monstera""), (1, ""Pothos""), (2, ""Spider Plant""), (5, ""Witchcraft Orchid""), (4, ""Hoya Motoskei"")]
-Output: [(1, ""Pothos""), (2, ""Spider Plant""), (3, ""Monstera""), (4, ""Hoya Motoskei""), (5, ""Witchcraft Orchid"")]
+Input: [(3, "Monstera"), (1, "Pothos"), (2, "Spider Plant"), (5, "Witchcraft Orchid"), (4, "Hoya Motoskei")]
+Output: [(1, "Pothos"), (2, "Spider Plant"), (3, "Monstera"), (4, "Hoya Motoskei"), (5, "Witchcraft Orchid")]
 Explanation: The plants are sorted by rarity in ascending order.
 
 EDGE CASE
@@ -96,15 +96,15 @@ def sort_plants(collection):
 
 ~~~
 - Example 1:
-    - Input: `collection = TreeNode(3, ""Monstera"", TreeNode(1, ""Pothos"", None, TreeNode(2, ""Spider Plant"")), TreeNode(5, ""Witchcraft Orchid"", TreeNode(4, ""Hoya Motoskei"")))`
+    - Input: `collection = TreeNode(3, "Monstera", TreeNode(1, "Pothos", None, TreeNode(2, "Spider Plant")), TreeNode(5, "Witchcraft Orchid", TreeNode(4, "Hoya Motoskei")))`
     - Execution: 
-        - Start at root (3, ""Monstera"").
+        - Start at root (3, "Monstera").
         - Traverse left subtree:
-            - Visit (1, ""Pothos""), then right to (2, ""Spider Plant"").
-        - Add (3, ""Monstera"").
+            - Visit (1, "Pothos"), then right to (2, "Spider Plant").
+        - Add (3, "Monstera").
         - Traverse right subtree:
-            - Visit (5, ""Witchcraft Orchid""), then left to (4, ""Hoya Motoskei"").
-    - Output: `[(1, ""Pothos""), (2, ""Spider Plant""), (3, ""Monstera""), (4, ""Hoya Motoskei""), (5, ""Witchcraft Orchid"")]`
+            - Visit (5, "Witchcraft Orchid"), then left to (4, "Hoya Motoskei").
+    - Output: `[(1, "Pothos"), (2, "Spider Plant"), (3, "Monstera"), (4, "Hoya Motoskei"), (5, "Witchcraft Orchid")]`
 ~~~
 
 ~~~

@@ -7,13 +7,13 @@
 - Q: What is the goal of the problem?
   - A: The goal is to determine if a list of scenes in a storyline are in chronological order based on their timestamps.
 - Q: What are the inputs?
-  - A: The input is a list of dictionaries, where each dictionary represents a scene and includes a `""scene""` description and a `""timestamp""` indicating when the event occurs in the narrative.
+  - A: The input is a list of dictionaries, where each dictionary represents a scene and includes a `"scene"` description and a `"timestamp"` indicating when the event occurs in the narrative.
 - Q: What are the outputs?
   - A: The output is a boolean value: `True` if all scenes are in chronological order, and `False` if any scene is out of order.
 - Q: How should the function handle timestamps?
   - A: The function should iterate through the scenes and check if each scene's timestamp is greater than or equal to the previous scene's timestamp.
 - Q: Are there any assumptions about the input?
-  - A: The input list contains well-formed dictionaries with valid `""timestamp""` keys that are integers.
+  - A: The input list contains well-formed dictionaries with valid `"timestamp"` keys that are integers.
 
 ## P-lan
 
@@ -48,11 +48,11 @@ def analyze_storyline_continuity(scenes):
 Example Usage:
 
 scenes = [
-    {""scene"": ""The hero enters the dark forest."", ""timestamp"": 1},
-    {""scene"": ""A mysterious figure appears."", ""timestamp"": 2},
-    {""scene"": ""The hero faces his fears."", ""timestamp"": 3},
-    {""scene"": ""The hero finds a hidden treasure."", ""timestamp"": 4},
-    {""scene"": ""An eerie silence fills the air."", ""timestamp"": 5}
+    {"scene": "The hero enters the dark forest.", "timestamp": 1},
+    {"scene": "A mysterious figure appears.", "timestamp": 2},
+    {"scene": "The hero faces his fears.", "timestamp": 3},
+    {"scene": "The hero finds a hidden treasure.", "timestamp": 4},
+    {"scene": "An eerie silence fills the air.", "timestamp": 5}
 ]
 
 continuity = analyze_storyline_continuity(scenes)
@@ -60,11 +60,11 @@ print(continuity)
 # Output: True
 
 scenes = [
-    {""scene"": ""The spaceship lands on an alien planet."", ""timestamp"": 3},
-    {""scene"": ""A strange creature approaches."", ""timestamp"": 2},
-    {""scene"": ""The crew explores the new world."", ""timestamp"": 4},
-    {""scene"": ""The crew encounters hostile forces."", ""timestamp"": 5},
-    {""scene"": ""The crew makes a narrow escape."", ""timestamp"": 6}
+    {"scene": "The spaceship lands on an alien planet.", "timestamp": 3},
+    {"scene": "A strange creature approaches.", "timestamp": 2},
+    {"scene": "The crew explores the new world.", "timestamp": 4},
+    {"scene": "The crew encounters hostile forces.", "timestamp": 5},
+    {"scene": "The crew makes a narrow escape.", "timestamp": 6}
 ]
 
 continuity = analyze_storyline_continuity(scenes)

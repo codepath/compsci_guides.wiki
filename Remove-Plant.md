@@ -26,21 +26,21 @@
 ~~~
 HAPPY CASE
 Input: 
-      collection = TreeNode(""Monstera"", 
-                  TreeNode(""MoneyTree"", None, TreeNode(""Pothos"")),
-                  TreeNode(""Pilea"", TreeNode(""Hoya""), TreeNode(""Ivy""))),
-      name = ""Pilea""
-Output: Updated BST with ""Pilea"" removed, replaced by its inorder predecessor.
-Explanation: ""Pilea"" has two children, so it's replaced by the inorder predecessor ""Hoya"".
+      collection = TreeNode("Monstera", 
+                  TreeNode("MoneyTree", None, TreeNode("Pothos")),
+                  TreeNode("Pilea", TreeNode("Hoya"), TreeNode("Ivy"))),
+      name = "Pilea"
+Output: Updated BST with "Pilea" removed, replaced by its inorder predecessor.
+Explanation: "Pilea" has two children, so it's replaced by the inorder predecessor "Hoya".
 
 EDGE CASE
 Input: 
-      collection = TreeNode(""Monstera"", 
-                  TreeNode(""MoneyTree"", None, TreeNode(""Pothos"")),
-                  TreeNode(""Pilea"", TreeNode(""Hoya""), TreeNode(""Ivy""))),
-      name = ""Monstera""
-Output: Updated BST with ""Monstera"" removed, replaced by its inorder predecessor.
-Explanation: ""Monstera"" is the root with two children, so it's replaced by the inorder predecessor ""Pilea"".
+      collection = TreeNode("Monstera", 
+                  TreeNode("MoneyTree", None, TreeNode("Pothos")),
+                  TreeNode("Pilea", TreeNode("Hoya"), TreeNode("Ivy"))),
+      name = "Monstera"
+Output: Updated BST with "Monstera" removed, replaced by its inorder predecessor.
+Explanation: "Monstera" is the root with two children, so it's replaced by the inorder predecessor "Pilea".
 ~~~
     
 ## 2: M-atch
@@ -133,13 +133,13 @@ def max_value_node(node):
 ~~~
 - Example 1:
     - Input: 
-        `collection = TreeNode(""Monstera"", TreeNode(""MoneyTree"", None, TreeNode(""Pothos"")), TreeNode(""Pilea"", TreeNode(""Hoya""), TreeNode(""Ivy"")))`
-        `name = ""Pilea""`
+        `collection = TreeNode("Monstera", TreeNode("MoneyTree", None, TreeNode("Pothos")), TreeNode("Pilea", TreeNode("Hoya"), TreeNode("Ivy")))`
+        `name = "Pilea"`
     - Execution: 
-        - Start at root ""Monstera"".
-        - ""Pilea"" > ""Monstera"", move to the right child ""Pilea"".
-        - Node ""Pilea"" found with two children, find inorder predecessor ""Hoya"".
-        - Replace ""Pilea"" with ""Hoya"" and remove ""Hoya"".
+        - Start at root "Monstera".
+        - "Pilea" > "Monstera", move to the right child "Pilea".
+        - Node "Pilea" found with two children, find inorder predecessor "Hoya".
+        - Replace "Pilea" with "Hoya" and remove "Hoya".
     - Output: 
     ```
     Monstera
@@ -151,12 +151,12 @@ def max_value_node(node):
 ~~~
 - Example 2:
     - Input: 
-        `collection = TreeNode(""Monstera"", TreeNode(""MoneyTree"", None, TreeNode(""Pothos"")), TreeNode(""Pilea"", TreeNode(""Hoya""), TreeNode(""Ivy"")))`
-        `name = ""Monstera""`
+        `collection = TreeNode("Monstera", TreeNode("MoneyTree", None, TreeNode("Pothos")), TreeNode("Pilea", TreeNode("Hoya"), TreeNode("Ivy")))`
+        `name = "Monstera"`
     - Execution: 
-        - Start at root ""Monstera"".
-        - Node ""Monstera"" found with two children, find inorder predecessor ""Pilea"".
-        - Replace ""Monstera"" with ""Pilea"" and remove ""Pilea"".
+        - Start at root "Monstera".
+        - Node "Monstera" found with two children, find inorder predecessor "Pilea".
+        - Replace "Monstera" with "Pilea" and remove "Pilea".
     - Output: 
     ```
     Pilea

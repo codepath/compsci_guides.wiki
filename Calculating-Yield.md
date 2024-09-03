@@ -15,20 +15,20 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - What are the possible values of the root node?
-    - The root node can be one of the following strings: ""+"", ""-"", ""*"", or ""/"".
+    - The root node can be one of the following strings: "+", "-", "*", or "/".
 - What do the leaf nodes represent?
     - The leaf nodes represent integer values.
 
 ~~~
 HAPPY CASE
-Input: A binary tree with root value of ""+"" and children 7 and 5
+Input: A binary tree with root value of "+" and children 7 and 5
 Output: 12
-Explanation: The ""+"" operation is applied to the two children: 7 + 5 = 12.
+Explanation: The "+" operation is applied to the two children: 7 + 5 = 12.
 
 EDGE CASE
-Input: A binary tree with root value of ""-"" and children 10 and 20
+Input: A binary tree with root value of "-" and children 10 and 20
 Output: -10
-Explanation: The ""-"" operation is applied to the two children: 10 - 20 = -10.
+Explanation: The "-" operation is applied to the two children: 10 - 20 = -10.
 ~~~
     
 ## 2: M-atch
@@ -48,13 +48,13 @@ For Tree Evaluation problems, we want to consider the following approaches:
 
 ~~~
 1) Check the value of the root node.
-2) If the value is ""+"":
+2) If the value is "+":
     a) Return the sum of the left and right children.
-3) If the value is ""-"":
+3) If the value is "-":
     a) Return the difference between the left and right children.
-4) If the value is ""*"":
+4) If the value is "*":
     a) Return the product of the left and right children.
-5) If the value is ""/"":
+5) If the value is "/":
     a) Return the quotient of the left and right children.
 ~~~
 
@@ -69,13 +69,13 @@ For Tree Evaluation problems, we want to consider the following approaches:
 
 ~~~
 def calculate_yield(root):
-    if root.val == ""+"":
+    if root.val == "+":
         return root.left.val + root.right.val
-    elif root.val == ""-"":
+    elif root.val == "-":
         return root.left.val - root.right.val
-    elif root.val == ""*"":
+    elif root.val == "*":
         return root.left.val * root.right.val
-    elif root.val == ""/"":
+    elif root.val == "/":
         return root.left.val / root.right.val
 ~~~
  
@@ -84,7 +84,7 @@ def calculate_yield(root):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Test with the example given:
-    - Input: Tree with root ""+"" and children 7 and 5
+    - Input: Tree with root "+" and children 7 and 5
     - Expected Output: 12
     - Verify that the output is correct.
 

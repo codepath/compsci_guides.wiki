@@ -24,13 +24,13 @@
 
 ```markdown
 HAPPY CASE
-Input: guest1 = TreeNode(""John Doe"", TreeNode(""6 ft""), TreeNode(""Brown Eyes"")), 
-       guest2 = TreeNode(""John Doe"", TreeNode(""6 ft""), TreeNode(""Brown Eyes""))
+Input: guest1 = TreeNode("John Doe", TreeNode("6 ft"), TreeNode("Brown Eyes")), 
+       guest2 = TreeNode("John Doe", TreeNode("6 ft"), TreeNode("Brown Eyes"))
 Output: True
 Explanation: The trees have identical structure and values.
 
-Input: guest3 = TreeNode(""John Doe"", TreeNode(""6 ft"")),
-       guest4 = TreeNode(""John Doe"", None, TreeNode(""6 ft""))
+Input: guest3 = TreeNode("John Doe", TreeNode("6 ft")),
+       guest4 = TreeNode("John Doe", None, TreeNode("6 ft"))
 Output: False
 Explanation: The trees have the same values but different structures, so they are not clones.
 
@@ -39,7 +39,7 @@ Input: guest1 = None, guest2 = None
 Output: True
 Explanation: Both trees are empty, so they are clones.
 
-Input: guest1 = TreeNode(""John Doe""), guest2 = None
+Input: guest1 = TreeNode("John Doe"), guest2 = None
 Output: False
 Explanation: One tree is empty, and the other is not, so they are not clones.
 ```
@@ -115,7 +115,7 @@ def is_clone(guest1, guest2):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-* Trace through your code with the input `guest1 = TreeNode(""John Doe"", TreeNode(""6 ft""), TreeNode(""Brown Eyes""))` and `guest2 = TreeNode(""John Doe"", TreeNode(""6 ft""), TreeNode(""Brown Eyes""))`:
+* Trace through your code with the input `guest1 = TreeNode("John Doe", TreeNode("6 ft"), TreeNode("Brown Eyes"))` and `guest2 = TreeNode("John Doe", TreeNode("6 ft"), TreeNode("Brown Eyes"))`:
   * The trees should be correctly identified as clones.
 
 ## 6: E-valuate

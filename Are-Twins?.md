@@ -21,12 +21,12 @@
 
 ~~~
 HAPPY CASE
-Input: Binary tree with root value ""Mermother"" and children values ""Coral"", ""Coral""
+Input: Binary tree with root value "Mermother" and children values "Coral", "Coral"
 Output: True
-Explanation: Both children of the root have the value ""Coral"", so they are considered twins.
+Explanation: Both children of the root have the value "Coral", so they are considered twins.
 
 EDGE CASE
-Input: Binary tree with root value ""Merenby"" and only one child with value ""Calypso""
+Input: Binary tree with root value "Merenby" and only one child with value "Calypso"
 Output: False
 Explanation: The root has only one child, so it can't have twin children.
 ~~~
@@ -73,11 +73,11 @@ def mertwins(root):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Test with the examples given:
-    - Input 1: Binary tree with root ""Mermother"" and children ""Coral"", ""Coral""
+    - Input 1: Binary tree with root "Mermother" and children "Coral", "Coral"
     - Expected Output: True
-    - Input 2: Binary tree with root ""Merpapa"" and children ""Calypso"", ""Coral""
+    - Input 2: Binary tree with root "Merpapa" and children "Calypso", "Coral"
     - Expected Output: False
-    - Input 3: Binary tree with root ""Merenby"" and only one child ""Calypso""
+    - Input 3: Binary tree with root "Merenby" and only one child "Calypso"
     - Expected Output: False
     - Verify that the outputs match the expected results.
 

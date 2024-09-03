@@ -11,7 +11,7 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Q: What should the function return if the list `words` is empty?
-  - A: The function should return an empty string `""`.
+  - A: The function should return an empty string `"`.
 - Q: How does the function handle the elements in the list?
   - A: The function iterates through the list and concatenates each string element to form the final result.
 

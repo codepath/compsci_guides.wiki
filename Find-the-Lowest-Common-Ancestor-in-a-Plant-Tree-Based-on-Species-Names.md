@@ -24,31 +24,31 @@
 ~~~
 HAPPY CASE
 Input: 
-    fern = TreeNode(""fern"")
-    cactus = TreeNode(""cactus"", fern)
-    rose = TreeNode(""rose"", fern)
-    bamboo = TreeNode(""bamboo"", cactus)
-    dahlia = TreeNode(""dahlia"", cactus)
-    lily = TreeNode(""lily"", rose)
-    oak = TreeNode(""oak"", rose)
+    fern = TreeNode("fern")
+    cactus = TreeNode("cactus", fern)
+    rose = TreeNode("rose", fern)
+    bamboo = TreeNode("bamboo", cactus)
+    dahlia = TreeNode("dahlia", cactus)
+    lily = TreeNode("lily", rose)
+    oak = TreeNode("oak", rose)
 
     fern.left, fern.right = cactus, rose
     cactus.left, cactus.right = bamboo, dahlia
     rose.left, rose.right = lily, oak
 
-    lca(fern, ""cactus"", ""rose"")
+    lca(fern, "cactus", "rose")
 Output: 
-    ""fern""
+    "fern"
 Explanation: 
-    The lowest common ancestor of ""cactus"" and ""rose"" is ""fern"" because ""fern"" is the lowest node in the tree that has both ""cactus"" and ""rose"" as descendants.
+    The lowest common ancestor of "cactus" and "rose" is "fern" because "fern" is the lowest node in the tree that has both "cactus" and "rose" as descendants.
 
 EDGE CASE
 Input: 
-    lca(fern, ""bamboo"", ""oak"")
+    lca(fern, "bamboo", "oak")
 Output: 
-    ""fern""
+    "fern"
 Explanation: 
-    The lowest common ancestor of ""bamboo"" and ""oak"" is ""fern"" because ""fern"" is the lowest node in the tree that has both ""bamboo"" and ""oak"" as descendants.
+    The lowest common ancestor of "bamboo" and "oak" is "fern" because "fern" is the lowest node in the tree that has both "bamboo" and "oak" as descendants.
 ~~~
     
 ## 2: M-atch
@@ -145,34 +145,34 @@ def lca(root, p, q):
 ~~~
 - Example 1:
     - Input: 
-        `fern = TreeNode(""fern"")`
-        `cactus = TreeNode(""cactus"", fern)`
-        `rose = TreeNode(""rose"", fern)`
-        `bamboo = TreeNode(""bamboo"", cactus)`
-        `dahlia = TreeNode(""dahlia"", cactus)`
-        `lily = TreeNode(""lily"", rose)`
-        `oak = TreeNode(""oak"", rose)`
+        `fern = TreeNode("fern")`
+        `cactus = TreeNode("cactus", fern)`
+        `rose = TreeNode("rose", fern)`
+        `bamboo = TreeNode("bamboo", cactus)`
+        `dahlia = TreeNode("dahlia", cactus)`
+        `lily = TreeNode("lily", rose)`
+        `oak = TreeNode("oak", rose)`
         
         `fern.left, fern.right = cactus, rose`
         `cactus.left, cactus.right = bamboo, dahlia`
         `rose.left, rose.right = lily, oak`
-        `lca(fern, ""cactus"", ""rose"")`
+        `lca(fern, "cactus", "rose")`
     - Execution: 
         - Find paths: cactus -> fern, rose -> fern.
         - Compare paths: LCA is fern.
     - Output: 
-        ""fern""
+        "fern"
 ~~~
 
 ~~~
 - Example 2:
     - Input: 
-        `lca(fern, ""bamboo"", ""oak"")`
+        `lca(fern, "bamboo", "oak")`
     - Execution: 
         - Find paths: bamboo -> cactus -> fern, oak -> rose -> fern.
         - Compare paths: LCA is fern.
     - Output: 
-        ""fern""
+        "fern"
 ~~~
 
 ## 6: E-valuate

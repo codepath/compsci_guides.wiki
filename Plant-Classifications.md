@@ -23,14 +23,14 @@
 
 ~~~
 HAPPY CASE
-Input: Binary tree with nodes [""Plantae"", ""Non-flowering"", ""Flowering"", ""Mosses"", ""Ferns"", ""Gymnosperms"", ""Angiosperms"", ""Monocots"", ""Dicots""]
+Input: Binary tree with nodes ["Plantae", "Non-flowering", "Flowering", "Mosses", "Ferns", "Gymnosperms", "Angiosperms", "Monocots", "Dicots"]
 Output: ['Mosses', 'Ferns', 'Gymnosperms', 'Monocots', 'Dicots']
-Explanation: The leaf nodes, which are the most specific categories, are [""Mosses"", ""Ferns"", ""Gymnosperms"", ""Monocots"", ""Dicots""].
+Explanation: The leaf nodes, which are the most specific categories, are ["Mosses", "Ferns", "Gymnosperms", "Monocots", "Dicots"].
 
 EDGE CASE
-Input: Binary tree with only one node [""Plantae""]
+Input: Binary tree with only one node ["Plantae"]
 Output: ['Plantae']
-Explanation: The tree has only the root, so the only classification is [""Plantae""].
+Explanation: The tree has only the root, so the only classification is ["Plantae"].
 ~~~
     
 ## 2: M-atch
@@ -93,9 +93,9 @@ def get_most_specific(taxonomy):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Test with the examples given:
-    - Input 1: Binary tree with nodes [""Plantae"", ""Non-flowering"", ""Flowering"", ""Mosses"", ""Ferns"", ""Gymnosperms"", ""Angiosperms"", ""Monocots"", ""Dicots""]
+    - Input 1: Binary tree with nodes ["Plantae", "Non-flowering", "Flowering", "Mosses", "Ferns", "Gymnosperms", "Angiosperms", "Monocots", "Dicots"]
     - Expected Output: ['Mosses', 'Ferns', 'Gymnosperms', 'Monocots', 'Dicots']
-    - Input 2: Binary tree with only one node [""Plantae""]
+    - Input 2: Binary tree with only one node ["Plantae"]
     - Expected Output: ['Plantae']
     - Verify that the outputs match the expected results.
 

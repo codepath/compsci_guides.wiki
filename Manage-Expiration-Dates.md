@@ -7,11 +7,11 @@
 - Q: What is the goal of the problem?
   - A: The goal is to determine if the items in a stack are ordered correctly by their expiration dates, with the oldest expiration date at the top of the stack.
 - Q: What are the inputs?
-  - A: The input is a list of tuples, where each tuple contains a food item (as a string) and its expiration date (as a string in the format `""YYYY-MM-DD""`).
+  - A: The input is a list of tuples, where each tuple contains a food item (as a string) and its expiration date (as a string in the format `"YYYY-MM-DD"`).
 - Q: What are the outputs?
   - A: The output is a boolean value: `True` if the items are correctly ordered by expiration date, and `False` otherwise.
 - Q: How should the dates be compared?
-  - A: The expiration dates should be compared as strings, since the format `""YYYY-MM-DD""` allows for correct chronological ordering using string comparison.
+  - A: The expiration dates should be compared as strings, since the format `"YYYY-MM-DD"` allows for correct chronological ordering using string comparison.
 - Q: Are there any assumptions about the input?
   - A: The list is well-formed, with valid date strings and items in the correct format.
 
@@ -68,17 +68,17 @@ def check_expiration_order(expiration_dates):
 Example Usage:
 
 expiration_dates_1 = [
-    (""Milk"", ""2024-08-05""),
-    (""Bread"", ""2024-08-10""),
-    (""Eggs"", ""2024-08-12""),
-    (""Cheese"", ""2024-08-15"")
+    ("Milk", "2024-08-05"),
+    ("Bread", "2024-08-10"),
+    ("Eggs", "2024-08-12"),
+    ("Cheese", "2024-08-15")
 ]
 
 expiration_dates_2 = [
-    (""Milk"", ""2024-08-05""),
-    (""Bread"", ""2024-08-12""),
-    (""Eggs"", ""2024-08-10""),
-    (""Cheese"", ""2024-08-15"")
+    ("Milk", "2024-08-05"),
+    ("Bread", "2024-08-12"),
+    ("Eggs", "2024-08-10"),
+    ("Cheese", "2024-08-15")
 ]
 
 print(check_expiration_order(expiration_dates_1))  

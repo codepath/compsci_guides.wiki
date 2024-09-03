@@ -16,7 +16,7 @@
 
 - What does each node in the binary tree represent?
     - Each node represents a part of the coral structure with a specific value.
-- What does it mean for the coral to be ""uniform""?
+- What does it mean for the coral to be "uniform"?
     - The coral is uniform if all nodes in the binary tree have the same value.
 - How should the function behave if the tree is empty?
     - The function should return `True` since an empty tree is trivially uniform.

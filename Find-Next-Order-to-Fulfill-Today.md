@@ -25,12 +25,12 @@
 ```markdown
 HAPPY CASE
 Input: 
-cupcakes = TreeNode(""Cupcakes"")
-macaron = TreeNode(""Macaron"")
-cookies = TreeNode(""Cookies"")
-cake = TreeNode(""Cake"")
-eclair = TreeNode(""Eclair"")
-croissant = TreeNode(""Croissant"")
+cupcakes = TreeNode("Cupcakes")
+macaron = TreeNode("Macaron")
+cookies = TreeNode("Cookies")
+cake = TreeNode("Cake")
+eclair = TreeNode("Eclair")
+croissant = TreeNode("Croissant")
 
 cupcakes.left, cupcakes.right = macaron, cookies
 macaron.right = cake
@@ -49,7 +49,7 @@ Input: order_tree = None, order = None
 Output: None
 Explanation: The tree is empty, so return None.
 
-Input: order_tree = TreeNode(""Cupcakes""), order = TreeNode(""Cupcakes"")
+Input: order_tree = TreeNode("Cupcakes"), order = TreeNode("Cupcakes")
 Output: None
 Explanation: There is only one order in the tree, so return None.
 ```
@@ -151,8 +151,8 @@ def find_next_order(order_tree, order):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-* Trace through your code with the input `order_tree = TreeNode(""Cupcakes""), order = TreeNode(""Cake"")`:
-  * The BFS should correctly identify the next order after ""Cake"" as ""Eclair"" and return it.
+* Trace through your code with the input `order_tree = TreeNode("Cupcakes"), order = TreeNode("Cake")`:
+  * The BFS should correctly identify the next order after "Cake" as "Eclair" and return it.
 
 ## 6: E-valuate
 

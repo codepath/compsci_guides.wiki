@@ -46,23 +46,23 @@ def most_popular_destination(visits):
 
     for destination, date in visits:
         if destination not in destination_info:
-            destination_info[destination] = {""count"": 0, ""latest_date"": """"}
+            destination_info[destination] = {"count": 0, "latest_date": ""}
 
-        destination_info[destination][""count""] += 1
-        if date > destination_info[destination][""latest_date""]:
-            destination_info[destination][""latest_date""] = date
+        destination_info[destination]["count"] += 1
+        if date > destination_info[destination]["latest_date"]:
+            destination_info[destination]["latest_date"] = date
 
     # Finding the most popular destination with the latest visit date in case of a tie
     max_count = 0
     popular_destination = None
-    latest_date = """"
+    latest_date = ""
 
     for destination, info in destination_info.items():
-        if (info[""count""] > max_count or
-            (info[""count""] == max_count and info[""latest_date""] > latest_date)):
-            max_count = info[""count""]
+        if (info["count"] > max_count or
+            (info["count"] == max_count and info["latest_date"] > latest_date)):
+            max_count = info["count"]
             popular_destination = destination
-            latest_date = info[""latest_date""]
+            latest_date = info["latest_date"]
 
     return (popular_destination, max_count)
 ```
@@ -70,15 +70,15 @@ def most_popular_destination(visits):
 ```markdown
 Example Usage:
 
-visits = [""Paris"", ""2024-07-15""], (""Tokyo"", ""2024-08-01""), (""Paris"", ""2024-08-05""), (""New York"", ""2024-08-10""), (""Tokyo"", ""2024-08-15""), (""Paris"", ""2024-08-20"")]
+visits = ["Paris", "2024-07-15"], ("Tokyo", "2024-08-01"), ("Paris", "2024-08-05"), ("New York", "2024-08-10"), ("Tokyo", "2024-08-15"), ("Paris", "2024-08-20")]
 print(most_popular_destination(visits))  
 # Output: ('Paris', 3)
 
-visits_2 = [(""London"", ""2024-06-01""), (""Berlin"", ""2024-06-15""), (""London"", ""2024-07-01""), (""Berlin"", ""2024-07-10""), (""London"", ""2024-07-15"")]
+visits_2 = [("London", "2024-06-01"), ("Berlin", "2024-06-15"), ("London", "2024-07-01"), ("Berlin", "2024-07-10"), ("London", "2024-07-15")]
 print(most_popular_destination(visits_2))  
 # Output: ('London', 3)
 
-visits_3 = [(""Sydney"", ""2024-05-01""), (""Dubai"", ""2024-05-15""), (""Sydney"", ""2024-05-20""), (""Dubai"", ""2024-06-01""), (""Dubai"", ""2024-06-15"")]
+visits_3 = [("Sydney", "2024-05-01"), ("Dubai", "2024-05-15"), ("Sydney", "2024-05-20"), ("Dubai", "2024-06-01"), ("Dubai", "2024-06-15")]
 print(most_popular_destination(visits_3))  
 # Output: ('Dubai', 3)
 ```

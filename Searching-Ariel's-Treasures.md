@@ -25,14 +25,14 @@
 
 ~~~
 HAPPY CASE
-Input: grotto = TreeNode(""Snarfblat"", TreeNode(""Gadget"", TreeNode(""Dinglehopper""), TreeNode(""Gizmo"")), TreeNode(""Whatzit"", None, TreeNode(""Whozit""))), treasure = ""Dinglehopper""
+Input: grotto = TreeNode("Snarfblat", TreeNode("Gadget", TreeNode("Dinglehopper"), TreeNode("Gizmo")), TreeNode("Whatzit", None, TreeNode("Whozit"))), treasure = "Dinglehopper"
 Output: True
-Explanation: ""Dinglehopper"" is present in the tree.
+Explanation: "Dinglehopper" is present in the tree.
 
 EDGE CASE
-Input: grotto = TreeNode(""Snarfblat"", TreeNode(""Gadget"", TreeNode(""Dinglehopper""), TreeNode(""Gizmo"")), TreeNode(""Whatzit"", None, TreeNode(""Whozit""))), treasure = ""Thingamabob""
+Input: grotto = TreeNode("Snarfblat", TreeNode("Gadget", TreeNode("Dinglehopper"), TreeNode("Gizmo")), TreeNode("Whatzit", None, TreeNode("Whozit"))), treasure = "Thingamabob"
 Output: False
-Explanation: ""Thingamabob"" is not present in the tree.
+Explanation: "Thingamabob" is not present in the tree.
 ~~~
     
 ## 2: M-atch
@@ -95,23 +95,23 @@ def locate_treasure(grotto, treasure):
 
 ~~~
 - Example 1:
-    - Input: `grotto = TreeNode(""Snarfblat"", TreeNode(""Gadget"", TreeNode(""Dinglehopper""), TreeNode(""Gizmo"")), TreeNode(""Whatzit"", None, TreeNode(""Whozit"")))`, `treasure = ""Dinglehopper""`
+    - Input: `grotto = TreeNode("Snarfblat", TreeNode("Gadget", TreeNode("Dinglehopper"), TreeNode("Gizmo")), TreeNode("Whatzit", None, TreeNode("Whozit")))`, `treasure = "Dinglehopper"`
     - Execution: 
-        - Start at root ""Snarfblat"".
-        - ""Dinglehopper"" < ""Snarfblat"", move to the left child ""Gadget"".
-        - ""Dinglehopper"" < ""Gadget"", move to the left child ""Dinglehopper"".
-        - Found ""Dinglehopper"", return `True`.
+        - Start at root "Snarfblat".
+        - "Dinglehopper" < "Snarfblat", move to the left child "Gadget".
+        - "Dinglehopper" < "Gadget", move to the left child "Dinglehopper".
+        - Found "Dinglehopper", return `True`.
     - Output: `True`
 ~~~
 
 ~~~
 - Example 2:
-    - Input: `grotto = TreeNode(""Snarfblat"", TreeNode(""Gadget"", TreeNode(""Dinglehopper""), TreeNode(""Gizmo"")), TreeNode(""Whatzit"", None, TreeNode(""Whozit"")))`, `treasure = ""Thingamabob""`
+    - Input: `grotto = TreeNode("Snarfblat", TreeNode("Gadget", TreeNode("Dinglehopper"), TreeNode("Gizmo")), TreeNode("Whatzit", None, TreeNode("Whozit")))`, `treasure = "Thingamabob"`
     - Execution: 
-        - Start at root ""Snarfblat"".
-        - ""Thingamabob"" > ""Snarfblat"", move to the right child ""Whatzit"".
-        - ""Thingamabob"" < ""Whatzit"", left child is `None`.
-        - ""Thingamabob"" not found, return `False`.
+        - Start at root "Snarfblat".
+        - "Thingamabob" > "Snarfblat", move to the right child "Whatzit".
+        - "Thingamabob" < "Whatzit", left child is `None`.
+        - "Thingamabob" not found, return `False`.
     - Output: `False`
 ~~~
 

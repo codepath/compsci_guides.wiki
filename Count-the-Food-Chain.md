@@ -23,12 +23,12 @@
 
 ~~~
 HAPPY CASE
-Input: Binary tree with nodes [""Shark"", ""Grouper"", ""Snapper"", ""Conch"", ""Tang"", ""Zooplankton""]
+Input: Binary tree with nodes ["Shark", "Grouper", "Snapper", "Conch", "Tang", "Zooplankton"]
 Output: 6
 Explanation: There are 6 species in the food chain.
 
 EDGE CASE
-Input: Binary tree with only one node [""Shark""]
+Input: Binary tree with only one node ["Shark"]
 Output: 1
 Explanation: The tree has only the root, so the count is 1.
 ~~~
@@ -91,12 +91,12 @@ def count_species(node):
 - Test with the examples given:
 
     ```
-    - Input 1: Binary tree with nodes [""Shark"", ""Grouper"", ""Snapper"", ""Conch"", ""Tang"", ""Zooplankton""]
+    - Input 1: Binary tree with nodes ["Shark", "Grouper", "Snapper", "Conch", "Tang", "Zooplankton"]
     - Expected Output: 6
     ```
 
     ```
-    - Input 2: Binary tree with only one node [""Shark""]
+    - Input 2: Binary tree with only one node ["Shark"]
     - Expected Output: 1
     ```
 

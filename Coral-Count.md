@@ -21,12 +21,12 @@
 
 ~~~
 HAPPY CASE
-Input: Binary tree with nodes [""Staghorn"", ""Sea Fan"", ""Sea Whip"", ""Bubble"", ""Table"", ""Star"", ""Fire""]
+Input: Binary tree with nodes ["Staghorn", "Sea Fan", "Sea Whip", "Bubble", "Table", "Star", "Fire"]
 Output: 7
 Explanation: The tree has 7 nodes, so the output is 7.
 
 EDGE CASE
-Input: Binary tree with only one node [""Fire""]
+Input: Binary tree with only one node ["Fire"]
 Output: 1
 Explanation: The tree only has a root, so the output is 1.
 ~~~
@@ -87,9 +87,9 @@ def count_coral(root):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Test with the example given:
-    - Input 1: Binary tree with nodes [""Staghorn"", ""Sea Fan"", ""Sea Whip"", ""Bubble"", ""Table"", ""Star"", ""Fire""]
+    - Input 1: Binary tree with nodes ["Staghorn", "Sea Fan", "Sea Whip", "Bubble", "Table", "Star", "Fire"]
     - Expected Output: 7
-    - Input 2: Binary tree with nodes [""Fire"", ""Black"", ""Star"", ""Lettuce"", ""Sea Whip""]
+    - Input 2: Binary tree with nodes ["Fire", "Black", "Star", "Lettuce", "Sea Whip"]
     - Expected Output: 5
     - Verify that the outputs match the expected results.
 

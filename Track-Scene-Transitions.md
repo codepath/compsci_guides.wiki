@@ -48,13 +48,13 @@ def track_scene_transitions(scenes):
     while len(queue) > 1:
         current_scene = queue.popleft()
         next_scene = queue[0]
-        print(f""Transition from {current_scene} to {next_scene}"")
+        print(f"Transition from {current_scene} to {next_scene}")
 ```
 
 ```markdown
 Example Usage:
 
-scenes = [""Opening"", ""Rising Action"", ""Climax"", ""Falling Action"", ""Resolution""]
+scenes = ["Opening", "Rising Action", "Climax", "Falling Action", "Resolution"]
 track_scene_transitions(scenes)
 # Output:
 # Transition from Opening to Rising Action
@@ -62,7 +62,7 @@ track_scene_transitions(scenes)
 # Transition from Climax to Falling Action
 # Transition from Falling Action to Resolution
 
-scenes = [""Introduction"", ""Conflict"", ""Climax"", ""Denouement""]
+scenes = ["Introduction", "Conflict", "Climax", "Denouement"]
 track_scene_transitions(scenes)
 # Output:
 # Transition from Introduction to Conflict

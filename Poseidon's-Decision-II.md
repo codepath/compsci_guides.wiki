@@ -54,8 +54,8 @@ For Boolean Expression Evaluation problems, we want to consider the following ap
 ~~~
 1) If the current node is a leaf node (no children), return its boolean value.
 2) Recursively evaluate the left and right subtrees.
-3) If the current node's value is ""AND"", return the logical AND of the left and right subtree evaluations.
-4) If the current node's value is ""OR"", return the logical OR of the left and right subtree evaluations.
+3) If the current node's value is "AND", return the logical AND of the left and right subtree evaluations.
+4) If the current node's value is "OR", return the logical OR of the left and right subtree evaluations.
 ~~~
 
 **⚠️ Common Mistakes**
@@ -84,9 +84,9 @@ def get_decision(node):
     right_eval = get_decision(node.right)
     
     # Apply the operation at the current node
-    if node.val == ""AND"":
+    if node.val == "AND":
         return left_eval and right_eval
-    elif node.val == ""OR"":
+    elif node.val == "OR":
         return left_eval or right_eval
 ~~~
  

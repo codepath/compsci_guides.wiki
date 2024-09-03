@@ -23,14 +23,14 @@
 
 ~~~
 HAPPY CASE
-Input: [""Daisy"", ""Lily"", ""Tulip"", ""Rose"", ""Violet"", ""Lilac""], ""Lilac""
+Input: ["Daisy", "Lily", "Tulip", "Rose", "Violet", "Lilac"], "Lilac"
 Output: True
-Explanation: ""Lilac"" exists in the tree as a node.
+Explanation: "Lilac" exists in the tree as a node.
 
 EDGE CASE
-Input: [""Daisy"", ""Lily"", ""Tulip"", ""Rose"", ""Violet"", ""Lilac""], ""Sunflower""
+Input: ["Daisy", "Lily", "Tulip", "Rose", "Violet", "Lilac"], "Sunflower"
 Output: False
-Explanation: ""Sunflower"" does not exist in the tree, so the output is `False`.
+Explanation: "Sunflower" does not exist in the tree, so the output is `False`.
 ~~~
     
 ## 2: M-atch
@@ -88,22 +88,22 @@ def non_bst_find_flower(root, name):
 
 ~~~
 - Example 1:
-    - Input: `garden = TreeNode(""Daisy"", TreeNode(""Lily"", TreeNode(""Rose""), TreeNode(""Violet"")), TreeNode(""Tulip"", None, TreeNode(""Lilac"")))`, `name = ""Lilac""`
+    - Input: `garden = TreeNode("Daisy", TreeNode("Lily", TreeNode("Rose"), TreeNode("Violet")), TreeNode("Tulip", None, TreeNode("Lilac")))`, `name = "Lilac"`
     - Execution: 
-        - Start at ""Daisy"", ""Lilac"" != ""Daisy"", check both left and right children.
-        - Check ""Lily"", ""Lilac"" != ""Lily"", check both left and right children.
-        - Check ""Tulip"", ""Lilac"" != ""Tulip"", move to the right child ""Lilac"".
-        - Found ""Lilac"", return `True`.
+        - Start at "Daisy", "Lilac" != "Daisy", check both left and right children.
+        - Check "Lily", "Lilac" != "Lily", check both left and right children.
+        - Check "Tulip", "Lilac" != "Tulip", move to the right child "Lilac".
+        - Found "Lilac", return `True`.
     - Output: `True`
 ~~~
 
 ~~~
 - Example 2:
-    - Input: `garden = TreeNode(""Daisy"", TreeNode(""Lily"", TreeNode(""Rose""), TreeNode(""Violet"")), TreeNode(""Tulip"", None, TreeNode(""Lilac"")))`, `name = ""Sunflower""`
+    - Input: `garden = TreeNode("Daisy", TreeNode("Lily", TreeNode("Rose"), TreeNode("Violet")), TreeNode("Tulip", None, TreeNode("Lilac")))`, `name = "Sunflower"`
     - Execution: 
-        - Start at ""Daisy"", ""Sunflower"" != ""Daisy"", check both left and right children.
-        - Check ""Lily"", ""Sunflower"" != ""Lily"", check both left and right children.
-        - Check ""Tulip"", ""Sunflower"" != ""Tulip"", no match found, return `False`.
+        - Start at "Daisy", "Sunflower" != "Daisy", check both left and right children.
+        - Check "Lily", "Sunflower" != "Lily", check both left and right children.
+        - Check "Tulip", "Sunflower" != "Tulip", no match found, return `False`.
     - Output: `False`
 ~~~
 

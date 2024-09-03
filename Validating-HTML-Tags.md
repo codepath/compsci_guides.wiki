@@ -68,15 +68,15 @@ def validate_html_tags(html):
 ```markdown
 Example Usage:
 
-html = ""<div><p></p></div>""
+html = "<div><p></p></div>"
 print(validate_html_tags(html))  # Output: True
 
-html_2 = ""<div><p></div></p>""
+html_2 = "<div><p></div></p>"
 print(validate_html_tags(html_2))  # Output: False
 
-html_3 = ""<div><p><a></a></p></div>""
+html_3 = "<div><p><a></a></p></div>"
 print(validate_html_tags(html_3))  # Output: True
 
-html_4 = ""<div><p></a></p></div>""
+html_4 = "<div><p></a></p></div>"
 print(validate_html_tags(html_4))  # Output: False
 ```

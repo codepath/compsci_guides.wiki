@@ -15,7 +15,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - What is the structure of the binary tree?
-    - The binary tree is structured as depicted in the diagram with ""Trunk"" as the root, ""Mcintosh"" and ""GrannySmith"" as the children, and ""Fuji"", ""Opal"", ""Crab"", and ""Gala"" as the grandchildren.
+    - The binary tree is structured as depicted in the diagram with "Trunk" as the root, "Mcintosh" and "GrannySmith" as the children, and "Fuji", "Opal", "Crab", and "Gala" as the grandchildren.
 
 ~~~
 HAPPY CASE
@@ -25,7 +25,7 @@ Explanation: The binary tree has been constructed according to the given structu
 
 EDGE CASE
 Input: A binary tree with no children
-Output: Just the root node ""Trunk""
+Output: Just the root node "Trunk"
 Explanation: The binary tree consists only of the root node, with no children or grandchildren.
 ~~~
     
@@ -45,11 +45,11 @@ For Tree Construction problems, we want to consider the following approaches:
 **General Idea:** Construct the binary tree by assigning children to each node according to the diagram provided.
 
 ~~~
-1) Start with the root node ""Trunk"".
-2) Assign ""Mcintosh"" as the left child of ""Trunk"".
-3) Assign ""GrannySmith"" as the right child of ""Trunk"".
-4) Assign ""Fuji"" and ""Opal"" as the left and right children of ""Mcintosh"", respectively.
-5) Assign ""Crab"" and ""Gala"" as the left and right children of ""GrannySmith"", respectively.
+1) Start with the root node "Trunk".
+2) Assign "Mcintosh" as the left child of "Trunk".
+3) Assign "GrannySmith" as the right child of "Trunk".
+4) Assign "Fuji" and "Opal" as the left and right children of "Mcintosh", respectively.
+5) Assign "Crab" and "Gala" as the left and right children of "GrannySmith", respectively.
 6) The binary tree is now constructed as depicted in the problem.
 ~~~
 
@@ -64,17 +64,17 @@ For Tree Construction problems, we want to consider the following approaches:
 
 ~~~
 # Start with the root node
-root = TreeNode(""Trunk"")
+root = TreeNode("Trunk")
 
 # Root's Children
-root.left = TreeNode(""Mcintosh"")
-root.right = TreeNode(""GrannySmith"")
+root.left = TreeNode("Mcintosh")
+root.right = TreeNode("GrannySmith")
 
 # Root's Grandchildren
-root.left.left = TreeNode(""Fuji"")
-root.left.right = TreeNode(""Opal"")
-root.right.left = TreeNode(""Crab"")
-root.right.right = TreeNode(""Gala"")
+root.left.left = TreeNode("Fuji")
+root.left.right = TreeNode("Opal")
+root.right.left = TreeNode("Crab")
+root.right.right = TreeNode("Gala")
 ~~~
  
 ## 5: R-eview
@@ -82,11 +82,11 @@ root.right.right = TreeNode(""Gala"")
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Trace through the tree structure to ensure all nodes are placed correctly:
-  - Root: ""Trunk""
-  - Left child of ""Trunk"": ""Mcintosh""
-  - Right child of ""Trunk"": ""GrannySmith""
-  - Children of ""Mcintosh"": ""Fuji"" (left), ""Opal"" (right)
-  - Children of ""GrannySmith"": ""Crab"" (left), ""Gala"" (right)
+  - Root: "Trunk"
+  - Left child of "Trunk": "Mcintosh"
+  - Right child of "Trunk": "GrannySmith"
+  - Children of "Mcintosh": "Fuji" (left), "Opal" (right)
+  - Children of "GrannySmith": "Crab" (left), "Gala" (right)
 
 ## 6: E-valuate
 

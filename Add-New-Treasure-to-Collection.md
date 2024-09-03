@@ -26,17 +26,17 @@
 ~~~
 HAPPY CASE
 Input: 
-      grotto = TreeNode(""Snarfblat"", TreeNode(""Gadget"", TreeNode(""Dinglehopper""), TreeNode(""Gizmo"")), TreeNode(""Whatzit"", None, TreeNode(""Whozit""))), 
-      new_item = ""Thingamabob""
-Output: Updated BST with ""Thingamabob"" added in the correct position.
-Explanation: ""Thingamabob"" is added as the left child of ""Whatzit"".
+      grotto = TreeNode("Snarfblat", TreeNode("Gadget", TreeNode("Dinglehopper"), TreeNode("Gizmo")), TreeNode("Whatzit", None, TreeNode("Whozit"))), 
+      new_item = "Thingamabob"
+Output: Updated BST with "Thingamabob" added in the correct position.
+Explanation: "Thingamabob" is added as the left child of "Whatzit".
 
 EDGE CASE
 Input: 
-      grotto = TreeNode(""Snarfblat"", TreeNode(""Gadget"", TreeNode(""Dinglehopper""), TreeNode(""Gizmo"")), TreeNode(""Whatzit"", None, TreeNode(""Whozit""))), 
-      new_item = ""Gizmo""
-Output: The original BST since ""Gizmo"" already exists in the tree.
-Explanation: No changes are made because ""Gizmo"" is already in the tree.
+      grotto = TreeNode("Snarfblat", TreeNode("Gadget", TreeNode("Dinglehopper"), TreeNode("Gizmo")), TreeNode("Whatzit", None, TreeNode("Whozit"))), 
+      new_item = "Gizmo"
+Output: The original BST since "Gizmo" already exists in the tree.
+Explanation: No changes are made because "Gizmo" is already in the tree.
 ~~~
     
 ## 2: M-atch
@@ -101,12 +101,12 @@ def add_treasure(grotto, new_item):
 ~~~
 - Example 1:
     - Input: 
-        `grotto = TreeNode(""Snarfblat"", TreeNode(""Gadget"", TreeNode(""Dinglehopper""), TreeNode(""Gizmo"")), TreeNode(""Whatzit"", None, TreeNode(""Whozit"")))`, 
-        `new_item = ""Thingamabob""`
+        `grotto = TreeNode("Snarfblat", TreeNode("Gadget", TreeNode("Dinglehopper"), TreeNode("Gizmo")), TreeNode("Whatzit", None, TreeNode("Whozit")))`, 
+        `new_item = "Thingamabob"`
     - Execution: 
-        - Start at root ""Snarfblat"".
-        - ""Thingamabob"" > ""Snarfblat"", move to the right child ""Whatzit"".
-        - ""Thingamabob"" < ""Whatzit"", left child is `None`, insert ""Thingamabob"".
+        - Start at root "Snarfblat".
+        - "Thingamabob" > "Snarfblat", move to the right child "Whatzit".
+        - "Thingamabob" < "Whatzit", left child is `None`, insert "Thingamabob".
     - Output: 
     ```
                Snarfblat
@@ -120,13 +120,13 @@ Dinglehopper Gizmo  Thingamabob  Whozit
 ~~~
 - Example 2:
     - Input: 
-        `grotto = TreeNode(""Snarfblat"", TreeNode(""Gadget"", TreeNode(""Dinglehopper""), TreeNode(""Gizmo"")), TreeNode(""Whatzit"", None, TreeNode(""Whozit"")))`, 
-        `new_item = ""Gizmo""`
+        `grotto = TreeNode("Snarfblat", TreeNode("Gadget", TreeNode("Dinglehopper"), TreeNode("Gizmo")), TreeNode("Whatzit", None, TreeNode("Whozit")))`, 
+        `new_item = "Gizmo"`
     - Execution: 
-        - Start at root ""Snarfblat"".
-        - ""Gizmo"" < ""Snarfblat"", move to the left child ""Gadget"".
-        - ""Gizmo"" > ""Gadget"", move to the right child ""Gizmo"".
-        - ""Gizmo"" == ""Gizmo"", item already exists, return the original tree.
+        - Start at root "Snarfblat".
+        - "Gizmo" < "Snarfblat", move to the left child "Gadget".
+        - "Gizmo" > "Gadget", move to the right child "Gizmo".
+        - "Gizmo" == "Gizmo", item already exists, return the original tree.
     - Output: The original tree remains unchanged.
 ~~~
 

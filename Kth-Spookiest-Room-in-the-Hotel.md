@@ -25,7 +25,7 @@
 ```markdown
 HAPPY CASE
 Input: 
-hotel1 = build_tree([(3, ""Lobby""), (1, 101), (4, 102), None, (2, 201)])
+hotel1 = build_tree([(3, "Lobby"), (1, 101), (4, 102), None, (2, 201)])
 Output: 101
 Explanation: The room with key 1 (spookiest) is room 101.
 
@@ -39,7 +39,7 @@ Input: root = None, k = 1
 Output: None
 Explanation: The tree is empty, so there is no such room.
 
-Input: root = build_tree([(3, ""Lobby""), (1, 101), (4, 102)]), k = 5
+Input: root = build_tree([(3, "Lobby"), (1, 101), (4, 102)]), k = 5
 Output: None
 Explanation: k is greater than the number of nodes, so return None.
 ```
@@ -121,7 +121,7 @@ def kth_spookiest(root, k):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-* Trace through your code with the input `hotel1 = build_tree([(3, ""Lobby""), (1, 101), (4, 102), None, (2, 201)])`:
+* Trace through your code with the input `hotel1 = build_tree([(3, "Lobby"), (1, 101), (4, 102), None, (2, 201)])`:
   * The inorder traversal should correctly identify the room with key 1 (spookiest) as room 101.
 
 ## 6: E-valuate

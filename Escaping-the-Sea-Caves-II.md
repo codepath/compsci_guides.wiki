@@ -23,13 +23,13 @@
 
 ~~~
 HAPPY CASE
-Input: Binary tree with nodes [""CaveA"", ""CaveB"", ""CaveD"", ""CaveE"", ""CaveC"", ""CaveF""]
-Output: [""CaveA"", ""CaveB"", ""CaveD""]
-Explanation: The leftmost path is [""CaveA"", ""CaveB"", ""CaveD""].
+Input: Binary tree with nodes ["CaveA", "CaveB", "CaveD", "CaveE", "CaveC", "CaveF"]
+Output: ["CaveA", "CaveB", "CaveD"]
+Explanation: The leftmost path is ["CaveA", "CaveB", "CaveD"].
 
 EDGE CASE
-Input: Binary tree with nodes [""CaveA"", ""CaveB"", ""CaveC""] where only the root has children.
-Output: [""CaveA""]
+Input: Binary tree with nodes ["CaveA", "CaveB", "CaveC"] where only the root has children.
+Output: ["CaveA"]
 Explanation: The root has no left children, so the path only includes the root.
 ~~~
     
@@ -87,10 +87,10 @@ def leftmost_path(root):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Test with the examples given:
-    - Input 1: Binary tree with nodes [""CaveA"", ""CaveB"", ""CaveD"", ""CaveE"", ""CaveC"", ""CaveF""]
-    - Expected Output: [""CaveA"", ""CaveB"", ""CaveD""]
-    - Input 2: Binary tree with nodes [""CaveA"", ""CaveB"", ""CaveC""] where only the root has children.
-    - Expected Output: [""CaveA""]
+    - Input 1: Binary tree with nodes ["CaveA", "CaveB", "CaveD", "CaveE", "CaveC", "CaveF"]
+    - Expected Output: ["CaveA", "CaveB", "CaveD"]
+    - Input 2: Binary tree with nodes ["CaveA", "CaveB", "CaveC"] where only the root has children.
+    - Expected Output: ["CaveA"]
     - Verify that the outputs match the expected results.
 
 ## 6: E-valuate

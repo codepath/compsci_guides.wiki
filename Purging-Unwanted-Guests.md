@@ -25,25 +25,25 @@
 ```markdown
 HAPPY CASE
 Input: 
-hotel = Room(""👻"", Room(""😱"", Room(""💀""), Room(""😈"")), Room(""🧛🏾‍♀️""))
+hotel = Room("👻", Room("😱", Room("💀"), Room("😈")), Room("🧛🏾‍♀️"))
 Output: [['💀', '😈', '🧛🏾‍♀️'], ['😱'], ['👻']]
 Explanation: 
 * The tree is purged level by level, with the leaf nodes being collected and removed first.
 
 Input: 
-hotel = Room(""👻"", Room(""😱""), Room(""🧛🏾‍♀️""))
+hotel = Room("👻", Room("😱"), Room("🧛🏾‍♀️"))
 Output: [['😱', '🧛🏾‍♀️'], ['👻']]
 Explanation: 
-* The tree is purged, and the leaf nodes ""😱"" and ""🧛🏾‍♀️"" are collected first, followed by the root ""👻"".
+* The tree is purged, and the leaf nodes "😱" and "🧛🏾‍♀️" are collected first, followed by the root "👻".
 
 EDGE CASE
 Input: hotel = None
 Output: []
 Explanation: The tree is empty, so return an empty list.
 
-Input: hotel = Room(""👻"")
+Input: hotel = Room("👻")
 Output: [['👻']]
-Explanation: The tree has only one node, so collect the single leaf node ""👻"" and return it.
+Explanation: The tree has only one node, so collect the single leaf node "👻" and return it.
 ```
 
 ## 2: M-atch
@@ -141,7 +141,7 @@ def purge_hotel(hotel):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-* Trace through your code with the input `hotel = Room(""👻"", Room(""😱"", Room(""💀""), Room(""😈"")), Room(""🧛🏾‍♀️""))`:
+* Trace through your code with the input `hotel = Room("👻", Room("😱", Room("💀"), Room("😈")), Room("🧛🏾‍♀️"))`:
   * The DFS should correctly identify and remove the leaf nodes level by level, appending each collection of leaves to `result`.
 
 ## 6: E-valuate

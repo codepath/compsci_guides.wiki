@@ -25,32 +25,32 @@
 ```markdown
 HAPPY CASE
 Input: 
-family1 = TreeNode(""Isadora the Hexed"", 
-                   TreeNode(""Thorne"", 
-                            TreeNode(""Dracula""), 
-                            TreeNode(""Doom"", TreeNode(""Gloom""), TreeNode(""Mortis""))), 
-                   TreeNode(""Raven"", 
-                            TreeNode(""Hecate""), 
-                            TreeNode(""Wraith"")))
+family1 = TreeNode("Isadora the Hexed", 
+                   TreeNode("Thorne", 
+                            TreeNode("Dracula"), 
+                            TreeNode("Doom", TreeNode("Gloom"), TreeNode("Mortis"))), 
+                   TreeNode("Raven", 
+                            TreeNode("Hecate"), 
+                            TreeNode("Wraith")))
 
 Output: 
-""Doom""
+"Doom"
 Explanation: 
 * Gloom and Mortis are the deepest leaves. Their lowest common ancestor is Doom.
 
 Input: 
-family2 = TreeNode(""Grandmama Addams"", 
-                   TreeNode(""Gomez Addams"", None, TreeNode(""Wednesday Addams"")), 
-                   TreeNode(""Uncle Fester""))
+family2 = TreeNode("Grandmama Addams", 
+                   TreeNode("Gomez Addams", None, TreeNode("Wednesday Addams")), 
+                   TreeNode("Uncle Fester"))
 
 Output: 
-""Wednesday Addams""
+"Wednesday Addams"
 Explanation: 
 * The only deepest leaf is Wednesday Addams, so it is its own lowest common ancestor.
 
 EDGE CASE
-Input: family = TreeNode(""Alone"")
-Output: ""Alone""
+Input: family = TreeNode("Alone")
+Output: "Alone"
 Explanation: The tree has only one node, so return that node's value as it is the LCA of itself.
 
 Input: family = None
@@ -176,9 +176,9 @@ def lca_youngest_children(root):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-* Trace through your code with the input `family1 = TreeNode(""Isadora the Hexed"", TreeNode(""Thorne"", TreeNode(""Dracula""), TreeNode(""Doom"", TreeNode(""Gloom""), TreeNode(""Mortis""))), TreeNode(""Raven"", TreeNode(""Hecate""), TreeNode(""Wraith"")))`:
-  * The DFS should correctly identify ""Gloom"" and ""Mortis"" as the deepest leaves.
-  * The LCA function should return ""Doom"" as their lowest common ancestor.
+* Trace through your code with the input `family1 = TreeNode("Isadora the Hexed", TreeNode("Thorne", TreeNode("Dracula"), TreeNode("Doom", TreeNode("Gloom"), TreeNode("Mortis"))), TreeNode("Raven", TreeNode("Hecate"), TreeNode("Wraith")))`:
+  * The DFS should correctly identify "Gloom" and "Mortis" as the deepest leaves.
+  * The LCA function should return "Doom" as their lowest common ancestor.
 
 ## 6: E-valuate
 

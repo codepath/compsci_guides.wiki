@@ -25,7 +25,7 @@
 ```markdown
 HAPPY CASE
 Input: 
-hotel = Room(""Lobby"", 
+hotel = Room("Lobby", 
              Room(101, Room(201, Room(301)), Room(202)),
              Room(102, Room(203), Room(204, None, Room(302))))
 
@@ -41,7 +41,7 @@ Input: hotel = None
 Output: {}
 Explanation: The tree is empty, so return an empty dictionary.
 
-Input: hotel = Room(""Lobby"")
+Input: hotel = Room("Lobby")
 Output: {0: ['Lobby']}
 Explanation: The tree has only one node, so return a dictionary with one key-value pair.
 ```
@@ -135,7 +135,7 @@ def map_hotel(hotel):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-* Trace through your code with the input `hotel = Room(""Lobby"", Room(101, Room(201, Room(301)), Room(202)), Room(102, Room(203), Room(204, None, Room(302))))`:
+* Trace through your code with the input `hotel = Room("Lobby", Room(101, Room(201, Room(301)), Room(202)), Room(102, Room(203), Room(204, None, Room(302))))`:
   * The BFS should correctly map each level of the tree to a list of room values in `level_map`.
 
 ## 6: E-valuate

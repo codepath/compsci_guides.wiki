@@ -21,12 +21,12 @@
 
 ~~~
 HAPPY CASE
-Input: Binary tree with root ""OR"" and children ""True"", ""False""
+Input: Binary tree with root "OR" and children "True", "False"
 Output: True
-Explanation: The evaluation of ""OR"" with ""True"" and ""False"" is `True`.
+Explanation: The evaluation of "OR" with "True" and "False" is `True`.
 
 EDGE CASE
-Input: Binary tree with root ""False"" and no children
+Input: Binary tree with root "False" and no children
 Output: False
 Explanation: The root is a leaf node with value `False`, so it directly returns `False`.
 ~~~
@@ -48,8 +48,8 @@ For Tree Evaluation problems, we want to consider the following approaches:
 
 ~~~
 1) If the root has no children, return its boolean value.
-2) If the root has the value ""AND"", return the logical AND of the evaluations of its left and right children.
-3) If the root has the value ""OR"", return the logical OR of the evaluations of its left and right children.
+2) If the root has the value "AND", return the logical AND of the evaluations of its left and right children.
+3) If the root has the value "OR", return the logical OR of the evaluations of its left and right children.
 4) The result of the evaluation is returned as the final decision.
 ~~~
 
@@ -75,9 +75,9 @@ def get_decision(root):
         return root.val
         
     # Otherwise, apply the operation based on the current node's value
-    if root.val == ""AND"":
+    if root.val == "AND":
         return root.left.val and root.right.val
-    elif root.val == ""OR"":
+    elif root.val == "OR":
         return root.left.val or root.right.val
 ~~~
  
@@ -86,9 +86,9 @@ def get_decision(root):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Test with the examples given:
-    - Input 1: Binary tree with root ""OR"" and children ""True"", ""False""
+    - Input 1: Binary tree with root "OR" and children "True", "False"
     - Expected Output: True
-    - Input 2: Binary tree with root ""False"" and no children
+    - Input 2: Binary tree with root "False" and no children
     - Expected Output: False
     - Verify that the outputs match the expected results.
 

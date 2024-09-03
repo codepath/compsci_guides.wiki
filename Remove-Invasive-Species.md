@@ -27,21 +27,21 @@
 ~~~
 HAPPY CASE
 Input: 
-      ecosystem = TreeNode(""Dugong"", 
-                  TreeNode(""BrainCoral"", None, TreeNode(""Clownfish"")),
-                  TreeNode(""Lionfish"", TreeNode(""GiantClam""), TreeNode(""Seagrass""))), 
-      name = ""Lionfish""
-Output: Updated BST with ""Lionfish"" removed and replaced by its inorder successor.
-Explanation: ""Lionfish"" has two children, so it's replaced by the inorder successor ""GiantClam"".
+      ecosystem = TreeNode("Dugong", 
+                  TreeNode("BrainCoral", None, TreeNode("Clownfish")),
+                  TreeNode("Lionfish", TreeNode("GiantClam"), TreeNode("Seagrass"))), 
+      name = "Lionfish"
+Output: Updated BST with "Lionfish" removed and replaced by its inorder successor.
+Explanation: "Lionfish" has two children, so it's replaced by the inorder successor "GiantClam".
 
 EDGE CASE
 Input: 
-      ecosystem = TreeNode(""Dugong"", 
-                  TreeNode(""BrainCoral"", None, TreeNode(""Clownfish"")),
-                  TreeNode(""Lionfish"", TreeNode(""GiantClam""), TreeNode(""Seagrass""))), 
-      name = ""Dugong""
-Output: Updated BST with ""Dugong"" removed and replaced by its inorder successor.
-Explanation: ""Dugong"" is the root with two children, so it's replaced by the inorder successor ""GiantClam"".
+      ecosystem = TreeNode("Dugong", 
+                  TreeNode("BrainCoral", None, TreeNode("Clownfish")),
+                  TreeNode("Lionfish", TreeNode("GiantClam"), TreeNode("Seagrass"))), 
+      name = "Dugong"
+Output: Updated BST with "Dugong" removed and replaced by its inorder successor.
+Explanation: "Dugong" is the root with two children, so it's replaced by the inorder successor "GiantClam".
 ~~~
     
 ## 2: M-atch
@@ -124,13 +124,13 @@ def find_min(node):
 ~~~
 - Example 1:
     - Input: 
-        `ecosystem = TreeNode(""Dugong"", TreeNode(""BrainCoral"", None, TreeNode(""Clownfish"")), TreeNode(""Lionfish"", TreeNode(""GiantClam""), TreeNode(""Seagrass"")))`, 
-        `name = ""Lionfish""`
+        `ecosystem = TreeNode("Dugong", TreeNode("BrainCoral", None, TreeNode("Clownfish")), TreeNode("Lionfish", TreeNode("GiantClam"), TreeNode("Seagrass")))`, 
+        `name = "Lionfish"`
     - Execution: 
-        - Start at root ""Dugong"".
-        - ""Lionfish"" > ""Dugong"", move to the right child ""Lionfish"".
-        - Node ""Lionfish"" found with two children, find inorder successor ""GiantClam"".
-        - Replace ""Lionfish"" with ""GiantClam"" and remove ""GiantClam"".
+        - Start at root "Dugong".
+        - "Lionfish" > "Dugong", move to the right child "Lionfish".
+        - Node "Lionfish" found with two children, find inorder successor "GiantClam".
+        - Replace "Lionfish" with "GiantClam" and remove "GiantClam".
     - Output: 
     ```
     Dugong
@@ -142,12 +142,12 @@ def find_min(node):
 ~~~
 - Example 2:
     - Input: 
-        `ecosystem = TreeNode(""Dugong"", TreeNode(""BrainCoral"", None, TreeNode(""Clownfish"")), TreeNode(""Lionfish"", TreeNode(""GiantClam""), TreeNode(""Seagrass"")))`, 
-        `name = ""Dugong""`
+        `ecosystem = TreeNode("Dugong", TreeNode("BrainCoral", None, TreeNode("Clownfish")), TreeNode("Lionfish", TreeNode("GiantClam"), TreeNode("Seagrass")))`, 
+        `name = "Dugong"`
     - Execution: 
-        - Start at root ""Dugong"".
-        - Node ""Dugong"" found with two children, find inorder successor ""GiantClam"".
-        - Replace ""Dugong"" with ""GiantClam"" and remove ""GiantClam"".
+        - Start at root "Dugong".
+        - Node "Dugong" found with two children, find inorder successor "GiantClam".
+        - Replace "Dugong" with "GiantClam" and remove "GiantClam".
     - Output: 
     ```
     GiantClam

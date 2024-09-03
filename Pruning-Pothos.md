@@ -24,21 +24,21 @@
 ~~~
 HAPPY CASE
 Input: 
-    pothos1 = TreeNode(""Healthy"", TreeNode(""Dying"", TreeNode(""Dying"")), TreeNode(""Healthy"", TreeNode(""Dying""), TreeNode(""NewGrowth"")))
-    target = ""Dying""
+    pothos1 = TreeNode("Healthy", TreeNode("Dying", TreeNode("Dying")), TreeNode("Healthy", TreeNode("Dying"), TreeNode("NewGrowth")))
+    target = "Dying"
 Output: 
-    TreeNode(""Healthy"", None, TreeNode(""Healthy"", None, TreeNode(""NewGrowth"")))
+    TreeNode("Healthy", None, TreeNode("Healthy", None, TreeNode("NewGrowth")))
 Explanation: 
-    The ""Dying"" nodes are pruned away, leaving a healthy tree.
+    The "Dying" nodes are pruned away, leaving a healthy tree.
 
 EDGE CASE
 Input: 
-    pothos2 = TreeNode(""Healthy"", TreeNode(""Aphids"", TreeNode(""Aphids"", TreeNode(""NewGrowth""))), TreeNode(""Aphids""))
-    target = ""Aphids""
+    pothos2 = TreeNode("Healthy", TreeNode("Aphids", TreeNode("Aphids", TreeNode("NewGrowth"))), TreeNode("Aphids"))
+    target = "Aphids"
 Output: 
-    TreeNode(""Healthy"", TreeNode(""Aphids"", None, TreeNode(""NewGrowth"")), None)
+    TreeNode("Healthy", TreeNode("Aphids", None, TreeNode("NewGrowth")), None)
 Explanation: 
-    The ""Aphids"" nodes are pruned, but the remaining ""Aphids"" with a child is not pruned.
+    The "Aphids" nodes are pruned, but the remaining "Aphids" with a child is not pruned.
 ~~~
     
 ## 2: M-atch
@@ -102,25 +102,25 @@ def prune(root, target):
 ~~~
 - Example 1:
     - Input: 
-        `pothos1 = TreeNode(""Healthy"", TreeNode(""Dying"", TreeNode(""Dying"")), TreeNode(""Healthy"", TreeNode(""Dying""), TreeNode(""NewGrowth"")))`
-        `target = ""Dying""`
+        `pothos1 = TreeNode("Healthy", TreeNode("Dying", TreeNode("Dying")), TreeNode("Healthy", TreeNode("Dying"), TreeNode("NewGrowth")))`
+        `target = "Dying"`
     - Execution: 
-        - Perform postorder traversal, pruning ""Dying"" nodes.
-        - The final tree should only contain ""Healthy"" and ""NewGrowth"".
+        - Perform postorder traversal, pruning "Dying" nodes.
+        - The final tree should only contain "Healthy" and "NewGrowth".
     - Output: 
-        TreeNode(""Healthy"", None, TreeNode(""Healthy"", None, TreeNode(""NewGrowth"")))
+        TreeNode("Healthy", None, TreeNode("Healthy", None, TreeNode("NewGrowth")))
 ~~~
 
 ~~~
 - Example 2:
     - Input: 
-        `pothos2 = TreeNode(""Healthy"", TreeNode(""Aphids"", TreeNode(""Aphids"", TreeNode(""NewGrowth""))), TreeNode(""Aphids""))`
-        `target = ""Aphids""`
+        `pothos2 = TreeNode("Healthy", TreeNode("Aphids", TreeNode("Aphids", TreeNode("NewGrowth"))), TreeNode("Aphids"))`
+        `target = "Aphids"`
     - Execution: 
-        - Perform postorder traversal, pruning ""Aphids"" nodes.
-        - The final tree should retain the ""NewGrowth"" node under ""Aphids"".
+        - Perform postorder traversal, pruning "Aphids" nodes.
+        - The final tree should retain the "NewGrowth" node under "Aphids".
     - Output: 
-        TreeNode(""Healthy"", TreeNode(""Aphids"", None, TreeNode(""NewGrowth"")), None)
+        TreeNode("Healthy", TreeNode("Aphids", None, TreeNode("NewGrowth")), None)
 ~~~
 
 ## 6: E-valuate

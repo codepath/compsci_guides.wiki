@@ -24,15 +24,15 @@
 ~~~
 HAPPY CASE
 Input: 
-    ocean = TreeNode(""Shipwreck"", TreeNode(""Shallows""), TreeNode(""Reef"", TreeNode(""Cave""), TreeNode(""Trench"")))
+    ocean = TreeNode("Shipwreck", TreeNode("Shallows"), TreeNode("Reef", TreeNode("Cave"), TreeNode("Trench")))
 Output: 
     2
 Explanation: 
-    The shortest path from the root ""Shipwreck"" to the nearest leaf node is 2 nodes (through ""Shallows"").
+    The shortest path from the root "Shipwreck" to the nearest leaf node is 2 nodes (through "Shallows").
 
 EDGE CASE
 Input: 
-    ocean = TreeNode(""Shipwreck"")
+    ocean = TreeNode("Shipwreck")
 Output: 
     1
 Explanation: 
@@ -98,12 +98,12 @@ def find_min_depth(root):
 ~~~
 - Example 1:
     - Input: 
-        `ocean = TreeNode(""Shipwreck"", TreeNode(""Shallows""), TreeNode(""Reef"", TreeNode(""Cave""), TreeNode(""Trench"")))`
+        `ocean = TreeNode("Shipwreck", TreeNode("Shallows"), TreeNode("Reef", TreeNode("Cave"), TreeNode("Trench")))`
     - Execution: 
-        - Start at root ""Shipwreck"".
-        - ""Shipwreck"" has two children: ""Shallows"" and ""Reef"".
-        - ""Shallows"" has no children, so its depth is 1.
-        - ""Reef"" has two children, so the minimum depth is calculated between ""Cave"" and ""Trench"".
+        - Start at root "Shipwreck".
+        - "Shipwreck" has two children: "Shallows" and "Reef".
+        - "Shallows" has no children, so its depth is 1.
+        - "Reef" has two children, so the minimum depth is calculated between "Cave" and "Trench".
         - The minimum depth is 2.
     - Output: 
         2
@@ -112,7 +112,7 @@ def find_min_depth(root):
 ~~~
 - Example 2:
     - Input: 
-        `ocean = TreeNode(""Shipwreck"")`
+        `ocean = TreeNode("Shipwreck")`
     - Execution: 
         - The tree consists of only the root node, so the minimum depth is 1.
     - Output: 

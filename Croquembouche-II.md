@@ -25,14 +25,14 @@
 ```markdown
 HAPPY CASE
 Input: 
-croquembouche = Puff(""Vanilla"", 
-                    Puff(""Chocolate"", Puff(""Vanilla""), Puff(""Matcha"")), 
-                    Puff(""Strawberry""))
+croquembouche = Puff("Vanilla", 
+                    Puff("Chocolate", Puff("Vanilla"), Puff("Matcha")), 
+                    Puff("Strawberry"))
 Output: [['Vanilla'], ['Chocolate', 'Strawberry'], ['Vanilla', 'Matcha']]
 Explanation: The tree is traversed level by level, with each tier represented as an inner list.
 
 Input: 
-croquembouche = Puff(""Vanilla"")
+croquembouche = Puff("Vanilla")
 Output: [['Vanilla']]
 Explanation: The tree has only one node, so return a list with one inner list containing its value.
 
@@ -41,7 +41,7 @@ Input: design = None
 Output: []
 Explanation: The tree is empty, so return an empty list.
 
-Input: croquembouche = Puff(""Vanilla"", Puff(""Chocolate""), None)
+Input: croquembouche = Puff("Vanilla", Puff("Chocolate"), None)
 Output: [['Vanilla'], ['Chocolate']]
 Explanation: The tree has two levels, with the second level containing only one node.
 ```
@@ -137,7 +137,7 @@ def listify_design(design):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-* Trace through your code with the input `croquembouche = Puff(""Vanilla"", Puff(""Chocolate"", Puff(""Vanilla""), Puff(""Matcha"")), Puff(""Strawberry""))`:
+* Trace through your code with the input `croquembouche = Puff("Vanilla", Puff("Chocolate", Puff("Vanilla"), Puff("Matcha")), Puff("Strawberry"))`:
   * The BFS should correctly traverse the tree and return the list of lists representing each tier: `[['Vanilla'], ['Chocolate', 'Strawberry'], ['Vanilla', 'Matcha']]`.
 
 ## 6: E-valuate

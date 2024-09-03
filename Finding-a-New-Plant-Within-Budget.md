@@ -23,12 +23,12 @@
 
 ~~~
 HAPPY CASE
-Input: [(50, ""FiddleLeafFig""), (25, ""Monstera""), (40, ""Pothos""), (70, ""SnakePlant""), (60, ""Fern""), (80, ""ZZPlant"")], budget = 50
-Output: ""Pothos""
-Explanation: The highest price below 50 is 40, which corresponds to ""Pothos"".
+Input: [(50, "FiddleLeafFig"), (25, "Monstera"), (40, "Pothos"), (70, "SnakePlant"), (60, "Fern"), (80, "ZZPlant")], budget = 50
+Output: "Pothos"
+Explanation: The highest price below 50 is 40, which corresponds to "Pothos".
 
 EDGE CASE
-Input: [(50, ""FiddleLeafFig""), (25, ""Monstera""), (40, ""Pothos""), (70, ""SnakePlant""), (60, ""Fern""), (80, ""ZZPlant"")], budget = 15
+Input: [(50, "FiddleLeafFig"), (25, "Monstera"), (40, "Pothos"), (70, "SnakePlant"), (60, "Fern"), (80, "ZZPlant")], budget = 15
 Output: None
 Explanation: There is no plant with a price lower than 15, so the output is `None`.
 ~~~
@@ -96,20 +96,20 @@ def pick_plant(root, budget):
 
 ~~~
 - Example 1:
-    - Input: `inventory = TreeNode(50, ""FiddleLeafFig"", TreeNode(25, ""Monstera"", TreeNode(15, ""Aloe""), TreeNode(40, ""Pothos"")), TreeNode(70, ""SnakePlant"", TreeNode(60, ""Fern""), TreeNode(80, ""ZZPlant"")))`, `budget = 50`
+    - Input: `inventory = TreeNode(50, "FiddleLeafFig", TreeNode(25, "Monstera", TreeNode(15, "Aloe"), TreeNode(40, "Pothos")), TreeNode(70, "SnakePlant", TreeNode(60, "Fern"), TreeNode(80, "ZZPlant")))`, `budget = 50`
     - Execution: 
-        - Start at root (50, ""FiddleLeafFig"").
+        - Start at root (50, "FiddleLeafFig").
         - Key 50 >= budget 50, move to the left child.
-        - Key 25 < budget 50, update closest to ""Monstera"", move to the right child.
-        - Key 40 < budget 50, update closest to ""Pothos"", right child is `None`.
+        - Key 25 < budget 50, update closest to "Monstera", move to the right child.
+        - Key 40 < budget 50, update closest to "Pothos", right child is `None`.
     - Output: `Pothos`
 ~~~
 
 ~~~
 - Example 2:
-    - Input: `inventory = TreeNode(50, ""FiddleLeafFig"", TreeNode(25, ""Monstera"", TreeNode(15, ""Aloe""), TreeNode(40, ""Pothos"")), TreeNode(70, ""SnakePlant"", TreeNode(60, ""Fern""), TreeNode(80, ""ZZPlant"")))`, `budget = 15`
+    - Input: `inventory = TreeNode(50, "FiddleLeafFig", TreeNode(25, "Monstera", TreeNode(15, "Aloe"), TreeNode(40, "Pothos")), TreeNode(70, "SnakePlant", TreeNode(60, "Fern"), TreeNode(80, "ZZPlant")))`, `budget = 15`
     - Execution: 
-        - Start at root (50, ""FiddleLeafFig"").
+        - Start at root (50, "FiddleLeafFig").
         - Key 50 >= budget 15, move to the left child.
         - Key 25 >= budget 15, move to the left child.
         - Key 15 >= budget 15, move to the left child, which is `None`.

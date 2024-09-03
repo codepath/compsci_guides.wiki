@@ -24,11 +24,11 @@
 
 ```markdown
 HAPPY CASE
-Input: flavors = [""Chocolate"", ""Vanilla"", ""Lemon"", ""Strawberry"", None, ""Hazelnut"", ""Red Velvet""]
+Input: flavors = ["Chocolate", "Vanilla", "Lemon", "Strawberry", None, "Hazelnut", "Red Velvet"]
 Output: ['Chocolate', 'Lemon', 'Vanilla', 'Strawberry', 'Hazelnut', 'Red Velvet']
 Explanation: The cupcakes are iced in a zigzag order level by level.
 
-Input: flavors = [""Vanilla""]
+Input: flavors = ["Vanilla"]
 Output: ['Vanilla']
 Explanation: The tree has only one node, so return its flavor.
 
@@ -37,7 +37,7 @@ Input: flavors = []
 Output: []
 Explanation: The tree is empty, so return an empty list.
 
-Input: flavors = [""Chocolate"", ""Vanilla"", None, ""Strawberry""]
+Input: flavors = ["Chocolate", "Vanilla", None, "Strawberry"]
 Output: ['Chocolate', 'Vanilla', 'Strawberry']
 Explanation: The cupcakes are iced in a zigzag order level by level.
 ```
@@ -138,7 +138,7 @@ def zigzag_icing_order(cupcakes):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-* Trace through your code with the input `flavors = [""Chocolate"", ""Vanilla"", ""Lemon"", ""Strawberry"", None, ""Hazelnut"", ""Red Velvet""]`:
+* Trace through your code with the input `flavors = ["Chocolate", "Vanilla", "Lemon", "Strawberry", None, "Hazelnut", "Red Velvet"]`:
   * The BFS with zigzag traversal should correctly return the list `['Chocolate', 'Lemon', 'Vanilla', 'Strawberry', 'Hazelnut', 'Red Velvet']`.
 
 ## 6: E-valuate

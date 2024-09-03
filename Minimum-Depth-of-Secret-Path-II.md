@@ -25,13 +25,13 @@
 ```markdown
 HAPPY CASE
 Input: 
-hotel = Room(""Lobby"", 
+hotel = Room("Lobby", 
             Room(102, Room(201), Room (202)), 
             Room(101, Room(203), Room(204)))
 Output: ['Lobby', 101, 102, 201, 202, 203, 204]
 Explanation: The rooms on level 1 are reversed from 102, 101 to 101, 102.
 
-Input: hotel = Room(""Lobby"", 
+Input: hotel = Room("Lobby", 
             Room(102), 
             Room(101))
 Output: ['Lobby', 101, 102]
@@ -42,7 +42,7 @@ Input: hotel = None
 Output: None
 Explanation: The tree is empty, so return None.
 
-Input: hotel = Room(""Lobby"")
+Input: hotel = Room("Lobby")
 Output: ['Lobby']
 Explanation: The tree has only one level, so return the root as-is.
 ```
@@ -147,7 +147,7 @@ def reverse_odd_levels(hotel):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-* Trace through your code with the input `hotel = Room(""Lobby"", Room(102, Room(201), Room (202)), Room(101, Room(203), Room(204)))`:
+* Trace through your code with the input `hotel = Room("Lobby", Room(102, Room(201), Room (202)), Room(101, Room(203), Room(204)))`:
   * The BFS should correctly reverse the values at level 1, resulting in the updated tree `['Lobby', 101, 102, 201, 202, 203, 204]`.
 
 ## 6: E-valuate

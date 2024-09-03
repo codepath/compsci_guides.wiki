@@ -6,7 +6,7 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Q: What is the structure of the input?
-  - A: The input is a list of dictionaries, where each dictionary represents an NFT and contains keys such as ""name"", ""creator"", and ""value"".
+  - A: The input is a list of dictionaries, where each dictionary represents an NFT and contains keys such as "name", "creator", and "value".
   
 - Q: What is the output?
   - A: The output is the average value of the NFTs in the collection, or `0` if the collection is empty.
@@ -14,8 +14,8 @@
 - Q: How should the function handle an empty collection?
   - A: The function should return `0` if the input list is empty.
 
-- Q: Are there any constraints on the input, such as the presence of the ""value"" key in each dictionary?
-  - A: It is assumed that each dictionary in the list will have a ""value"" key with a corresponding numeric value.
+- Q: Are there any constraints on the input, such as the presence of the "value" key in each dictionary?
+  - A: It is assumed that each dictionary in the list will have a "value" key with a corresponding numeric value.
 
 ## P-lan
 
@@ -45,7 +45,7 @@ def average_nft_value(nft_collection):
         return 0
     total_value = 0
     for nft in nft_collection:
-        total_value += nft[""value""]
+        total_value += nft["value"]
     average_value = total_value / len(nft_collection)
     return average_value
 ```

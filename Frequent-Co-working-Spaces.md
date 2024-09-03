@@ -66,15 +66,15 @@ def most_frequent_spaces(visits):
 ```markdown
 Example Usage:
 
-visits = [""WeWork"", ""Regus"", ""Spaces"", ""WeWork"", ""Regus"", ""WeWork""]
+visits = ["WeWork", "Regus", "Spaces", "WeWork", "Regus", "WeWork"]
 print(most_frequent_spaces(visits))  
 # Output: ['WeWork']
 
-visits_2 = [""IndieDesk"", ""Spaces"", ""IndieDesk"", ""WeWork"", ""Spaces"", ""IndieDesk"", ""WeWork""]
+visits_2 = ["IndieDesk", "Spaces", "IndieDesk", "WeWork", "Spaces", "IndieDesk", "WeWork"]
 print(most_frequent_spaces(visits_2))  
 # Output: ['IndieDesk']
 
-visits_3 = [""Hub"", ""Regus"", ""WeWork"", ""Hub"", ""WeWork"", ""Regus"", ""Hub"", ""Regus""]
+visits_3 = ["Hub", "Regus", "WeWork", "Hub", "WeWork", "Regus", "Hub", "Regus"]
 print(most_frequent_spaces(visits_3))  
 # Output: ['Hub', 'Regus']
 ```

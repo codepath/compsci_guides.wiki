@@ -24,11 +24,11 @@
 
 ```markdown
 HAPPY CASE
-Input: door = Room(""Door"", Room(""Attic""), Room(""Cursed Room"", Room(""Crypt""), Room(""Haunted Cellar"")))
+Input: door = Room("Door", Room("Attic"), Room("Cursed Room", Room("Crypt"), Room("Haunted Cellar")))
 Output: 2
-Explanation: The shortest path is from ""Door"" -> ""Attic"".
+Explanation: The shortest path is from "Door" -> "Attic".
 
-Input: door = Room(""Door"")
+Input: door = Room("Door")
 Output: 1
 Explanation: The tree has only one node, so the minimum depth is 1.
 
@@ -37,9 +37,9 @@ Input: door = None
 Output: 0
 Explanation: The tree is empty, so return 0.
 
-Input: door = Room(""Door"", Room(""Attic""), None)
+Input: door = Room("Door", Room("Attic"), None)
 Output: 2
-Explanation: The shortest path is from ""Door"" -> ""Attic"".
+Explanation: The shortest path is from "Door" -> "Attic".
 ```
 
 ## 2: M-atch
@@ -114,8 +114,8 @@ def min_depth(door):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-* Trace through your code with the input `door = Room(""Door"", Room(""Attic""), Room(""Cursed Room"", Room(""Crypt""), Room(""Haunted Cellar"")))`:
-  * The DFS should correctly identify the shortest path as ""Door"" -> ""Attic"" with a minimum depth of 2.
+* Trace through your code with the input `door = Room("Door", Room("Attic"), Room("Cursed Room", Room("Crypt"), Room("Haunted Cellar")))`:
+  * The DFS should correctly identify the shortest path as "Door" -> "Attic" with a minimum depth of 2.
 
 ## 6: E-valuate
 

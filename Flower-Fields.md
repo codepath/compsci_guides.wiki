@@ -21,14 +21,14 @@
 
 ~~~
 HAPPY CASE
-Input: Binary tree with flowers [""Rose"", ""Lily"", ""Daisy"", ""Orchid"", ""Lilac"", ""Dahlia""] and target ""Lilac""
+Input: Binary tree with flowers ["Rose", "Lily", "Daisy", "Orchid", "Lilac", "Dahlia"] and target "Lilac"
 Output: True
-Explanation: The flower ""Lilac"" exists in the tree.
+Explanation: The flower "Lilac" exists in the tree.
 
 EDGE CASE
-Input: Binary tree with flowers [""Rose"", ""Lily"", ""Daisy"", ""Orchid"", ""Lilac"", ""Dahlia""] and target ""Hibiscus""
+Input: Binary tree with flowers ["Rose", "Lily", "Daisy", "Orchid", "Lilac", "Dahlia"] and target "Hibiscus"
 Output: False
-Explanation: The flower ""Hibiscus"" does not exist in the tree.
+Explanation: The flower "Hibiscus" does not exist in the tree.
 ~~~
     
 ## 2: M-atch
@@ -87,9 +87,9 @@ def find_flower(root, flower):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Test with the examples given:
-    - Input 1: Binary tree with flowers [""Rose"", ""Lily"", ""Daisy"", ""Orchid"", ""Lilac"", ""Dahlia""] and target ""Lilac""
+    - Input 1: Binary tree with flowers ["Rose", "Lily", "Daisy", "Orchid", "Lilac", "Dahlia"] and target "Lilac"
     - Expected Output: True
-    - Input 2: Binary tree with flowers [""Rose"", ""Lily"", ""Daisy"", ""Orchid"", ""Lilac"", ""Dahlia""] and target ""Hibiscus""
+    - Input 2: Binary tree with flowers ["Rose", "Lily", "Daisy", "Orchid", "Lilac", "Dahlia"] and target "Hibiscus"
     - Expected Output: False
     - Verify that the outputs match the expected results.
 

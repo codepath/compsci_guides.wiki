@@ -24,8 +24,8 @@
 ~~~
 HAPPY CASE
 Input: 
-    root1 = TreeNode(""Fork"", TreeNode(""Coin""), TreeNode(""Statue""))
-    root2 = TreeNode(""Coin"", TreeNode(""Anchor""), TreeNode(""Mirror""))
+    root1 = TreeNode("Fork", TreeNode("Coin"), TreeNode("Statue"))
+    root2 = TreeNode("Coin", TreeNode("Anchor"), TreeNode("Mirror"))
 Output: 
     ['Anchor', 'Coin', 'Coin', 'Fork', 'Mirror', 'Statue']
 Explanation: 
@@ -33,8 +33,8 @@ Explanation:
 
 EDGE CASE
 Input: 
-    root3 = TreeNode(""Fork"", None, TreeNode(""Necklace""))
-    root4 = TreeNode(""Necklace"", TreeNode(""Fork""))
+    root3 = TreeNode("Fork", None, TreeNode("Necklace"))
+    root4 = TreeNode("Necklace", TreeNode("Fork"))
 Output: 
     ['Fork', 'Fork', 'Necklace', 'Necklace']
 Explanation: 
@@ -116,11 +116,11 @@ def combine_loot(root1, root2):
     return merge_sorted_lists(list1, list2)
 
 # Example Usage:
-root1 = TreeNode(""Fork"", TreeNode(""Coin""), TreeNode(""Statue""))
-root2 = TreeNode(""Coin"", TreeNode(""Anchor""), TreeNode(""Mirror""))
+root1 = TreeNode("Fork", TreeNode("Coin"), TreeNode("Statue"))
+root2 = TreeNode("Coin", TreeNode("Anchor"), TreeNode("Mirror"))
 
-root3 = TreeNode(""Fork"", None, TreeNode(""Necklace""))
-root4 = TreeNode(""Necklace"", TreeNode(""Fork""))
+root3 = TreeNode("Fork", None, TreeNode("Necklace"))
+root4 = TreeNode("Necklace", TreeNode("Fork"))
 
 print(combine_loot(root1, root2))  # ['Anchor', 'Coin', 'Coin', 'Fork', 'Mirror', 'Statue']
 print(combine_loot(root3, root4))  # ['Fork', 'Fork', 'Necklace', 'Necklace']
@@ -133,11 +133,11 @@ print(combine_loot(root3, root4))  # ['Fork', 'Fork', 'Necklace', 'Necklace']
 ~~~
 - Example 1:
     - Input: 
-        `root1 = TreeNode(""Fork"", TreeNode(""Coin""), TreeNode(""Statue""))`
-        `root2 = TreeNode(""Coin"", TreeNode(""Anchor""), TreeNode(""Mirror""))`
+        `root1 = TreeNode("Fork", TreeNode("Coin"), TreeNode("Statue"))`
+        `root2 = TreeNode("Coin", TreeNode("Anchor"), TreeNode("Mirror"))`
     - Execution: 
-        - Perform inorder traversal: list1 = [""Coin"", ""Fork"", ""Statue""], list2 = [""Anchor"", ""Coin"", ""Mirror""].
-        - Merge lists: [""Anchor"", ""Coin"", ""Coin"", ""Fork"", ""Mirror"", ""Statue""].
+        - Perform inorder traversal: list1 = ["Coin", "Fork", "Statue"], list2 = ["Anchor", "Coin", "Mirror"].
+        - Merge lists: ["Anchor", "Coin", "Coin", "Fork", "Mirror", "Statue"].
     - Output: 
         ['Anchor', 'Coin', 'Coin', 'Fork', 'Mirror', 'Statue']
 ~~~
@@ -145,11 +145,11 @@ print(combine_loot(root3, root4))  # ['Fork', 'Fork', 'Necklace', 'Necklace']
 ~~~
 - Example 2:
     - Input: 
-        `root3 = TreeNode(""Fork"", None, TreeNode(""Necklace""))`
-        `root4 = TreeNode(""Necklace"", TreeNode(""Fork""))`
+        `root3 = TreeNode("Fork", None, TreeNode("Necklace"))`
+        `root4 = TreeNode("Necklace", TreeNode("Fork"))`
     - Execution: 
-        - Perform inorder traversal: list1 = [""Fork"", ""Necklace""], list2 = [""Fork"", ""Necklace""].
-        - Merge lists: [""Fork"", ""Fork"", ""Necklace"", ""Necklace""].
+        - Perform inorder traversal: list1 = ["Fork", "Necklace"], list2 = ["Fork", "Necklace"].
+        - Merge lists: ["Fork", "Fork", "Necklace", "Necklace"].
     - Output: 
         ['Fork', 'Fork', 'Necklace', 'Necklace']
 ~~~

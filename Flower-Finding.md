@@ -25,14 +25,14 @@
 
 ~~~
 HAPPY CASE
-Input: [""Rose"", ""Lily"", ""Tulip"", ""Daisy"", ""Lilac"", ""Violet""], ""Lilac""
+Input: ["Rose", "Lily", "Tulip", "Daisy", "Lilac", "Violet"], "Lilac"
 Output: True
-Explanation: ""Lilac"" exists in the tree as a node.
+Explanation: "Lilac" exists in the tree as a node.
 
 EDGE CASE
-Input: [""Rose"", ""Lily"", ""Tulip"", ""Daisy"", ""Lilac"", ""Violet""], ""Sunflower""
+Input: ["Rose", "Lily", "Tulip", "Daisy", "Lilac", "Violet"], "Sunflower"
 Output: False
-Explanation: ""Sunflower"" does not exist in the tree, so the output is `False`.
+Explanation: "Sunflower" does not exist in the tree, so the output is `False`.
 ~~~
     
 ## 2: M-atch
@@ -93,21 +93,21 @@ def find_flower(inventory, name):
 
 ~~~
 - Example 1:
-    - Input: `garden = TreeNode(""Rose"", TreeNode(""Lily"", TreeNode(""Daisy""), TreeNode(""Lilac"")), TreeNode(""Tulip"", None, TreeNode(""Violet"")))`, `name = ""Lilac""`
+    - Input: `garden = TreeNode("Rose", TreeNode("Lily", TreeNode("Daisy"), TreeNode("Lilac")), TreeNode("Tulip", None, TreeNode("Violet")))`, `name = "Lilac"`
     - Execution: 
-        - Start at ""Rose"", ""Lilac"" < ""Rose"", move to the left child ""Lily"".
-        - ""Lilac"" > ""Lily"", move to the right child ""Lilac"".
-        - Found ""Lilac"", return `True`.
+        - Start at "Rose", "Lilac" < "Rose", move to the left child "Lily".
+        - "Lilac" > "Lily", move to the right child "Lilac".
+        - Found "Lilac", return `True`.
     - Output: `True`
 ~~~
 
 ~~~
 - Example 2:
-    - Input: `garden = TreeNode(""Rose"", TreeNode(""Lily"", TreeNode(""Daisy""), TreeNode(""Lilac"")), TreeNode(""Tulip"", None, TreeNode(""Violet"")))`, `name = ""Sunflower""`
+    - Input: `garden = TreeNode("Rose", TreeNode("Lily", TreeNode("Daisy"), TreeNode("Lilac")), TreeNode("Tulip", None, TreeNode("Violet")))`, `name = "Sunflower"`
     - Execution: 
-        - Start at ""Rose"", ""Sunflower"" > ""Rose"", move to the right child ""Tulip"".
-        - ""Sunflower"" > ""Tulip"", move to the right child ""Violet"".
-        - ""Sunflower"" > ""Violet"", no right child, return `False`.
+        - Start at "Rose", "Sunflower" > "Rose", move to the right child "Tulip".
+        - "Sunflower" > "Tulip", move to the right child "Violet".
+        - "Sunflower" > "Violet", no right child, return `False`.
     - Output: `False`
 ~~~
 
