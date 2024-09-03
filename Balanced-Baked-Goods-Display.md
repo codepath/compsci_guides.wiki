@@ -24,7 +24,7 @@
 ~~~
 HAPPY CASE
 Input: 
-    baked_goods = [""🎂"", ""🥮"", ""🍩"", ""🥖"", ""🧁""]
+    baked_goods = ["🎂", "🥮", "🍩", "🥖", "🧁"]
     display1 = build_tree(baked_goods)
 Output: 
     True
@@ -33,7 +33,7 @@ Explanation:
 
 EDGE CASE
 Input: 
-    baked_goods = [""🥖"", ""🧁"", ""🧁"", ""🍪"", None, None, ""🍪"", ""🥐"", None, None, ""🥐""]
+    baked_goods = ["🥖", "🧁", "🧁", "🍪", None, None, "🍪", "🥐", None, None, "🥐"]
     display2 = build_tree(baked_goods)
 Output: 
     False
@@ -106,10 +106,10 @@ def is_balanced(display):
     return balanced
     
 # Example Usage:
-baked_goods = [""🎂"", ""🥮"", ""🍩"", ""🥖"", ""🧁""]
+baked_goods = ["🎂", "🥮", "🍩", "🥖", "🧁"]
 display1 = build_tree(baked_goods)
 
-baked_goods = [""🥖"", ""🧁"", ""🧁"", ""🍪"", None, None, ""🍪"", ""🥐"", None, None, ""🥐""]
+baked_goods = ["🥖", "🧁", "🧁", "🍪", None, None, "🍪", "🥐", None, None, "🥐"]
 display2 = build_tree(baked_goods)
 
 print(is_balanced(display1))  # True
@@ -123,7 +123,7 @@ print(is_balanced(display2))  # False
 ~~~
 - Example 1:
     - Input: 
-        `baked_goods = [""🎂"", ""🥮"", ""🍩"", ""🥖"", ""🧁""]`
+        `baked_goods = ["🎂", "🥮", "🍩", "🥖", "🧁"]`
         `display1 = build_tree(baked_goods)`
     - Execution: 
         - Perform DFS to check each node's balance.
@@ -135,7 +135,7 @@ print(is_balanced(display2))  # False
 ~~~
 - Example 2:
     - Input: 
-        `baked_goods = [""🥖"", ""🧁"", ""🧁"", ""🍪"", None, None, ""🍪"", ""🥐"", None, None, ""🥐""]`
+        `baked_goods = ["🥖", "🧁", "🧁", "🍪", None, None, "🍪", "🥐", None, None, "🥐"]`
         `display2 = build_tree(baked_goods)`
     - Execution: 
         - Perform DFS to check each node's balance.

@@ -26,16 +26,16 @@
 ~~~
 HAPPY CASE
 Input: 
-    themes = [""👻"", ""👻"", ""🧛🏾"", ""👻"", ""🧛🏾"", None, ""🧛🏾""]
+    themes = ["👻", "👻", "🧛🏾", "👻", "🧛🏾", None, "🧛🏾"]
     hotel = build_tree(themes)
 Output: 
     3
 Explanation: 
-    There are three distinct clusters: one cluster of ""👻"" and two clusters of ""🧛🏾"".
+    There are three distinct clusters: one cluster of "👻" and two clusters of "🧛🏾".
 
 EDGE CASE
 Input: 
-    themes = [""👻"", ""👻"", ""👻"", ""👻"", ""👻""]
+    themes = ["👻", "👻", "👻", "👻", "👻"]
     hotel = build_tree(themes)
 Output: 
     1
@@ -106,7 +106,7 @@ def count_clusters(hotel):
     return dfs(hotel, None)
     
 # Example Usage:
-themes = [""👻"", ""👻"", ""🧛🏾"", ""👻"", ""🧛🏾"", None, ""🧛🏾""]
+themes = ["👻", "👻", "🧛🏾", "👻", "🧛🏾", None, "🧛🏾"]
 hotel = build_tree(themes)
 
 print(count_clusters(hotel))  # 3
@@ -119,7 +119,7 @@ print(count_clusters(hotel))  # 3
 ~~~
 - Example 1:
     - Input: 
-        `themes = [""👻"", ""👻"", ""🧛🏾"", ""👻"", ""🧛🏾"", None, ""🧛🏾""]`
+        `themes = ["👻", "👻", "🧛🏾", "👻", "🧛🏾", None, "🧛🏾"]`
         `hotel = build_tree(themes)`
     - Execution: 
         - Perform DFS to traverse the tree.
@@ -131,7 +131,7 @@ print(count_clusters(hotel))  # 3
 ~~~
 - Example 2:
     - Input: 
-        `themes = [""👻"", ""👻"", ""👻"", ""👻"", ""👻""]`
+        `themes = ["👻", "👻", "👻", "👻", "👻"]`
         `hotel = build_tree(themes)`
     - Execution: 
         - Perform DFS to traverse the tree.

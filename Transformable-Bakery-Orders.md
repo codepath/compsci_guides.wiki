@@ -24,8 +24,8 @@
 ~~~
 HAPPY CASE
 Input: 
-    flavors1 = [""Red Velvet"", ""Vanilla"", ""Lemon"", ""Ube"", ""Almond"", ""Chai"", ""Carrot"", None, None, None, None, ""Chai"", ""Maple"", None, ""Smore""]
-    flavors2 = [""Red Velvet"", ""Lemon"", ""Vanilla"", ""Carrot"", ""Chai"", ""Almond"", ""Ube"", ""Smore"", None, ""Maple"", ""Chai""]
+    flavors1 = ["Red Velvet", "Vanilla", "Lemon", "Ube", "Almond", "Chai", "Carrot", None, None, None, None, "Chai", "Maple", None, "Smore"]
+    flavors2 = ["Red Velvet", "Lemon", "Vanilla", "Carrot", "Chai", "Almond", "Ube", "Smore", None, "Maple", "Chai"]
     order1 = build_tree(flavors1)
     order2 = build_tree(flavors2)
 Output: 
@@ -35,8 +35,8 @@ Explanation:
 
 EDGE CASE
 Input: 
-    flavors1 = [""Red Velvet""]
-    flavors2 = [""Chocolate""]
+    flavors1 = ["Red Velvet"]
+    flavors2 = ["Chocolate"]
     order1 = build_tree(flavors1)
     order2 = build_tree(flavors2)
 Output: 
@@ -105,8 +105,8 @@ def can_rearrange_orders(order1, order2):
     )
     
 # Example Usage:
-flavors1 = [""Red Velvet"", ""Vanilla"", ""Lemon"", ""Ube"", ""Almond"", ""Chai"", ""Carrot"", None, None, None, None, ""Chai"", ""Maple"", None, ""Smore""]
-flavors2 = [""Red Velvet"", ""Lemon"", ""Vanilla"", ""Carrot"", ""Chai"", ""Almond"", ""Ube"", ""Smore"", None, ""Maple"", ""Chai""]
+flavors1 = ["Red Velvet", "Vanilla", "Lemon", "Ube", "Almond", "Chai", "Carrot", None, None, None, None, "Chai", "Maple", None, "Smore"]
+flavors2 = ["Red Velvet", "Lemon", "Vanilla", "Carrot", "Chai", "Almond", "Ube", "Smore", None, "Maple", "Chai"]
 order1 = build_tree(flavors1)
 order2 = build_tree(flavors2)
 
@@ -120,8 +120,8 @@ print(can_rearrange_orders(order1, order2))  # True
 ~~~
 - Example 1:
     - Input: 
-        `flavors1 = [""Red Velvet"", ""Vanilla"", ""Lemon"", ""Ube"", ""Almond"", ""Chai"", ""Carrot"", None, None, None, None, ""Chai"", ""Maple"", None, ""Smore""]`
-        `flavors2 = [""Red Velvet"", ""Lemon"", ""Vanilla"", ""Carrot"", ""Chai"", ""Almond"", ""Ube"", ""Smore"", None, ""Maple"", ""Chai""]`
+        `flavors1 = ["Red Velvet", "Vanilla", "Lemon", "Ube", "Almond", "Chai", "Carrot", None, None, None, None, "Chai", "Maple", None, "Smore"]`
+        `flavors2 = ["Red Velvet", "Lemon", "Vanilla", "Carrot", "Chai", "Almond", "Ube", "Smore", None, "Maple", "Chai"]`
         `order1 = build_tree(flavors1)`
         `order2 = build_tree(flavors2)`
     - Execution: 
@@ -134,8 +134,8 @@ print(can_rearrange_orders(order1, order2))  # True
 ~~~
 - Example 2:
     - Input: 
-        `flavors1 = [""Red Velvet""]`
-        `flavors2 = [""Chocolate""]`
+        `flavors1 = ["Red Velvet"]`
+        `flavors2 = ["Chocolate"]`
         `order1 = build_tree(flavors1)`
         `order2 = build_tree(flavors2)`
     - Execution: 

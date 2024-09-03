@@ -24,7 +24,7 @@
 ~~~
 HAPPY CASE
 Input: 
-    inventory_items = [""Bread"", ""Croissant"", ""Donut"", None, None, ""Bagel"", ""Tart""]
+    inventory_items = ["Bread", "Croissant", "Donut", None, None, "Bagel", "Tart"]
 Output: 
     [['Croissant'], ['Bread', 'Bagel'], ['Donut'], ['Tart']]
 Explanation: 
@@ -124,10 +124,10 @@ def vertical_inventory_display(root):
     return [column_table[col] for col in sorted_columns]
     
 # Example Usage:
-inventory_items = [""Bread"", ""Croissant"", ""Donut"", None, None, ""Bagel"", ""Tart""]
+inventory_items = ["Bread", "Croissant", "Donut", None, None, "Bagel", "Tart"]
 inventory1 = build_tree(inventory_items)
 
-inventory_items = [""Bread"", ""Croissant"", ""Donut"", ""Muffin"", ""Scone"", ""Bagel"", ""Tart"", None, None, ""Pie"", None, ""Cake""]
+inventory_items = ["Bread", "Croissant", "Donut", "Muffin", "Scone", "Bagel", "Tart", None, None, "Pie", None, "Cake"]
 inventory2 = build_tree(inventory_items)
 
 print(vertical_inventory_display(inventory1))  # [['Croissant'], ['Bread', 'Bagel'], ['Donut'], ['Tart']]
@@ -141,7 +141,7 @@ print(vertical_inventory_display(inventory2))  # [['Muffin'], ['Croissant', 'Pie
 ~~~
 - Example 1:
     - Input: 
-        `inventory_items = [""Bread"", ""Croissant"", ""Donut"", None, None, ""Bagel"", ""Tart""]`
+        `inventory_items = ["Bread", "Croissant", "Donut", None, None, "Bagel", "Tart"]`
     - Execution: 
         - Perform BFS, group nodes by column index.
         - Sort the columns and prepare the final output.
@@ -152,7 +152,7 @@ print(vertical_inventory_display(inventory2))  # [['Muffin'], ['Croissant', 'Pie
 ~~~
 - Example 2:
     - Input: 
-        `inventory_items = [""Bread"", ""Croissant"", ""Donut"", ""Muffin"", ""Scone"", ""Bagel"", ""Tart"", None, None, ""Pie"", None, ""Cake""]`
+        `inventory_items = ["Bread", "Croissant", "Donut", "Muffin", "Scone", "Bagel", "Tart", None, None, "Pie", None, "Cake"]`
     - Execution: 
         - Perform BFS, group nodes by column index.
         - Sort the columns and prepare the final output.

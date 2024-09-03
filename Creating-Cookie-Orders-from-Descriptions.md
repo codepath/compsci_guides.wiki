@@ -25,9 +25,9 @@
 HAPPY CASE
 Input: 
     descriptions1 = [
-        [""Chocolate Chip"", ""Peanut Butter"", 1],
-        [""Chocolate Chip"", ""Oatmeal Raisin"", 0],
-        [""Peanut Butter"", ""Sugar"", 1]
+        ["Chocolate Chip", "Peanut Butter", 1],
+        ["Chocolate Chip", "Oatmeal Raisin", 0],
+        ["Peanut Butter", "Sugar", 1]
     ]
 Output: 
     ['Chocolate Chip', 'Peanut Butter', 'Oatmeal Raisin', 'Sugar']
@@ -42,8 +42,8 @@ Explanation:
 EDGE CASE
 Input: 
     descriptions2 = [
-        [""Ginger Snap"", ""Snickerdoodle"", 0],
-        [""Ginger Snap"", ""Shortbread"", 1]
+        ["Ginger Snap", "Snickerdoodle", 0],
+        ["Ginger Snap", "Shortbread", 1]
     ]
 Output: 
     ['Ginger Snap', 'Shortbread', 'Snickerdoodle']
@@ -129,13 +129,13 @@ def build_cookie_tree(descriptions):
 
 # Example Usage:
 descriptions1 = [
-    [""Chocolate Chip"", ""Peanut Butter"", 1],
-    [""Chocolate Chip"", ""Oatmeal Raisin"", 0],
-    [""Peanut Butter"", ""Sugar"", 1]
+    ["Chocolate Chip", "Peanut Butter", 1],
+    ["Chocolate Chip", "Oatmeal Raisin", 0],
+    ["Peanut Butter", "Sugar", 1]
 ]
 descriptions2 = [
-    [""Ginger Snap"", ""Snickerdoodle"", 0],
-    [""Ginger Snap"", ""Shortbread"", 1]
+    ["Ginger Snap", "Snickerdoodle", 0],
+    ["Ginger Snap", "Shortbread", 1]
 ]
 
 print_tree(build_cookie_tree(descriptions1))
@@ -150,13 +150,13 @@ print_tree(build_cookie_tree(descriptions2))
 - Example 1:
     - Input: 
         `descriptions1 = [
-            [""Chocolate Chip"", ""Peanut Butter"", 1],
-            [""Chocolate Chip"", ""Oatmeal Raisin"", 0],
-            [""Peanut Butter"", ""Sugar"", 1]
+            ["Chocolate Chip", "Peanut Butter", 1],
+            ["Chocolate Chip", "Oatmeal Raisin", 0],
+            ["Peanut Butter", "Sugar", 1]
         ]`
     - Execution: 
         - Construct the tree by creating nodes and linking them according to the descriptions.
-        - Identify ""Chocolate Chip"" as the root node.
+        - Identify "Chocolate Chip" as the root node.
     - Output: 
         ['Chocolate Chip', 'Peanut Butter', 'Oatmeal Raisin', 'Sugar']
 ~~~
@@ -165,12 +165,12 @@ print_tree(build_cookie_tree(descriptions2))
 - Example 2:
     - Input: 
         `descriptions2 = [
-            [""Ginger Snap"", ""Snickerdoodle"", 0],
-            [""Ginger Snap"", ""Shortbread"", 1]
+            ["Ginger Snap", "Snickerdoodle", 0],
+            ["Ginger Snap", "Shortbread", 1]
         ]`
     - Execution: 
         - Construct the tree by creating nodes and linking them according to the descriptions.
-        - Identify ""Ginger Snap"" as the root node.
+        - Identify "Ginger Snap" as the root node.
     - Output: 
         ['Ginger Snap', 'Shortbread', 'Snickerdoodle']
 ~~~

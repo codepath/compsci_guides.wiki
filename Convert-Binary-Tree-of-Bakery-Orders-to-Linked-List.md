@@ -24,7 +24,7 @@
 ~~~
 HAPPY CASE
 Input: 
-    items = [""Croissant"", ""Cupcake"", ""Bagel"", ""Cake"", ""Pie"", None, ""Blondies""]
+    items = ["Croissant", "Cupcake", "Bagel", "Cake", "Pie", None, "Blondies"]
 Output: 
     ['Croissant', None, 'Cupcake', None, 'Cake', None, 'Pie', None, 'Bagel', None, 'Blondies']
 Explanation: 
@@ -43,7 +43,7 @@ Explanation:
 
 EDGE CASE
 Input: 
-    items = [""Croissant""]
+    items = ["Croissant"]
 Output: 
     ['Croissant']
 Explanation: 
@@ -127,7 +127,7 @@ def flatten_orders(orders):
 ~~~
 - Example 1:
     - Input: 
-        `items = [""Croissant"", ""Cupcake"", ""Bagel"", ""Cake"", ""Pie"", None, ""Blondies""]`
+        `items = ["Croissant", "Cupcake", "Bagel", "Cake", "Pie", None, "Blondies"]`
     - Execution: 
         - Flatten the tree into a linked list using preorder traversal.
         - Traverse and adjust the pointers accordingly.
@@ -138,7 +138,7 @@ def flatten_orders(orders):
 ~~~
 - Example 2:
     - Input: 
-        `items = [""Croissant""]`
+        `items = ["Croissant"]`
     - Execution: 
         - Flatten the tree into a linked list.
     - Output: 

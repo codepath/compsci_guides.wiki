@@ -24,21 +24,21 @@
 ~~~
 HAPPY CASE
 Input: 
-    rooms = [""Lobby"", 101, 102, 201, 202, 203, 204, None, None, ""😱"", ""👻""]
+    rooms = ["Lobby", 101, 102, 201, 202, 203, 204, None, None, "😱", "👻"]
     hotel1 = build_tree(rooms)
 Output: 
     [202, '😱', '👻']
 Explanation: 
-    The subtree rooted at node `202` contains all the deepest nodes ""😱"" and ""👻"".
+    The subtree rooted at node `202` contains all the deepest nodes "😱" and "👻".
 
 EDGE CASE
 Input: 
-    rooms = [""Lobby"", 101, 102, None, ""💀""]
+    rooms = ["Lobby", 101, 102, None, "💀"]
     hotel2 = build_tree(rooms)
 Output: 
     ['💀']
 Explanation: 
-    The deepest node is ""💀"", so the subtree rooted at ""💀"" is the smallest subtree containing all deepest nodes.
+    The deepest node is "💀", so the subtree rooted at "💀" is the smallest subtree containing all deepest nodes.
 ~~~
     
 ## 2: M-atch
@@ -112,10 +112,10 @@ def smallest_subtree_with_deepest_rooms(hotel):
     return lca
     
 # Example Usage:
-rooms = [""Lobby"", 101, 102, 201, 202, 203, 204, None, None, ""😱"", ""👻""]
+rooms = ["Lobby", 101, 102, 201, 202, 203, 204, None, None, "😱", "👻"]
 hotel1 = build_tree(rooms)
 
-rooms = [""Lobby"", 101, 102, None, ""💀""]
+rooms = ["Lobby", 101, 102, None, "💀"]
 hotel2 = build_tree(rooms)
 
 print_tree(smallest_subtree_with_deepest_rooms(hotel1))  # [202, '😱', '👻']
@@ -129,7 +129,7 @@ print_tree(smallest_subtree_with_deepest_rooms(hotel2))  # ['💀']
 ~~~
 - Example 1:
     - Input: 
-        `rooms = [""Lobby"", 101, 102, 201, 202, 203, 204, None, None, ""😱"", ""👻""]`
+        `rooms = ["Lobby", 101, 102, 201, 202, 203, 204, None, None, "😱", "👻"]`
         `hotel1 = build_tree(rooms)`
     - Execution: 
         - Perform DFS to find depths of nodes.
@@ -141,7 +141,7 @@ print_tree(smallest_subtree_with_deepest_rooms(hotel2))  # ['💀']
 ~~~
 - Example 2:
     - Input: 
-        `rooms = [""Lobby"", 101, 102, None, ""💀""]`
+        `rooms = ["Lobby", 101, 102, None, "💀"]`
         `hotel2 = build_tree(rooms)`
     - Execution: 
         - Perform DFS to find depths of nodes.

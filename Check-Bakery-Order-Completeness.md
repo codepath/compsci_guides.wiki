@@ -24,7 +24,7 @@
 ~~~
 HAPPY CASE
 Input: 
-    items = [""Croissant"", ""Cupcake"", ""Bagel"", ""Cake"", ""Pie"", ""Blondies""]
+    items = ["Croissant", "Cupcake", "Bagel", "Cake", "Pie", "Blondies"]
 Output: 
     True
 Explanation: 
@@ -38,7 +38,7 @@ Cake     Pie  Blondies
 
 EDGE CASE
 Input: 
-    items = [""Croissant"", ""Cupcake"", ""Bagel"", ""Cake"", ""Pie"", None, ""Blondies""]
+    items = ["Croissant", "Cupcake", "Bagel", "Cake", "Pie", None, "Blondies"]
 Output: 
     False
 Explanation: 
@@ -127,7 +127,7 @@ def is_complete(root):
 ~~~
 - Example 1:
     - Input: 
-        `items = [""Croissant"", ""Cupcake"", ""Bagel"", ""Cake"", ""Pie"", ""Blondies""]`
+        `items = ["Croissant", "Cupcake", "Bagel", "Cake", "Pie", "Blondies"]`
     - Execution: 
         - Traverse the tree using BFS, ensuring all levels are complete.
     - Output: 
@@ -137,7 +137,7 @@ def is_complete(root):
 ~~~
 - Example 2:
     - Input: 
-        `items = [""Croissant"", ""Cupcake"", ""Bagel"", ""Cake"", ""Pie"", None, ""Blondies""]`
+        `items = ["Croissant", "Cupcake", "Bagel", "Cake", "Pie", None, "Blondies"]`
     - Execution: 
         - Traverse the tree using BFS, detect the gap in the last level.
     - Output: 

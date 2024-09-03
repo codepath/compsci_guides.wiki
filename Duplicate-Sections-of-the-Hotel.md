@@ -24,7 +24,7 @@
 ~~~
 HAPPY CASE
 Input: 
-    rooms = [""Lobby"", 101, 123, 201, None, 101, 201, None, None, 201]
+    rooms = ["Lobby", 101, 123, 201, None, 101, 201, None, None, 201]
 Output: 
     Subtree 1   Subtree 2
        101         201
@@ -37,7 +37,7 @@ Explanation:
 
 EDGE CASE
 Input: 
-    rooms = [""Lobby"", None, None]
+    rooms = ["Lobby", None, None]
 Output: 
     []
 Explanation: 
@@ -122,7 +122,7 @@ def find_duplicate_subtrees(hotel):
     return duplicates
     
 # Example Usage:
-rooms = [""Lobby"", 101, 123, 201, None, 101, 201, None, None, 201]
+rooms = ["Lobby", 101, 123, 201, None, 101, 201, None, None, 201]
 hotel = build_tree(rooms)
 subtree_lst = find_duplicate_subtrees(hotel)
 for subtree in subtree_lst:
@@ -136,7 +136,7 @@ for subtree in subtree_lst:
 ~~~
 - Example 1:
     - Input: 
-        `rooms = [""Lobby"", 101, 123, 201, None, 101, 201, None, None, 201]`
+        `rooms = ["Lobby", 101, 123, 201, None, 101, 201, None, None, 201]`
     - Execution: 
         - Traverse the tree in postorder and serialize each subtree.
         - Use the serialized form as a key in the hash map to track duplicates.
@@ -147,7 +147,7 @@ for subtree in subtree_lst:
 ~~~
 - Example 2:
     - Input: 
-        `rooms = [""Lobby"", None, None]`
+        `rooms = ["Lobby", None, None]`
     - Execution: 
         - Traverse the single node tree.
         - No duplicates found.

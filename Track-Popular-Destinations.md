@@ -46,7 +46,7 @@ def most_popular_destination(visits):
 
     for destination, date in visits:
         if destination not in destination_info:
-            destination_info[destination] = {"count": 0, "latest_date": ""}
+            destination_info[destination] = {"count": 0, "latest_date": "}
 
         destination_info[destination]["count"] += 1
         if date > destination_info[destination]["latest_date"]:
@@ -55,7 +55,7 @@ def most_popular_destination(visits):
     # Finding the most popular destination with the latest visit date in case of a tie
     max_count = 0
     popular_destination = None
-    latest_date = ""
+    latest_date = "
 
     for destination, info in destination_info.items():
         if (info["count"] > max_count or

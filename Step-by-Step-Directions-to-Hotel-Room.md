@@ -28,7 +28,7 @@ Input:
     start_value = 3
     dest_value = 6
 Output: 
-    ""UURL""
+    "UURL"
 Explanation: 
     The shortest path is: 3 -> 1 -> 5 -> 2 -> 6
 
@@ -38,7 +38,7 @@ Input:
     start_value = 2
     dest_value = 1
 Output: 
-    ""L""
+    "L"
 Explanation: 
     The shortest path is: 2 -> 1
 ~~~
@@ -138,7 +138,7 @@ def get_directions(root, start_value, dest_value):
 # Example Usage:
 room_nums = [5, 1, 2, 3, None, 6, 4]
 hotel1 = build_tree(room_nums)
-print(get_directions(hotel1, 3, 6))  # Output: ""UURL""
+print(get_directions(hotel1, 3, 6))  # Output: "UURL"
 ~~~
  
 ## 5: R-eview
@@ -154,9 +154,9 @@ print(get_directions(hotel1, 3, 6))  # Output: ""UURL""
     - Execution: 
         - Find the paths to 3 and 6.
         - Identify the LCA (node 5).
-        - Construct directions: ""UURL"".
+        - Construct directions: "UURL".
     - Output: 
-        ""UURL""
+        "UURL"
 ~~~
 
 ~~~
@@ -168,9 +168,9 @@ print(get_directions(hotel1, 3, 6))  # Output: ""UURL""
     - Execution: 
         - Find the paths to 2 and 1.
         - Identify the LCA (node 2).
-        - Construct directions: ""L"".
+        - Construct directions: "L".
     - Output: 
-        ""L""
+        "L"
 ~~~
 
 ## 6: E-valuate
