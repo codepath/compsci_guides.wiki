@@ -41,7 +41,7 @@ Input: door = Room(""Door"", Room(""Attic""), None)
 Output: 2
 Explanation: The shortest path is from ""Door"" -> ""Attic"".
 ```
-    
+
 ## 2: M-atch
 
 > **Match** what this problem looks like to known categories of problems, e.g., Linked List or Dynamic Programming, and strategies or patterns in those categories.
@@ -54,6 +54,8 @@ For problems involving finding the minimum depth of a binary tree, we can consid
 ## 3: P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
+
+If you used a BFS approach, check out [[Minimum Depth of Secret Path II]].
 
 ### Plan (DFS Approach)
 
@@ -68,7 +70,8 @@ For problems involving finding the minimum depth of a binary tree, we can consid
 ### DFS Implementation
 
 **Pseudocode:**
-```
+
+```markdown
 1) Define the base cases:
    * If `door` is `None`, return `0`.
    * If the current node is a leaf, return `1`.
@@ -84,7 +87,7 @@ For problems involving finding the minimum depth of a binary tree, we can consid
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 class TreeNode:
     def __init__(self, value, left=None, right=None):
         self.val = value
@@ -106,7 +109,7 @@ def min_depth(door):
     
     return 1 + min(min_depth(door.left), min_depth(door.right))
 ```
- 
+
 ## 5: R-eview
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
@@ -122,88 +125,3 @@ Assume `N` represents the number of nodes in the tree.
 
 * **Time Complexity**: `O(N)` because each node in the tree must be visited once.
 * **Space Complexity**: `O(N)` due to the recursive call stack in the worst case, assuming a balanced tree.
-```
-
-## 7: R-eimplement (BFS Approach)
-
-### Plan (BFS Approach)
-
-```markdown
-1) **Initialize**:
-   * If the `door` tree is `None`, return `0`.
-   * Initialize a queue with the root node and a depth counter set to `1`.
-2) **Breadth-First Search**:
-   * While the queue is not empty:
-     * Dequeue the front node and check if it's a leaf (no children).
-     * If it's a leaf, return the current depth.
-     * Otherwise, enqueue its children and increment the depth counter.
-3) **Return** the depth counter when the first leaf node is found.
-```
-
-### BFS Implementation
-
-**Pseudocode:**
-
-```markdown
-1) If `door` is `None`, return `0`.
-
-2) Initialize a queue with `door` as the first element and depth as `1`.
-
-3) While the queue is not empty:
-    a) Dequeue the first node in the queue.
-    b) If the node is a leaf, return the current depth.
-    c) Otherwise, enqueue the node's left and right children (if they exist).
-    d) Increment the depth counter.
-
-4) Return the depth when the first leaf node is found.
-```
-
-## 4: I-mplement (BFS Approach)
-
-> **Implement** the code to solve the algorithm.
-
-```python
-from collections import deque
-
-class TreeNode:
-    def __init__(self, value, left=None, right=None):
-        self.val = value
-        self.left = left
-        self.right = right
-
-def min_depth(door):
-    if not door:
-        return 0
-
-    queue = deque([(door, 1)])
-    
-    while queue:
-        node, depth = queue.popleft()
-        
-        # If we found a leaf, return the depth
-        if not node.left and not node.right:
-            return depth
-        
-        if node.left:
-            queue.append((node.left, depth + 1))
-        if node.right:
-            queue.append((node.right, depth + 1))
-    
-    return 0
-```
-
-## 5: R-eview (BFS Approach)
-
-> **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
-
-* Trace through your code with the input `door = Room(""Door"", Room(""Attic""), Room(""Cursed Room"", Room(""Crypt""), Room(""Haunted Cellar"")))`:
-  * The BFS should correctly identify the shortest path as ""Door"" -> ""Attic"" with a minimum depth of 2.
-
-## 6: E-valuate (BFS Approach)
-
-> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
-
-Assume `N` represents the number of nodes in the tree.
-
-* **Time Complexity**: `O(N)` because each node in the tree must be visited once.
-* **Space Complexity**: `O(N)` due to the queue storing nodes at each level during traversal.
