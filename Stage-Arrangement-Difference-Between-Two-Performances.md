@@ -30,6 +30,7 @@
    - For each character, calculate the absolute difference between its index in `t` and its index in `s` using `index_map`.
    - Add the absolute difference to `difference`.
 5) Return the value of `difference`.
+```
 
 **⚠️ Common Mistakes**
 
