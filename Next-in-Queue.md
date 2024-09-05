@@ -8,22 +8,17 @@
     
 ## 1: U-nderstand
  
-> **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
+> **Understand** what the interviewer is asking for by using test cases and questions about the problem
 
-- What does the problem ask for?
-    - The problem asks for the implementation of a queue data structure using a singly linked list with the specified methods.
-- What should be returned?
-    - The methods should perform the following actions:
+- Q: What does the problem ask for?
+    - A: The problem asks for the implementation of a queue data structure using a singly linked list with the specified methods.
+- Q: What should be returned?
+    - A:  The methods should perform the following actions:
         - `enqueue`: Adds an element to the end of the queue.
         - `dequeue`: Removes and returns the element at the front of the queue.
         - `peek`: Returns the value of the element at the front of the queue without removing it.
         - `is_empty`: Returns `True` if the queue is empty, otherwise `False`.
-
-~~~
+```
 HAPPY CASE
 Input: 
     - Create a new Queue
@@ -50,7 +45,7 @@ Input:
 Output:
     - Dequeue: None
     - Peek: None
-~~~
+```
     
 ## 2: M-atch
 
@@ -69,13 +64,13 @@ For **Queue** problems involving **Linked List Implementation**, we want to cons
 
 **General Idea:** Implement a Queue class using a linked list, where the front of the queue corresponds to the head of the linked list, and the rear corresponds to the tail.
 
-~~~
+```
 1) Initialize a Queue class with `front` and `rear` pointers.
 2) Implement the `enqueue` method to add a new node to the rear of the queue.
 3) Implement the `dequeue` method to remove the node from the front of the queue and update the pointers accordingly.
 4) Implement the `peek` method to return the value of the front node.
 5) Implement the `is_empty` method to check if the queue is empty.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -86,7 +81,7 @@ For **Queue** problems involving **Linked List Implementation**, we want to cons
 
 > **Implement** the code to solve the algorithm.
 
-~~~python
+```python
 class Node:
     def __init__(self, value=None, next=None):
         self.value = value
@@ -121,7 +116,7 @@ class Queue:
         if self.is_empty():
             return None
         return self.front.value
-~~~
+```
 
 ## 5: R-eview
 
