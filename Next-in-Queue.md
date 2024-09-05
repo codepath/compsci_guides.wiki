@@ -64,7 +64,7 @@ For **Queue** problems involving **Linked List Implementation**, we want to cons
 
 **General Idea:** Implement a Queue class using a linked list, where the front of the queue corresponds to the head of the linked list, and the rear corresponds to the tail.
 
-```
+```markdown
 1) Initialize a Queue class with `front` and `rear` pointers.
 2) Implement the `enqueue` method to add a new node to the rear of the queue.
 3) Implement the `dequeue` method to remove the node from the front of the queue and update the pointers accordingly.
