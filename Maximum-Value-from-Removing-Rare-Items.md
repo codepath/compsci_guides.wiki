@@ -17,7 +17,7 @@
 
 **General Idea:** Since the removal of `"AB"` and `"BA"` pairs is independent but the total value depends on the order of removal, you should first remove the pair that yields the higher value. After removing the first pair, you can remove the other pair in the remaining string.
 
-~~~markdown
+```markdown
 1. Define a helper function `remove_and_score` that:
    1. Iterates through the string `s`.
    2. Uses a stack to track characters.
@@ -27,7 +27,7 @@
    1. If `x > y`, first remove `"AB"` pairs, then remove `"BA"` pairs from the remaining string.
    2. If `y > x`, first remove `"BA"` pairs, then remove `"AB"` pairs from the remaining string.
 3. Return the sum of the points gained from both operations.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -36,11 +36,13 @@
 
 ## I-mplement
 
-~~~python
+```python
 def maximum_value(items, x, y):
     def remove_and_score(s, first, second, score):
         stack = []
         points = 0
+        s.upper()
+
         for char in s:
             if stack and stack[-1] == first and char == second:
                 stack.pop()
@@ -68,4 +70,4 @@ print(maximum_value(s1, x1, y1))  # Output: 19
 s2 = "aabbaaxybbaabb"
 x2, y2 = 5, 4
 print(maximum_value(s2, x2, y2))  # Output: 20
-~~~
+```
