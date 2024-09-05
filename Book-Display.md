@@ -9,18 +9,14 @@
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- What does the problem ask for?
-    - The problem asks to create a `m x n` matrix and fill it with the values of a linked list in spiral order.
-    - If there are remaining empty spaces, they should be filled with `None`.
-- What should be returned?
-    - The function should return the generated matrix.
+- Q: What does the problem ask for?
+    - A: The problem asks to create a `m x n` matrix and fill it with the values of a linked list in spiral order.
+    - A: If there are remaining empty spaces, they should be filled with `None`.
+- Q: What should be returned?
+    - A: The function should return the generated matrix.
 
-~~~
+```
 HAPPY CASE
 Input: 
     - m = 3, n = 5
@@ -40,7 +36,7 @@ Output:
     - [['Book 1', 'Book 2', 'Book 3', None]]
 Explanation: 
     - The matrix is filled in spiral order until the list is exhausted, leaving one `None` in the last position.
-~~~
+```
     
 ## 2: M-atch
 
@@ -57,7 +53,7 @@ For **Linked List** problems involving **Spiral Matrix**, we want to consider th
 
 **General Idea:** We will create an empty matrix of size `m x n` and traverse it in spiral order while filling it with values from the linked list.
 
-~~~
+```markdown
 1) Create an empty matrix of size `m x n` filled with `None`.
 2) Initialize boundaries: top, bottom, left, and right.
 3) Use a while loop to fill the matrix in a spiral order:
@@ -68,7 +64,7 @@ For **Linked List** problems involving **Spiral Matrix**, we want to consider th
 4) After each step, update the boundaries to move inward.
 5) Continue until the entire matrix is filled or the linked list is exhausted.
 6) Return the filled matrix.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -79,7 +75,7 @@ For **Linked List** problems involving **Spiral Matrix**, we want to consider th
 
 > **Implement** the code to solve the algorithm.
 
-~~~python
+```python
 class Node:
     def __init__(self, value, next=None):
         self.value = value
@@ -126,7 +122,7 @@ def spiralize_books(m, n, new_reads):
         left += 1
     
     return matrix
-~~~
+```
 
 ## 5: R-eview
 
