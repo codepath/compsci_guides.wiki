@@ -36,12 +36,12 @@
 
 ## I-mplement
 
-~~~python
+```python
 def rearrange_animal_names(s):
     stack = []
     for char in s:
         if char == ')':
-            rev = "
+            rev = ""
             while stack and stack[-1] != '(':
                 rev += stack.pop()
             if stack:
@@ -52,9 +52,10 @@ def rearrange_animal_names(s):
             stack.append(char)
 
     return ''.join(stack)
+```
 
-# Example usage
+```markdown
 print(rearrange_animal_names("(dribtacgod)"))  # Output: "dogcatbird"
 print(rearrange_animal_names("(!(love(stac))I)"))  # Output: "Ilovecats!"
 print(rearrange_animal_names("adopt(yadot(a(tep)))!"))  # Output: "adoptapettoday!"
-~~~
+```
