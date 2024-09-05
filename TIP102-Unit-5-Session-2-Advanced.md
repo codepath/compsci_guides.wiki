@@ -8,6 +8,7 @@
 2. [[Remove Tail]]
 3. [[Delete Duplicates in a Linked List]]
 4. [[Does it Cycle?]]
+4. [[Does-it-Cycle%3F]]
 5. [[Remove Nth Node From End of List]]
 6. [[Careful Reverse]]
 
