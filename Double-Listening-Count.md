@@ -9,17 +9,13 @@
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- What does the problem ask for?
-    - The problem asks to double the integer value represented by a linked list and return the head of the new list representing the doubled value.
-- What should be returned?
-    - The function should return the head of the modified linked list after doubling the integer value.
+- Q: What does the problem ask for?
+    - A: The problem asks to double the integer value represented by a linked list and return the head of the new list representing the doubled value.
+- Q: What should be returned?
+    - A: The function should return the head of the modified linked list after doubling the integer value.
 
-~~~
+```
 HAPPY CASE
 Input: 
     - monthly_listeners1 = Node(1, Node(8, Node(9))) # 189
@@ -38,7 +34,7 @@ Output:
     - 1 -> 0 -> 0 -> 0
 Explanation: 
     - 500 * 2 = 1000
-~~~
+```
     
 ## 2: M-atch
 
@@ -54,7 +50,7 @@ For **Linked List** problems involving **Arithmetic Operations and Carry Handlin
 
 **General Idea:** We will traverse the linked list, double each node's value, handle any carry that results from the doubling, and create new nodes if there is a carry at the end of the list.
 
-~~~
+```markdown
 1) Initialize a pointer `current` to the head of the linked list.
 2) Traverse the linked list:
     - Double the value of the current node.
@@ -63,7 +59,7 @@ For **Linked List** problems involving **Arithmetic Operations and Carry Handlin
     - Calculate the new carry to be passed to the next node.
 3) If there is a carry left after traversing all nodes, create a new node with the carry value at the end of the list.
 4) Return the head of the modified linked list.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -74,7 +70,7 @@ For **Linked List** problems involving **Arithmetic Operations and Carry Handlin
 
 > **Implement** the code to solve the algorithm.
 
-~~~python
+```python
 class Node:
     def __init__(self, value, next=None):
         self.value = value
@@ -98,7 +94,7 @@ def double_listeners(monthly_listeners):
         current = current.next
     
     return monthly_listeners
-~~~
+```
 
 ## 5: R-eview
 
