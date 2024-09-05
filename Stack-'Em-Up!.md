@@ -9,20 +9,16 @@
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- What does the problem ask for?
-    - The problem asks to implement a stack using a singly linked list.
-    - The stack should support standard stack operations like `push`, `pop`, `peek`, and `is_empty`.
-- What should be returned?
-    - The `pop` method should return the value at the top of the stack and remove it.
-    - The `peek` method should return the value at the top of the stack without removing it.
-    - The `is_empty` method should return `True` if the stack is empty and `False` otherwise.
+- Q: What does the problem ask for?
+    - A: The problem asks to implement a stack using a singly linked list.
+    - A: The stack should support standard stack operations like `push`, `pop`, `peek`, and `is_empty`.
+- Q: What should be returned?
+    - A: The `pop` method should return the value at the top of the stack and remove it.
+    - A: The `peek` method should return the value at the top of the stack without removing it.
+    - A: The `is_empty` method should return `True` if the stack is empty and `False` otherwise.
 
-~~~
+```
 HAPPY CASE
 Input: 
     - stack = Stack()
@@ -48,7 +44,7 @@ Output:
     - None
 Explanation: 
     - The stack is empty, so `pop` and `peek` return `None`, and `is_empty` returns `True`.
-~~~
+```
     
 ## 2: M-atch
 
@@ -65,7 +61,7 @@ For **Stack** problems involving **Linked List**, we want to consider the follow
 
 **General Idea:** We will implement the stack using a singly linked list where the `front` pointer always points to the top of the stack.
 
-~~~
+```markdown
 1) Implement the `Node` class to create nodes for the linked list.
 2) Implement the `Stack` class with the following methods:
     - `__init__`: Initialize an empty stack with `front` set to `None`.
@@ -73,7 +69,7 @@ For **Stack** problems involving **Linked List**, we want to consider the follow
     - `push`: Create a new node, link it to the current `front`, and update `front`.
     - `pop`: Remove and return the value of the node at `front`. Update `front` to point to the next node.
     - `peek`: Return the value of the node at `front` without removing it.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -84,7 +80,7 @@ For **Stack** problems involving **Linked List**, we want to consider the follow
 
 > **Implement** the code to solve the algorithm.
 
-~~~python
+```python
 class Node:
     def __init__(self, value, next=None):
         self.value = value
@@ -113,7 +109,7 @@ class Stack:
         if self.is_empty():
             return None
         return self.front.value
-~~~
+```
 
 ## 5: R-eview
 
