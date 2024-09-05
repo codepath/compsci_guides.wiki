@@ -54,12 +54,12 @@ For Linked Lists problems, we want to consider the following approaches:
 **General Idea:** Find the nth node and skip it.
 
 ```markdown
-1) Create a temp node and attach it to the head of the input list.
-2) Initialize 2 pointers, first and second, to point to the temp node.
-3) Advance the first pointer so that the gap between the first and second pointers is n nodes
-4) While the first pointer does not equal null move both first and second to maintain the gap and get nth node from the end
-5) Delete the node being pointed to by second.
-6) Return temp.next
+1) Create a `temp` node and attach it to the `head` of the input list.
+2) Initialize 2 pointers, `first` and `second`, to point to the `temp` node.
+3) Advance the `first` pointer so that the gap between the `first` and `second` pointers is `n` nodes
+4) While the `first` pointer does not equal `null` move both `first` and `second` to maintain the gap and get nth node from the end
+5) Delete the node being pointed to by `second`.
+6) Return `temp.next`
 ```
 
 **⚠️ Common Mistakes**
