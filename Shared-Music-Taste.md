@@ -9,17 +9,13 @@
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- What does the problem ask for?
-    - The problem asks to find the intersection node of two linked lists, where the two lists merge.
-- What should be returned?
-    - The function should return the node where the two lists intersect. If there is no intersection, return `None`.
+- Q: What does the problem ask for?
+    - A: The problem asks to find the intersection node of two linked lists, where the two lists merge.
+- Q: What should be returned?
+    - A: The function should return the node where the two lists intersect. If there is no intersection, return `None`.
 
-~~~
+```
 HAPPY CASE
 Input: 
     - playlist_a = Node('Song A', Node('Song B'))
@@ -40,7 +36,7 @@ Output:
     - None
 Explanation: 
     - There is no intersection between the two playlists.
-~~~
+```
     
 ## 2: M-atch
 
@@ -58,13 +54,13 @@ For **Linked List** problems involving **Intersection**, we want to consider the
 
 **General Idea:** We will calculate the lengths of both linked lists, align the start of the longer list with the shorter list, and then traverse both lists in tandem to find the intersection point.
 
-~~~
+```markdown
 1) Initialize a helper function `get_length` to calculate the length of a linked list.
 2) Calculate the lengths of both `playlist_a` and `playlist_b`.
 3) Align the start of the longer list with the shorter list by moving the pointer of the longer list ahead by the difference in lengths.
 4) Traverse both lists simultaneously until the intersection is found.
 5) If an intersection is found, return the intersecting node. If no intersection is found, return `None`.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -75,7 +71,7 @@ For **Linked List** problems involving **Intersection**, we want to consider the
 
 > **Implement** the code to solve the algorithm.
 
-~~~python
+```python
 class Node:
     def __init__(self, value, next=None):
         self.value = value
@@ -109,7 +105,7 @@ def playlist_overlap(playlist_a, playlist_b):
         playlist_b = playlist_b.next
 
     return None
-~~~
+```
 
 ## 5: R-eview
 
