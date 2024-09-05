@@ -9,17 +9,13 @@
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- What does the problem ask for?
-    - The problem asks to reorder a singly linked list so that it alternates between the first and last elements in the original list.
-- What should be returned?
-    - The function should return the head of the shuffled list.
+- Q: What does the problem ask for?
+    - A: The problem asks to reorder a singly linked list so that it alternates between the first and last elements in the original list.
+- Q: What should be returned?
+    - A: The function should return the head of the shuffled list.
 
-~~~
+```
 HAPPY CASE
 Input: 
     - playlist1 = Node(1, Node(2, Node(3, Node(4))))
@@ -41,7 +37,7 @@ Output:
     - 1 -> 2
 Explanation: 
     - The list has only two elements, so no reordering is necessary.
-~~~
+```
     
 ## 2: M-atch
 
@@ -59,12 +55,12 @@ For **Linked List** problems involving **Reordering and Merging**, we want to co
 
 **General Idea:** We will split the linked list into two halves, reverse the second half, and then merge the two halves by alternating nodes from each half.
 
-~~~
+```markdown
 1) Initialize two pointers `slow` and `fast` to find the middle of the list.
 2) Reverse the second half of the list.
 3) Merge the two halves by alternating nodes from each half.
 4) Return the head of the newly reordered list.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -75,7 +71,7 @@ For **Linked List** problems involving **Reordering and Merging**, we want to co
 
 > **Implement** the code to solve the algorithm.
 
-~~~python
+```python
 class Node:
     def __init__(self, value, next=None):
         self.value = value
@@ -110,7 +106,7 @@ def shuffle_playlist(playlist):
         second = next_second
     
     return playlist
-~~~
+```
 
 ## 5: R-eview
 
