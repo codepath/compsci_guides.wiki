@@ -9,18 +9,14 @@
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- What does the problem ask for?
-    - The problem asks to return a random node's value from a singly linked list.
-    - Each node must have the same probability of being chosen.
-- What should be returned?
-    - The function should return the value of a randomly chosen node.
+- Q: What does the problem ask for?
+    - A: The problem asks to return a random node's value from a singly linked list.
+    - A: Each node must have the same probability of being chosen.
+- Q: What should be returned?
+    - A: The function should return the value of a randomly chosen node.
 
-~~~
+```
 HAPPY CASE
 Input: 
     - catalogue = Node(('Homegoing', 'Yaa Gyasi'), Node(('Pachinko', 'Min Jin Lee'), Node(('The Night Watchman', 'Louise Erdrich'))))
@@ -34,7 +30,7 @@ Output:
     - ('Only Book', 'Author')
 Explanation: 
     - There is only one node in the list, so it should always be returned.
-~~~
+```
     
 ## 2: M-atch
 
@@ -51,7 +47,7 @@ For **Linked List** problems involving **Random Selection**, we want to consider
 
 **General Idea:** We will traverse the linked list, and for each node, randomly decide whether to update the chosen value using reservoir sampling.
 
-~~~
+```markdown
 1) Initialize `result` to `None`.
 2) Initialize a counter `index` to 0.
 3) Traverse the linked list:
@@ -59,7 +55,7 @@ For **Linked List** problems involving **Random Selection**, we want to consider
     - If the random integer is 0, update `result` to the current node's value.
     - Increment `index` by 1.
 4) After traversing the list, return `result`.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -70,7 +66,7 @@ For **Linked List** problems involving **Random Selection**, we want to consider
 
 > **Implement** the code to solve the algorithm.
 
-~~~python
+```python
 import random
 
 class Node:
@@ -91,7 +87,7 @@ def get_random(catalogue):
         index += 1
     
     return result
-~~~
+```
 
 ## 5: R-eview
 
