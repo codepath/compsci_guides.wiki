@@ -73,59 +73,28 @@ For Linked Lists problems, we want to consider the following approaches:
 > **Implement** the code to solve the algorithm.
 
 ```python
-class Solution:
-    def removeNthFromEnd(self, head: ListNode, n: int) -> ListNode:
-        # Create a temp node and attach it to the head of the input list.
-        temp = ListNode(val=0, next = head)
+def removeNthFromEnd(head: Node, n: int) -> Node:
+    # Create a temp node and attach it to the head of the input list.
+    temp = Node(val=0, next=head)
+    
+    # Initialize 2 pointers, first and second, to point to the temp node.
+    first = temp
+    second = temp
+    
+    # Advances first pointer so that the gap between first and second is n nodes apart
+    for i in range(n+1):
+        first = first.next
         
-        # Initialize 2 pointers, first and second, to point to the temp node.
-        first = temp
-        second = temp
-        
-        # Advances first pointer so that the gap between first and second is n nodes apart
-        for i in range(n+1):
-            first = first.next
-            
-        # While the first pointer does not equal null move both first and second to maintain the gap and get nth node from the end
-        while (first != None):
-            first = first.next
-            second = second.next
-        
-        # Delete the node being pointed to by second.
-        second.next = second.next.next
-        
-        # Return temp.next
-        return temp.next
-```
-```java
-class Solution {
-    public ListNode removeNthFromEnd(ListNode head, int n) {
-        // Create a temp node and attach it to the head of the input list.
-        ListNode temp = new ListNode(0);
-        temp.next = head;
-        
-        // Initialize 2 pointers, first and second, to point to the temp node
-        ListNode first = temp;
-        ListNode second = temp;
-        
-        // Advance the first pointer so that the gap between the first and second pointers is n nodes
-        for (int i = 1; i <= n + 1; i++) {
-            first = first.next;
-        }
-        
-        // While the first pointer does not equal null move both first and second to maintain the gap and get nth node from the end
-        while (first != null) {
-            first = first.next;
-            second = second.next;
-        }
-        
-        // Delete the node being pointed to by second.
-        second.next = second.next.next;
-        
-        //Return temp.next
-        return temp.next;
-    }
-}
+    # While the first pointer does not equal null, move both first and second to maintain the gap
+    while first is not None:
+        first = first.next
+        second = second.next
+    
+    # Delete the node being pointed to by second.
+    second.next = second.next.next
+    
+    # Return temp.next
+    return temp.next
 ```
 
 ## 5: R-eview
