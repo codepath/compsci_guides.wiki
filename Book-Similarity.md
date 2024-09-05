@@ -9,17 +9,13 @@
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- What does the problem ask for?
-    - The problem asks to count the number of similar book components in the `subset` array. Two books are considered similar if they appear consecutively in the `all_books` linked list.
-- What should be returned?
-    - The function should return the number of similar book components.
+- Q: What does the problem ask for?
+    - A: The problem asks to count the number of similar book components in the `subset` array. Two books are considered similar if they appear consecutively in the `all_books` linked list.
+- Q: What should be returned?
+    - A: The function should return the number of similar book components.
 
-~~~
+```
 HAPPY CASE
 Input: 
     - all_books1 = Node(0, Node(1, Node(2, Node(3))))
@@ -37,7 +33,7 @@ Output:
     - 2
 Explanation: 
     - 0 and 1 are similar, 3 and 4 are similar, so [0, 1] and and [3, 4] are the similar components.
-~~~
+```
     
 ## 2: M-atch
 
@@ -54,7 +50,7 @@ For **Linked List** problems involving **Consecutive Subsets**, we want to consi
 
 **General Idea:** We will traverse the linked list and use a set to check if each node's value is part of the `subset`. If consecutive nodes belong to the subset, they are part of the same component. If not, a new component begins.
 
-~~~
+```markdown
 1) Convert the `subset` array into a set for quick lookup.
 2) Initialize a variable `similar_count` to 0 and a boolean `in_component` to False.
 3) Traverse the linked list:
@@ -62,7 +58,7 @@ For **Linked List** problems involving **Consecutive Subsets**, we want to consi
     - If the current node's value is not in the set, set `in_component` to False.
 4) Continue until the entire list is traversed.
 5) Return the value of `similar_count`.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -73,7 +69,7 @@ For **Linked List** problems involving **Consecutive Subsets**, we want to consi
 
 > **Implement** the code to solve the algorithm.
 
-~~~python
+```python
 class Node:
     def __init__(self, value, next=None):
         self.value = value
@@ -96,7 +92,7 @@ def similar_book_count(all_books, subset):
         current = current.next
     
     return similar_count
-~~~
+```
 
 ## 5: R-eview
 
