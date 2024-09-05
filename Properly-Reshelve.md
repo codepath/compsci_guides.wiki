@@ -9,17 +9,13 @@
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- What does the problem ask for?
-    - The problem asks to swap the values of the `kth` node from the beginning and the `kth` node from the end of a linked list.
-- What should be returned?
-    - The function should return the head of the linked list after performing the swap.
+- Q: What does the problem ask for?
+    - A: The problem asks to swap the values of the `kth` node from the beginning and the `kth` node from the end of a linked list.
+- Q: What should be returned?
+    - A: The function should return the head of the linked list after performing the swap.
 
-~~~
+```
 HAPPY CASE
 Input: 
     - shelf = Node('Book 1', Node('Book 2', Node('Book 3', Node('Book 4', Node('Book 5')))))
@@ -37,7 +33,7 @@ Output:
     - Book 3 -> Book 2 -> Book 1
 Explanation: 
     - The 1st book from the start and the 1st book from the end are swapped.
-~~~
+```
     
 ## 2: M-atch
 
@@ -54,13 +50,14 @@ For **Linked List** problems involving **Swapping Nodes**, we want to consider t
 
 **General Idea:** We will traverse the linked list to find its length, then use two separate traversals to find the `kth` node from the beginning and the `kth` node from the end. Finally, we will swap the values of these two nodes.
 
-~~~
+```markdown
 1) Traverse the linked list to determine its length.
 2) Traverse the list again to find the `kth` node from the beginning.
 3) Traverse the list to find the `kth` node from the end.
 4) Swap the values of the two identified nodes.
 5) Return the head of the modified linked list.
-~~~
+
+```
 
 **⚠️ Common Mistakes**
 
@@ -71,7 +68,7 @@ For **Linked List** problems involving **Swapping Nodes**, we want to consider t
 
 > **Implement** the code to solve the algorithm.
 
-~~~python
+```python
 class Node:
     def __init__(self, value, next=None):
         self.value = value
@@ -106,7 +103,7 @@ def swap_books(shelf, k):
     kth_from_start.value, kth_from_end.value = kth_from_end.value, kth_from_start.value
     
     return shelf
-~~~
+```
 
 ## 5: R-eview
 
