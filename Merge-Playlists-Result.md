@@ -9,17 +9,13 @@
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- What does the problem ask for?
-    - The problem asks to remove a segment of `playlist1` from index `a` to index `b` and replace it with `playlist2`.
-- What should be returned?
-    - The function should return the head of the modified `playlist1`.
+- Q: What does the problem ask for?
+    - A: The problem asks to remove a segment of `playlist1` from index `a` to index `b` and replace it with `playlist2`.
+- Q: What should be returned?
+    - A: The function should return the head of the modified `playlist1`.
 
-~~~
+```
 HAPPY CASE
 Input: 
     - playlist1 = Node(('Flea', 'St. Vincent'), Node(('Juice', 'Lizzo'), Node(('Tenderness', 'Jay Som'), Node(('Ego Death', 'The Internet'), Node(('Empty', 'Kevin Abstract'))))))
@@ -40,7 +36,7 @@ Output:
     - ('Dreams', 'Solange') -> ('First', 'Gallant')
 Explanation: 
     - The entire playlist1 is replaced by playlist2.
-~~~
+```
     
 ## 2: M-atch
 
@@ -57,14 +53,14 @@ For **Linked List** problems involving **Merging** and **Segment Removal**, we w
 
 **General Idea:** We will traverse `playlist1` to find the node at position `a-1` (just before the segment to be removed) and the node at position `b`. We will then splice `playlist2` in between, connecting the last node of `playlist2` to the node after position `b`.
 
-~~~
+```markdown
 1) Initialize a pointer `prev_a` to `playlist1` and move it to the `(a-1)`th position.
 2) Initialize another pointer `node_b` to the same node and move it to the `b`th position.
 3) Connect the `next` pointer of `prev_a` to the head of `playlist2`.
 4) Traverse `playlist2` to find its last node.
 5) Connect the last node of `playlist2` to `node_b.next`.
 6) Return the modified `playlist1`.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -75,7 +71,7 @@ For **Linked List** problems involving **Merging** and **Segment Removal**, we w
 
 > **Implement** the code to solve the algorithm.
 
-~~~python
+```python
 class Node:
     def __init__(self, value, next=None):
         self.value = value
@@ -104,7 +100,7 @@ def merge_playlists(playlist1, playlist2, a, b):
     current.next = node_b
     
     return playlist1
-~~~
+```
 
 ## 5: R-eview
 
