@@ -96,7 +96,8 @@ class Queue:
         return self.front is None
 
     def enqueue(self, song, artist):
-        new_node = Node((song, artist))
+        new_node = Node(song, artist)
+
         if self.rear:
             self.rear.next = new_node
         self.rear = new_node
