@@ -40,7 +40,7 @@ This problem revolves around bug identification and correction in a singly linke
 **General Idea:** Use print statements to trace the code's behavior at critical steps to locate the bug in the tail removal function.
 
 ```markdown
-1) Print the current node's value before moving to the next to ensure we are not already at the last node.
+1) Print the current `node`'s value before moving to the next to ensure we are not already at the last node.
 2) Add print statements before altering the next pointer to confirm the correct node is modified.
 3) Fix the bug by adjusting the loop condition to stop at the second-to-last node!
 ```
