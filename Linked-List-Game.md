@@ -9,15 +9,11 @@
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- What does the problem ask for?
-    - The problem asks to determine the winner of a game by comparing pairs of nodes in a linked list, where each pair consists of an even-indexed node and the next odd-indexed node.
-- How should the points be calculated?
-    - Compare the values in each pair:
+- Q: What does the problem ask for?
+    - A: The problem asks to determine the winner of a game by comparing pairs of nodes in a linked list, where each pair consists of an even-indexed node and the next odd-indexed node.
+- Q: How should the points be calculated?
+    - A: Compare the values in each pair:
         - If the even-indexed node is greater, the "Even" team gets a point.
         - If the odd-indexed node is greater, the "Odd" team gets a point.
         - If the points are tied, return "Tie".
@@ -53,7 +49,7 @@ For **Linked List** problems involving **Pair Comparison**, we want to consider 
 
 **General Idea:** We will traverse the linked list, comparing the values of each pair of nodes. We will keep track of the points for each team and determine the winner based on the accumulated points.
 
-~~~
+~~~markdown
 1) Initialize two counters: odd_points and even_points.
 2) Traverse the linked list in pairs:
     a) Compare the value of the even-indexed node with the value of the next odd-indexed node.
