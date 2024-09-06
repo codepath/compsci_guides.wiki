@@ -9,17 +9,13 @@
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- What does the problem ask for?
-    - The problem asks to split a linked list into `k` consecutive segments where the segments are as equal in length as possible, with earlier segments being greater than or equal in size compared to later segments.
-- How should the segments be structured?
-    - If the linked list cannot be evenly divided, some segments should be smaller, and any remaining segments should be empty.
+- Q: What does the problem ask for?
+    - A: The problem asks to split a linked list into `k` consecutive segments where the segments are as equal in length as possible, with earlier segments being greater than or equal in size compared to later segments.
+- Q: How should the segments be structured?
+    - A: If the linked list cannot be evenly divided, some segments should be smaller, and any remaining segments should be empty.
 
-~~~
+```
 HAPPY CASE
 Input: protein1 = Node('Ala', Node('Gly', Node('Leu', Node('Val', Node('Pro', Node('Ser', Node('Thr', Node('Cys')))))))), k = 3
 Output:
@@ -37,7 +33,7 @@ Leu
 Val
 Empty List
 Explanation: Since `k` is greater than the length of the list, some segments will be empty.
-~~~
+```
     
 ## 2: M-atch
 
@@ -53,14 +49,14 @@ For **Linked List** problems involving **Segmentation**, we want to consider the
 
 **General Idea:** We will traverse the linked list and split it into `k` segments. The sizes of the segments are calculated such that the first few segments are larger if the list cannot be evenly divided.
 
-~~~
+```markdown
 1) Calculate the total length of the linked list.
 2) Determine the base size of each segment and the number of larger segments.
 3) Traverse the list, creating each segment by linking the nodes accordingly.
 4) Append each segment to the output list.
 5) If there are fewer nodes than `k`, the remaining segments will be empty.
 6) Return the list of `k` segments.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -71,7 +67,7 @@ For **Linked List** problems involving **Segmentation**, we want to consider the
 
 > **Implement** the code to solve the algorithm.
 
-~~~python
+```python
 class Node:
     def __init__(self, value, next=None):
         self.value = value
@@ -109,7 +105,7 @@ def split_protein_chain(protein, k):
         parts.append(head)
     
     return parts
-~~~
+```
 
 ## 5: R-eview
 
