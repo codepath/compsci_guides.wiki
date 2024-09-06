@@ -50,14 +50,15 @@ For **Linked List** problems involving **Pair Comparison**, we want to consider 
 **General Idea:** We will traverse the linked list, comparing the values of each pair of nodes. We will keep track of the points for each team and determine the winner based on the accumulated points.
 
 ~~~markdown
-1) Initialize two counters: odd_points and even_points.
+1) Initialize two counters: `odd_points` and `even_points`.
 2) Traverse the linked list in pairs:
-    a) Compare the value of the even-indexed node with the value of the next odd-indexed node.
-    b) Update the respective counter based on which node has a higher value.
-3) After the loop ends, compare odd_points and even_points:
-    a) If odd_points > even_points, return "Odd".
-    b) If even_points > odd_points, return "Even".
-    c) If points are tied, return "Tie".
+    a) Compare the value of the `even`-indexed node with the value of the next `odd`-indexed node.
+    b) Update the respective counter based on which `node` has a higher value.
+3) After the loop ends, compare `odd_points` and `even_points`:
+    a) If `odd_points > even_points`, return `"Odd"`.
+    b) If `even_points > odd_points`, return `"Even"`.
+    c) If points are tied, return `"Tie"`.
+
 ~~~
 
 **⚠️ Common Mistakes**
