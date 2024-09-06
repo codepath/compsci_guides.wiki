@@ -9,17 +9,13 @@
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- What does the problem ask for?
-    - The problem asks to determine the maximum "twin stability sum" in a linked list, where the "twin" of a node at index `i` is the node at index `(n-1-i)`.
+- Q: What does the problem ask for?
+    - A: The problem asks to determine the maximum "twin stability sum" in a linked list, where the "twin" of a node at index `i` is the node at index `(n-1-i)`.
 - What approach can be used?
     - Use the slow and fast pointer technique to find the middle of the list, reverse the second half, and then compare node values to find the maximum twin sum.
 
-~~~
+```
 HAPPY CASE
 Input: head1 = Node(5, Node(4, Node(2, Node(1))))
 Output: 6
@@ -40,7 +36,7 @@ EDGE CASE
 Input: head = None
 Output: 0
 Explanation: An empty list has no nodes, so the twin sum is 0.
-~~~
+```
     
 ## 2: M-atch
 
@@ -57,7 +53,7 @@ For **Linked List** problems involving **Twin Sum Calculation**, we want to cons
 
 **General Idea:** We will use the slow and fast pointer technique to find the middle of the list. Then, we will reverse the second half of the list. After that, we will calculate the twin sums by iterating over the first half and the reversed second half, keeping track of the maximum twin sum.
 
-~~~
+```markdown
 1) Use slow and fast pointers to find the middle of the linked list.
 2) Reverse the second half of the linked list.
 3) Initialize a variable `max_stability` to keep track of the maximum twin sum.
@@ -65,7 +61,7 @@ For **Linked List** problems involving **Twin Sum Calculation**, we want to cons
     a) Calculate the twin sum for each pair of nodes.
     b) Update `max_stability` with the maximum twin sum found.
 5) Return the maximum twin sum.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -76,7 +72,7 @@ For **Linked List** problems involving **Twin Sum Calculation**, we want to cons
 
 > **Implement** the code to solve the algorithm.
 
-~~~python
+```python
 class Node:
     def __init__(self, value, next=None):
         self.value = value
@@ -117,7 +113,7 @@ def max_protein_pair_stability(head):
         second_half = second_half.next
 
     return max_stability
-~~~
+```
 
 ## 5: R-eview
 
