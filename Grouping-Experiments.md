@@ -9,15 +9,11 @@
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- What does the problem ask for?
-    - The problem asks to reorganize a linked list so that all nodes in odd positions come before nodes in even positions while maintaining their relative order.
-- How should the nodes be reorganized?
-    - Nodes in odd positions should be grouped together, followed by nodes in even positions.
+- Q: What does the problem ask for?
+    - A: The problem asks to reorganize a linked list so that all nodes in odd positions come before nodes in even positions while maintaining their relative order.
+- Q: How should the nodes be reorganized?
+    - A: Nodes in odd positions should be grouped together, followed by nodes in even positions.
 
 ~~~
 HAPPY CASE
@@ -50,7 +46,7 @@ For **Linked List** problems involving **Reorganization**, we want to consider t
 
 **General Idea:** We will use two pointers, one for odd positions and one for even positions. As we traverse the list, we will rearrange the links to separate the odd and even nodes. Finally, we will link the last odd node to the head of the even list.
 
-~~~
+~~~markdown
 1) If the list is empty or has only one node, return the list as is.
 2) Initialize two pointers, `odd` and `even`, pointing to the first and second nodes, respectively.
 3) Traverse the list:
