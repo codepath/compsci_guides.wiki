@@ -67,7 +67,7 @@ For **Linked List** problems involving **Reorganization**, we want to consider t
 
 > **Implement** the code to solve the algorithm.
 
-~~~python
+```python
 class Node:
     def __init__(self, value, next=None):
         self.value = value
@@ -90,7 +90,7 @@ def odd_even_experiments(exp_results):
     odd.next = even_head  # Link the last odd node to the head of the even list
     
     return exp_results
-~~~
+```
 
 ## 5: R-eview
 
