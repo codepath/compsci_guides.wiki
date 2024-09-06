@@ -9,17 +9,13 @@
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- What does the problem ask for?
-    - The problem asks to selectively delete nodes from a linked list based on two integers `m` and `n`.
-- What should be the output?
-    - The output should be the head of the modified linked list after applying the deletions as per the given rules.
+- Q: What does the problem ask for?
+    - A: The problem asks to selectively delete nodes from a linked list based on two integers `m` and `n`.
+- Q: What should be the output?
+    - A: The output should be the head of the modified linked list after applying the deletions as per the given rules.
 
-~~~
+```
 HAPPY CASE
 Input: dna_strand = Node(1, Node(2, Node(3, Node(4, Node(5, Node(6, Node(7, Node(8, Node(9, Node(10)))))))))), m = 2, n = 3
 Output: 1 -> 2 -> 6 -> 7 -> 11
@@ -34,7 +30,7 @@ EDGE CASE
 Input: dna_strand = Node(1), m = 1, n = 1
 Output: 1
 Explanation: With only one node, retaining and then trying to delete another node doesn't affect the list.
-~~~
+```
     
 ## 2: M-atch
 
@@ -50,7 +46,7 @@ For **Linked List** problems involving **Selective Deletion**, we want to consid
 
 **General Idea:** We will traverse the linked list, retaining the first `m` nodes and deleting the next `n` nodes. We repeat this process until we reach the end of the list.
 
-~~~
+```markdown
 1) Initialize a pointer `current` to the head of the list.
 2) While `current` is not None:
     a) Retain the first `m` nodes by moving the `current` pointer `m-1` times.
@@ -59,7 +55,7 @@ For **Linked List** problems involving **Selective Deletion**, we want to consid
     d) Link the `current` node to the node after the `n` deleted nodes.
     e) Move `current` to the next node after the deletions.
 3) Return the modified head of the list.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -70,7 +66,7 @@ For **Linked List** problems involving **Selective Deletion**, we want to consid
 
 > **Implement** the code to solve the algorithm.
 
-~~~python
+```python
 class Node:
     def __init__(self, value, next=None):
         self.value = value
@@ -105,7 +101,7 @@ def edit_dna_sequence(dna_strand, m, n):
         current = temp
 
     return dna_strand
-~~~
+```
 
 ## 5: R-eview
 
