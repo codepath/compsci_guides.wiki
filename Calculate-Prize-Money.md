@@ -9,15 +9,11 @@
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- What does the problem ask for?
-    - The problem asks to add two numbers represented by linked lists where each node contains a single digit in reverse order. The result should also be represented as a linked list in reverse order.
-- What should be returned?
-    - The function should return the head of a linked list representing the sum of the two numbers.
+- Q: What does the problem ask for?
+    - A: The problem asks to add two numbers represented by linked lists where each node contains a single digit in reverse order. The result should also be represented as a linked list in reverse order.
+- Q: What should be returned?
+    - A: The function should return the head of a linked list representing the sum of the two numbers.
 
 ~~~
 HAPPY CASE
