@@ -43,7 +43,7 @@ For **Linked List** problems involving **Addition and Carry Management**, we wan
 
 **General Idea:** We will traverse both linked lists, adding the corresponding digits along with any carry-over from the previous step. The sum will be stored in a new linked list.
 
-~~~markdown
+```markdown
 1) Initialize a temporary `head` node to simplify edge cases.
 2) Initialize a variable `carry` to `0`.
 3) Traverse both linked lists simultaneously:
@@ -53,7 +53,7 @@ For **Linked List** problems involving **Addition and Carry Management**, we wan
     d) Move to the next nodes in both lists.
 4) If any `carry` remains after traversal, add a new `node` with the `carry` value.
 5) Return the next `node` of the temporary `head` (skipping the initial dummy node).
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -64,7 +64,7 @@ For **Linked List** problems involving **Addition and Carry Management**, we wan
 
 > **Implement** the code to solve the algorithm.
 
-~~~python
+```python
 class Node:
     def __init__(self, value, next=None):
         self.value = value
@@ -94,7 +94,7 @@ def add_two_numbers(prize_a, prize_b):
         current = current.next
 
     return temp_head.next
-~~~
+```
 
 ## 5: R-eview
 
