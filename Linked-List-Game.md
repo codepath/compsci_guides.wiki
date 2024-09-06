@@ -70,7 +70,7 @@ For **Linked List** problems involving **Pair Comparison**, we want to consider 
 
 > **Implement** the code to solve the algorithm.
 
-~~~python
+```python
 class Node:
     def __init__(self, value, next=None):
         self.value = value
@@ -100,7 +100,7 @@ def game_result(head):
         return "Even"
     else:
         return "Tie"
-~~~
+```
 
 ## 5: R-eview
 
