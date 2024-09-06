@@ -9,15 +9,11 @@
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- What does the problem ask for?
-    - The problem asks to find the next node with a higher score for each node in a linked list.
-- What should be returned?
-    - An array of integers where each value corresponds to the next greater node for each node in the linked list. If no greater node exists, the value should be `0`.
+- Q: What does the problem ask for?
+    - A: The problem asks to find the next node with a higher score for each node in a linked list.
+- Q: What should be returned?
+    - A: An array of integers where each value corresponds to the next greater node for each node in the linked list. If no greater node exists, the value should be `0`.
 
 ~~~
 HAPPY CASE
@@ -60,7 +56,7 @@ For **Linked List** problems involving **Finding Next Greater Element**, we want
 
 **General Idea:** We will traverse the linked list, storing each node's value in an array. We'll then use a stack to track the indices of nodes for which we're still looking for the next greater element. As we continue traversing the array, we'll update the next greater element for nodes stored in the stack.
 
-~~~
+~~~markdown
 1) Initialize an empty list `scores` to store the values of the nodes in the linked list.
 2) Traverse the linked list, appending each node's value to `scores`.
 3) Initialize an array `next_greater` of the same length as `scores`, filled with `0`s.
