@@ -18,7 +18,7 @@
         - If the odd-indexed node is greater, the "Odd" team gets a point.
         - If the points are tied, return "Tie".
 
-~~~
+```
 HAPPY CASE
 Input: game1 = Node(2, Node(1))
 Output: "Even"
@@ -33,7 +33,7 @@ EDGE CASE
 Input: game3 = Node(4, Node(5, Node(2, Node(1))))
 Output: "Tie"
 Explanation: The two pairs are (4, 5) and (2, 1). Each team gets 1 point.
-~~~
+```
     
 ## 2: M-atch
 
@@ -49,7 +49,7 @@ For **Linked List** problems involving **Pair Comparison**, we want to consider 
 
 **General Idea:** We will traverse the linked list, comparing the values of each pair of nodes. We will keep track of the points for each team and determine the winner based on the accumulated points.
 
-~~~markdown
+```markdown
 1) Initialize two counters: `odd_points` and `even_points`.
 2) Traverse the linked list in pairs:
     a) Compare the value of the `even`-indexed node with the value of the next `odd`-indexed node.
@@ -59,7 +59,7 @@ For **Linked List** problems involving **Pair Comparison**, we want to consider 
     b) If `even_points > odd_points`, return `"Even"`.
     c) If points are tied, return `"Tie"`.
 
-~~~
+```
 
 **⚠️ Common Mistakes**
 
