@@ -51,14 +51,15 @@ For **Linked List** problems involving **Arithmetic Operations and Carry Handlin
 **General Idea:** We will traverse the linked list, double each node's value, handle any carry that results from the doubling, and create new nodes if there is a carry at the end of the list.
 
 ```markdown
-1) Initialize a pointer `current` to the head of the linked list.
-2) Traverse the linked list:
-    - Double the value of the current node.
-    - Add any carry from the previous node's operation.
-    - Update the node's value to be the result modulo 10.
-    - Calculate the new carry to be passed to the next node.
-3) If there is a carry left after traversing all nodes, create a new node with the carry value at the end of the list.
-4) Return the head of the modified linked list.
+1) Reverse the linked list to start from the least significant digit (the last `node`).
+2) Initialize a pointer `current` to the `head` of the reversed list and a variable `carry` to `0`.
+3) Traverse the reversed linked list:
+   - Double the value of the `current` node and add any `carry` from the previous operation.
+   - Update the `node`'s value to be `doubled_value % 10`.
+   - Calculate the new `carry` as `doubled_value // 10`.
+4) If there is a `carry` left after traversing all nodes, create a new `node` with the `carry` value at the end of the list.
+5) Reverse the list again to restore its original order.
+6) Return the `head` of the modified linked list.
 ```
 
 **⚠️ Common Mistakes**
@@ -77,23 +78,30 @@ class Node:
         self.next = next
 
 def double_listeners(monthly_listeners):
-    if not monthly_listeners:
-        return None
+    def reverse_list(head):
+        prev = None
+        current = head
+        while current:
+            next_node = current.next
+            current.next = prev
+            prev = current
+            current = next_node
+        return prev
+
+    head = reverse_list(monthly_listeners)
     
-    # Step 1: Traverse the list and double each node's value
-    current = monthly_listeners
+    current = head
     carry = 0
     while current:
         doubled_value = current.value * 2 + carry
-        current.value = doubled_value % 10
-        carry = doubled_value // 10
+        current.value = doubled_value % 10  # Update the current node's value
+        carry = doubled_value // 10  # Carry over the remaining part of the doubled value
         if current.next is None and carry > 0:
-            # Add a new node for the carry at the end
-            current.next = Node(carry)
-            carry = 0
+            current.next = Node(carry)  # If it's the last node and there's a carry, add a new node
+            break
         current = current.next
-    
-    return monthly_listeners
+
+    return reverse_list(head)
 ```
 
 ## 5: R-eview
