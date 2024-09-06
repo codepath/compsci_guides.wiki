@@ -9,15 +9,11 @@
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- What does the problem ask for?
-    - The problem asks to find the starting point of a loop (cycle) in a linked list. If no loop exists, return `None`.
-- What approach can be used?
-    - The slow and fast pointer technique can be used to detect a cycle and then determine the start of the cycle.
+- Q: What does the problem ask for?
+    - A: The problem asks to find the starting point of a loop (cycle) in a linked list. If no loop exists, return `None`.
+- Q: What approach can be used?
+    - A: The slow and fast pointer technique can be used to detect a cycle and then determine the start of the cycle.
 
 ~~~
 HAPPY CASE
@@ -50,7 +46,7 @@ For **Linked List** problems involving **Cycle Detection and Cycle Start Determi
 
 **General Idea:** We will use the slow and fast pointer technique to first detect if a cycle exists. If a cycle is detected, we will then reset one pointer to the start of the list and move both pointers one step at a time until they meet, which will be the start of the cycle.
 
-~~~
+~~~markdown
 1) Initialize two pointers, slow and fast, both pointing to the head of the list.
 2) Traverse the list with the following steps:
     a) Move the slow pointer by one step.
