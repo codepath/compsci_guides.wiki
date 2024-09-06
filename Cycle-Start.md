@@ -15,7 +15,7 @@
 - Q: What approach can be used?
     - A: The slow and fast pointer technique can be used to detect a cycle and then determine the start of the cycle.
 
-~~~
+```
 HAPPY CASE
 Input: path_start = Node('Start', Node('Point 1', Node('Point 2', Node('Point 3')))), with Point 3 pointing back to Point 1
 Output: "Point 1"
@@ -30,7 +30,7 @@ EDGE CASE
 Input: path_start = Node('Start')
 Output: None
 Explanation: A single-node list with no cycle should return None.
-~~~
+```
     
 ## 2: M-atch
 
@@ -46,7 +46,7 @@ For **Linked List** problems involving **Cycle Detection and Cycle Start Determi
 
 **General Idea:** We will use the slow and fast pointer technique to first detect if a cycle exists. If a cycle is detected, we will then reset one pointer to the start of the list and move both pointers one step at a time until they meet, which will be the start of the cycle.
 
-~~~markdown
+```markdown
 1) Initialize two pointers, `slow` and `fast`, both pointing to the `head` of the list.
 2) Traverse the list with the following steps:
     a) Move the `slow` pointer by one step.
@@ -57,7 +57,7 @@ For **Linked List** problems involving **Cycle Detection and Cycle Start Determi
     b) Move both pointers one step at a time until they meet; this meeting point is the start of the cycle.
 4) If no cycle is detected, return `None`.
 
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -68,7 +68,7 @@ For **Linked List** problems involving **Cycle Detection and Cycle Start Determi
 
 > **Implement** the code to solve the algorithm.
 
-~~~python
+```python
 class Node:
     def __init__(self, value, next=None):
         self.value = value
@@ -99,7 +99,7 @@ def cycle_start(path_start):
         fast = fast.next
 
     return slow.value
-~~~
+```
 
 ## 5: R-eview
 
