@@ -9,10 +9,6 @@
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
 - What does the problem ask for?
     - The problem asks to sort a linked list using the insertion sort technique.
@@ -50,12 +46,12 @@ For **Linked List** problems involving **Sorting via Insertion Sort**, we want t
 
 **General Idea:** We will use a temporary head node to simplify the insertion process. As we traverse the original list, each node will be removed from the unsorted part and inserted into its correct position in the sorted part.
 
-~~~
-1) Initialize a temporary head node to help with insertion.
+~~~markdown
+1) Initialize a temporary `head` node to help with insertion.
 2) Traverse the original list:
-    a) For each node, find its correct position in the sorted part.
-    b) Insert the node into the sorted part.
-3) Return the head of the sorted list.
+    a) For each `node`, find its correct position in the sorted part.
+    b) Insert the `node` into the sorted part.
+3) Return the `head` of the sorted list.
 ~~~
 
 **⚠️ Common Mistakes**
