@@ -56,7 +56,7 @@ For **Linked List** problems involving **Finding Next Greater Element**, we want
 
 **General Idea:** We will traverse the linked list, storing each node's value in an array. We'll then use a stack to track the indices of nodes for which we're still looking for the next greater element. As we continue traversing the array, we'll update the next greater element for nodes stored in the stack.
 
-~~~markdown
+```markdown
 1) Initialize an empty list `scores` to store the values of the nodes in the linked list.
 2) Traverse the linked list, appending each node's value to `scores`.
 3) Initialize an array `next_greater` of the same length as `scores`, filled with `0`s.
@@ -65,7 +65,7 @@ For **Linked List** problems involving **Finding Next Greater Element**, we want
     a) For each element, check the stack. If the current element is greater than the element at the index stored at the top of the stack, update the corresponding value in `next_greater`.
     b) Push the current index onto the stack.
 6) Return the `next_greater` array.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -76,7 +76,7 @@ For **Linked List** problems involving **Finding Next Greater Element**, we want
 
 > **Implement** the code to solve the algorithm.
 
-~~~python
+```python
 class Node:
     def __init__(self, value, next=None):
         self.value = value
@@ -102,7 +102,7 @@ def next_highest_scoring_contestant(contestant_scores):
         stack.append(i)
     
     return next_greater
-~~~
+```
 
 ## 5: R-eview
 
