@@ -47,16 +47,16 @@ For **Linked List** problems involving **Cycle Detection and Cycle Node Identifi
 **General Idea:** We will use the slow and fast pointer technique to first detect if a cycle exists. Once a cycle is detected, we will determine the start of the cycle and then collect all the nodes involved in the cycle.
 
 ```markdown
-1) Initialize two pointers, slow and fast, both pointing to the head of the list.
+1) Initialize two pointers, `slow` and `fast`, both pointing to the `head` of the list.
 2) Traverse the list:
-    a) Move the slow pointer by one step.
-    b) Move the fast pointer by two steps.
-    c) If slow and fast pointers meet, a cycle is detected.
+    a) Move the `slow` pointer by one step.
+    b) Move the `fast` pointer by two steps.
+    c) If `slow` and `fast` pointers meet, a cycle is detected.
 3) If a cycle is detected:
-    a) Reset one pointer (slow) to the start of the list.
+    a) Reset one pointer (`slow`) to the start of the list.
     b) Move both pointers one step at a time until they meet; this meeting point is the start of the cycle.
-4) Traverse the cycle starting from the meeting point and collect the values of all nodes in the cycle.
-5) Return the list of cycle node values.
+4) Traverse the cycle starting from the meeting point and collect the values of all `nodes` in the cycle.
+5) Return the list of cycle `node` values.
 6) If no cycle is detected, return an empty list.
 ```
 
