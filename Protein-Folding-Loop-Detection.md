@@ -9,17 +9,13 @@
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- What does the problem ask for?
-    - The problem asks to detect if a cycle exists in a linked list and return an array of the `value`s of the nodes involved in the cycle.
-- What approach can be used?
-    - The slow and fast pointer technique can be used to detect the cycle and then identify the nodes in the cycle.
+- Q: What does the problem ask for?
+    - A: The problem asks to detect if a cycle exists in a linked list and return an array of the `value`s of the nodes involved in the cycle.
+- Q: What approach can be used?
+    - A: The slow and fast pointer technique can be used to detect the cycle and then identify the nodes in the cycle.
 
-~~~
+```
 HAPPY CASE
 Input: protein_head = Node('Ala', Node('Gly', Node('Leu', Node('Val')))), with Val pointing back to Gly
 Output: ['Gly', 'Leu', 'Val']
@@ -34,7 +30,7 @@ EDGE CASE
 Input: protein_head = Node('Ala')
 Output: []
 Explanation: A single-node list with no cycle should return an empty list.
-~~~
+```
     
 ## 2: M-atch
 
@@ -50,7 +46,7 @@ For **Linked List** problems involving **Cycle Detection and Cycle Node Identifi
 
 **General Idea:** We will use the slow and fast pointer technique to first detect if a cycle exists. Once a cycle is detected, we will determine the start of the cycle and then collect all the nodes involved in the cycle.
 
-~~~
+```markdown
 1) Initialize two pointers, slow and fast, both pointing to the head of the list.
 2) Traverse the list:
     a) Move the slow pointer by one step.
@@ -62,7 +58,7 @@ For **Linked List** problems involving **Cycle Detection and Cycle Node Identifi
 4) Traverse the cycle starting from the meeting point and collect the values of all nodes in the cycle.
 5) Return the list of cycle node values.
 6) If no cycle is detected, return an empty list.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -73,7 +69,7 @@ For **Linked List** problems involving **Cycle Detection and Cycle Node Identifi
 
 > **Implement** the code to solve the algorithm.
 
-~~~python
+```python
 class Node:
     def __init__(self, value, next=None):
         self.value = value
@@ -112,7 +108,7 @@ def cycle_length(protein):
             break
 
     return cycle_nodes
-~~~
+```
 
 ## 5: R-eview
 
