@@ -10,10 +10,10 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
-- What does the problem ask for?
-    - The problem asks to sort a linked list using the insertion sort technique.
-- How should the linked list be sorted?
-    - The list should be sorted in ascending order, with each element being placed in its correct position one by one.
+- Q: What does the problem ask for?
+    - A: The problem asks to sort a linked list using the insertion sort technique.
+- Q: How should the linked list be sorted?
+    - A: The list should be sorted in ascending order, with each element being placed in its correct position one by one.
 
 ~~~
 HAPPY CASE
