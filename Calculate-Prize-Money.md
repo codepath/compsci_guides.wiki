@@ -47,16 +47,16 @@ For **Linked List** problems involving **Addition and Carry Management**, we wan
 
 **General Idea:** We will traverse both linked lists, adding the corresponding digits along with any carry-over from the previous step. The sum will be stored in a new linked list.
 
-~~~
-1) Initialize a temporary head node to simplify edge cases.
-2) Initialize a variable `carry` to 0.
+~~~markdown
+1) Initialize a temporary `head` node to simplify edge cases.
+2) Initialize a variable `carry` to `0`.
 3) Traverse both linked lists simultaneously:
-    a) Add the values of the current nodes and the carry.
-    b) Create a new node with the digit value of the sum % 10.
-    c) Update the carry to sum // 10.
+    a) Add the values of the current nodes and the `carry`.
+    b) Create a new `node` with the digit value of `sum % 10`.
+    c) Update the `carry` to `sum // 10`.
     d) Move to the next nodes in both lists.
-4) If any carry remains after traversal, add a new node with the carry value.
-5) Return the next node of the temporary head (skipping the initial dummy node).
+4) If any `carry` remains after traversal, add a new `node` with the `carry` value.
+5) Return the next `node` of the temporary `head` (skipping the initial dummy node).
 ~~~
 
 **⚠️ Common Mistakes**
