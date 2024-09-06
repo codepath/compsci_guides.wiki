@@ -46,13 +46,13 @@ For **Linked List** problems involving **Sorting via Insertion Sort**, we want t
 
 **General Idea:** We will use a temporary head node to simplify the insertion process. As we traverse the original list, each node will be removed from the unsorted part and inserted into its correct position in the sorted part.
 
-~~~markdown
+```markdown
 1) Initialize a temporary `head` node to help with insertion.
 2) Traverse the original list:
     a) For each `node`, find its correct position in the sorted part.
     b) Insert the `node` into the sorted part.
 3) Return the `head` of the sorted list.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -63,7 +63,7 @@ For **Linked List** problems involving **Sorting via Insertion Sort**, we want t
 
 > **Implement** the code to solve the algorithm.
 
-~~~python
+```python
 class Node:
     def __init__(self, value, next=None):
         self.value = value
@@ -94,7 +94,7 @@ def sort_list(head):
         current = next_node
 
     return sorted_head.next
-~~~
+```
 
 ## 5: R-eview
 
