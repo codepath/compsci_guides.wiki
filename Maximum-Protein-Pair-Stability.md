@@ -12,8 +12,8 @@
 
 - Q: What does the problem ask for?
     - A: The problem asks to determine the maximum "twin stability sum" in a linked list, where the "twin" of a node at index `i` is the node at index `(n-1-i)`.
-- What approach can be used?
-    - Use the slow and fast pointer technique to find the middle of the list, reverse the second half, and then compare node values to find the maximum twin sum.
+- Q: What approach can be used?
+    - A: Use the slow and fast pointer technique to find the middle of the list, reverse the second half, and then compare node values to find the maximum twin sum.
 
 ```
 HAPPY CASE
