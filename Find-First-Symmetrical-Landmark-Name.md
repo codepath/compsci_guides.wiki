@@ -52,9 +52,9 @@ def first_symmetrical_landmark(landmarks):
     for landmark in landmarks:
         if is_palindrome(landmark):
             return landmark
-    return "
+    return ""
 
 # Example usage
 print(first_symmetrical_landmark(["canyon","forest","rotor","mountain"]))  # Output: "rotor"
-print(first_symmetrical_landmark(["plateau","valley","cliff"]))            # Output: "
+print(first_symmetrical_landmark(["plateau","valley","cliff"]))            # Output: ""
 ~~~
