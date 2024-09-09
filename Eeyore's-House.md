@@ -40,7 +40,7 @@ Expected Output: 2
 
 EDGE CASE
 Input: pile1 = [2, 4, 6], pile2 = [1, 1, 1], k = 2
-Expected Output: 0
+Expected Output: 9
 
 Input: pile1 = [], pile2 = [1, 2, 3], k = 1
 Expected Output: 0
