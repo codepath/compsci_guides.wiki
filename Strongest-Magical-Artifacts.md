@@ -17,7 +17,7 @@
 
 **General Idea:** First, determine the median of the artifacts. Then, use a two-pointer approach to select the strongest `k` artifacts by comparing the absolute differences of the artifact strengths from the median.
 
-~~~markdown
+```markdown
 1. Sort the `artifacts` array to determine the median.
 2. Calculate the median as the middle element of the sorted array.
 3. Initialize two pointers: `left` at the start of the array and `right` at the end of the array.
@@ -27,7 +27,7 @@
    2. If the difference for `artifacts[right]` is greater or equal, append `artifacts[right]` to the `strongest` list and move the `right` pointer left.
    3. Otherwise, append `artifacts[left]` to the `strongest` list and move the `left` pointer right.
 6. Return the `strongest` list as the result.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -36,7 +36,7 @@
 
 ## I-mplement
 
-~~~python
+```python
 def get_strongest_artifacts(artifacts, k):
     # Step 1: Sort the artifacts to find the median
     artifacts.sort()
@@ -61,4 +61,4 @@ def get_strongest_artifacts(artifacts, k):
 print(get_strongest_artifacts([1, 2, 3, 4, 5], 2))  # Output: [5, 1]
 print(get_strongest_artifacts([1, 1, 3, 5, 5], 2))  # Output: [5, 5]
 print(get_strongest_artifacts([6, 7, 11, 7, 6, 8], 5))  # Output: [11, 8, 6, 6, 7]
-~~~
+```
