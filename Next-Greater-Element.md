@@ -17,7 +17,7 @@
 
 **General Idea:** Use a stack to keep track of indices of elements for which the next greater element has not been found. Iterate through the list twice (simulating the circular nature) and update the result for each element when a greater element is found.
 
-~~~markdown
+```markdown
 1. Initialize a list `result` of the same length as `dreams`, filled with `-1`.
 2. Initialize an empty stack to store indices of elements.
 3. Iterate over the sequence twice (using modulo to simulate the circular nature):
@@ -25,7 +25,7 @@
    2. If it is, pop the index from the stack and set `result` at that index to the current element.
    3. If the current index is within the original list length (not during the second pass), push the current index onto the stack.
 4. Return the `result` list.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -34,7 +34,7 @@
 
 ## I-mplement
 
-~~~python
+```python
 def next_greater_dream(dreams):
     n = len(dreams)
     result = [-1] * n
@@ -51,4 +51,4 @@ def next_greater_dream(dreams):
 # Example usage
 print(next_greater_dream([1, 2, 1]))  # Output: [2, -1, 2]
 print(next_greater_dream([1, 2, 3, 4, 3]))  # Output: [2, 3, 4, -1, 4]
-~~~
+```
