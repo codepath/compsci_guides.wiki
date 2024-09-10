@@ -17,7 +17,7 @@
 
 **General Idea:** Use a stack to simulate the building of skyscrapers. Iterate through the list of floors, and for each floor, decide whether to start a new skyscraper or add to the existing one based on the height of the current floor compared to the previous one.
 
-~~~markdown
+```markdown
 1. Initialize an empty stack and a counter `skyscrapers` to 0.
 2. Iterate through each floor in the `floors` array:
    1. If the stack is empty or the top of the stack is greater than or equal to the current floor:
@@ -27,7 +27,7 @@
        - Pop floors from the stack until the stack is empty or the top is greater than or equal to the current floor.
        - Push the current floor onto the stack.
 3. Return the count of `skyscrapers`.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -36,7 +36,7 @@
 
 ## I-mplement
 
-~~~python
+```python
 def build_skyscrapers(floors):
     stack = []
     skyscrapers = 0
@@ -56,4 +56,4 @@ def build_skyscrapers(floors):
 print(build_skyscrapers([10, 5, 8, 3, 7, 2, 9]))  # Output: 4
 print(build_skyscrapers([7, 3, 7, 3, 5, 1, 6]))  # Output: 4
 print(build_skyscrapers([8, 6, 4, 7, 5, 3, 2]))  # Output: 6
-~~~
+```
