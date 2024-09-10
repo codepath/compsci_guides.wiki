@@ -17,7 +17,7 @@
 
 **General Idea:** Use the Dutch National Flag algorithm, which efficiently sorts the list in a single pass by maintaining three pointers for the low (red), mid (white), and high (blue) regions.
 
-~~~markdown
+```markdown
 1. Initialize three pointers: `low` at the start of the list, `mid` at the start of the list, and `high` at the end of the list.
 2. Iterate through the list with the `mid` pointer:
    1. If `orbs[mid]` is `0` (red):
@@ -30,7 +30,7 @@
        - Decrement `high`.
 3. Continue this process until `mid` is greater than `high`.
 4. The list `orbs` will now be arranged in the order red, white, and blue.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -39,7 +39,7 @@
 
 ## I-mplement
 
-~~~python
+```python
 def arrange_magical_orbs(orbs):
     low, mid, high = 0, 0, len(orbs) - 1
 
@@ -62,4 +62,4 @@ print(orbs1)  # Output: [0, 0, 1, 1, 2, 2]
 orbs2 = [2, 0, 1]
 arrange_magical_orbs(orbs2)
 print(orbs2)  # Output: [0, 1, 2]
-~~~
+```
