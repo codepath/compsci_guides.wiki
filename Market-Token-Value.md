@@ -20,13 +20,13 @@
 
 **General Idea:** Use a stack to manage the nested structure of the token. As you iterate through the string, maintain a running score that accumulates the values based on the structure of the token.
 
-~~~markdown
+```markdown
 1. Initialize an empty stack and a variable `score` set to 0.
 2. Iterate over each character in the `token` string:
    1. If the character is `'('`, push the current `score` onto the stack and reset `score` to 0.
    2. If the character is `')'`, pop the top value from the stack and update `score` to be the sum of the popped value and the maximum of `2 * score` or 1.
 3. After iterating through the string, return the final `score` as the value of the token.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -35,7 +35,7 @@
 
 ## I-mplement
 
-~~~python
+```python
 def token_value(token):
     stack = []
     score = 0
@@ -53,4 +53,4 @@ def token_value(token):
 print(token_value("()"))  # Output: 1
 print(token_value("(())"))  # Output: 2
 print(token_value("()()"))  # Output: 2
-~~~
+```
