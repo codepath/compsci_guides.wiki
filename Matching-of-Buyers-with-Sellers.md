@@ -17,7 +17,7 @@
 
 **General Idea:** Sort both the buyers and sellers lists. Then, use a two-pointer approach to match buyers with sellers in a greedy manner, maximizing the number of transactions.
 
-~~~markdown
+```markdown
 1. Sort the `buyers` list in ascending order.
 2. Sort the `sellers` list in ascending order.
 3. Initialize two pointers `buyer_ptr` and `seller_ptr` to 0 and a counter `matches` to 0.
@@ -26,7 +26,7 @@
    2. If the current buyer's gold is less than the current seller's price, move the `seller_ptr` to the next seller.
 5. Continue this process until one of the lists is fully traversed.
 6. Return the value of `matches` as the result.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -35,7 +35,7 @@
 
 ## I-mplement
 
-~~~python
+```python
 def match_buyers_and_sellers(buyers, sellers):
     buyers.sort()
     sellers.sort()
@@ -61,4 +61,4 @@ print(match_buyers_and_sellers(buyers1, sellers1))  # Output: 2
 buyers2 = [1, 1, 1]
 sellers2 = [10]
 print(match_buyers_and_sellers(buyers2, sellers2))  # Output: 0
-~~~
+```
