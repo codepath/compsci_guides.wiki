@@ -17,7 +17,7 @@
 
 **General Idea:** Track the imbalance between left and right walls as you iterate through the string. When the imbalance exceeds what is currently balanced, you will need to swap walls. The goal is to minimize the imbalance and determine the minimum number of swaps needed.
 
-~~~markdown
+```markdown
 1. Initialize variables `imbalance` and `max_imbalance` to 0.
 2. Iterate through each character in the string `s`:
    1. If the character is a left wall `'['`, decrease the `imbalance` by 1.
@@ -25,7 +25,7 @@
    3. Update `max_imbalance` to the maximum of `max_imbalance` and `imbalance`.
 3. The minimum number of swaps required is given by `(max_imbalance + 1) // 2`.
 4. Return the result.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -34,7 +34,7 @@
 
 ## I-mplement
 
-~~~python
+```python
 def min_swaps(s):
     imbalance = 0
     max_imbalance = 0
@@ -53,4 +53,4 @@ def min_swaps(s):
 print(min_swaps("][]["))  # Output: 1
 print(min_swaps("]]][[["))  # Output: 2
 print(min_swaps("[]"))  # Output: 0
-~~~
+```
