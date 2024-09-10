@@ -17,7 +17,7 @@
 
 **General Idea:** Use a stack to track unmatched walls. As you iterate through the string, ensure that each closing wall `')'` has a corresponding opening wall `'('`. If a closing wall doesn't have a match, remove it. After the first pass, remove any unmatched opening walls `'('`.
 
-~~~markdown
+```markdown
 1. Convert the string `s` into a list to allow modification.
 2. Initialize an empty stack to keep track of unmatched opening walls `'('`.
 3. Iterate through each character in the string:
@@ -27,7 +27,7 @@
        - If the stack is empty (no matching opening wall), remove the current closing wall by setting its position in the list to an empty string.
 4. After the iteration, remove any unmatched opening walls `'('` by setting their positions in the list to an empty string.
 5. Return the modified string after joining the list back into a string.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -36,7 +36,7 @@
 
 ## I-mplement
 
-~~~python
+```python
 def make_balanced_room(s):
     stack = []
     s = list(s)
@@ -59,4 +59,4 @@ def make_balanced_room(s):
 print(make_balanced_room("art(t(d)e)s)ign)"))  # Output: "art(t(d)e)s)ign"
 print(make_balanced_room("d)e(s)ign"))  # Output: "de(s)ign"
 print(make_balanced_room(")("))  # Output: "
-~~~
+```
