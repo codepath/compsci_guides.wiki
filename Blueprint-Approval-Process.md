@@ -17,14 +17,14 @@
 
 **General Idea:** Sort the list of blueprints by complexity and then process each blueprint in that order using a queue to simulate the approval process.
 
-~~~markdown
+```markdown
 1. Sort the list `blueprints` in ascending order based on their complexity levels.
 2. Initialize a queue (using `deque`) and append each sorted blueprint to the queue.
 3. Initialize an empty list `approved` to keep track of the order of approved blueprints.
 4. While the queue is not empty:
    1. Remove the first blueprint from the queue and add it to the `approved` list.
 5. Return the `approved` list, which contains the blueprints in the order they were approved.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -33,7 +33,7 @@
 
 ## I-mplement
 
-~~~python
+```python
 from collections import deque
 
 def blueprint_approval(blueprints):
@@ -50,4 +50,4 @@ def blueprint_approval(blueprints):
 # Example usage
 print(blueprint_approval([3, 5, 2, 1, 4]))  # Output: [1, 2, 3, 4, 5]
 print(blueprint_approval([7, 4, 6, 2, 5]))  # Output: [2, 4, 5, 6, 7]
-~~~
+```
