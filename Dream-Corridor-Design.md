@@ -17,7 +17,7 @@
 
 **General Idea:** Use a two-pointer approach to evaluate all possible pairs of segments from both ends of the list and calculate the area for each pair. Keep track of the maximum area encountered during the process.
 
-~~~markdown
+```markdown
 1. Initialize two pointers: `left` at the beginning of the list and `right` at the end of the list.
 2. Initialize a variable `max_area` to store the maximum area found.
 3. While `left` is less than `right`:
@@ -27,7 +27,7 @@
    4. If the segment at `left` is less than or equal to the segment at `right`, move `left` pointer one step to the right.
    5. Otherwise, move the `right` pointer one step to the left.
 4. Return `max_area` as the maximum possible area.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -36,7 +36,7 @@
 
 ## I-mplement
 
-~~~python
+```python
 def max_corridor_area(segments):
     left, right = 0, len(segments) - 1
     max_area = 0
@@ -56,4 +56,4 @@ def max_corridor_area(segments):
 # Example usage
 print(max_corridor_area([1, 8, 6, 2, 5, 4, 8, 3, 7]))  # Output: 49
 print(max_corridor_area([1, 1]))  # Output: 1
-~~~
+```
