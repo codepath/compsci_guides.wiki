@@ -17,7 +17,7 @@
 
 **General Idea:** Sort the creatures by their magical power, then use a two-pointer approach to pair the lightest and heaviest creatures together. If they can share a boat without exceeding the limit, move both pointers inward; otherwise, the heavier creature must go alone.
 
-~~~markdown
+```markdown
 1. Sort the `creatures` array in ascending order.
 2. Initialize two pointers, `left` at the start of the array and `right` at the end of the array, and a counter `boats` set to 0.
 3. While `left` is less than or equal to `right`:
@@ -25,7 +25,7 @@
    2. Always decrement `right` (the rightmost creature is placed in a boat).
    3. Increment `boats` by 1.
 4. Return the value of `boats` as the result.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -34,7 +34,7 @@
 
 ## I-mplement
 
-~~~python
+```python
 def num_enchanted_boats(creatures, limit):
     # Step 1: Sort the array of creatures' magical powers
     creatures.sort()
@@ -58,4 +58,4 @@ def num_enchanted_boats(creatures, limit):
 print(num_enchanted_boats([1, 2], 3))  # Output: 1
 print(num_enchanted_boats([3, 2, 2, 1], 3))  # Output: 3
 print(num_enchanted_boats([3, 5, 3, 4], 5))  # Output: 4
-~~~
+```
