@@ -17,7 +17,7 @@
 
 **General Idea:** Use a stack to keep track of the indices of the designs in decreasing order of their completion times. For each design, check if there is a later design that takes more time to complete. If there is, calculate the difference in days and update the answer.
 
-~~~markdown
+```markdown
 1. Initialize an array `answer` of the same length as `design_times`, filled with `0`.
 2. Initialize an empty stack to store indices of designs.
 3. Iterate through the `design_times` array:
@@ -27,7 +27,7 @@
        - Store this difference in `answer` at the popped index.
    2. Push the current index onto the stack.
 4. Return the `answer` array.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -36,7 +36,7 @@
 
 ## I-mplement
 
-~~~python
+```python
 def time_to_complete_dream_designs(design_times):
     n = len(design_times)
     answer = [0] * n
@@ -54,4 +54,4 @@ def time_to_complete_dream_designs(design_times):
 print(time_to_complete_dream_designs([3, 4, 5, 2, 1, 6, 7, 3]))  # Output: [1, 1, 3, 2, 1, 1, 0, 0]
 print(time_to_complete_dream_designs([2, 3, 1, 4]))  # Output: [1, 2, 1, 0]
 print(time_to_complete_dream_designs([5, 5, 5, 5]))  # Output: [0, 0, 0, 0]
-~~~
+```
