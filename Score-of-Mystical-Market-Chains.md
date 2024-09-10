@@ -20,7 +20,7 @@
 
 **General Idea:** Use a stack to keep track of the scores as you parse through the string. For every opening bracket, push a 0 onto the stack. For every closing bracket, pop the top value, calculate the score for the balanced substring, and update the stack.
 
-~~~markdown
+```markdown
 1. Initialize a stack with a single element `0` to handle score calculation.
 2. Iterate over each character in the string `chain`:
    1. If the character is an opening bracket `'('`, push `0` onto the stack.
@@ -31,7 +31,7 @@
            - Otherwise, double the popped value and add it to the top value of the stack.
 3. The final result will be the only value left in the stack after processing the entire string.
 4. Return the value from the stack as the total score.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -40,7 +40,7 @@
 
 ## I-mplement
 
-~~~python
+```python
 def score_of_mystical_market_chains(chain):
     stack = [0]  # Initialize the stack with a 0 to handle the score calculation
 
@@ -57,4 +57,4 @@ def score_of_mystical_market_chains(chain):
 print(score_of_mystical_market_chains("()"))  # Output: 1
 print(score_of_mystical_market_chains("(())"))  # Output: 2
 print(score_of_mystical_market_chains("()()"))  # Output: 2
-~~~
+```
