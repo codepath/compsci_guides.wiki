@@ -20,8 +20,8 @@
 ```markdown
 1. Initialize variables `imbalance` and `max_imbalance` to 0.
 2. Iterate through each character in the string `s`:
-   1. If the character is a left wall `'['`, decrease the `imbalance` by 1.
-   2. If the character is a right wall `']'`, increase the `imbalance` by 1.
+   1. If the character is a left wall '[', decrease the `imbalance` by 1.
+   2. If the character is a right wall ']', increase the `imbalance` by 1.
    3. Update `max_imbalance` to the maximum of `max_imbalance` and `imbalance`.
 3. The minimum number of swaps required is given by `(max_imbalance + 1) // 2`.
 4. Return the result.
