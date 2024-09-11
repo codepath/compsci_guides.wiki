@@ -98,10 +98,10 @@ Since the list has only one node, the function returns `None`
 
 ## E-valuate
 
-Evaluate the performance of your algorithm and state any strong/weak or future potential work.
+> Evaluate the performance of your algorithm and state any strong/weak or future potential work.
 
 Assume N represents the number of nodes in the linked list.
 
-Time Complexity: O(N) because we need to traverse the entire list.
+* Time Complexity: O(N) because we need to traverse the entire list.
 
-Space Complexity: O(1) because we only use a fixed amount of space regardless of the input size.
+* Space Complexity: O(1) because we only use a fixed amount of space regardless of the input size.
