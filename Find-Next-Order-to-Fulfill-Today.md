@@ -9,11 +9,6 @@
 ## 1: U-nderstand
 
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
->
-> * Established a set (2-3) of test cases to verify their own solution later.
-> * Established a set (1-2) of edge cases to verify their solution handles complexities.
-> * Have fully understood the problem and have no clarifying questions.
-> * Have you verified any Time/Space Constraints for this problem?
 
 * What should be returned if the `order_tree` is `None`?
   * Return `None` since there are no orders to process.
@@ -132,7 +127,7 @@ def find_next_order(order_tree, order):
             # Check if this is the node we are currently fulfilling
             if node == order:
                 # If it's the last node on the level, return None
-                if i == level_size * 1:
+                if i == level_size - 1:
                     return None
                 else:
                     # The next node in the queue is the next order on the same level
