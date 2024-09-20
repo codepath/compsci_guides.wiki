@@ -9,18 +9,13 @@
 ## 1: U-nderstand
 
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
->
-> * Established a set (2-3) of test cases to verify their own solution later.
-> * Established a set (1-2) of edge cases to verify their solution handles complexities.
-> * Have fully understood the problem and have no clarifying questions.
-> * Have you verified any Time/Space Constraints for this problem?
 
-* What should be returned if the `preferred_deck` is less than all the cabins in the list?
-  * Return `0` since the preferred deck should be inserted at the start.
-* What if the `preferred_deck` is greater than all the cabins in the list?
-  * Return the length of the list since the preferred deck should be inserted at the end.
-* Is the list guaranteed to be sorted?
-  * Yes, the problem states that the list is sorted in ascending order.
+* Q: What should be returned if the `preferred_deck` is less than all the cabins in the list?
+  * A: Return `0` since the preferred deck should be inserted at the start.
+* Q: What if the `preferred_deck` is greater than all the cabins in the list?
+  * A: Return the length of the list since the preferred deck should be inserted at the end.
+* Q: Is the list guaranteed to be sorted?
+  * A: Yes, the problem states that the list is sorted in ascending order.
 
 ```markdown
 HAPPY CASE
@@ -56,12 +51,14 @@ For Binary Search problems with a recursive solution, we can consider the follow
 
 ### Plan
 
+```markdown
 1) **Recursive Binary Search**: Use a helper function that performs binary search to locate the `preferred_deck` or determine where it should be inserted.
 2) **Base Case**: If `left` exceeds `right`, return `left` as the insertion point.
 3) **Midpoint Check**:
    * If `cabins[mid] == preferred_deck`, return `mid`.
    * If `preferred_deck < cabins[mid]`, recursively search the left half.
    * If `preferred_deck > cabins[mid]`, recursively search the right half.
+```
 
 ### Recursive Implementation
 
