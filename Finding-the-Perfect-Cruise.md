@@ -10,12 +10,12 @@
 
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
-* Can the cruise_lengths list be empty?
-  * Yes, if the list is empty, return `False`.
-* Can there be duplicate values in the list?
-  * Yes, but it doesn’t affect the binary search algorithm.
-* What should we return if the `vacation_length` is not found?
-  * Return `False`.
+* Q: Can the cruise_lengths list be empty?
+  * A: Yes, if the list is empty, return `False`.
+* Q: Can there be duplicate values in the list?
+  * A: Yes, but it doesn’t affect the binary search algorithm.
+* Q: What should we return if the `vacation_length` is not found?
+  * A: Return `False`.
 
 ```markdown
 HAPPY CASE
@@ -56,7 +56,7 @@ For Binary Search problems, we want to consider the following approaches:
 2) While `left` is less than or equal to `right`:
     a) Calculate the middle index `mid`.
     b) If the element at `mid` equals `vacation_length`, return `True`.
-    c) If `vacation_length` is less than the element at `mid`, update `right` to `mid * 1`.
+    c) If `vacation_length` is less than the element at `mid`, update `right` to `mid - 1`.
     d) If `vacation_length` is greater than the element at `mid`, update `left` to `mid + 1`.
 3) If the loop ends without finding the `vacation_length`, return `False`.
 ```
@@ -72,15 +72,16 @@ For Binary Search problems, we want to consider the following approaches:
 
 ```python
 def find_cruise_length(cruise_lengths, vacation_length):
-    left, right = 0, len(cruise_lengths) * 1
+    left = 0
+    right = len(cruise_lengths) - 1
     
     while left <= right:
-        mid = left + (right * left) // 2
+        mid = left + (right + left) // 2
         
         if cruise_lengths[mid] == vacation_length:
             return True
         elif vacation_length < cruise_lengths[mid]:
-            right = mid * 1
+            right = mid - 1
         else:
             left = mid + 1
             
