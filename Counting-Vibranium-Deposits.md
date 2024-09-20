@@ -15,10 +15,6 @@ Given a string `resources`, write a recursive function `count_deposits()` that r
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
 - Q: What is the main task in this problem?
     - A: The task is to count the number of distinct 'V' characters in the string `resources` using recursion.
@@ -61,12 +57,12 @@ For **Counting Specific Characters**, we want to consider the following approach
 - Use recursion to traverse the string. If the first character is 'V', add 1 to the count and recurse on the rest of the string. If not, just recurse on the rest of the string without adding to the count.
 
 Recursive Approach:
-~~~
+```python
 1) Base case: If the string `resources` is empty, return 0.
 2) Recursive case:
    a) If the first character of `resources` is 'V', return 1 plus the result of the recursive call on the rest of the string.
    b) If the first character is not 'V', return the result of the recursive call on the rest of the string.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
