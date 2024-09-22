@@ -23,7 +23,7 @@
 - Q: How should the paths be returned?
     - A: The function should return all possible flight paths in any order.
 
-~~~
+```
 HAPPY CASE
 Input: 
 ```python
