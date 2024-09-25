@@ -26,7 +26,7 @@
 ~~~
 HAPPY CASE
 Input: 
-alice = Villager("Alice", "Koala", "guvnor")
+alice = Villager("Alice", "Koala", "Normal", "guvnor")
 alice.add_item("acoustic guitar")
 print(alice.furniture)
 
@@ -38,7 +38,7 @@ The `item_name` is valid, so it is added to the `furniture` attribute of `alice`
 
 EDGE CASE
 Input: 
-alice = Villager("Alice", "Koala", "guvnor")
+alice = Villager("Alice", "Koala", "Normal", "guvnor")
 alice.add_item("nintendo switch")
 print(alice.furniture)
 
