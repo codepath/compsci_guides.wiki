@@ -37,7 +37,7 @@ def num_equiv_species_pairs(species_pairs):
 
     # Normalize each species pair and count its occurrences
     for pair in species_pairs:
-        normalized = list(sorted(pair))
+        normalized = tuple(sorted(pair))
         if normalized in count:
             count[normalized] += 1
         else:
