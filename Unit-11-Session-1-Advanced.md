@@ -4,16 +4,16 @@
 
 #### Problem Set Version 1 (Solutions Only)
 
-1. [[Escape to the Safe Haven]]
-2. [[List All Escape Routes]]
-3. [[Zombie Spread]]
-4. [[Zombie Infested City Regions]]
-5. [[Escape the Infected Zone]]
+1. [[Nearest Zombie]]
+2. [[Defending the Safehouse]]
+3. [[Zombie Infested City Regions]]
+4. [[Escape the Infected Zone]]
+5. [[Decreasing Zombie Path]]
 
 #### Problem Set Version 2 (Solutions Only)
 
-1. [[Number of Protected Towns]]
-2. [[Cyclical Roads in Kingdom]]
-3. [[Escape the Dungeon]]
-4. [[Surveying the Kingdom]]
+1. [[Castle Path]]
+2. [[Walls and Gates]]
+3. [[Surrounded Regions]]
+4. [[Maximum Number of Troops Captured]]
 5. [[Reinforce the Kingdom Walls]]
