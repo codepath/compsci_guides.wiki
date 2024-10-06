@@ -12,8 +12,8 @@
 
 #### Problem Set Version 2 (Solutions Only)
 
-1. [[Castle Path]]
-2. [[Walls and Gates]]
-3. [[Surrounded Regions]]
-4. [[Maximum Number of Troops Captured]]
+1. [[Number of Protected Towns]]
+2. [[Cyclical Roads in Kingdom]]
+3. [[Escape the Dungeon]]
+4. [[Surveying the Kingdom]]
 5. [[Reinforce the Kingdom Walls]]
