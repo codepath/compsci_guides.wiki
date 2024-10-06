@@ -4,11 +4,11 @@
 
 #### Problem Set Version 1 (Solutions Only)
 
-1. [[Escape to the Safe Haven]]
-2. [[List All Escape Routes]]
-3. [[Zombie Spread]]
-4. [[Zombie Infested City Regions]]
-5. [[Escape the Infected Zone]]
+1. [[Nearest Zombie]]
+2. [[Defending the Safehouse]]
+3. [[Zombie Infested City Regions]]
+4. [[Escape the Infected Zone]]
+5. [[Decreasing Zombie Path]]
 
 #### Problem Set Version 2 (Solutions Only)
 
