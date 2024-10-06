@@ -1,6 +1,9 @@
 
 **[[Unit 11 Session 1 Advanced]] (Click for link to problem statements)**
 
+**[[Unit 11 Session 2 Standard]] (Click for link to problem statements)**
+
+
 ## Problem Highlights
 
 * 💡 **Difficulty:** Medium
