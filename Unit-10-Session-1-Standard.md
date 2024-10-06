@@ -4,22 +4,16 @@
 
 #### Problem Set Version 1 (Solutions Only)
 
-1. [[Graphing Flights]]
-2. [[There and Back]]
-3. [[Finding Direct Flights]]
-4. [[Converting Flight Representations]]
-5. [[Find Center of Airport]]
-6. [[Finding All Reachable Destinations]]
-7. [[Finding All Reachable Destinations II]]
-8. [[Find Itinerary]]
+1. [[Seeking Safety]]
+2. [[Escape to the Safe Haven]]
+3. [[List All Escape Routes]]
+4. [[Largest Safe Zone]]
+5. [[Zombie Spread]]
 
 #### Problem Set Version 2 (Solutions Only)
 
-1. [[Hollywood Stars]]
-2. [[The Feeling is Mutual]]
-3. [[Closest Friends]]
-4. [[Network Lookup]]
-5. [[Secret Celebrity]]
-6. [[Casting Call Search]]
-7. [[Casting Call Search II]]
-8. [[Copying Seating Arrangements]]
+1. [[Battle Moves]]
+2. [[Castle Path]]
+3. [[Walls and Gates]]
+4. [[Surrounded Regions]]
+5. [[Maximum Number of Troops Captured]]
