@@ -44,14 +44,14 @@ For **Tree** problems, we want to consider the following approaches:
 
 **General Idea:** Traverse the binary tree using recursion and count the number of nodes that have an odd value.
 
-~~~
-1) If the root is None, return 0.
+```
+1) If the root is `None`, return `0`.
 2) Recursively traverse the left and right subtrees to count the odd splits in each.
 3) Check if the current node's value is odd:
    - If odd, add 1 to the count from left and right subtrees.
    - If even, simply return the sum of counts from left and right subtrees.
 4) Return the final count.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -62,7 +62,7 @@ For **Tree** problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-~~~python
+```python
 class TreeNode():
     def __init__(self, value, left=None, right=None):
         self.val = value
@@ -81,13 +81,13 @@ def count_odd_splits(root):
         return 1 + left_count + right_count
     else:
         return left_count + right_count
-~~~
+```
  
 ## 5: R-eview
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-~~~
+```
 - Example 1:
     - Input: `root = TreeNode(2, TreeNode(3, TreeNode(6), TreeNode(7)), TreeNode(5, None, TreeNode(12)))`
     - Execution: 
@@ -97,14 +97,14 @@ def count_odd_splits(root):
         - The right child `5` is odd, so we count it and move to its child `12`.
         - `12` is even.
     - Output: `3` (nodes with odd splits are 3, 7, and 5)
-~~~
+```
 
-~~~
+```
 - Example 2:
     - Input: `root = None`
     - Execution: Returns 0 immediately.
     - Output: `0`
-~~~
+```
 
 ## 6: E-valuate
 
