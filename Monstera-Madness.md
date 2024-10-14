@@ -44,7 +44,7 @@ For **Tree** problems, we want to consider the following approaches:
 
 **General Idea:** Traverse the binary tree using recursion and count the number of nodes that have an odd value.
 
-```
+```markdown
 1) If the root is `None`, return `0`.
 2) Recursively traverse the left and right subtrees to count the odd splits in each.
 3) Check if the current node's value is odd:
