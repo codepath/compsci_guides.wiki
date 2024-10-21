@@ -95,9 +95,10 @@ Output: ['Dogecoin to the moon!', 'One does not simply walk into Mordor']
 ```
 
 ## 6: E-valuate
+
 Evaluate the performance of your algorithm and state any strong/weak or future potential work.
 
 Let N represent the number of memes in the input list.
 
-Time Complexity: O(N) because we iterate through the input list once to count the memes and then iterate through the dictionary to find the trending memes. Both operations take linear time.
-Space Complexity: O(N) because we store the counts of each meme in a dictionary, which can take up to N space if all memes are unique.
+* Time Complexity: O(N) because we iterate through the input list once to count the memes and then iterate through the dictionary to find the trending memes. Both operations take linear time.
+* Space Complexity: O(N) because we store the counts of each meme in a dictionary, which can take up to N space if all memes are unique.
