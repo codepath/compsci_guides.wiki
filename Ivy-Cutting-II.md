@@ -50,9 +50,7 @@ For Tree Traversal problems, we want to consider the following approaches:
 
 ~~~
 1) If the current node is None, return an empty list.
-2) If the current node has a right child, return a list with the current node's value followed by the result of recursively calling the function on the right child.
-3) If the current node has no right child but has a left child, return a list with the current node's value followed by the result of recursively calling the function on the left child.
-4) If the current node is a leaf node, return a list with the current node's value.
+2) Return a list containing the current node’s value, followed by the result of recursively calling the function on the right child.
 ~~~
 
 **⚠️ Common Mistakes**
@@ -75,15 +73,7 @@ def right_vine(root):
     if root is None:
         return []
     
-    # If there is a right child, continue down the right path
-    if root.right:
-        return [root.val] + right_vine(root.right)
-    # Otherwise, if there is a left child, take that path
-    elif root.left:
-        return [root.val] + right_vine(root.left)
-    # If it's a leaf node, just return its value
-    else:
-        return [root.val]
+    return [root.val] + right_vine(root.right)
 ~~~
  
 ## 5: R-eview
