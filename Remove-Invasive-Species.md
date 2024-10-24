@@ -12,19 +12,15 @@
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
-> - Established a set (2-3) of test cases to verify their own solution later.
-> - Established a set (1-2) of edge cases to verify their solution handles complexities.
-> - Have fully understood the problem and have no clarifying questions.
-> - Have you verified any Time/Space Constraints for this problem?
 
-- What is the structure of the tree?
-    - The tree is a Binary Search Tree (BST) where each node represents a species in the ecosystem, organized alphabetically by name.
-- What operation needs to be performed?
-    - The function needs to remove a specified node from the BST while maintaining BST properties.
-- What should be returned?
-    - The function should return the root of the updated BST after removing the specified species.
+- Q: What is the structure of the tree?
+    - A: The tree is a Binary Search Tree (BST) where each node represents a species in the ecosystem, organized alphabetically by name.
+- Q: What operation needs to be performed?
+    - A: The function needs to remove a specified node from the BST while maintaining BST properties.
+- Q: What should be returned?
+    - A: The function should return the root of the updated BST after removing the specified species.
 
-~~~
+```
 HAPPY CASE
 Input: 
       ecosystem = TreeNode("Dugong", 
@@ -42,7 +38,7 @@ Input:
       name = "Dugong"
 Output: Updated BST with "Dugong" removed and replaced by its inorder successor.
 Explanation: "Dugong" is the root with two children, so it's replaced by the inorder successor "GiantClam".
-~~~
+```
     
 ## 2: M-atch
 
@@ -59,7 +55,7 @@ For **Binary Search Tree (BST)** problems, we want to consider the following app
 
 **General Idea:** Traverse the BST to find the node to remove. Handle the different cases based on the node's children, and update the tree accordingly.
 
-~~~
+```markdown
 1) If the current node (`ecosystem`) is `None`, return `None`.
 2) If `name` is less than the current node's value, recurse on the left subtree.
 3) If `name` is greater than the current node's value, recurse on the right subtree.
@@ -71,7 +67,7 @@ For **Binary Search Tree (BST)** problems, we want to consider the following app
         - Replace the current node's value with the inorder successor's value.
         - Recursively remove the inorder successor from the right subtree.
 5) Return the root of the updated tree.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -82,7 +78,7 @@ For **Binary Search Tree (BST)** problems, we want to consider the following app
 
 > **Implement** the code to solve the algorithm.
 
-~~~python
+```python
 class TreeNode:
     def __init__(self, value, left=None, right=None):
         self.val = value
@@ -115,13 +111,13 @@ def find_min(node):
     while node.left:
         node = node.left
     return node
-~~~
+```
  
 ## 5: R-eview
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-~~~
+```
 - Example 1:
     - Input: 
         `ecosystem = TreeNode("Dugong", TreeNode("BrainCoral", None, TreeNode("Clownfish")), TreeNode("Lionfish", TreeNode("GiantClam"), TreeNode("Seagrass")))`, 
@@ -137,9 +133,9 @@ def find_min(node):
     BrainCoral GiantClam
     Clownfish Seagrass
     ```
-~~~
+```
 
-~~~
+```
 - Example 2:
     - Input: 
         `ecosystem = TreeNode("Dugong", TreeNode("BrainCoral", None, TreeNode("Clownfish")), TreeNode("Lionfish", TreeNode("GiantClam"), TreeNode("Seagrass")))`, 
@@ -154,7 +150,7 @@ def find_min(node):
     BrainCoral Lionfish
     Clownfish Seagrass
     ```
-~~~
+```
 
 ## 6: E-valuate
 
