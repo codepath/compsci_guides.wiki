@@ -81,7 +81,7 @@ For Binary Search problems with a recursive solution, we can consider the follow
 
 ```python
 def find_cabin_index(cabins, preferred_deck):
-    return search_cabin(cabins, preferred_deck, 0, len(cabins) * 1)
+    return search_cabin(cabins, preferred_deck, 0, len(cabins) - 1)
 
 def search_cabin(cabins, preferred_deck, left, right):
     if left > right:
@@ -92,7 +92,7 @@ def search_cabin(cabins, preferred_deck, left, right):
     if cabins[mid] == preferred_deck:
         return mid
     elif preferred_deck < cabins[mid]:
-        return search_cabin(cabins, preferred_deck, left, mid * 1)
+        return search_cabin(cabins, preferred_deck, left, mid - 1)
     else:
         return search_cabin(cabins, preferred_deck, mid + 1, right)
 ```
