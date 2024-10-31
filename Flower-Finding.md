@@ -25,12 +25,12 @@
 
 ~~~
 HAPPY CASE
-Input: ["Rose", "Lilac", "Tulip", "Daisy", "Lily", "Violet"], "Lilac"
+Input: ["Rose", "Lilac", "Tulip", "Daisy", "Lily", None, "Violet"], "Lilac"
 Output: True
 Explanation: "Lilac" exists in the tree as a node.
 
 EDGE CASE
-Input: ["Rose", "Lilac", "Tulip", "Daisy", "Lily", "Violet"], "Sunflower"
+Input: ["Rose", "Lilac", "Tulip", "Daisy", "Lily", None, "Violet"], "Sunflower"
 Output: False
 Explanation: "Sunflower" does not exist in the tree, so the output is `False`.
 ~~~
