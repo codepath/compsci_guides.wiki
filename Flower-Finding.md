@@ -25,12 +25,12 @@
 
 ~~~
 HAPPY CASE
-Input: ["Rose", "Lily", "Tulip", "Daisy", "Lilac", "Violet"], "Lilac"
+Input: ["Rose", "Lilac", "Tulip", "Daisy", "Lily", "Violet"], "Lilac"
 Output: True
 Explanation: "Lilac" exists in the tree as a node.
 
 EDGE CASE
-Input: ["Rose", "Lily", "Tulip", "Daisy", "Lilac", "Violet"], "Sunflower"
+Input: ["Rose", "Lilac", "Tulip", "Daisy", "Lily", "Violet"], "Sunflower"
 Output: False
 Explanation: "Sunflower" does not exist in the tree, so the output is `False`.
 ~~~
@@ -93,17 +93,17 @@ def find_flower(inventory, name):
 
 ~~~
 - Example 1:
-    - Input: `garden = TreeNode("Rose", TreeNode("Lily", TreeNode("Daisy"), TreeNode("Lilac")), TreeNode("Tulip", None, TreeNode("Violet")))`, `name = "Lilac"`
+    - Input: `garden = TreeNode("Rose", TreeNode("Lilac", TreeNode("Daisy"), TreeNode("Lily")), TreeNode("Tulip", None, TreeNode("Violet")))`, `name = "Lilac"`
     - Execution: 
         - Start at "Rose", "Lilac" < "Rose", move to the left child "Lily".
-        - "Lilac" > "Lily", move to the right child "Lilac".
+        - "Lilac" < "Lily", move to the right child "Lilac".
         - Found "Lilac", return `True`.
     - Output: `True`
 ~~~
 
 ~~~
 - Example 2:
-    - Input: `garden = TreeNode("Rose", TreeNode("Lily", TreeNode("Daisy"), TreeNode("Lilac")), TreeNode("Tulip", None, TreeNode("Violet")))`, `name = "Sunflower"`
+    - Input: `garden = TreeNode("Rose", TreeNode("Lilac", TreeNode("Daisy"), TreeNode("Lily")), TreeNode("Tulip", None, TreeNode("Violet")))`, `name = "Sunflower"`
     - Execution: 
         - Start at "Rose", "Sunflower" > "Rose", move to the right child "Tulip".
         - "Sunflower" > "Tulip", move to the right child "Violet".
