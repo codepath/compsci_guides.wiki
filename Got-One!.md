@@ -12,20 +12,12 @@
 > - Established a set (2-3) of test cases to verify their own solution later.
 > - Established a set (1-2) of edge cases to verify their solution handles complexities.
 > - Have fully understood the problem and have no clarifying questions.
-> - Ha5: R-eview
-Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 Initial list: "Carp" -> "Dace" -> "Cherry Salmon"
 After catching "Carp": "Dace" -> "Cherry Salmon"
 When the list is empty: "Aw! Better luck next time!" and returns None
-6: E-valuate
-Evaluate the performance of your algorithm and state any strong/weak or future potential work.
 
 Assume N represents the number of nodes in the linked list.
-
-Time Complexity: O(1) because the operation is done in constant time.
-Space Complexity: O(1) because we are using a fixed amount of additional space.
-ve you verified any Time/Space Constraints for this problem?
 
 - What should the function do if the linked list is empty?
     - Print "Aw! Better luck next time!" and return `None`.
