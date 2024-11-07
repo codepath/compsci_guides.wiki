@@ -11,7 +11,7 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Q: What should the function return if the list `words` is empty?
-  - A: The function should return an empty string `"`.
+  - A: The function should return an empty string `""`.
 - Q: How does the function handle the elements in the list?
   - A: The function iterates through the list and concatenates each string element to form the final result.
 
@@ -33,7 +33,7 @@ Output: "
 
 **General Idea:**  Define the function to iterate through the list and concatenate each string.
 
-```
+```markdown
 1. Define the function `concatenate(words)`.
 2. Initialize an empty string `concatenated` to store the result.
 3. Iterate through each word in `words`:
@@ -49,7 +49,7 @@ Output: "
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def concatenate(words):
     concatenated = "  # Initialize an empty string to store the result
     
