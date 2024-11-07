@@ -9,11 +9,6 @@
 ## 1: U-nderstand
 
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
->
-> * Established a set (2-3) of test cases to verify their own solution later.
-> * Established a set (1-2) of edge cases to verify their solution handles complexities.
-> * Have fully understood the problem and have no clarifying questions.
-> * Have you verified any Time/Space Constraints for this problem?
 
 * What should be returned if the `inventory` tree is `None`?
   * Return `False` since there are no baked goods to fulfill the order.
@@ -74,7 +69,7 @@ For problems involving finding a root-to-leaf path that sums to a given value in
    * If `inventory` is `None`, return `False`.
    * If the current node is a leaf and its value equals `order_size`, return `True`.
 
-2) Subtract the current node's value from `order_size` (`remaining_order = order_size * inventory.val`).
+2) Subtract the current node's value from `order_size` (`remaining_order = order_size - inventory.val`).
 
 3) Recursively check the left and right subtrees:
    * Return `True` if either subtree can fulfill the remaining order size.
@@ -102,7 +97,7 @@ def can_fulfill_order(inventory, order_size):
         return inventory.val == order_size
     
     # Recur on the left and right subtrees
-    remaining_order = order_size * inventory.val
+    remaining_order = order_size - inventory.val
     return (can_fulfill_order(inventory.left, remaining_order) or
             can_fulfill_order(inventory.right, remaining_order))
 ```
