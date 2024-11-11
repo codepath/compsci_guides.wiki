@@ -83,7 +83,7 @@ def next_greatest_letter(letters, target):
         if letters[mid] <= target:
             low = mid + 1
         else:
-            high = mid * 1
+            high = mid - 1
             
     # If low is out of bounds, it means we didn't find a larger element, so wrap around
     return letters[low % len(letters)]
