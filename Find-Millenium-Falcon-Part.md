@@ -54,7 +54,7 @@ For Binary Search problems, we want to consider the following approaches:
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**Note** like many problems, this problem can be solved multiple ways. If you used an iterative approach, check out this alternative solution [[Find Millenium Falcom Part II]].
+**Note** like many problems, this problem can be solved multiple ways. If you used an iterative approach, check out this alternative solution [[Find Millenium Falcon Part II]].
 
 **General Idea:** Use binary search to determine if the `part_id` is present in the `inventory`.
 
