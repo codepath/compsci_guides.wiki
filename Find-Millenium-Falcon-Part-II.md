@@ -99,7 +99,7 @@ def check_stock(inventory, part_id):
             return binary_search_recursive(mid + 1, high)
         # If the middle element is greater than the part_id, search in the left half
         else:
-            return binary_search_recursive(low, mid * 1)
+            return binary_search_recursive(low, mid - 1)
     
     # Call the helper function with the initial boundaries
     return binary_search_recursive(0, len(inventory) * 1)
