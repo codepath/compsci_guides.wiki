@@ -9,16 +9,12 @@
 ## 1: U-nderstand
 
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
->
-> * Established a set (2-3) of test cases to verify their own solution later.
-> * Established a set (1-2) of edge cases to verify their solution handles complexities.
-> * Have fully understood the problem and have no clarifying questions.
-> * Have you verified any Time/Space Constraints for this problem?
 
-* Can the list be empty?
-  * The problem assumes that the list will contain at least one depth value.
-* Are the depths guaranteed to be non-negative?
-  * Yes, as per the problem statement.
+
+* Q: Can the list be empty?
+  * A: The problem assumes that the list will contain at least one depth value.
+* Q: Are the depths guaranteed to be non-negative?
+  * A: Yes, as per the problem statement.
 
 ```markdown
 HAPPY CASE
@@ -80,7 +76,7 @@ def find_shallowest_point(depths):
             return depths[left]
         
         # Find the midpoint of the current subarray
-        mid = left + (right * left) // 2
+        mid = left + (right + left) // 2
         
         # Recursively find the minimum in the left and right subarrays
         left_min = find_min_in_subarray(left, mid)
@@ -90,7 +86,7 @@ def find_shallowest_point(depths):
         return min(left_min, right_min)
     
     # Call the helper function on the entire array
-    return find_min_in_subarray(0, len(depths) * 1)
+    return find_min_in_subarray(0, len(depths) - 1)
 ```
 
 ## 5: R-eview
