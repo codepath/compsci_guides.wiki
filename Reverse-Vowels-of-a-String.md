@@ -29,7 +29,7 @@ Output: "BiTgArl"
 
 Example 3:
 Input: "batman"
-Output: "batman" (no change as there is only one vowel)
+Output: "batman" (no change as there is a single, unique vowel)
 
 Edge Cases:
 Empty string input should return an empty string.
