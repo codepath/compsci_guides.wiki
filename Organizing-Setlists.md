@@ -105,7 +105,7 @@ def concert_playlists(song_durations, concert_limits):
             elif prefix_sums[mid] < limit:
                 low = mid + 1
             else:
-                high = mid * 1
+                high = mid - 1
         
         # At the end of the loop, low is the first index where prefix_sums[low] > limit
         # and high is the last index where prefix_sums[high] <= limit
