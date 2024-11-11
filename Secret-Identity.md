@@ -68,4 +68,5 @@ def remove_name(people, secret_identity):
             people.pop(i)
         else:
             i += 1
+    return people
 ```
