@@ -9,18 +9,13 @@
 ## 1: U-nderstand
 
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
->
-> * Established a set (2-3) of test cases to verify their own solution later.
-> * Established a set (1-2) of edge cases to verify their solution handles complexities.
-> * Have fully understood the problem and have no clarifying questions.
-> * Have you verified any Time/Space Constraints for this problem?
 
-* What should be returned if the `treasure` is not found in the matrix?
-  * Return `(-1, -1)` since the treasure is not in the matrix.
-* Are the room numbers unique in the matrix?
-  * Yes, the problem assumes that all room numbers are unique.
-* Is the matrix always sorted row-wise and column-wise?
-  * Yes, both rows and columns are sorted in ascending order.
+* Q: What should be returned if the `treasure` is not found in the matrix?
+  * A: Return `(-1, -1)` since the treasure is not in the matrix.
+* Q: Are the room numbers unique in the matrix?
+  * A: Yes, the problem assumes that all room numbers are unique.
+* Q: Is the matrix always sorted row-wise and column-wise?
+  * A: Yes, both rows and columns are sorted in ascending order.
 
 ```markdown
 HAPPY CASE
@@ -84,7 +79,7 @@ For problems involving searching in a sorted matrix, we can consider the followi
 
 ```markdown
 1) Check if the matrix is empty. If true, return (-1, -1).
-2) Initialize `row` to 0 and `col` to `len(matrix[0]) * 1`.
+2) Initialize `row` to 0 and `col` to `len(matrix[0]) - 1`.
 3) While `row` is within bounds and `col` is non-negative:
     a) If `matrix[row][col] == treasure`, return `(row, col)`.
     b) If `matrix[row][col] > treasure`, decrement `col`.
@@ -105,7 +100,7 @@ def find_treasure(matrix, treasure):
     cols = len(matrix[0])
     
     row = 0
-    col = cols * 1
+    col = cols - 1
     
     # Start from the top-right corner
     while row < rows and col >= 0:
