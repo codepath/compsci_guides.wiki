@@ -69,10 +69,10 @@ For Binary Search problems with a recursive solution, we can consider the follow
     a) If `left > right`, return `left` (insertion point).
     b) Calculate the midpoint `mid`.
     c) If `cabins[mid] == preferred_deck`, return `mid`.
-    d) If `preferred_deck < cabins[mid]`, return `search_cabin(cabins, preferred_deck, left, mid * 1)`.
+    d) If `preferred_deck < cabins[mid]`, return `search_cabin(cabins, preferred_deck, left, mid - 1)`.
     e) If `preferred_deck > cabins[mid]`, return `search_cabin(cabins, preferred_deck, mid + 1, right)`.
 
-2) The main function `find_cabin_index(cabins, preferred_deck)` will return `search_cabin(cabins, preferred_deck, 0, len(cabins) * 1)`.
+2) The main function `find_cabin_index(cabins, preferred_deck)` will return `search_cabin(cabins, preferred_deck, 0, len(cabins) - 1)`.
 ```
 
 ## 4: I-mplement
@@ -87,7 +87,7 @@ def search_cabin(cabins, preferred_deck, left, right):
     if left > right:
         return left
     
-    mid = left + (right * left) // 2
+    mid = left + (right + left) // 2
     
     if cabins[mid] == preferred_deck:
         return mid
