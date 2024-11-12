@@ -60,7 +60,7 @@ For **Linked List** problems, we want to consider the following approaches:
 ```python
 class Node:
     def __init__(self, value, next=None):
-        self.value = value
+        self.song = song
         self.next = next
 
 node3 = SongNode("Telephone")
