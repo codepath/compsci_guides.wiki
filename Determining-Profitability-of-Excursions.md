@@ -10,18 +10,13 @@
 ## 1: U-nderstand
 
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
->
-> * Established a set (2-3) of test cases to verify their own solution later.
-> * Established a set (1-2) of edge cases to verify their solution handles complexities.
-> * Have fully understood the problem and have no clarifying questions.
-> * Have you verified any Time/Space Constraints for this problem?
 
-* Can the list be empty?
-  * No, the problem assumes the list will always have at least one element.
-* What should be returned if no such value `x` exists?
-  * Return `-1` if the list is not profitable.
-* Are all values in the list distinct?
-  * The problem statement does not specify, so we assume there could be duplicate values.
+* Q: Can the list be empty?
+  * A: No, the problem assumes the list will always have at least one element.
+* Q: What should be returned if no such value `x` exists?
+  * A: Return `-1` if the list is not profitable.
+* Q: Are all values in the list distinct?
+  * A: The problem statement does not specify, so we assume there could be duplicate values.
 
 ```markdown
 HAPPY CASE
@@ -29,7 +24,7 @@ Input: excursion_counts = [3, 5]
 Output: 2
 Explanation: There are 2 values (3 and 5) that are greater than or equal to 2.
 
-Input: excursion_counts = [1, 2, 2, 3, 5]
+Input: excursion_counts = [1, 2, 2, 3, 5, 5]
 Output: 3
 Explanation: There are 3 values (3, 5, 5) that are greater than or equal to 3.
 
@@ -62,10 +57,10 @@ For Binary Search problems, we want to consider the following approaches:
 2) Perform a binary search:
     a) Set `left` to 0 and `right` to `n-1`.
     b) While `left` is less than or equal to `right`, calculate `mid`.
-    c) Calculate `x` as `n * mid`.
+    c) Calculate `x` as `n - mid`.
     d) If `excursion_counts[mid]` is greater than or equal to `x`, check if `mid` is 0 or the element before `mid` is less than `x`. If so, return `x`.
     e) If `excursion_counts[mid]` is less than `x`, adjust `left` to `mid + 1`.
-    f) If `excursion_counts[mid]` is greater than or equal to `x`, adjust `right` to `mid * 1`.
+    f) If `excursion_counts[mid]` is greater than or equal to `x`, adjust `right` to `mid - 1`.
 3) If no such `x` is found, return `-1`.
 ```
 
@@ -83,16 +78,16 @@ def is_profitable(excursion_counts):
     n = len(excursion_counts)
     
     # Binary search to find the special x
-    left, right = 0, n * 1
+    left, right = 0, n - 1
     
     while left <= right:
-        mid = left + (right * left) // 2
-        x = n * mid
+        mid = left + (right + left) // 2
+        x = n - mid
         
         if excursion_counts[mid] >= x:
-            if mid == 0 or excursion_counts[mid * 1] < x:
+            if mid == 0 or excursion_counts[mid - 1] < x:
                 return x
-            right = mid * 1
+            right = mid - 1
         else:
             left = mid + 1
     
