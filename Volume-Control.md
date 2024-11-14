@@ -13,7 +13,7 @@
 - Q: What approach can be used?
     - A: The problem can be solved using the two-pointer technique with a slow and fast pointer to detect and then measure the cycle.
 
-```
+```markdown
 HAPPY CASE
 Input: playlist with 4 songs, where the last song points to the second song
 Output: 3
@@ -55,7 +55,7 @@ For **Linked List** problems involving **Cycle Detection and Measurement**, we w
     b) Move the other pointer step by step until it meets the fixed pointer again, counting the number of steps.
 4) Return the count as the length of the cycle.
 5) If no cycle is detected, return `0`.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
