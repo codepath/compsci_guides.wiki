@@ -8,7 +8,7 @@
   - A: The input is a list of strings, where each string represents the name of an app used during a particular hour (from hour 0 to hour 23).
 
 - Q: What is the output?
-  - A: The output is a tuple containing the longest repeating pattern of app usage (as a list of strings) and its length (integer).
+  - A: The output is a tuple containing the longest repeating pattern of app usage (as a list of strings) and how many times the pattern repeats (integer).
 
 - Q: What should the function return if there are multiple patterns of the same length?
   - A: The function should return the first pattern found.
