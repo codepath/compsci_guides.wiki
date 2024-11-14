@@ -10,7 +10,7 @@
 - Q: What is the output?
   - A: The output is a tuple containing the longest repeating pattern of app usage (as a list of strings) and how many times the pattern repeats (integer).
 
-- Q: What should the function return if there are multiple patterns of the same length?
+- Q: What should the function return if there are multiple patterns with the same number of repeats?
   - A: The function should return the first pattern found.
 
 - Q: Are there any constraints on the input, such as the length of the list?
