@@ -1,6 +1,6 @@
 *[[TIP102 Unit 7 Session 1 Standard]] (Click for link to problem statements)*
 
-## Problem 4: Merging Missions
+## Problem 8: Merging Missions
 
 The Avengers are planning multiple missions, and each mission has a priority level represented as a node in a linked list. You are given the heads of two sorted linked lists, `mission1` and `mission2`, where each node represents a mission with its priority level.
 
