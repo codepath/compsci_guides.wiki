@@ -25,16 +25,14 @@ Explanation: The next greater nodes are:
 - 5 -> None (0)
 
 HAPPY CASE
-Input: contestant_scores2 = Node(2, Node(1, Node(3, Node(5, Node(6, Node(4, Node(7)))))))
-Output: [3, 3, 5, 6, 7, 7, 0]
+Input: contestant_scores2 = Node(2, Node(7, Node(4, Node(3, Node(5)))))
+Output: [7, 0, 5, 5, 0]
 Explanation: The next greater nodes are:
-- 2 -> 3
-- 1 -> 3
-- 3 -> 5
-- 5 -> 6
-- 6 -> 7
-- 4 -> 7
+- 2 -> 7
 - 7 -> None (0)
+- 4 -> 5
+- 3 -> 5
+- 5 -> None (0)
 
 EDGE CASE
 Input: contestant_scores = Node(5)
