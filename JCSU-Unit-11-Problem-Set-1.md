@@ -5,7 +5,7 @@
 #### Problem Set Version 1 (Solutions Only)
 
 1. [[Grafting Apples]]
-2. [[Calculating Yields]]
+2. [[Calculating Yield]]
 3. [[Ivy Cutting]]
 4. [[Ivy Cutting II]]
 5. [[Count the Tree Leaves]]
