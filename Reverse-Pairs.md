@@ -1,4 +1,4 @@
-**[[JCSU Unit 1 Problem Set 2]] (Click for link to problem statements)**
+*[[JCSU Unit 1 Problem Set 2]] (Click for link to problem statements)*
 
 ## Problem Highlights
 
