@@ -37,9 +37,9 @@ Explanation:
 
 EDGE CASE
 Input: 
-    matrix = [[1]]
+    matrix = [ [1] ]
 Output: 
-    [[1]]
+    [ [1] ]
 Explanation:
     A 1x1 matrix remains unchanged.
 
@@ -110,9 +110,9 @@ Example 1:
     ]
 
 Example 2:
-- Input: matrix = [[1]]
-- Expected Output: [[1]]
-- Observed Output: [[1]]
+- Input: matrix = [ [1] ]
+- Expected Output: [ [1] ]
+- Observed Output: [ [1] ]
 
 Example 3:
 - Input: matrix = []
