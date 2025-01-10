@@ -21,7 +21,7 @@
 
 HAPPY CASE
 Input: 
-    nested_list = [[1, 2], [3, 4], [5, 6]]
+    nested_list = [ [1, 2], [3, 4], [5, 6] ]
 Output: 
     [1, 2, 3, 4, 5, 6]
 Explanation:
@@ -77,7 +77,7 @@ def flatten_list(nested_list):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 Example 1:
-- Input: nested_list = [[1, 2], [3, 4], [5, 6]]
+- Input: nested_list = [ [1, 2], [3, 4], [5, 6] ]
 - Expected Output: [1, 2, 3, 4, 5, 6]
 - Observed Output: [1, 2, 3, 4, 5, 6]
 
