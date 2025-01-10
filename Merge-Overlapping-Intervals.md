@@ -21,9 +21,9 @@
 
 HAPPY CASE
 Input: 
-    intervals = [[1, 3], [2, 4], [5, 7], [6, 8]]
+    intervals = [ [1, 3], [2, 4], [5, 7], [6, 8] ]
 Output: 
-    [[1, 4], [5, 8]]
+    [ [1, 4], [5, 8] ]
 Explanation:
     The intervals [1, 3] and [2, 4] overlap and are merged into [1, 4].
     The intervals [5, 7] and [6, 8] overlap and are merged into [5, 8].
@@ -38,9 +38,9 @@ Explanation:
 
 EDGE CASE
 Input: 
-    intervals = [[1, 2], [2, 3]]
+    intervals = [ [1, 2], [2, 3] ]
 Output: 
-    [[1, 3]]
+    [ [1, 3] ]
 Explanation:
     The intervals [1, 2] and [2, 3] are contiguous and merged into [1, 3].
 
