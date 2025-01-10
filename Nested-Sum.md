@@ -77,7 +77,7 @@ def nested_sum(nums):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 Example 1:
-- Input: nums = [[1, 2, 3], [4, 5], [6]]
+- Input: nums = [ [1, 2, 3], [4, 5], [6] ]
 - Expected Output: 21
 - Observed Output: 21
 
