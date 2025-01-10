@@ -1,4 +1,3 @@
-```markdown
 **[[JCSU Unit 1 Problem Set 2]] (Click for link to problem statements)**
 
 ## Problem Highlights
@@ -96,4 +95,3 @@ Assume n is half the size of the input list.
 
 * **Time Complexity**: O(n) because we traverse half the elements of the list.
 * **Space Complexity**: O(n) because we construct a new result list.
-```
