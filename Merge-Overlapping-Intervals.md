@@ -103,14 +103,14 @@ def merge_intervals(intervals):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 Example 1:
-- Input: intervals = [[1, 3], [2, 4], [5, 7], [6, 8]]
-- Expected Output: [[1, 4], [5, 8]]
-- Observed Output: [[1, 4], [5, 8]]
+- Input: intervals = [ [1, 3], [2, 4], [5, 7], [6, 8] ]
+- Expected Output: [ [1, 4], [5, 8] ]
+- Observed Output: [ [1, 4], [5, 8] ]
 
 Example 2:
-- Input: intervals = [[1, 2], [2, 3]]
-- Expected Output: [[1, 3]]
-- Observed Output: [[1, 3]]
+- Input: intervals = [ [1, 2], [2, 3] ]
+- Expected Output: [ [1, 3] ]
+- Observed Output: [ [1, 3] ]
 
 Example 3:
 - Input: intervals = []
