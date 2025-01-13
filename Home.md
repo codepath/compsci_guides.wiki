@@ -9,7 +9,7 @@ Welcome to the fundamental CodePath Computer Science guides on data structures, 
  * [[UMPIRE Problem Solutions]]
  * [[TIP101 Breakout Problem Solutions]]
  * [[TIP102 Breakout Problem Solutions]]
- * [[JCSU Breakout Problem Solutions]]
+ * [[DSA for TIP Breakout Problem Solutions]]
 <!--- TODO: add this * [[Identifying Problems]]-->
 
 ## Data Structures
