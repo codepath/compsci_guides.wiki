@@ -1,4 +1,4 @@
-*Part of [[JCSU Unit 14]]*
+*Part of [[DSA for TIP Unit 14]]*
 
 ### [🔗 Problem Statements](https://courses.codepath.org/courses/tip102/unit/14#!problem_sets)
 
