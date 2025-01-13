@@ -2,4 +2,4 @@
 
 ### [[DSA for TIP Unit 1 Problem Set 1]]
 
-### [[JCSU Unit 1 Problem Set 2]]
+### [[DSA for TIP Unit 1 Problem Set 2]]
