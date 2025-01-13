@@ -1,6 +1,6 @@
-### [[JCSU Unit 1]]
+### [[DSA for TIP Unit 1]]
 
-### [[JCSU Unit 2]]
+### [[DSA for TIP Unit 2]]
 
 ### [[JCSU Unit 3]]
 
