@@ -1,4 +1,4 @@
-*Part of [[DSA for TIP Breakout Problem Solutions]]*
+*Part of [[JCSU Breakout Problem Solutions]]*
 
 ### [[DSA for TIP Unit 2 Problem Set 1]]
 
