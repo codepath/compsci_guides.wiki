@@ -10,7 +10,7 @@
 4. [[Concatenate]]
 5. [[Squared]]
 6. [[NaNaNa Batman!]]
-7. [[Find the Villian]]
+7. [[Find the Villain]]
 8. [[Up and Down]]
 9. [[Running Sum]]
 10. [[Reverse Pairs]]
