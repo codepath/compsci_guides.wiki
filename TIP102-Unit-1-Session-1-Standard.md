@@ -26,7 +26,7 @@
 5. [[Concatenate]]
 6. [[Squared]]
 7. [[NaNaNa Batman!]]
-8. [[Find the Villian]]
+8. [[Find the Villain]]
 9. [[Odd]]
 10. [[Up and Down]]
 11. [[Running Sum]]
