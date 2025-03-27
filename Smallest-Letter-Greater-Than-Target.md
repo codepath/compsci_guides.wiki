@@ -57,7 +57,7 @@ For Binary Search problems, we want to consider the following approaches:
 **Pseudocode:**
 
 ```markdown
-1) Initialize `low` to 0 and `high` to `len(letters) * 1`.
+1) Initialize `low` to 0 and `high` to `len(letters)`.
 2) While `low` is less than or equal to `high`:
     a) Calculate the midpoint `mid`.
     b) If `letters[mid]` is less than or equal to `target`, move `low` to `mid + 1`.
@@ -76,7 +76,7 @@ For Binary Search problems, we want to consider the following approaches:
 
 ```python
 def next_greatest_letter(letters, target):
-    low, high = 0, len(letters) * 1
+    low, high = 0, len(letters)
     
     while low <= high:
         mid = (low + high) // 2
