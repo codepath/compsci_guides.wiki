@@ -56,8 +56,9 @@ For **Counting Nested Structures**, we want to consider the following approaches
 
 Recursive Approach:
 ~~~
-1) Base case: If the sandwich is empty, return 0.
-2) Recursive case: Return 1 (for the current layer) plus the result of the recursive call on the nested list `sandwich[1:]`.
+1) Base case (1): If the sandwich is empty, return 0.
+2) Base case (2): If the sandwich only has one element, return 1.
+3) Recursive case: Return 1 (for the current layer) plus the result of the recursive call on the nested list `sandwich[1]`.
 ~~~
 
 **⚠️ Common Mistakes**
@@ -70,10 +71,12 @@ Recursive Approach:
 > **Implement** the code to solve the algorithm.
 
 ```python
-def count_layers(sandwich):
+def count_layers(sandwich):   
     if not sandwich:  # Base case: if the sandwich is empty
         return 0
-    return 1 + count_layers(sandwich[1:])
+    if len(sandwich) == 1:  # Base case: sandwich only has one element
+        return 1
+    return 1 + count_layers(sandwich[1])
 ```
  
 ## 5: R-eview

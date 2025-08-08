@@ -42,18 +42,26 @@ def build_skyscrapers(floors):
     skyscrapers = 0
 
     for floor in floors:
-        if not stack or stack[-1] >= floor:
-            skyscrapers += 1
+        # Stack is empty, start a new skyscraper
+        if not stack:
             stack.append(floor)
-        else:
+            skyscrapers += 1
+        
+        # Build on top of the same skyscraper when top of stack >= floor
+        # Do not increment skyscraper in this case
+        elif stack[-1] >= floor:
+            stack.append(floor)
+        
+        # Pop floors and start new sky scraper when top of stack < floor
+        elif stack[-1] < floor:
             while stack and stack[-1] < floor:
                 stack.pop()
-            stack.append(floor)
-
+            stack.append(floor) # begin new skyscraper
+            skyscrapers += 1
     return skyscrapers
 
 # Example usage
 print(build_skyscrapers([10, 5, 8, 3, 7, 2, 9]))  # Output: 4
 print(build_skyscrapers([7, 3, 7, 3, 5, 1, 6]))  # Output: 4
-print(build_skyscrapers([8, 6, 4, 7, 5, 3, 2]))  # Output: 6
+print(build_skyscrapers([8, 6, 4, 7, 5, 3, 2]))  # Output: 2
 ```
