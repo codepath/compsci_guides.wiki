@@ -1,7 +1,7 @@
 *[[Unit 1 Session 1]] (Click for link to problem statements)*
 
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Will the input always be an integer?
@@ -28,12 +28,12 @@
 
 ```python
 def what_time_is_it(hour):
-	if hour == 2:
-		return "taco time"
-	elif hour == 12:
-		return "peanut butter jelly time"
-	else:
-		return "nap time"
+  if hour == 2:
+    return "taco time 🌮"
+  elif hour == 12:
+    return "peanut butter jelly time 🥪"
+  else:
+    return "nap time 😴"
 
 time = what_time_is_it(2)
 print(time)
