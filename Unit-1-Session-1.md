@@ -5,8 +5,8 @@
 #### Problem Set Version 1 (Solutions Only)
 
 1. [[Hello World!]]
-2. [[Lunch Menu]]
-3. [[Today's Mood]]
+2. [[Today's Mood]]
+3. [[Lunch Menu]]
 4. [[Sum of Two Integers]]
 5. [[Product of Two Integers]]
 6. [[Classify Age]]
