@@ -11,11 +11,12 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Use the sum function to calculate a sum, save it to a variable, then print that to the console.
+**General Idea:** Use the sum function to calculate a sum, save it to a variable. Then call the sum function again using the originally calculated sum as arguments `a` and `b`. Print the final result to the console.
 
 ## I-mplement
 
 ```python
 summed = sum(13, 27)
-print(summed * 2) # Output: 80
+result = sum(summed, summed)
+print(result) # Output: 80
 ```
