@@ -5,7 +5,7 @@
 #### Problem Set Version 1
 
 1. [[Print List]]
-2. [[Print Doubled List]]
+2. [[Print Doubled List Items]]
 3. [[Return Doubled List]]
 4. [[Flip Signs]]
 5. [[Max Difference]]
