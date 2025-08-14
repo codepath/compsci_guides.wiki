@@ -4,7 +4,7 @@
 
 #### Problem Set Version 1
 
-1. [[Subsequence]]
+1. [[All In]]
 2. [[Create a Dictionary]]
 3. [[Print Pair]]
 4. [[Keys versus Values]]
