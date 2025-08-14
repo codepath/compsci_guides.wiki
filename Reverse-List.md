@@ -15,9 +15,12 @@
 2) Loop through each value in the original list
   a) Add each value to the BEGINNING of the new list
 3) Return the new list
+
+**Alternative Idea:** Use string slicing syntax. 
+
 ```
 
-**⚠️ Common Mistakes**
+### ⚠️ Common Mistakes
 
 - To visualize this strategy, it might help to try drawing out an example.
   - You've most likely reversed a "list" using this strategy in real life.  For example, have you ever had to reverse the order of a stack of papers?  How did you do it?
@@ -30,4 +33,11 @@ def reverse_list(numbers):
     for number in numbers:
         reversed_list.insert(0, number)
     return reversed_list
+```
+
+*Alternative Solution*
+
+```python
+def reverse_list(numbers):
+    return numbers[::-1]
 ```
