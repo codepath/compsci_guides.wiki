@@ -1,7 +1,7 @@
 *[[Unit 1 Session 2]] (Click for link to problem statements)*
 
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Are all elements in the list positive integers?
@@ -23,7 +23,7 @@
 3) Return the result list
 ```
 
-**⚠️ Common Mistakes**
+### ⚠️ Common Mistakes
 
 - A number is even when it is evenly divisible by two.  How can we check that in python?
 
@@ -31,9 +31,9 @@
 
 ```python
 def get_evens(lst):
-	evens = []
-	for num in lst:
-		if num % 2 == 0:
-			evens.append(lst)
-	return evens
+    evens = []
+        for num in lst:
+            if num % 2 == 0:
+                evens.append(num)
+    return evens
 ```
