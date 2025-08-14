@@ -31,7 +31,7 @@
 ## I-mplement
 
 ```python
-def report_card(report_card):
+def calculate_gpa(report_card):
   # Mapping of letter grades to grade points
   grade_points = {"A": 4, "B": 3, "C": 2, "D": 1, "F": 0}
   
