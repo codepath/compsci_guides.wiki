@@ -15,8 +15,9 @@
 
 ```markdown
 1) Find the sum of all keys
-  a) First, get all keys as a list
-  b) Next, find the sum of that list
+  a) Create a variable to hold the sum of the keys
+  b) Iterate over all keys as a list
+  c) Add each key to the sum variable
 2) Find the sum of all values in the same way
 3) Check which is larger, and print the result accordingly
 ```
