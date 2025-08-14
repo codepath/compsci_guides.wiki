@@ -27,6 +27,6 @@ def average(scores):
 	total = 0
 
 	for score in scores:
-		total += scores
+		total += score
 	return total / len(scores)
 ```
