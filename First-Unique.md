@@ -26,17 +26,17 @@
 ## I-mplement
 
 ```python
-def first_uniq_char(myStr):
+def first_uniq_char(my_str):
     # Count occurrences
     char_count = {}
-    for char in myStr:
+    for char in my_str:
         if char in char_count:
             char_count[char] += 1
         else:
             char_count[char] = 1
 
     # Find the first non-repeating character
-    for index, char in enumerate(myStr):
+    for index, char in enumerate(my_str):
         if char_count[char] == 1:
             return index
     return -1
