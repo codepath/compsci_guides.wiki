@@ -23,6 +23,6 @@
 ## I-mplement
 
 ```python
-def swap_ends(myStr):
-    return myStr[-1:] + myStr[1:-1] + myStr[:1]
+def swap_ends(my_str):
+    return my_str[-1:] + my_str[1:-1] + my_str[:1]
 ```
