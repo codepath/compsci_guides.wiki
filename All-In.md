@@ -15,7 +15,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - What should be returned if `a` is empty?  
-    - Return `True` because an empty set is a subset of any set.
+    - Return `True` because an empty list is a subset of any list. 
 - Can `b` have duplicates?  
     - Yes, duplicates in `b` do not affect the result.
 
@@ -47,10 +47,9 @@ Explanation: 4 does not exist in b.
 **General Idea:**  
 Check if every element in list `a` is present in list `b`. 
 
-1) Convert list b into a set to allow O(1) lookup
-2) Iterate through each element in list a:
-    a) If the element is not in the set version of b, return False
-3) After loop, return True
+1) Iterate through each element in list `a`:
+    a) If the element is not in `b`, return False
+2) After looping through the full list, return True
 
 
 ### ⚠️ Common Mistakes
