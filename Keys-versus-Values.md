@@ -25,19 +25,23 @@
 
 ```python
 def keys_v_values(dictionary):
+    
+    key_sum = 0
+    value_sum = 0
+
     # Calculate the sum of all keys
-    sum_of_keys = sum(dictionary.keys()) # can also use a loop
+    for key in dictionary.keys():
+      key_sum += key
     
     # Calculate the sum of all values
-    sum_of_values = sum(dictionary.values()) # can also use a loop
+    for val in dictionary.values()
+      value_sum += val
     
     # Determine which sum is greater or if they are equal
-    if sum_of_keys > sum_of_values:
+    if key_sum > value_sum:
         return "keys"
-    elif sum_of_values > sum_of_keys:
+    elif value_sum > key_sum:
         return "values"
     else:
         return "balanced"
 ``` 
-
-*Note: You might have solved this problem by using loops to sum up the `.keys()` and `.values()` lists.  That will also work, but using the provided `sum(list)` function in python simplifies your code.*
