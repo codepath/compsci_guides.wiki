@@ -6,8 +6,8 @@
 
 1. [[Cast Vote]]
 2. [[Keys in Common]]
-3. [[Highest Priority Task]]
-4. [[Frequency Count]]
+3. [[Frequency Count]]
+4. [[Highest Priority Task]]
 5. [[Find Majority Element]]
 6. [[Has Duplicates]]
 7. [[Make Pairs]]
