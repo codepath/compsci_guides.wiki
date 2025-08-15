@@ -49,5 +49,5 @@ def make_palindrome(s):
         right -= 1
 
     # Convert the list back to a string
-    return ".join(chars)
+    return "".join(chars)
 ```
