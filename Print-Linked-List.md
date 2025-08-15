@@ -42,5 +42,6 @@ def print_linked_list(head):
     while current:
         values.append(current.value)
         current = current.next
+    print(values)
     return values
 ```
