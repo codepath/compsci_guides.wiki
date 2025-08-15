@@ -24,7 +24,7 @@
 4) All counts were even, so return True
 ```
 
-**⚠️ Common Mistakes**
+### ⚠️ Common Mistakes
 
 - To get an element from a dict with a default fallback value, try looking up the `get()` function.
 
@@ -43,4 +43,4 @@ def divideArray(nums):
             return False  # An odd count found, can't divide into pairs
     
     return True  # All counts are even, can divide into pairs
-``
+```
