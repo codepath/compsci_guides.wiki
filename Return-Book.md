@@ -18,10 +18,10 @@
 ## I-mplement
 
 ```python
-def return_book(borrowed_books, book):
-    if book in borrowed_books:
-        borrowed_books[book] += 1
+def return_book(title, library):
+    if title in library:
+        library[title] += 1
     else:
-        borrowed_books[book] = 1
-    return borrowed_books
+        library[title] = 1
+    return library
 ```
