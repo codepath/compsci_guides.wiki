@@ -14,11 +14,11 @@
 **General Idea:** Sequentially link nodes representing the elements "aries", "taurus", "gemini", and "cancer" to form a linked list.
 
 ```markdown
-1) Create a node for each element in the given list and assign each to a variable (head, second, third, tail).
+1) Create a node for each element in the given list and assign each to a variable (node_1, node_2, node_3, node_4).
 2) Link each node to the next using the `next` attribute to form a sequence:
-  - Link `head` (aries) to `second` (taurus).
-  - Link `second` to `third` (gemini).
-  - Link `third` to `tail` (cancer).
+  - Link `node_1` (aries) to `node_2` (taurus).
+  - Link `node_2` to `node_3` (gemini).
+  - Link `node_3` to `node_4` (cancer).
 ```
 
 **⚠️ Common Mistakes**
@@ -29,12 +29,12 @@
 ## I-mplement
 
 ```python
-head = Node('aries')
-second = Node('taurus')
-third = Node('gemini')
-tail = Node('cancer')
+node_1 = Node('aries')
+node_2 = Node('taurus')
+node_3 = Node('gemini')
+node_4 = Node('cancer')
 
-head.next = second
-second.next = third
-third.next = tail
+node_1.next = node_2
+node_2.next = node_3
+node_3.next = node_4
 ```
