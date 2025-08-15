@@ -33,7 +33,7 @@
 ## I-mplement
 
 ```python
-def smallerNumbersThanCurrent(nums):
+def smaller_numbersT_than_current(nums):
     # Sort the nums list
     sorted_nums = sorted(nums)
     
