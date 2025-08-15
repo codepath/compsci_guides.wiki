@@ -21,7 +21,7 @@
 3) Return the frequency map
 ```
 
-**⚠️ Common Mistakes**
+### ⚠️ Common Mistakes
 
 - Make sure your input numbers are your dict's keys, and your dict's values are the count of how many time that number appeared.
 
@@ -31,14 +31,14 @@
 def count_occurrences(nums):
     frequency_map = {}
     for num in nums:
-        if num in frequency_map[num]:
+        if num in frequency_map:
             frequency_map[num] += 1
         else:
             frequency_map[num] = 1
     return frequency_map
 ```
 
-*Alternative Solution*
+*Alternative Solution*:
 
 ```python
 def count_occurrences(nums):
