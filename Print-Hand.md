@@ -31,7 +31,7 @@
 ## I-mplement
 
 ```python
-def print_deck(starting_card):
+def print_hand(starting_card):
     cards = []
     current = starting_card
     while current:
