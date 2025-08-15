@@ -1,7 +1,7 @@
 *[[Unit 2 Session 2]] (Click for link to problem statements)*
 
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Why does the `i < j` thing matter?
@@ -21,17 +21,17 @@
   b) Add the possible pairs to our pairs variable
 4) Return the total number of pairs
 ```
+
 *¹ see [[Frequency Count]] for psuedocode*
 
-**⚠️ Common Mistakes**
+### ⚠️ Common Mistakes
 
-- You will need to use a Combination Formula for this problem.  If you're not brushed up on statistics, try looking up "n choose 2 formula". 
-
+- You will need to use a Combination Formula for this problem.  If you're not brushed up on statistics, try looking up "n choose 2 formula".
 
 ## I-mplement
 
 ```python
-def numIdenticalPairs(nums):
+def num_identical_pairs(nums):
     # Frequency map to count occurrences of each number
     frequency_map = {}
     for num in nums:
