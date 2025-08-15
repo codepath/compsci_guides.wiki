@@ -22,19 +22,18 @@
 3) Return results
 ```
 
-**⚠️ Common Mistakes**
+### ⚠️ Common Mistakes
 
 - Only add the key to the results list, not the value!
 - A number is even when it is evenly divisible by two. How can we check that in python?
-
 
 ## I-mplement
 
 ```python
 def odd_keys_even_values(dictionary):
-	  result_keys = []
-    for key, value in dictionary.items():
-        if key % 2 != 0 and value % 2 == 0:
-            result_keys.append(key)
-    return result_keys
-``` 
+  result_keys = []
+  for key, value in dictionary.items():
+      if key % 2 != 0 and value % 2 == 0:
+          result_keys.append(key)
+  return result_keys
+```
