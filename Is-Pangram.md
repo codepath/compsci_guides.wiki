@@ -24,10 +24,10 @@
 ## I-mplement
 
 ```python
-def is_pangram(myStr):
+def is_pangram(my_str):
     alphabet = "abcdefghijklmnopqrstuvwxyz"
     for char in alphabet:
-        if char not in myStr.lower():
+        if char not in my_Str.lower():
             return False
     return True
 ```

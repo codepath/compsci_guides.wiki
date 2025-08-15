@@ -20,14 +20,14 @@
 ## I-mplement
 
 ```python
-def reverse_string(myStr):
-	return myStr[::-1]
+def reverse_string(my_str):
+	return my_str[::-1]
 
 # OR
 
-def reverse_string(myStr):
+def reverse_string(my_str):
 	reversed_str = ''
-	for char in myStr:
+	for char in my_str:
 		reversed_str = char + reversed_str
 	return reversed_str
 ```
