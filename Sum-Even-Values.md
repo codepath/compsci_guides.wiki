@@ -20,7 +20,7 @@
 3) Return the sum
 ```
 
-**⚠️ Common Mistakes**
+### ⚠️ Common Mistakes
 
 - You might be tempted to write a more complex loop using keys, but Python provides a way to get a list of just the `values` for the dictionary.
 
@@ -33,4 +33,16 @@ def sum_even_values(dictionary):
         if value % 2 == 0:
             sum_even += value
     return sum_even
-``` 
+```
+
+*Alternative Solution*: Use bracket notation to access the dictionary's value
+
+```python
+def sum_even_values(dictionary):
+    sum_even = 0
+    for key in dictionary:
+        if dictionary[key] % 2 == 0:
+            sum_even += dictionary[key]
+    return sum_even
+
+```
