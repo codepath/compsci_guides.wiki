@@ -1,7 +1,7 @@
 *[[Unit 2 Session 1]] (Click for link to problem statements)*
 
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - What if two genres have the same rating?
@@ -29,7 +29,7 @@
 6) Return the name of the highest avg genre
 ```
 
-**⚠️ Common Mistakes**
+### ⚠️ Common Mistakes
 
 - When finding your highest average, make sure you keep track of genre names too, not just their average point totals!
 
@@ -37,10 +37,10 @@
 
 ```python
 def most_popular_genre(movies):
-    "
+    """
     Returns the genre with the highest average rating from a list of dictionaries representing movies.
     Each dictionary contains the movie's title, genre, and rating.
-    "
+    """
     genre_ratings = {}
     genre_counts = {}
     for movie in movies:
