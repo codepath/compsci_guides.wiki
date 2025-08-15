@@ -31,7 +31,7 @@
 ## I-mplement
 
 ```python
-def divideArray(nums):
+def divide_list(nums):
     # Frequency map to count occurrences of each number
     frequency_map = {}
     for num in nums:
