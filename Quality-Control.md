@@ -1,7 +1,7 @@
 *[[Unit 2 Session 1]] (Click for link to problem statements)*
 
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 ## P-lan
@@ -23,10 +23,10 @@
 ```python
 def quality_control(product_scores, threshold):
     categorized_products = {}  # Initialize an empty dictionary
-    for product_id in product_scores
+    for product_id in product_scores:
         if product_scores[product_id] >= threshold:
             categorized_products[product_id] = "pass"
         else:
             categorized_products[product_id] = "fail"
     return categorized_products
-``` 
+```
