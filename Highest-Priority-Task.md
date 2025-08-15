@@ -1,7 +1,7 @@
 *[[Unit 2 Session 2]] (Click for link to problem statements)*
 
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - What should my program do if the task dict is empty?
@@ -25,7 +25,7 @@
 6) Return the highest task
 ```
 
-**⚠️ Common Mistakes**
+### ⚠️ Common Mistakes
 
 - To alphabetize strings, Python allows you to use the `<` and `>` operators, just like you would with numbers.  Make sure you don't reverse them!
 
@@ -43,4 +43,4 @@ def get_highest_priority_task(tasks):
                 highest_task = task
     tasks.pop(highest_task)
     return highest_task
-``
+```
