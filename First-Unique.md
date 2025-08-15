@@ -26,7 +26,7 @@
 ## I-mplement
 
 ```python
-def first_uniq_char(my_str):
+def first_unique_char(my_str):
     # Count occurrences
     char_count = {}
     for char in my_str:
