@@ -34,9 +34,9 @@ def find_mode(lst):
     most_frequent = None
     for num in lst:
         if num in frequency_map:
-	    frequency_map[num] += 1
-	else:
-	    frequency_map[num] = 1			  
+            frequency_map[num] += 1
+        else:
+            frequency_map[num] = 1  
         if frequency_map[num] > max_count:
             max_count = frequency_map[num]
             most_frequent = num
