@@ -23,8 +23,7 @@
 
 ```python
 def remove_char(s, n):
-    # Create a new string 'first_part' that includes all characters from the beginning of 's' up to the character at index 'n' (not 
-    inclusive).
+    # Create a new string 'first_part' that includes all characters from the beginning of 's' up to the character at index 'n' (not inclusive).
     first_part = s[:n]
 
     # Create a new string 'last_part' that includes all characters from the character at index 'n+1' to the end of 's'.
