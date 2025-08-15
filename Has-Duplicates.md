@@ -26,13 +26,13 @@
 ## I-mplement
 
 ```python
-def hasDuplicates(nums, k):
+def has_duplicates(nums, k):
     recent_index = {}
     for i in range(len(nums)):
         if nums[i] in recent_index:
             diff = i - recent_index[nums[i]]
             if diff <= k:
                 return True
-        recent_index[val] = i
+        recent_index[nums[i]] = i
     return False
 ```
