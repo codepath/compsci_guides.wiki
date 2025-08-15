@@ -1,7 +1,7 @@
 *[[Unit 2 Session 1]] (Click for link to problem statements)*
 
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 ## P-lan
@@ -10,7 +10,7 @@
 
 **General Idea:** First, collect all the scores for each team into lists.  Then divide by the number of games to find the average score.
 
-```markdown
+```plaintext
 # Step 1: Get all team scores together 
 
 1) Create an empty "scores" dict to hold a list of scores for each team
@@ -34,10 +34,10 @@
 
 ```python
 def team_with_best_average_score(games):
-    "
+    """
     Returns the team with the highest average score from a list of dictionaries representing games.
     Each dictionary contains the team's name and the score they achieved in a game.
-    "
+    """
     team_scores = {}
     for game in games:
         team = game['team_name']
@@ -55,4 +55,4 @@ def team_with_best_average_score(games):
             best_team = team
     
     return best_team
-``` 
+```

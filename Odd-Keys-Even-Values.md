@@ -1,7 +1,7 @@
 *[[Unit 2 Session 1]] (Click for link to problem statements)*
 
 ## U-nderstand
- 
+
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Will all keys and values in the dict be integers?
