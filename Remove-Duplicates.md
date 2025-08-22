@@ -72,14 +72,16 @@ Modified List: []
 ```python
 def remove_duplicates(nums):
     if not nums:
-        return 0
-    
-    i = 0  # Pointer for the position of the last unique element
-    
-    for j in range(1, len(nums)):
-        if nums[j] != nums[i]:
-            i += 1
-            nums[i] = nums[j]
-    
-    return i + 1
+        return []
+
+    write = 1  # next position to write a new unique value
+    for read in range(1, len(nums)):
+        if nums[read] != nums[write - 1]:
+            nums[write] = nums[read]
+            write += 1
+
+    # remove the leftover tail (the old duplicates)
+    del nums[write:]
+    return nums
+
 ```
