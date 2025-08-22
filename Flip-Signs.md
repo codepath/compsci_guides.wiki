@@ -25,9 +25,9 @@
 ## I-mplement
 
 ```python
-def flip_sign(numbers):
+def flip_sign(lst):
 	flipped = []
-	for num in numbers:
+	for num in lst:
 		flipped.append(num * -1)
 	return flipped
 ```
