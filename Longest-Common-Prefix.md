@@ -27,15 +27,15 @@
 ## I-mplement
 
 ```python
-def longest_common_prefix(strs):
-    if not strs:
+def longest_common_prefix(strings):
+    if not strings:
         return ""
-    shortest_str = strs[0]
-    for s in strs:
+    shortest_str = strings[0]
+    for s in strings:
         if len(s) < len(shortest_str):
             shortest_str = s
     for i, char in enumerate(shortest_str):
-        for other in strs:
+        for other in strings:
             if other[i] != char:
                 return shortest_str[:i]
     return shortest_str
