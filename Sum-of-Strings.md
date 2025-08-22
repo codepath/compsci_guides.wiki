@@ -23,9 +23,9 @@
 ## I-mplement
 
 ```python
-def sum_of_number_strings(s):
+def sum_of_number_strings(nums):
     total_sum = 0
-    for num_str in s:
+    for num_str in nums:
         total_sum += int(num_str)
     return total_sum
 ```
