@@ -29,7 +29,7 @@
 ```python
 def longestCommonPrefix(strs):
     if not strs:
-        return "
+        return ""
     shortest_str = strs[0]
     for s in strs:
         if len(s) < len(shortest_str):
