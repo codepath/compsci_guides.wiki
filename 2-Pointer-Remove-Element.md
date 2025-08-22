@@ -32,11 +32,12 @@
 ## I-mplement
 
 ```python
-def removeElement(nums, val):
-    i = 0  # Start from the first element
-    for j in range(len(nums)):
-        if nums[j] != val:
-            nums[i] = nums[j]
-            i += 1
-    return i
+def remove_element(nums, val):
+    write = 0
+    for read in range(len(nums)):
+        if nums[read] != val:
+            nums[write] = nums[read]
+            write += 1
+    del nums[write:]          
+    return write
 ```
