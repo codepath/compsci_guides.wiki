@@ -29,7 +29,7 @@
 ```python
 def compress_string(my_str):
     if not my_str:
-        return "
+        return ""
     result = "
     count = 1
     current_char = my_str[0]
