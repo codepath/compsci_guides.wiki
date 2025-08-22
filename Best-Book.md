@@ -30,11 +30,11 @@
 
 ```python
 def highest_rated(books):
-    "
+    """
     Returns the book with the highest rating from 
     a list of dictionaries representing books.
     Each dictionary contains the book's title, author, and rating.
-    "
+    """
     if not books:  # Check if the list is empty
         return None
 
