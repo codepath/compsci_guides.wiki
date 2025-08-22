@@ -27,22 +27,22 @@
 ## I-mplement
 
 ```python
-def compress_string(myStr):
-    if not myStr:
+def compress_string(my_str):
+    if not my_str:
         return "
     result = "
     count = 1
-    current_char = myStr[0]
-    for i in range(1, len(myStr)):
-        if myStr[i] == current_char:
+    current_char = my_str[0]
+    for i in range(1, len(my_str)):
+        if my_str[i] == current_char:
             count += 1
         else:
             result += current_char + str(count)
-            current_char = myStr[i]
+            current_char = my_str[i]
             count = 1
     result += current_char + str(count)
-    if len(result) < len(myStr):
+    if len(result) < len(my_str):
         return result
     else:
-        return myStr
+        return my_str
 ```
