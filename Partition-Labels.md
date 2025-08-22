@@ -28,7 +28,7 @@
 ## I-mplement
 
 ```python
-def partition_labels(s):
+def partition_label(s):
     last_index = {}
     for idx, char in enumerate(s):
         last_index[char] = idx
