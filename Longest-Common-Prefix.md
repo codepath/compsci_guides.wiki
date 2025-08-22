@@ -27,7 +27,7 @@
 ## I-mplement
 
 ```python
-def longestCommonPrefix(strs):
+def longest_common_prefix(strs):
     if not strs:
         return ""
     shortest_str = strs[0]
