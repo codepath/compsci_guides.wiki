@@ -30,10 +30,10 @@
 ## I-mplement
 
 ```python
-def get_odds(lst):
+def get_odds(nums):
 	odds = []
-	for num in lst:
+	for num in nums:
 		if num % 2 == 1:
-			odds.append(lst)
+			odds.append(num)
 	return odds
 ```
