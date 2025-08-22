@@ -69,8 +69,7 @@ For Array problems, we want to consider the following approaches:
 > **Implement** the code to solve the algorithm.
 
 ```python
-class Solution:
-    def roman_to_int(s):
+def roman_to_int(s):
     # Dictionary of roman numerals
     roman_map = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M': 1000}
     # Length of the given string
