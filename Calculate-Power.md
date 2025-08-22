@@ -25,7 +25,7 @@
 ```python
 def power(base, exponent):
 	total = base
-	for i in range(1, exponent + 1):
+	for i in range(1, exponent):
 		total = total * base
 	return total
 ```
