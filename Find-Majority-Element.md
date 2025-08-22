@@ -34,4 +34,4 @@ def find_majority_element(elements):
         if freq_map[element] > len(elements) / 2:
             return element
     return None
-``
+```
