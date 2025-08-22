@@ -21,5 +21,5 @@
 ## I-mplement
 
 ```python
-i_choose_you(["Pikachu", "Charizard", "Eevee")
+choose_you(["Pikachu", "Charizard", "Eevee")
 ```
