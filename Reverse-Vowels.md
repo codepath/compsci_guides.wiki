@@ -43,7 +43,7 @@ def reverse_vowels(s):
     # Convert the string to a list to modify it in place
     s_list = list(s)
     left = 0
-    right = 0 len(s) - 1
+    right = len(s) - 1
 
     while left < right:
         # Move the left pointer until it points to a vowel
