@@ -27,13 +27,13 @@
 ## I-mplement
 
 ```python
-def count_consecutive_characters(s):
-    if not s:
+def count_consecutive_characters(str1):
+    if not str1:
         return 0
     max_count = 1
     current_count = 1
-    for i in range(1, len(s)):
-        if s[i] == s[i-1]:
+    for i in range(1, len(str1)):
+        if str1[i] == str1[i-1]:
             current_count += 1
             max_count = max(max_count, current_count)
         else:
