@@ -13,7 +13,7 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Q: What is the input to the function?
-  - A: The input is a sorted array `items` containing elements that may have duplicates.
+  - A: The input is a sorted list `nums` containing elements that may have duplicates.
 
 - Q: What is the expected output of the function?
   - A: The function should return the length of the array after removing duplicates, with the duplicates removed in-place.
@@ -53,10 +53,10 @@ Modified Array: []
 **General Idea:** Use two pointers to track the position of unique elements in the sorted array. One pointer will iterate through the array to find unique elements, while the other will maintain the position for placing unique elements.
 
 ```markdown
-1. If the input array `items` is empty, return 0.
+1. If the input list `nums` is empty, return 0.
 2. Initialize a pointer `i` to 0 to track the last unique element's position.
 3. Loop through the array starting from index 1:
-   a. If the current element is different from the last unique element (items[i]), increment `i` and update items[i] with the current element.
+   a. If the current element is different from the last unique element (nums[i]), increment `i` and update nums[i] with the current element.
 4. Return `i + 1` to get the length of the modified array
 ```
 
@@ -70,16 +70,16 @@ Modified Array: []
 > **Implement** the code to solve the algorithm.
 
 ```python
-def remove_duplicates(items):
-    if not items:
+def remove_duplicates(nums):
+    if not nums:
         return 0
     
     i = 0  # Pointer for the position of the last unique element
     
-    for j in range(1, len(items)):
-        if items[j] != items[i]:
+    for j in range(1, len(nums)):
+        if nums[j] != nums[i]:
             i += 1
-            items[i] = items[j]
+            nums[i] = nums[j]
     
     return i + 1
 ```
