@@ -31,18 +31,30 @@
 ## I-mplement
 
 ```python
-def evolve(starter_pokemon):
-  evolution = [starter_pokemon]
+def get_evolutionary_line(starter_pokemon):
+    line = []
+    current = starter_pokemon
 
-  current_pokemon = starter_pokemon
-  while current_pokemon.evolution:
-    evolution.append(current_pokemon.evolution)
-    current_pokemon = current_pokemon.evolution
+    # Follow the chain of evolutions
+    while current:
+        line.append(current.name)
+        current = current.evolution
 
-  return evolution
+    return line
+
   
 # Testing:
-evolution = evolve(charmander)
-for pokemon in evolution:
-  print(pokemon.name)
+charizard = Pokemon("Charizard", ["fire", "flying"])
+charmeleon = Pokemon("Charmeleon", ["fire"], charizard)
+charmander = Pokemon("Charmander", ["fire"], charmeleon)
+
+charmander_list = get_evolutionary_line(charmander)
+print(charmander_list)   # ['Charmander', 'Charmeleon', 'Charizard']
+
+charmeleon_list = get_evolutionary_line(charmeleon)
+print(charmeleon_list)   # ['Charmeleon', 'Charizard']
+
+charizard_list = get_evolutionary_line(charizard)
+print(charizard_list)    # ['Charizard']
+
 ```
