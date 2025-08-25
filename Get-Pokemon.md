@@ -29,7 +29,7 @@ _[[Unit 5 Session 1]] (Click for link to problem statements)_
 ## I-mplement
 
 ```python
-def find_pokemon(my_pokemon, pokemon_type):
+def get_by_type(my_pokemon, pokemon_type):
     have_type = []
 
     for pokemon in my_pokemon:
@@ -40,7 +40,7 @@ def find_pokemon(my_pokemon, pokemon_type):
 
 
 ## Testing example:
-have_type = find_pokemon(my_pokemon, pokemon_type)
+have_type = get_by_type(my_pokemon, pokemon_type)
 for pokemon in have_type:
     print(pokemon.name)
 ```
