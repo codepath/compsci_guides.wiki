@@ -79,7 +79,8 @@ class Player():
 
 ```
 
-# Example Usage:
+```markdown
+Example Usage:
 player_one = Player("Yoshi", "Dolphin Dasher")
 # items = []
 
@@ -92,7 +93,9 @@ player_one.add_item("super star")
 player_one.add_item("super smash")
 # items = ["red shell", "super star"]
 
-5: R-eview
+```
+
+## 5: R-eview
 
 Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 Trace through your code with the following input:
@@ -101,7 +104,7 @@ Verify that player_one.items now contains "red shell".
 player_one.add_item("super smash")
 Verify that player_one.items remains unchanged since "super smash" is not a valid item.
 
-6: E-valuate
+## 6: E-valuate
 
 Evaluate the performance of your algorithm and state any strong/weak or future potential work.
 Time Complexity: O(1) because checking membership in a small list and appending to a list are constant time operations.
