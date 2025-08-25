@@ -77,6 +77,8 @@ class Player():
         if item_name in valid_items:
             self.items.append(item_name)
 
+```
+
 # Example Usage:
 player_one = Player("Yoshi", "Dolphin Dasher")
 # items = []
