@@ -35,7 +35,8 @@ def print_hand(starting_card):
     cards = []
     current = starting_card
     while current:
-        cards.append(current)
+        cards.append(f"{current.rank} of {current.suit}")
         current = current.next
     return cards
+
 ```
