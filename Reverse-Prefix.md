@@ -40,9 +40,9 @@ def reverse_prefix(word, ch):
     
     # Find the index of the first occurrence of ch
     if ch in chars:
-	    right = chars.index(ch)
-	  else:
-		  right = -1 
+        right = chars.index(ch)
+    else:
+        right = -1 
     
     # If ch is not found, return the original string
     if right == -1:
