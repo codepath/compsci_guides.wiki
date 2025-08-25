@@ -30,9 +30,9 @@
 ```python
 class Pokemon():
     def  __init__(self, name, types):
-    self.name = name
-    self.types = types
-    self.is_caught = False
+        self.name = name
+        self.types = types
+        self.is_caught = False
         
     def print_pokemon(self):
         print( {
@@ -42,7 +42,7 @@ class Pokemon():
         })
   
     def catch(self):
-    self.is_caught = True
+        self.is_caught = True
       
     def choose(self):
         if self.is_caught:
