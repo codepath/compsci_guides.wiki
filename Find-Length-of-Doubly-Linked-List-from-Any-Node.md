@@ -67,7 +67,7 @@ For Linked List length problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-~~~
+```python
 def get_length(node):
     if node is None:
         return 0
@@ -85,7 +85,7 @@ def get_length(node):
         current = current.next
 
     return length
-~~~
+```
  
 ## 5: R-eview
 
