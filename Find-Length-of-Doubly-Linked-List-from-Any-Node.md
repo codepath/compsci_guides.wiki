@@ -23,7 +23,7 @@
 
 ~~~
 HAPPY CASE
-Input: node = Node(6) in a list where the full sequence is 3 <-> 5 <-> 6 <-> 7
+Input: node is the node with value 6 in the list 3 <-> 5 <-> 6 <-> 7
 Output: 4
 Explanation: The function calculates the length of the entire doubly linked list.
 
@@ -50,12 +50,8 @@ For Linked List length problems, we want to consider the following approaches:
 **General Idea:** Traverse the list from the given node to find the head, then traverse the entire list from head to tail to count the number of nodes.
 
 ~~~
-1) If the node is `None`, return `0`.
-2) Initialize a pointer `start` to the given node.
-3) Traverse backwards using the `prev` pointers to find the head of the list.
-4) Initialize a counter `length` to `0`.
-5) Traverse the list from the head using the `next` pointers, incrementing `length` for each node.
-6) Return the value of `length`.
+Traverse back to the head via prev.
+Traverse forward via next to count nodes.
 ~~~
 
 **⚠️ Common Mistakes**
