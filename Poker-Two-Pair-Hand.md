@@ -28,25 +28,24 @@
 ## I-mplement
 
 ```python
-
-		def is_two_pair(player_hand):
+def is_two_pair(player_hand):
     # Create a dictionary to count occurrences of each rank
     rank_count = {}
-    
+
     # Count the ranks in the hand
     for card in player_hand:
         if card.rank in rank_count:
             rank_count[card.rank] += 1
         else:
             rank_count[card.rank] = 1
-            
+
     # Check for two different ranks each appearing exactly twice
     pairs_count = 0
-    
     for count in rank_count.values():
         if count == 2:
             pairs_count += 1
-    
+
     # Return True if there are exactly two pairs
     return pairs_count == 2
+
 ```
