@@ -26,10 +26,10 @@
 ## I-mplement
 
 ```python
-og_barbie = Node("Barbie")
-president_barbie = Node("President Barbie")
-weird_barbie = Node("Weird Barbie")
-ken = Node("Ken")
+node_1 = Node("Barbie")
+node_2 = Node("President Barbie")
+node_3 = Node("Weird Barbie")
+node_4 = Node("Ken")
 
 og_barbie.next = president_barbie
 president_barbie.next = weird_barbie
