@@ -23,9 +23,10 @@
 
 ~~~
 HAPPY CASE
-Input: node = Node("Rainbow Road") in a list where the full sequence is "Yoshi Falls <-> Moo Moo Farm <-> Rainbow Road <-> DK Mountain"
+Input: node = Node(6) in a list where the full sequence is 3 <-> 5 <-> 6 <-> 7
 Output: 4
 Explanation: The function calculates the length of the entire doubly linked list.
+
 
 EDGE CASE
 Input: node = None
@@ -93,20 +94,29 @@ def get_length(node):
 - Verify the length returned matches the expected length of the doubly linked list for different starting nodes.
 
 Example:
-```python
-yoshi_falls = Node("Yoshi Falls")
-moo_moo_farm = Node("Moo Moo Farm")
-rainbow_road = Node("Rainbow Road")
-dk_mountain = Node("DK Mountain")
-yoshi_falls.next = moo_moo_farm
-moo_moo_farm.next = rainbow_road
-rainbow_road.next = dk_mountain
-dk_mountain.prev = rainbow_road
-rainbow_road.prev = moo_moo_farm
-moo_moo_farm.prev = yoshi_falls
 
-# List: Yoshi Falls <-> Moo Moo Farm <-> Rainbow Road <-> DK Mountain
-print(get_length(rainbow_road))  # Expected Output: 4
+```python
+class Node:
+    def __init__(self, value, next=None, prev=None):
+        self.value = value
+        self.next = next
+        self.prev = prev
+
+# Build: 3 <-> 5 <-> 6 <-> 7
+n1 = Node(3)
+n2 = Node(5)
+n3 = Node(6)
+n4 = Node(7)
+
+n1.next, n2.prev = n2, n1
+n2.next, n3.prev = n3, n2
+n3.next, n4.prev = n4, n3
+
+# Test from any node:
+print(get_length(n3))   # Expected: 4 (start in the middle, value 6)
+print(get_length(n1))   # Expected: 4 (head)
+print(get_length(n4))   # Expected: 4 (tail)
+print(get_length(None)) # Expected: 0
 ```
 
 ## 6: E-valuate
