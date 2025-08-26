@@ -31,7 +31,7 @@ node_2 = Node("President Barbie")
 node_3 = Node("Weird Barbie")
 node_4 = Node("Ken")
 
-og_barbie.next = president_barbie
-president_barbie.next = weird_barbie
-weird_barbie.next = ken
+node_1.next = node_2
+node_2.next = node_3
+node_3.next = node_4
 ```
