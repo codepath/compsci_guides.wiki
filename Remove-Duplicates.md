@@ -32,18 +32,19 @@ Return the length of the modified list, where each element appears only once.
 
 ```
 HAPPY CASE
-Input: ["honey", "haycorns", "thistle", "thistle", "extract of malt"]
+Input: ["extract of malt", "haycorns", "honey", "thistle", "thistle"]
 Expected Output: 4
-Modified List: ["honey", "haycorns", "thistle", "extract of malt", ...]
+Modified List: ["extract of malt", "haycorns", "honey", "thistle"]
 
 EDGE CASE
-Input: ["honey", "haycorns", "extract of malt", "thistle"]
+Input: ["extract of malt", "haycorns", "honey", "thistle"]
 Expected Output: 4
-Modified List: ["honey", "haycorns", "extract of malt", "thistle"]
+Modified List: ["extract of malt", "haycorns", "honey", "thistle"]
 
 Input: []
 Expected Output: 0
 Modified List: []
+
 ```
 
 ## P-lan
@@ -53,11 +54,14 @@ Modified List: []
 **General Idea:** Use two pointers to track the position of unique elements in the sorted list. One pointer will iterate through the list to find unique elements, while the other will maintain the position for placing unique elements.
 
 ```markdown
-1. If the input list `nums` is empty, return 0.
+1. If the input list `items` is empty, return 0.
 2. Initialize a pointer `i` to 0 to track the last unique element's position.
 3. Loop through the list starting from index 1:
-   a. If the current element is different from the last unique element (nums[i]), increment `i` and update nums[i] with the current element.
-4. Return `i + 1` to get the length of the modified list
+   a. If the current element is different from the last unique element (`items[i]`), increment `i` and update `items[i]` with the current element.
+4. Delete the leftover tail (`del items[i+1:]`) so the list only contains unique elements.
+5. Return `i + 1` to get the length of the modified list.
+
+
 ```
 
 **⚠️ Common Mistakes**
@@ -70,18 +74,19 @@ Modified List: []
 > **Implement** the code to solve the algorithm.
 
 ```python
-def remove_duplicates(nums):
-    if not nums:
-        return []
+def remove_dupes(items):
+    if not items:
+        return 0
 
-    write = 1  # next position to write a new unique value
-    for read in range(1, len(nums)):
-        if nums[read] != nums[write - 1]:
-            nums[write] = nums[read]
+    write = 1
+    for read in range(1, len(items)):
+        if items[read] != items[write - 1]:
+            items[write] = items[read]
             write += 1
 
-    # remove the leftover tail (the old duplicates)
-    del nums[write:]
-    return nums
+    # Remove leftover tail so the list contains only unique elements
+    del items[write:]
+    return write
+
 
 ```
