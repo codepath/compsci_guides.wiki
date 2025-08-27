@@ -5,16 +5,17 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Q: What is the input to the problem?
-  - A: The input is a balanced string `chain` representing a sequence of magical item symbols.
+  - A: The input is a balanced string `chain` representing a sequence of magical item symbols. Let A and B denote any balanced chains (including "()").
 - Q: What is the output?
   - A: The output is an integer representing the total power score of the magical item chain.
 - Q: What are the rules for calculating the score?
   - A: 
-    - The symbol `"()"` represents a basic magical item with a power score of 1.
-    - A chain `AB`, where `A` and `B` are balanced chains, has a total power score of `A + B`.
-    - A chain `(A)`, where `A` is a balanced chain, has a power score of `2 * A`.
+    - score("()") = 1`
+    - `score(AB) = score(A) + score(B)`.
+    - `score((A)) = 2 × score(A)`
 
 ## P-lan
+
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
