@@ -48,7 +48,7 @@ For Linked List problems, we want to consider the following approaches:
 
 **General Idea:** Traverse the original linked list, creating a new node for each node in the original list, and link these nodes together to form a new linked list.
 
-~~~
+```markdown
 1) Create a mock node to serve as the starting point for the new linked list.
 2) Initialize a pointer `current_new` to the mock node and a pointer `current_original` to the head of the original linked list.
 3) Traverse the original linked list:
@@ -56,7 +56,7 @@ For Linked List problems, we want to consider the following approaches:
     b) Append this new node to the end of the new linked list.
     c) Move both the new list pointer and the original list pointer to their respective next nodes.
 4) Return the `next` of the mock node, which is the head of the newly copied linked list.
-~~~
+```
 
 **⚠️ Common Mistakes**
 
@@ -67,7 +67,7 @@ For Linked List problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-~~~
+```python
 def copy_ll(head):
     # Mock node to start the new linked list
     mock_head = Node(0)
@@ -89,7 +89,7 @@ def copy_ll(head):
     
     # The head of the new singly linked list
     return mock_head.next
-~~~
+```
  
 ## 5: R-eview
 
