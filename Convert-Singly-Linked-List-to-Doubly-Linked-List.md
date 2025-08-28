@@ -65,7 +65,7 @@ For Linked List conversion problems, we want to consider the following approache
 
 > **Implement** the code to solve the algorithm.
 
-~~~
+```python
 class Node:
     def __init__(self, value, next=None, prev=None):
         self.value = value
@@ -86,7 +86,7 @@ while current:
     current.prev = prev_node
     prev_node = current
     current = current.next
-~~~
+```
  
 ## 5: R-eview
 
