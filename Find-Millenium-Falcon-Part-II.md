@@ -56,7 +56,7 @@ For Binary Search problems, we want to consider the following approaches:
 
 **General Idea:** Use a recursive binary search to determine if the `part_id` is present in the `inventory`.
 
-**Note** like many problems, this problem can be solved multiple ways. If you used an iterative approach, check out this alternative solution [[Find Millenium Falcon Part]].
+**Note** like many problems, this problem can be solved multiple ways. If you used an iterative approach, check out this alternative solution [[Find Millenium Falcon Part I]].
 
 ### Recursive Binary Search
 
