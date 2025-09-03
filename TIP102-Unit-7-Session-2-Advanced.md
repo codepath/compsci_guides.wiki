@@ -4,7 +4,7 @@
 
 #### Problem Set Version 1 (Solutions Only)
 
-1. [[Find Millenium Falcon Part]]
+1. [[Find Millenium Falcon Part I]]
 2. [[Find Millenium Falcon Part II]]
 3. [[Find First and Last Frequency Positions]]
 4. [[Smallest Letter Greater Than Target]]
