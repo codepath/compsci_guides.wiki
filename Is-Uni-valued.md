@@ -55,7 +55,7 @@ This problem is a tree property validation challenge, often used in scenarios as
 
 > **Implement** the code to solve the algorithm.
 
-```markdown
+```python
 def is_univalued_helper(node, value):
     """
     Helper function to determine if the current node and all its descendants have the same value.
