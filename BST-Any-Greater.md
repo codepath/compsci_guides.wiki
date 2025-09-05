@@ -61,10 +61,11 @@ This problem is a targeted search problem within a binary search tree (BST), mak
 
 ```python
 def contains_greater_bst(node, value):
-    "
+    """
     Returns `True` if any node in the binary search tree rooted at `node` has a value greater than `value`.
     Otherwise, returns `False`.
-    "
+    """
+
     if node is None:
         return False
 
