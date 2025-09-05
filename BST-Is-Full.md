@@ -58,10 +58,11 @@ This problem is a tree property validation problem, typically requiring a traver
 
 ```python
 def is_full_tree(root):
-    "
+    """
     Determine if the binary tree rooted at `root` is a full binary tree.
     A full binary tree is defined as a tree in which every node has either 0 or 2 children.
-    "
+    """
+
     if root is None:
         return True
     
