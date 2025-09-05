@@ -60,10 +60,11 @@ This problem fits into tree traversal categories, specifically finding a path in
 
 ```python
 def left_path(root):
-    "
+    """
     Recursively collects the values from the leftmost path of the binary tree starting from the given node.
     Returns a list of the collected values.
-    "
+    """
+
     if root is None:
         return []
     
