@@ -63,7 +63,7 @@ For **Flight Itinerary** problems, we want to consider the following approaches:
 4) For each neighboring airport, recursively attempt to extend the current path by visiting the neighbor.
    a) If a valid path is found, return it.
    b) If no valid path is found, backtrack and explore other neighbors.
-     * Be sure, however, to create a visited check to avoid infinite loops! *
+     *** But be sure to create a visited check to avoid infinite loops! ***
 5) Start DFS from the `source` airport.
 ~~~
 
@@ -78,22 +78,19 @@ For **Flight Itinerary** problems, we want to consider the following approaches:
 
 ```python
 def get_itinerary(flights, source, dest):
+    visited = set()  # prevents cycling (e.g., LAX <-> SFO)
+
     def dfs(current, path):
-        # If we've reached the destination, return the path
         if current == dest:
             return path
-        
-        # If the current airport has no outgoing flights, return None
-        if current not in flights:
+        if current in visited:
             return None
-        
-        # Explore each neighboring airport
-        for neighbor in flights[current]:
-            result = dfs(neighbor, path + [neighbor])
-            if result:
-                return result
-        
-        # If no path is found, return None
+
+        visited.add(current)
+        for neighbor in flights.get(current, []):
+            res = dfs(neighbor, path + [neighbor])
+            if res:
+                return res
         return None
 
     # Start DFS from the source
