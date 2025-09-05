@@ -8,7 +8,7 @@
 2. [[Find Frequency]]
 3. [[Remove Tail]]
 4. [[Find the Middle]]
-5. [[Is Palindrome?]]
+5. [[Is Palindrome]]
 6. [[Put it in Reverse]]
 
 #### Problem Set Version 2
