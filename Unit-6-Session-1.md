@@ -26,5 +26,5 @@
 2. [[Frequency Map]]
 3. [[Get it Out of Here!]]
 4. [[Does it Cycle]]
-5. [[Are We There Yet?]]
-6. [[Reverse Them, K?]]
+5. [[Are We There Yet]]
+6. [[Reverse Them, K]]
