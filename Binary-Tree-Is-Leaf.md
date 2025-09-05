@@ -58,10 +58,11 @@ This is a targeted search problem where the goal is to identify whether a node w
 
 ```python
 def is_leaf(root, value):
-    "
+    """
     Search the entire binary tree rooted at `root` for a node with the specified `value`
     and check if it is a leaf. A leaf node is a node that has no children.
-    "
+    """
+
     if root is None:
         return False  # Node not found, so it's not a leaf
 
