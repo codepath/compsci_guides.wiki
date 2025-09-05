@@ -57,10 +57,11 @@ This is a tree node comparison problem, which is straightforward but critical fo
 
 ```python
 def equality(root):
-    "
+    """
     Check if the root's children in the binary tree have equal value.
     Returns True if both children exist and have the same value, False otherwise.
-    "
+    """
+
     if root is None:
         return False  # No root, no children to compare
 
