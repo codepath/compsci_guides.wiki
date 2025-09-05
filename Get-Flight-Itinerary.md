@@ -63,6 +63,7 @@ For **Flight Itinerary** problems, we want to consider the following approaches:
 4) For each neighboring airport, recursively attempt to extend the current path by visiting the neighbor.
    a) If a valid path is found, return it.
    b) If no valid path is found, backtrack and explore other neighbors.
+     * Be sure, however, to create a visited check to avoid infinite loops! *
 5) Start DFS from the `source` airport.
 ~~~
 
