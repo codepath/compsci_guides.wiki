@@ -30,7 +30,7 @@ Input:
 flights = {
     'LAX': [('SFO', 50)],
     'SFO': [('LAX', 50), ('ORD', 100), ('ERW', 210)],
-    'ERW': [('SFO', 210), ('ORD', 100)],
+    'ERW': [('SFO', 210), ('ORD', 300)],
     'ORD': [('ERW', 300), ('SFO', 100), ('MIA', 400)],
     'MIA': [('ORD', 400)]
 }
@@ -132,7 +132,7 @@ def calculate_cost(flights, start, dest):
 flights = {
     'LAX': [('SFO', 50)],
     'SFO': [('LAX', 50), ('ORD', 100), ('ERW', 210)],
-    'ERW': [('SFO', 210), ('ORD', 100)],
+    'ERW': [('SFO', 210), ('ORD', 300)],
     'ORD': [('ERW', 300), ('SFO', 100), ('MIA', 400)],
     'MIA': [('ORD', 400)]
 }
