@@ -60,9 +60,10 @@ This problem is categorized under tree traversal, particularly focusing on an it
 
 ```python
 def left_path(root):
-    "
+    """
     Prints the leftmost path of the binary tree rooted at `root`.
-    "
+    """
+
     current = root
     path = []
     while current is not None:
