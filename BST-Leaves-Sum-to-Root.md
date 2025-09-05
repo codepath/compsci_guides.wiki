@@ -57,9 +57,10 @@ This problem is a tree traversal problem that involves computing a sum of certai
 
 ```python
 def calculate_leaf_sum(node):
-    "
+    """
     Recursively calculate the sum of all leaf nodes starting from the given node.
-    "
+    """
+
     if node is None:
         return 0
 
@@ -74,10 +75,11 @@ def calculate_leaf_sum(node):
     return left_sum + right_sum
 
 def leaf_sum(root):
-    "
+    """
     Returns `True` if the sum of all leaf node values equals the value of the root node.
     Otherwise, returns `False`.
-    "
+    """
+
     if root is None:
         return False
 
