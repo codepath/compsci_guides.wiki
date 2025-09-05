@@ -25,6 +25,6 @@
 1. [[The Power of One]]
 2. [[Frequency Map]]
 3. [[Get it Out of Here!]]
-4. [[Does it Cycle?]]
+4. [[Does it Cycle]]
 5. [[Are We There Yet?]]
 6. [[Reverse Them, K?]]
