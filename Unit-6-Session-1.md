@@ -17,8 +17,8 @@
 2. [[Find Max]]
 3. [[Remove First Value]]
 4. [[Middle Match]]
-5. [[Where Do We Begin?]]
-6. [[Was That a Crit?]]
+5. [[Where Do We Begin]]
+6. [[Was That a Crit]]
 
 #### Problem Set Version 3
 
