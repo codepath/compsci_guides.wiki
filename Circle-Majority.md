@@ -96,9 +96,9 @@ def find_majority(nums, left, right):
     else:
         return right_majority
 
-def majority_element(nums):
+def search_circular_list(nums):
     " Uses divide and conquer to find the majority element in nums. "
-    return find_majority(nums, 0, len(nums) - 1)
+    return search_circular_list(nums, 0, len(nums) - 1)
 ```
 
 ## 5: R-eview
