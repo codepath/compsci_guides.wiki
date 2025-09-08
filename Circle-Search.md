@@ -4,7 +4,7 @@
 
 * 💡 **Difficulty:** Medium
 * ⏰ **Time to complete**: 20 mins
-* 🛠️ **Topics**: Binary Search, Circular Arrays
+* 🛠️ **Topics**: Binary Search, Circular Lists
     
 ## 1: U-nderstand
  
@@ -19,12 +19,12 @@
 
 ```
 HAPPY CASE
-Input: arr = [9, 12, 15, 2, 5, 6, 8], target = 5
+Input: lst = [9, 12, 15, 2, 5, 6, 8], target = 5
 Output: 4
 Explanation: The target 5 is found at index 4.
 
 EDGE CASE
-Input: arr = [9, 12, 15, 2, 5, 6, 8], target = 7
+Input: lst = [9, 12, 15, 2, 5, 6, 8], target = 7
 Output: -1
 Explanation: The target 7 is not in the list.
 ```
@@ -33,23 +33,23 @@ Explanation: The target 7 is not in the list.
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
 
-This problem is an extension of the classic binary search applied to a circularly sorted array:
+This problem is an extension of the classic binary search applied to a circularly sorted list:
 
-- Understanding how to modify binary search logic to accommodate the rotation in the array.
+- Understanding how to modify binary search logic to accommodate the rotation in the list.
 
 ## 3: P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Implement binary search with additional checks to handle the circular nature of the array.
+**General Idea:** Implement binary search with additional checks to handle the circular nature of the list.
 
 ```markdown
-1) Start with pointers at the beginning (`low`) and end (`high`) of the array.
+1) Start with pointers at the beginning (`low`) and end (`high`) of the list.
 2) While `low` is less than or equal to `high`:
    - Calculate the middle index (`mid`).
    - Check if `mid` is the target. If so, return `mid`.
-   - Determine which half of the array is properly sorted:
-     - If the left half is sorted (i.e., `arr[low] <= arr[mid]`):
+   - Determine which half of the list is properly sorted:
+     - If the left half is sorted (i.e., `lst[low] <= lst[mid]`):
        - If the target lies within this sorted half, adjust `high`.
        - Otherwise, adjust `low`.
      - If the right half is sorted:
@@ -60,7 +60,7 @@ This problem is an extension of the classic binary search applied to a circularl
 
 **⚠️ Common Mistakes**
 
-- Misidentifying which half of the array is sorted.
+- Misidentifying which half of the list is sorted.
 - Incorrectly determining if the target is within the sorted half.
 
 ## 4: I-mplement
@@ -68,22 +68,22 @@ This problem is an extension of the classic binary search applied to a circularl
 > **Implement** the code to solve the algorithm.
 
 ```python
-def search_in_rotated_array(arr, target):
-    low, high = 0, len(arr) - 1
+def search_in_rotated_list(lst, target):
+    low, high = 0, len(lst) - 1
     
     while low <= high:
         mid = (low + high) // 2
         
-        if arr[mid] == target:
+        if lst[mid] == target:
             return mid
         
-        if arr[low] <= arr[mid]:  # Left half is sorted
-            if arr[low] <= target < arr[mid]:
+        if lst[low] <= lst[mid]:  # Left half is sorted
+            if lst[low] <= target < lst[mid]:
                 high = mid - 1
             else:
                 low = mid + 1
         else:  # Right half is sorted
-            if arr[mid] < target <= arr[high]:
+            if lst[mid] < target <= lst[high]:
                 low = mid + 1
             else:
                 high = mid - 1
@@ -102,5 +102,5 @@ def search_in_rotated_array(arr, target):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(log n)` because the algorithm continues to halve the search space despite the array's rotation.
+* **Time Complexity**: `O(log n)` because the algorithm continues to halve the search space despite the list's rotation.
 * **Space Complexity**: `O(1)` because it uses a constant amount of space.
