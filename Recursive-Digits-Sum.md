@@ -57,7 +57,7 @@ This problem is an example of recursive decomposition used to solve a numerical 
 > **Implement** the code to solve the algorithm.
 
 ```python
-def sum_of_digits(n):
+def sum_digits(n):
     if n == 0:
         return 0
     else:
