@@ -68,8 +68,8 @@ def longest_nice_substring(s):
 
     for i, c in enumerate(s):
       if c.swapcase() not in seen:
-        prefix = longestNiceSubstring(s[:i])
-        suffix = longestNiceSubstring(s[i + 1:])
+        prefix = longest_nice_substring(s[:i])
+        suffix = longest_nice_substring(s[i + 1:])
         return max(prefix, suffix, key=len)
 
     return s
