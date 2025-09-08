@@ -60,7 +60,7 @@ For Linked List problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-~~~
+```python
 class Node:
     def __init__(self, value, next=None, prev=None):
         self.value = value
@@ -68,13 +68,18 @@ class Node:
         self.prev = prev
 
 # Create the nodes
-head = Node("Isabelle")
-tail = Node("K.K. Slider")
+head = Node("First")
+tail = Node("Last")
 
 # Link the nodes to form a doubly linked list
 head.next = tail
 tail.prev = head
-~~~
+
+# Example Usage
+print(head.value, "<->", head.next.value)
+print(tail.prev.value, "<->", tail.value)
+
+```
  
 ## 5: R-eview
 
