@@ -62,7 +62,7 @@ This problem is a straightforward application of recursive string manipulation:
 ```python
 def remove_char(s, char):
     if not s:
-        return "
+        return ""
     if s[0] == char:
         return remove_char(s[1:], char)
     else:
