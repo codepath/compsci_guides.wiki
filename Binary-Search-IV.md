@@ -4,7 +4,7 @@
 
 * 💡 **Difficulty:** Medium
 * ⏰ **Time to complete**: 15 mins
-* 🛠️ **Topics**: Binary Search, Recursive Algorithms, Arrays
+* 🛠️ **Topics**: Binary Search, Recursive Algorithms, Lists
     
 ## 1: U-nderstand
  
