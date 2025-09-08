@@ -61,7 +61,7 @@ This problem is a classic application of binary search, adapted to a recursive m
 > **Implement** the code to solve the algorithm.
 
 ```python
-"def binary_search(nums, left, right, target):
+def binary_search(nums, left, right, target):
     if left > right:
         return -1  # Target is not found
 
