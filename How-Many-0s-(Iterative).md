@@ -64,7 +64,7 @@ This problem is an efficient counting challenge best suited for a binary search 
 > **Implement** the code to solve the algorithm.
 
 ```python
-def count_zeros(nums):
+def count_zeroes(nums):
     low, high = 0, len(nums) - 1
     while low <= high:
         mid = (low + high) // 2
