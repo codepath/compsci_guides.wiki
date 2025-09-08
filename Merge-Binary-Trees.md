@@ -60,13 +60,14 @@ This problem is a variant of tree manipulation, specifically focusing on merging
 
 ```python
 def merge_trees(root1, root2):
-    "
+    """
     Merge two binary trees by rules defined.
 
     :param root1: The root of the first binary tree.
     :param root2: The root of the second binary tree.
     :return: The root of the merged binary tree.
-    "
+    """
+
     if not root1 and not root2:
         return None
     elif not root1:
