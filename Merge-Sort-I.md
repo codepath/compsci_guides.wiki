@@ -26,7 +26,7 @@ Explanation: The list is sorted in ascending order.
 EDGE CASE
 Input: [1,1,1,1]
 Output: [1,1,1,1]
-Explanation: The merge sort should handle arrays of identical elements without changing their order.
+Explanation: The merge sort should handle lists of identical elements without changing their order.
 ```
     
 ## 2: M-atch
@@ -63,11 +63,11 @@ This problem is a classic example of the divide and conquer technique:
 ```python
 def merge_sort(lst):
     if len(lst) <= 1:
-        return arr
+        return lst
     
-    mid = len(arr) // 2
-    left_half = arr[:mid]
-    right_half = arr[mid:]
+    mid = len(lst) // 2
+    left_half = lst[:mid]
+    right_half = lst[mid:]
     
     # Recursive calls to merge_sort for sorting the left and right halves
     left_half = merge_sort(left_half)
@@ -100,11 +100,11 @@ def merge(left, right):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Test with input [5,3,8,6,2,7,1,4] to ensure it sorts correctly to [1,2,3,4,5,6,7,8].
-- Check with an array of identical elements [1,1,1,1] to confirm correct handling.
+- Check with an list of identical elements [1,1,1,1] to confirm correct handling.
 
 ## 6: E-valuate
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
 * **Time Complexity**: `O(n log n)` which is typical for merge sort due to the log-linear complexity of dividing and merging.
-* **Space Complexity**: `O(n)` due to the space required for storing the temporary subarrays during the merge process.
+* **Space Complexity**: `O(n)` due to the space required for storing the temporary sublists during the merge process.
