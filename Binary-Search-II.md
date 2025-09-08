@@ -19,12 +19,12 @@
 
 ```
 HAPPY CASE
-Input: lst = [1, 2, 3, 4, 5], target = 3
+Input: arr = [1, 2, 3, 4, 5], target = 3
 Output: True
 Explanation: The target value 3 is found in the list.
 
 EDGE CASE
-Input: lst = [1, 2, 3, 4, 5], target = 6
+Input: arr = [1, 2, 3, 4, 5], target = 6
 Output: False
 Explanation: The target value 6 is not found in the list.
 ```
@@ -62,14 +62,14 @@ This problem is a standard application of the binary search algorithm:
 > **Implement** the code to solve the algorithm.
 
 ```python
-def binary_search(lst, target):
-    left, right = 0, len(lst) - 1
+def binary_search(arr, target):
+    left, right = 0, len(arr) - 1
     
     while left <= right:
         mid = (left + right) // 2
-        if lst[mid] == target:
+        if arr[mid] == target:
             return True
-        elif lst[mid] > target:
+        elif arr[mid] > target:
             right = mid - 1
         else:
             left = mid + 1
