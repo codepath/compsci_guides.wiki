@@ -19,12 +19,12 @@
 
 ```
 HAPPY CASE
-Input: lst = [9, 12, 15, 2, 5, 6, 8], target = 5
+Input: nums = [9, 12, 15, 2, 5, 6, 8], target = 5
 Output: 4
 Explanation: The target 5 is found at index 4.
 
 EDGE CASE
-Input: lst = [9, 12, 15, 2, 5, 6, 8], target = 7
+Input: nums = [9, 12, 15, 2, 5, 6, 8], target = 7
 Output: -1
 Explanation: The target 7 is not in the list.
 ```
@@ -49,7 +49,7 @@ This problem is an extension of the classic binary search applied to a circularl
    - Calculate the middle index (`mid`).
    - Check if `mid` is the target. If so, return `mid`.
    - Determine which half of the list is properly sorted:
-     - If the left half is sorted (i.e., `lst[low] <= lst[mid]`):
+     - If the left half is sorted (i.e., `nums[low] <= nums[mid]`):
        - If the target lies within this sorted half, adjust `high`.
        - Otherwise, adjust `low`.
      - If the right half is sorted:
@@ -68,22 +68,22 @@ This problem is an extension of the classic binary search applied to a circularl
 > **Implement** the code to solve the algorithm.
 
 ```python
-def search_in_rotated_list(lst, target):
-    low, high = 0, len(lst) - 1
+def search_in_rotated_list(nums, target):
+    low, high = 0, len(nums) - 1
     
     while low <= high:
         mid = (low + high) // 2
         
-        if lst[mid] == target:
+        if nums[mid] == target:
             return mid
         
-        if lst[low] <= lst[mid]:  # Left half is sorted
-            if lst[low] <= target < lst[mid]:
+        if nums[low] <= nums[mid]:  # Left half is sorted
+            if nums[low] <= target < nums[mid]:
                 high = mid - 1
             else:
                 low = mid + 1
         else:  # Right half is sorted
-            if lst[mid] < target <= lst[high]:
+            if nums[mid] < target <= nums[high]:
                 low = mid + 1
             else:
                 high = mid - 1
