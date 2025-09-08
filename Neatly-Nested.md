@@ -60,7 +60,7 @@ This problem is a typical string parsing problem that can be elegantly solved wi
 
 ```python
 def is_nested(s):
-    if s == ":
+    if s == "":
         return True
     if len(s) >= 2 and s[0] == '(' and s[-1] == ')':
         return is_nested(s[1:-1])
