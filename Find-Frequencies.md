@@ -60,40 +60,40 @@ This problem requires an efficient way to count the occurrences of each element 
 > **Implement** the code to solve the algorithm.
 
 ```python
-def find_first(nums, target):
-    lo, hi = 0, len(nums) - 1
+def find_first(lst, target):
+    lo, hi = 0, len(lst) - 1
     while lo <= hi:
         mid = (lo + hi) // 2
-        if nums[mid] < target:
+        if lst[mid] < target:
             lo = mid + 1
-        elif nums[mid] > target or (mid > 0 and nums[mid-1] == target):
+        elif lst[mid] > target or (mid > 0 and lst[mid-1] == target):
             hi = mid - 1
         else:
             return mid
     return -1
 
-def find_last(nums, target):
-    lo, hi = 0, len(nums) - 1
+def find_last(lst, target):
+    lo, hi = 0, len(lst) - 1
     while lo <= hi:
         mid = (lo + hi) // 2
-        if nums[mid] > target:
+        if lst[mid] > target:
             hi = mid - 1
-        elif nums[mid] < target or (mid < len(nums) - 1 and nums[mid+1] == target):
+        elif lst[mid] < target or (mid < len(lst) - 1 and lst[mid+1] == target):
             lo = mid + 1
         else:
             return mid
     return -1
 
-def find_frequencies(nums):
+def find_frequencies(lst):
     frequencies = {}
     i = 0
-    while i < len(nums):
-        if nums[i] in frequencies:
+    while i < len(lst):
+        if lst[i] in frequencies:
             i += 1
             continue
-        first = find_first(nums, nums[i])
-        last = find_last(nums, nums[i])
-        frequencies[nums[i]] = last - first + 1
+        first = find_first(lst, lst[i])
+        last = find_last(lst, lst[i])
+        frequencies[lst[i]] = last - first + 1
         i = last + 1
     return frequencies
 ```
