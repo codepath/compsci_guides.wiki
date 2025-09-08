@@ -59,7 +59,7 @@ This problem is a fundamental example of using recursion to solve simple computa
 
 ```python
 def string_length(s):
-    if s == ":
+    if s == "":
         return 0
     else:
         return 1 + string_length(s[1:])
