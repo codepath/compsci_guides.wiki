@@ -58,39 +58,43 @@ This problem is a classic node deletion scenario in a binary search tree, which 
 
 ```python
 def remove_bst(root, key):
-    """
-    Remove a node with a given key from the BST and return the new root.
-    """
+class TreeNode:
+    def __init__(self, key, value=None, left=None, right=None):
+        self.key = key
+        self.val = value
+        self.left = left
+        self.right = right
+
+def find_min_node(node):
+    """Return the node with the smallest key in this (sub)tree."""
+    cur = node
+    while cur and cur.left:
+        cur = cur.left
+    return cur
+
+def remove_bst(root, key):
     if not root:
         return None
 
-    # Find the node to delete
-    if key < root.val:
+    if key < root.key:
         root.left = remove_bst(root.left, key)
-    elif key > root.val:
+    elif key > root.key:
         root.right = remove_bst(root.right, key)
     else:
-        # Node with only one child or no child
+        # Found the node to delete
         if not root.left:
             return root.right
-        elif not root.right:
+        if not root.right:
             return root.left
 
-        # Node with two children, get the in-order successor (smallest in the right subtree)
-        temp_val = find_min(root.right)
-        root.val = temp_val
-        root.right = remove_bst(root.right, temp_val)
+        # Two children: replace with in-order successor (min of right subtree)
+        succ = find_min_node(root.right)
+        # Copy successor's key/value into current node
+        root.key, root.val = succ.key, succ.val
+        # Delete the successor node from the right subtree
+        root.right = remove_bst(root.right, succ.key)
 
     return root
-
-def find_min(node):
-    """
-    Find the smallest value in the BST.
-    """
-    current = node
-    while current.left is not None:
-        current = current.left
-    return current.val
 ```
 
 ## 5: R-eview
