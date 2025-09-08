@@ -60,7 +60,7 @@ This problem is a variation on searching for patterns within strings, suitable f
 > **Implement** the code to solve the algorithm.
 
 ```python
-def longestNiceSubstringRec(s: str) -> str:
+def longest_nice_substring(s):
     if len(s) < 2:
       return ''
 
@@ -78,7 +78,7 @@ def longestNiceSubstringRec(s: str) -> str:
 Alternative solution without recursion:
 
 ```python
-def longestNiceSubstring(s: str) -> str:
+def longest_nice_substring(s):
     n = len(s)
     ans = ''
     for i in range(n):
