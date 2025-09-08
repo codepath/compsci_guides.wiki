@@ -48,8 +48,8 @@ This problem is an efficient counting challenge best suited for a binary search 
 2) While low is less than or equal to high:
    - Calculate the mid index.
    - Check if the mid index is the first occurrence of 1:
-     - If nums[mid] is 1 and nums[mid - 1] is 0 (or mid is 0), then count of zeros is mid.
-     - If nums[mid] is 0, move the low to mid + 1.
+     - If lst[mid] is 1 and lst[mid - 1] is 0 (or mid is 0), then count of zeros is mid.
+     - If lst[mid] is 0, move the low to mid + 1.
      - Otherwise, move the high to mid - 1.
 3) If 1 is never found, return the array length
 ```
@@ -64,8 +64,8 @@ This problem is an efficient counting challenge best suited for a binary search 
 > **Implement** the code to solve the algorithm.
 
 ```python
-def count_zeroes(nums):
-    low, high = 0, len(nums) - 1
+def count_zeroes(lst):
+    low, high = 0, len(lst) - 1
     while low <= high:
         mid = (low + high) // 2
         if lst[mid] == 1:
@@ -75,7 +75,7 @@ def count_zeroes(nums):
         else:
             low = mid + 1
 
-    return len(nums)  # If no '1' is found, all are zeros
+    return len(lst)  # If no '1' is found, all are zeros
 ```
 
 ## 5: R-eview
