@@ -62,20 +62,20 @@ This problem is an application of the binary search technique in a slightly diff
 > **Implement** the code to solve the algorithm.
 
 ```python
-def find_floor(arr, x):
-    low, high = 0, len(arr) - 1
-    floor_value = None  # Initialize to None to handle the case where all elements are greater than x
+def find_floor(lst, x):
+    low, high = 0, len(lst) - 1
+    floor_idx = -1  # index of the largest element <= x
 
     while low <= high:
         mid = (low + high) // 2
-        
-        if arr[mid] <= x:
-            floor_value = arr[mid]  # arr[mid] could be a potential floor
-            low = mid + 1  # Look for a larger element that might also be a floor
+        if lst[mid] <= x:
+            floor_idx = mid        # mid is a candidate; try to find a larger one
+            low = mid + 1
         else:
-            high = mid - 1  # Search in the left half
-    
-    return floor_value
+            high = mid - 1
+
+    return floor_idx
+
 ```
     
 ## 5: R-eview
