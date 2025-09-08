@@ -62,19 +62,18 @@ This problem is a standard application of the binary search algorithm:
 > **Implement** the code to solve the algorithm.
 
 ```python
-def binary_search(arr, target):
+def binary_search_iterative(arr, target):
     left, right = 0, len(arr) - 1
-    
     while left <= right:
         mid = (left + right) // 2
         if arr[mid] == target:
-            return True
-        elif arr[mid] > target:
-            right = mid - 1
-        else:
+            return mid
+        elif arr[mid] < target:
             left = mid + 1
-    
-    return False
+        else:
+            right = mid - 1
+    return -1
+
 ```
     
 ## 5: R-eview
