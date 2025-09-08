@@ -14,19 +14,19 @@
 > - Have fully understood the problem and have no clarifying questions.
 > - Have you verified any Time/Space Constraints for this problem?
 
-- Q: How should the function handle an array of a single element?
-  - A: The function should return the array as-is since a single-element array is already sorted.
+- Q: How should the function handle an list of a single element?
+  - A: The function should return the list as-is since a single-element list is already sorted.
 
 ```
 HAPPY CASE
 Input: [4, 1, 5, 2, 6, 3, 7]
 Output: [1, 2, 3, 4, 5, 6, 7]
-Explanation: The array is sorted in ascending order.
+Explanation: The list is sorted in ascending order.
 
 EDGE CASE
 Input: [1]
 Output: [1]
-Explanation: A single-element array is returned unchanged as it is already sorted.
+Explanation: A single-element list is returned unchanged as it is already sorted.
 ```
 
 ## 2: M-atch
@@ -35,7 +35,7 @@ Explanation: A single-element array is returned unchanged as it is already sorte
 
 This problem is a classic example of the divide and conquer approach:
 
-- Splitting the array recursively into smaller parts, sorting those parts, and then merging them back together in sorted order.
+- Splitting the list recursively into smaller parts, sorting those parts, and then merging them back together in sorted order.
 
 ## 3: P-lan
 
@@ -61,13 +61,13 @@ This problem is a classic example of the divide and conquer approach:
 > **Implement** the code to solve the algorithm.
 
 ```python
-def merge_sort(arr):
-    if len(arr) <= 1:
-        return arr
+def merge_sort(lst):
+    if len(lst) <= 1:
+        return lst
 
-    mid = len(arr) // 2
-    left_half = merge_sort(arr[:mid])
-    right_half = merge_sort(arr[mid:])
+    mid = len(lst) // 2
+    left_half = merge_sort(lst[:mid])
+    right_half = merge_sort(lst[mid:])
 
     return merge(left_half, right_half)
 
@@ -91,11 +91,11 @@ def merge(left, right):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Test the function with input [4, 1, 5, 2, 6, 3, 7] to ensure it sorts correctly to [1, 2, 3, 4, 5, 6, 7].
-- Check with a single-element array [1] to confirm it returns [1] without change.
+- Check with a single-element list [1] to confirm it returns [1] without change.
 
 ## 6: E-valuate
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(n log n)` due to the divide and conquer approach, where the division of the array and the merging process each take logarithmic steps multiplied by linear work for merging.
-* **Space Complexity**: `O(n)` due to the additional space required for the temporary arrays used in the merge step.
+* **Time Complexity**: `O(n log n)` due to the divide and conquer approach, where the division of the list and the merging process each take logarithmic steps multiplied by linear work for merging.
+* **Space Complexity**: `O(n)` due to the additional space required for the temporary list used in the merge step.
