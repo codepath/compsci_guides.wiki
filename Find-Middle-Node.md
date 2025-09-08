@@ -29,25 +29,23 @@
 
 ```python
 def find_middle_node(head):
-    # First pass: count the number of nodes in the list
+    # First pass: count the number of nodes
     current = head
     total_count = 0
     while current:
         total_count += 1
         current = current.next
     
-    # Find the middle index
-    middle_index = int(total_count / 2)
+    # Middle index (left middle for even-length lists)
+    middle_index = (total_count - 1) // 2
     
     # Second pass: reach the middle node
     current = head
-    current_index = 0
-    while current_index < middle_index:
+    for _ in range(middle_index):
         current = current.next
-        current_index += 1
     
-    # Return the node at the middle index
     return current
+
 ```
 
 Alternatively, this solution can be simplified by using the `ll_length()` method from [[Linked List Length]]:
