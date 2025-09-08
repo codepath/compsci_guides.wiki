@@ -59,11 +59,11 @@ This problem is a typical string parsing problem that can be elegantly solved wi
 > **Implement** the code to solve the algorithm.
 
 ```python
-def is_nested_parens(s):
+def is_nested(s):
     if s == ":
         return True
     if len(s) >= 2 and s[0] == '(' and s[-1] == ')':
-        return is_nested_parens(s[1:-1])
+        return is_nested(s[1:-1])
     return False
 ```
 
