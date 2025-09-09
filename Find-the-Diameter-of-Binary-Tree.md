@@ -65,7 +65,7 @@ For Tree problems, we want to consider the following approaches:
     c) Recursively calculate the height of the right subtree.
     d) Update the diameter as the maximum of the current diameter and the sum of left and right subtree heights.
     e) Return the height of the node as 1 plus the maximum of left and right subtree heights.
-2) In the main function `diameter(root)`, initialize max_diameter to 0.
+2) In the main function `find_diameter(root)`, initialize max_diameter to 0.
 3) Call the helper function to start the DFS from the root.
 4) Return the maximum diameter.
 ```
@@ -99,7 +99,7 @@ def dfs(node, max_diameter):
     # Return the height of the node
     return 1 + max(left_height, right_height)
 
-def diameter(root):
+def find_diameter(root):
     max_diameter = [0]  # Use a list to hold the max diameter as a mutable reference
     dfs(root, max_diameter)
     return max_diameter[0]
