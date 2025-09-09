@@ -60,9 +60,10 @@ This is a tree comparison problem that tests for complete equality in structure 
 
 ```python
 def is_identical(root1, root2):
-    "
+    """
     Determine whether two binary trees are identical.
-    "
+    """
+
     if not root1 and not root2:
         return True
     if not root1 or not root2:
