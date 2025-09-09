@@ -57,11 +57,12 @@ This problem is a typical binary search tree insertion, which is fundamental for
 > **Implement** the code to solve the algorithm.
 
 ```python
-"def insert_with_duplicates(root, value):
-    "
+def insert_with_duplicates(root, value):
+    """
     Insert a new node with the given `value` into the binary search tree rooted at `root`.
     Allows duplicates to be inserted into the right subtree.
-    "
+    """
+
     if root is None:
         return TreeNode(value)
 
@@ -71,7 +72,7 @@ This problem is a typical binary search tree insertion, which is fundamental for
         # Duplicates and greater values go to the right subtree
         root.right = insert_with_duplicates(root.right, value)
 
-    return root"
+    return root
 ```
     
 ## 5: R-eview
