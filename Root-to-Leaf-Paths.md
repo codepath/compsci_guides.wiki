@@ -100,7 +100,7 @@ def dfs(node, path, paths):
 
 def binary_tree_paths(root):
     paths = []
-    dfs(root, ", paths)
+    dfs(root, "", paths)
     return paths
 ```
  
