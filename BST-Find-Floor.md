@@ -57,9 +57,10 @@ For Binary Search Tree problems, we want to consider the following approaches:
 
 ```python
 def find_floor(root, value):
-    "
+    """
     Find the largest value in the BST less than or equal to the given value.
-    "
+    """
+
     floor_value = None
     
     while root:
