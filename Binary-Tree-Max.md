@@ -56,20 +56,20 @@ This problem is a fundamental tree traversal challenge where the goal is to find
 > **Implement** the code to solve the algorithm.
 
 ```python
-def tree_max(node):
+def tree_max(root):
     "
-    Returns the node with the greatest value in the binary tree rooted at `node`.
+    Returns the node with the greatest value in the binary tree rooted at `root`.
     If the tree is empty, return None.
     "
-    if node is None:
-        return float('-inf')  # Treat empty node as minimum possible value
+    if root is None:
+        return float('-inf')  # Treat empty root as minimum possible value
 
     # Recursively find the max in the left and right subtree
-    left_max = tree_max(node.left)
-    right_max = tree_max(node.right)
+    left_max = tree_max(root.left)
+    right_max = tree_max(root.right)
 
     # Return the maximum value found
-    return max(node.val, left_max, right_max)
+    return max(root.val, left_max, right_max)
 ```
     
 ## 5: R-eview
