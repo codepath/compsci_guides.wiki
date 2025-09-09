@@ -58,9 +58,10 @@ This problem is a classic node deletion scenario in a binary search tree, which 
 
 ```python
 def remove_bst(root, key):
-    "
+    """
     Remove a node with a given key from the BST using the in-order predecessor method and return the new root.
-    "
+    """
+
     if not root:
         return None
 
@@ -84,9 +85,10 @@ def remove_bst(root, key):
     return root
 
 def find_rightmost(node):
-    "
+    """
     Find the rightmost (largest) node starting from the given node.
-    "
+    """
+
     current = node
     while current.right:
         current = current.right
