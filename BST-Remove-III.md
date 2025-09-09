@@ -59,9 +59,10 @@ This problem deals with the structured manipulation of a binary search tree duri
 
 ```python
 def remove_bst(root, key):
-    "
+    """
     Remove a node from a BST using deletion by merging strategy.
-    "
+    """
+
     if not root:
         return None
 
@@ -90,9 +91,10 @@ def remove_bst(root, key):
     return root
 
 def find_largest(node):
-    "
+    """
     Find the largest node starting from the given node.
-    "
+    """
+
     current = node
     while current.right:
         current = current.right
