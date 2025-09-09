@@ -91,7 +91,7 @@ class TreeNode:
         self.left = left
         self.right = right
 
-def lca(root, p, q):
+def find_lca(root, p, q):
     if not root:
         return None
     
@@ -100,8 +100,8 @@ def lca(root, p, q):
         return root
     
     # Recursively find LCA in left and right subtrees
-    left = lca(root.left, p, q)
-    right = lca(root.right, p, q)
+    left = find_lca(root.left, p, q)
+    right = find_lca(root.right, p, q)
     
     # If both left and right are non-null, root is the LCA
     if left and right:
