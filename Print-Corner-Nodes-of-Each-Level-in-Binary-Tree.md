@@ -88,7 +88,7 @@ class TreeNode:
         self.left = left
         self.right = right
 
-def print_corners(root):
+def print_corner_nodes(root):
     if not root:
         return
     
