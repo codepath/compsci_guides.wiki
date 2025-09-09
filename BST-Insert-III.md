@@ -58,10 +58,11 @@ This is a tree insertion problem with a twist on handling duplicates, often seen
 
 ```python
 def insert_with_duplicates(root, value):
-    "
+    """
     Insert a new node with the given `value` into the binary search tree rooted at `root`,
     placing duplicates in the left subtree.
-    "
+    """
+
     if root is None:
         return TreeNode(value)
 
