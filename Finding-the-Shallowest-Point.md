@@ -76,14 +76,17 @@ def find_shallowest_point(depths):
             return depths[left]
         
         # Find the midpoint of the current subarray
-        mid = left + (right + left) // 2
+        mid = left + (right - left) // 2
         
         # Recursively find the minimum in the left and right subarrays
         left_min = find_min_in_subarray(left, mid)
         right_min = find_min_in_subarray(mid + 1, right)
         
         # Return the smaller of the two minimums
-        return min(left_min, right_min)
+        if left_min < right_min:
+            return left_min
+        else:
+            return right_min
     
     # Call the helper function on the entire array
     return find_min_in_subarray(0, len(depths) - 1)
