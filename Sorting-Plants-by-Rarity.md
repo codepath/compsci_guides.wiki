@@ -1,6 +1,6 @@
-*[[Unit 8 Session 2 Standard]] (Click for link to problem statements)*
+*[[TIP102 Unit 8 Session 2]] (Click for link to problem statements)*
 
-*[[Unit 8 Session 2 Advanced]] (Click for link to problem statements)*
+*[[TIP103 Unit 8 Session 2]] (Click for link to problem statements)*
 
 ## Problem Highlights
 
