@@ -1,6 +1,6 @@
 *[[TIP102 Unit 9 Session 2]] (Click for link to problem statements)*
 
-*[[TIP102 Unit 9 Session 2 Advanced]] (Click for link to problem statements)*
+*[[TIP103 Unit 9 Session 2]] (Click for link to problem statements)*
 
 ## Problem Highlights
 
