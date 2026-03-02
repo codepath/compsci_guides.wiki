@@ -1,9 +1,5 @@
 *Part of [[TIP102 Breakout Problem Solutions]]*
 
-### [[TIP102 Unit 1 Session 1 Standard]]
+### [[TIP102 Unit 1 Session 1]]
 
-### [[TIP102 Unit 1 Session 1 Advanced]]
-
-### [[TIP102 Unit 1 Session 2 Standard]]
-
-### [[TIP102 Unit 1 Session 2 Advanced]]
+### [[TIP102 Unit 1 Session 2]]
