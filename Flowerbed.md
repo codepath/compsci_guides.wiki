@@ -1,6 +1,6 @@
-*Originally from [[Unit 3 Session 2]] (Click for link to problem statements)*
+*Originally from [[TIP101 Unit 3 Session 2]] (Click for link to problem statements)*
 
-*Reviewed in [[Unit 10 Session 1]]*
+*Reviewed in [[TIP101 Unit 10 Session 1]]*
 
 ## U-nderstand
  

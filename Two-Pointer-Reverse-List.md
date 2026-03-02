@@ -6,7 +6,7 @@
 * ⏰ **Time to complete**: 10 mins
 * 🛠️ **Topics**: Arrays, Two-pointer technique
     
-*[[Unit 1 Session 2]] (Click for link to problem statements)*
+*[[TIP101 Unit 1 Session 2]] (Click for link to problem statements)*
 
 ## U-nderstand
 
