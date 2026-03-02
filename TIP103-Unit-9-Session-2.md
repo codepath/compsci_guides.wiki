@@ -1,6 +1,6 @@
-*Part of [[TIP102 Unit 9]]*
+*Part of [[TIP103 Unit 9]]*
 
-### [🔗 Problem Statements](https://courses.codepath.org/courses/tip102/unit/9#!session_two)
+### [🔗 Problem Statements](https://courses.codepath.org/courses/tip103/unit/9#!session_two)
 
 #### Problem Set Version 1 (Solutions Only)
 

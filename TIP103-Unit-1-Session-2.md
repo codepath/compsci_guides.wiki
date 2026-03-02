@@ -1,6 +1,6 @@
-*Part of [[TIP102 Unit 1]]*
+*Part of [[TIP103 Unit 1]]*
 
-### [🔗 Problem Statements](https://courses.codepath.org/courses/tip102/unit/1#!session_one)
+### [🔗 Problem Statements](https://courses.codepath.org/courses/tip103/unit/1#!session_one)
 
 #### Problem Set Version 1 (Solutions Only)
 1. [[Transpose a Matrix(UPI)]]
@@ -8,7 +8,7 @@
 3. [[Remove Duplicates]]
 4. [[Sort Array by Parity]]
 5. [[Container with Most Honey]]
-6. [[TIP102 Unit1 Merge Intervals]]
+6. [[TIP103 Merge Intervals]]
 
 #### Problem Set Version 2 (Solutions Only)
 1. [[Matrix Addition]]
