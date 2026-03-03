@@ -5,7 +5,7 @@
 #### Problem Set Version 1
 
 1. [[Prime Number]]
-2. [[2-Pointer Reverse List]]
+2. [[Two-Pointer Reverse List (TIP101)]]
 3. [[Evaluating Solutions]]
 4. [[Move Even Integers]]
 5. [[Palindrome]]

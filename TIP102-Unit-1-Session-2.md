@@ -4,9 +4,9 @@
 
 #### Problem Set Version 1 (Solutions Only)
 
-1. [[TIP102 Unit1 Reverse Sentence]]
+1. [[Reverse Sentence (TIP102)]]
 2. [[Goldilocks Number]]
-3. [[TIP102 Unit1 Delete Minimum]]
+3. [[Delete Minimum (TIP102)]]
 4. [[Sum Of Digits]]
 5. [[Bouncy Flouncy Trouncy Pouncy]]
 6. [[Acronym]]
