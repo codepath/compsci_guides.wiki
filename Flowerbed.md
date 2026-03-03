@@ -1,4 +1,4 @@
-*Originally from [[TIP101 Unit 3 Session 2]] (Click for link to problem statements)*
+*[[TIP101 Unit 3 Session 2]] (Click for link to problem statements)*
 
 *Reviewed in [[TIP101 Unit 10 Session 1]]*
 

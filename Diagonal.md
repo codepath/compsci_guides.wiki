@@ -1,4 +1,4 @@
-"*[[TIP103 Unit 1 Session 1]] (Click for link to problem statements)*
+*[[TIP103 Unit 1 Session 1]] (Click for link to problem statements)*
 
 ## Problem Highlights
 

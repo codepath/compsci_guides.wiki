@@ -1,3 +1,5 @@
+*[[TIP102 Unit 12 Session 2]] (Click for link to problem statements)*
+
 ## Problem Highlights
 
 * 🔗 **Leetcode Link:** [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/)

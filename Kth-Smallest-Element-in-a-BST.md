@@ -1,3 +1,5 @@
+*[[TIP103 Unit 12 Session 2]] (Click for link to problem statements)*
+
 ## Problem Highlights
 
 * 🔗 **Leetcode Link:** [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) 
