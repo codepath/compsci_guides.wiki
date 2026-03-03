@@ -15,7 +15,7 @@
 1. [[Evaluate Boolean Full Binary Tree]]
 2. [[Find Lonely Nodes]]
 3. [[Kth Smallest Node in a BST]]
-4. [[Second Minimum Node in a Special Binary Tree]]
+4. [[Second Minimum Value in a Special Binary Tree]]
 5. [[Transformable Binary Trees by Swapping Subtrees]]
 
 #### Problem Set Version 3

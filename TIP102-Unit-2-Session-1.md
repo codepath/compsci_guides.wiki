@@ -24,7 +24,7 @@
 3. [[Breathing Room]]
 4. [[Experiment Analysis]]
 5. [[Name the Node]]
-6. [[Check if Transmission is Complete]]
+6. [[Check if the Transmission is Complete]]
 7. [[Signal Pairs]]
 8. [[Find the Difference of Two Signal Arrays]]
 9. [[Common Signals Between Space Probes]]

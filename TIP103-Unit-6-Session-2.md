@@ -5,7 +5,7 @@
 #### Problem Set Version 1 (Solutions Only)
 
 1. [[Next in Queue]]
-2. [[Merge Playlists Result]]
+2. [[Merge Playlists]]
 3. [[Shuffle Playlist]]
 4. [[Shared Music Taste]]
 5. [[Double Listening Count]]

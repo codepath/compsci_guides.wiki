@@ -8,7 +8,7 @@
 2. [[Icing Cupcakes in Zigzag Order]]
 3. [[Larger Order Tree]]
 4. [[Find Next Order to Fulfill Today]]
-5. [[Add Row of Cupcakes to Display]]
+5. [[Insert Row of Cupcakes to Display]]
 6. [[Maximum Icing Difference]]
 
 #### Problem Set Version 2 (Solutions Only)

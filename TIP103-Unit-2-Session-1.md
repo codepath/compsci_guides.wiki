@@ -20,6 +20,6 @@
 3. [[Souvenir Declutter]]
 4. [[Time Portals]]
 5. [[Detect Temporal Anomaly]]
-6. [[Find Travelers with Zero or One Temporal Anomalies]]
+6. [[Time Portal Race Rankings]]
 7. [[Lingual Frequencies]]
 8. [[Time Portal Usage]]

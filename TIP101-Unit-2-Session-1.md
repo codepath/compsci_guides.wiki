@@ -33,4 +33,4 @@
 5. [[Average Book Ratings]]
 6. [[Odd Keys Even Values]]
 7. [[Best Team]]
-8. [[Find Unique Items]]
+8. [[First Unique Items]]

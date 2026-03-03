@@ -18,13 +18,13 @@
 3. [[Evaluate Palindrome]]
 4. [[Make Palindromes]]
 5. [[Reverse Vowels]]
-6. [[2-Pointer Remove Element]]
+6. [[Two-Pointer Remove Element]]
 
 #### Problem Set Version 3
 
 1. [[Highest Exponent]]
-2. [[2-Pointer Target Sum]]
+2. [[Two-Pointer Target Sum]]
 3. [[Evaluate Two Sum]]
-4. [[2-Pointer Reverse Letters]]
+4. [[Two-Pointer Reverse Letters]]
 5. [[Reverse Prefix]]
 6. [[Squash Spaces]]

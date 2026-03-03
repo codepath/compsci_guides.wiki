@@ -6,7 +6,7 @@
 
 1. [[Planning Your Daily Work Schedule]]
 2. [[Minimizing Workload Gaps]]
-3. [[Expense Tacking and Categorization]]
+3. [[Expense Tracking and Categorization]]
 4. [[Analyzing Word Frequency]]
 5. [[Validating HTML Tags]]
 6. [[Task Prioritization with Limited Time]]

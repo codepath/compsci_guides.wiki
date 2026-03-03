@@ -9,7 +9,7 @@
 3. [[Finding All Reachable Destinations]]
 4. [[Finding All Reachable Destinations II]]
 5. [[Find Itinerary]]
-6. [[Find Itinerary II]]
+6. [[Finding Itinerary II]]
 7. [[Number of Flights]]
 8. [[Number of Airline Regions]]
 
