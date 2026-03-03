@@ -10,7 +10,6 @@
 5. [[Sorting Plants by Rarity]]
 6. [[Finding a New Plant Within Budget]]
 7. [[Remove Plant]]
-8. [[Check if All Leaves in a Snake Plant Have the Same Width]]
 
 #### Problem Set Version 2 (Solutions Only)
 

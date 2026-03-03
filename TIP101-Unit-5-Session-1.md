@@ -35,7 +35,7 @@
 #### Problem Set Version 3
 
 1. [[Player Class]]
-2. [[Player Match]]
+2. [[Get Player (TIP101)]]
 3. [[Update Kart]]
 4. [[Set Character]]
 5. [[Add Special Item]]

@@ -20,7 +20,7 @@
 #### Problem Set Version 2 (Solutions Only)
 
 1. [[Instantiate an Instance of Player]]
-2. [[Get Player]]
+2. [[Get Player (TIP102)]]
 3. [[Update Kart]]
 4. [[Set Character]]
 5. [[Add Special Item]]
