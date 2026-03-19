@@ -18,21 +18,19 @@
 **General Idea:** Use a three-way partitioning approach similar to the Dutch National Flag problem to rearrange the `attendees` list according to the specified priority while maintaining the relative order within each group.
 
 ```markdown
-1. Initialize three pointers:
-   * `left` to track the end of the less-than-priority group.
-   * `right` to track the start of the greater-than-priority group.
-   * `i` to iterate through the list.
-2. Iterate through the `attendees` list using `i`:
+1. Initialize three empty lists:
+   * `less` to collect attendees with priority less than the specified priority.
+   * `equal` to collect attendees with priority equal to the specified priority.
+   * `greater` to collect attendees with priority greater than the specified priority.
+2. Iterate through each attendee in `attendees`:
    1. If the current attendee's priority is less than the specified priority:
-      * Swap it with the element at `left`.
-      * Increment both `left` and `i`.
+      * Append it to `less`.
    2. If the current attendee's priority is greater than the specified priority:
-      * Swap it with the element at `right`.
-      * Decrement `right`.
+      * Append it to `greater`.
    3. If the current attendee's priority is equal to the specified priority:
-      * Just increment `i`.
-3. Continue this process until `i` passes `right`.
-4. Return the modified `attendees` list.
+      * Append it to `equal`.
+3. Concatenate `less`, `equal`, and `greater` in order.
+4. Return the concatenated result.
 ```
 
 **⚠️ Common Mistakes**
@@ -45,29 +43,17 @@
 
 ~~~python
 def arrange_attendees_by_priority(attendees, priority):
-    n = len(attendees) - 1
-    left = 0
-    right = n
-    i = 0
+    less = []
+    equal = []
+    greater = []
     
-    while i <= right:
-        if attendees[i] < priority:
-            attendees[left], attendees[i] = attendees[i], attendees[left]
-            left += 1
-            i += 1
-        elif attendees[i] > priority:
-            attendees[right], attendees[i] = attendees[i], attendees[right]
-            right -= 1
+    for attendee in attendees:
+        if attendee < priority:
+            less.append(attendee)
+        elif attendee == priority:
+            equal.append(attendee)
         else:
-            i += 1
-            
-    j = n
-    right+=1
+            greater.append(attendee)
     
-    while right < n:
-         attendees[j], attendees[right] = attendees[right], attendees[j]
-         right+=1
-        
-    
-    return attendees
+    return less + equal + greater
 ~~~
