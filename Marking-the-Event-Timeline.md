@@ -15,19 +15,23 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Use a breadth-first search (BFS) approach to explore all possible ways of placing the `event` on the timeline. Track the placements and determine if the timeline can be fully transformed into the target string within the allowed number of turns.
+**General Idea:** Use a breadth-first search (BFS) approach to explore all possible ways of placing the event on the timeline. Since overwrites are allowed, placement is valid at any in-bounds position. Track the placements and determine if the timeline can be fully transformed into the target string within the allowed number of turns.
 
 ```markdown
 1. Initialize the string `t` as a list of `?` characters with the same length as the `timeline`.
 2. Create a queue to manage the states of `t` and the sequence of indices where `event` has been placed.
-3. Define a function `can_place(t, event, start)` to check if `event` can be placed on `t` starting at index `start`.
-4. Define a function `place_event(t, event, start)` to place the `event` on `t` at the specified index and return the new state of `t`.
-5. Perform a BFS:
+3. Define a function `place_event(t, event, start)` to place the `event` on `t` at the specified
+   index and return the new state of `t`.
+4. Perform a BFS:
    1. Initialize the BFS with the initial state of `t` and an empty list of indices.
-   2. For each state, attempt to place `event` at all possible positions.
-   3. If the resulting string matches `timeline`, return the list of indices.
+   2. For each state, attempt to place `event` at all valid in-bounds positions
+      (i.e., any index where the event fits within the length of `timeline`).
+   3. For each placement:
+      1. Generate the new state of `t` after placing `event` at that position.
+      2. If the resulting string matches `timeline`, return the list of indices.
+      3. Otherwise, add the new state and updated index list to the queue.
    4. If no solution is found after `10 * timeline.length` turns, return an empty array.
-6. Return the result.
+5. Return the result.
 ```
 
 **⚠️ Common Mistakes**
@@ -46,31 +50,24 @@ def mark_event_timeline(event, timeline):
     event_len = len(event)
     queue = deque([(['?'] * t_len, [])])
     max_turns = 10 * t_len
-    
-    def can_place(t, event, start):
-        for i in range(event_len):
-            if t[start + i] != '?' and t[start + i] != event[i]:
-                return False
-        return True
 
-    def place_event(t, event, start):
+    def place_event(t, start):
         new_t = t[:]
         for i in range(event_len):
             new_t[start + i] = event[i]
         return new_t
-    
+
     turns = 0
     while queue and turns < max_turns:
         current_t, indices = queue.popleft()
         for i in range(t_len - event_len + 1):
-            if can_place(current_t, event, i):
-                new_t = place_event(current_t, event, i)
-                new_indices = indices + [i]
-                if ''.join(new_t) == timeline:
-                    return new_indices
-                queue.append((new_t, new_indices))
+            new_t = place_event(current_t, i)
+            new_indices = indices + [i]
+            if ''.join(new_t) == timeline:
+                return new_indices
+            queue.append((new_t, new_indices))
         turns += 1
-    
+
     return []
 
 # Example usage
