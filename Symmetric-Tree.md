@@ -4,7 +4,7 @@
 * 💡 **Problem Difficulty:** Easy
 * ⏰ **Time to complete**: 15 mins
 * 🛠️ **Topics**: Binary Trees, Depth First Search, Breadth First Search
-* 🗒️ **Similar Questions**: [Leaf-Similar Trees](https://leetcode.com/problems/leaf-similar-trees/), [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/), [Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree/) 
+* 🗒️ **Similar Questions**: [Leaf-Similar Trees](https://leetcode.com/problems/leaf-similar-trees/), [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/), [Same Tree](https://leetcode.com/problems/same-tree/) 
     
 ## 1: U-nderstand
  
