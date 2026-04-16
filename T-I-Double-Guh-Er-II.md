@@ -36,8 +36,8 @@ Explanation: Removing `g` from `eggplant` results in `eplan`.
 
 EDGE CASE
 Input: `Choir`
-Expected Output: `Choir`
-Explanation: No specified substrings are present in `Choir`, so it remains unchanged.
+Expected Output: `chor`
+Explanation: Removing `i` from `Choir` (after converting to lowercase) results in `chor`.
 ```
 
 ## P-lan
