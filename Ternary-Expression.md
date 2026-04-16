@@ -82,29 +82,26 @@ Recursive Approach:
 def evaluate_ternary_expression_recursive(expression):
     def helper(i):
         # Base case: return a digit or boolean value if it's just that
-        if i >= len(expression) or expression[i] not in 'TF?':
+        if i >= len(expression) or expression[i] not in 'TF?' or (expression[i] in 'TF' and (i + 1 >= len(expression) or expression[i + 1] != '?')):
             return expression[i], i
-        
+
         # Current character should be a condition (either 'T' or 'F')
         condition = expression[i]
-        i += 2  # Skip over '?' after the condition
-        
+        i += 2  # Skip condition and '?'
+
         # Recursively evaluate the true_expression
-        true_result, i = helper(i)
-        
-        # Skip over the ':' separating true and false expressions
-        i += 1
-        
+        true_val, i = helper(i)
+
+        i += 1  # Skip ':'
+
         # Recursively evaluate the false_expression
-        false_result, i = helper(i)
-        
-        # Return the appropriate result based on the condition
+        false_val, i = helper(i)
+
         if condition == 'T':
-            return true_result, i
+            return true_val, i
         else:
-            return false_result, i
-    
-    # Start the recursive evaluation from the first character
+            return false_val, i
+
     result, _ = helper(0)
     return result
 ```
