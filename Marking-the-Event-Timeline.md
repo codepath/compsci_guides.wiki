@@ -50,6 +50,8 @@ def mark_event_timeline(event, timeline):
     event_len = len(event)
     queue = deque([(['?'] * t_len, [])])
     max_turns = 10 * t_len
+    visited = set()
+    visited.add(tuple(['?'] * t_len))
 
     def place_event(t, start):
         new_t = t[:]
@@ -60,17 +62,26 @@ def mark_event_timeline(event, timeline):
     turns = 0
     while queue and turns < max_turns:
         current_t, indices = queue.popleft()
+
         for i in range(t_len - event_len + 1):
             new_t = place_event(current_t, i)
             new_indices = indices + [i]
+
+            state_key = tuple(new_t)
+            if state_key in visited:
+                continue
+            visited.add(state_key)
+
             if ''.join(new_t) == timeline:
                 return new_indices
+
             queue.append((new_t, new_indices))
+
         turns += 1
 
     return []
 
 # Example usage
-print(mark_event_timeline("abc", "ababc"))     # Output: [0, 2]
-print(mark_event_timeline("abca", "aabcaca"))  # Output: [3, 0, 1]
+print(mark_event_timeline("abc", "ababc"))      # Output: [0, 2]
+print(mark_event_timeline("abca", "aabcaca"))   # Output: [3, 0, 1]
 ~~~
