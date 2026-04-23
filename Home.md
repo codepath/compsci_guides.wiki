@@ -41,4 +41,3 @@ Welcome to the fundamental CodePath Computer Science guides on data structures, 
    * [[Scheduling Meeting Rooms]]
  * [[Sorting Algorithms]]
    * [[Sorting colors]]
-
