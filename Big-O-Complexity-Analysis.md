@@ -64,7 +64,7 @@ public void someFunction(int[] inputArray) {
 }
 ```
 
-Here we have simple loop in which the post operation of the `for` statement multiples the current value of `i` by 2, so `i` goes from 1 to 2 to 4 to 8 to 16 to 32 and so on.
+Here we have simple loop in which the post operation of the `for` statement multiplies the current value of `i` by 2, so `i` goes from 1 to 2 to 4 to 8 to 16 to 32 and so on.
 
 _O(log n)_ is considered to be fairly efficient. The time taken increases with the size of the data set, but not proportionately so. This means the algorithm takes longer per item on smaller datasets relative to larger ones. 1 item takes 1 second, 10 items takes 2 seconds, 100 items takes 3 seconds. If your dataset has 10 items, each item causes 0.2 seconds latency. If your dataset has 100, it only takes 0.03 seconds extra per item. This makes _O(log n)_ algorithms very scalable.
 
