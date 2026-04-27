@@ -20,7 +20,7 @@ Graphs consist of a set of..
 
 ##### Directed & undirected graphs
 
-A **directed** graph is a graph that in which all edges are associated with a direction. An example of a directed edge would be a one way street.
+A **directed** graph is a graph in which all edges are associated with a direction. An example of a directed edge would be a one way street.
 
 An **undirected** graph is a graph in which all edges do not have a direction. An example of this would be a friendship!
 
@@ -29,15 +29,15 @@ An **undirected** graph is a graph in which all edges do not have a direction. A
 
 ##### Cyclic & acyclic graphs
 
-Before going over the what cyclic and acyclic graphs are, there are two key terms to cover: **path** and **cycle**. A **path** is a sequence of vertices connected by edges and a **cycle**  a path whose first and last vertices are the same.
+Before going over the what cyclic and acyclic graphs are, there are two key terms to cover: **path** and **cycle**. A **path** is a sequence of vertices connected by edges and a **cycle** is a path whose first and last vertices are the same.
 
-A **cyclic** graph means that there contains a least one cycle within the graph.
+A **cyclic** graph means that there is at least one cycle within the graph.
 
 An **acyclic** graph has no cycles within it.
 
 ![Image of comparison of acyclic and cyclic graph|500](https://i.imgur.com/2z9J2E5.png)
 
-A commonly used phrase when referring to graphs is a **directed acylic graph (DAG)**, which is a directed graph in which there are *no* cycles. In a DAG, these two terms are commonly used to denote nodes with special properties:
+A commonly used phrase when referring to graphs is a **directed acyclic graph (DAG)**, which is a directed graph in which there are *no* cycles. In a DAG, these two terms are commonly used to denote nodes with special properties:
 * **Sink** nodes have no outgoing edges, only incoming edges
 * **Source** nodes only have outgoing edges, no incoming edges
 
@@ -104,7 +104,7 @@ In this example, we assign each node an index. We will assign the following indi
 * D = 3
 * E = 4
 
-|  | 0 (A) | 1 (B) | 2 (C) | 3 (D) | 4 (D) |
+|  | 0 (A) | 1 (B) | 2 (C) | 3 (D) | 4 (E) |
 |---|---|---|---|---|---|
 | 0 (A) | 0 | 1 | 1 | 0 | 0 |
 | 1 (B) | 0 | 0 | 1 | 0 | 1 |

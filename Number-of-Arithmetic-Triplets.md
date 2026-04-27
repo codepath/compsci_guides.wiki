@@ -16,7 +16,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - How do you calculate subsequent terms?
-  - Observe that if you know the smallest term in an arithmetic triplet you can calculate the the subsequent terms.
+  - Observe that if you know the smallest term in an arithmetic triplet you can calculate the subsequent terms.
 - Are the elements in the array already sorted?
   - Yes. Because the numbers in original array are sorted, if for any index `i` we find `nums[i] + diff` and `nums[i] + (2 * diff)` in the set, we can be sure that they exist at indexes that satisfy the constraint of `i < j < k` since any value greater than current index number's value would be at a higher index than current index `(nums[i] + diff` and `nums[i] + (2 * diff)` will always be greater indexes than `nums[i]` since according to problem constraints `1 <= diff <= 50`).
    

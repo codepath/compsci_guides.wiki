@@ -73,7 +73,7 @@ For Linked Lists problems, we want to consider the following approaches:
         ii) Get Current Carry Value by floor divide Current Sum
         iii) Get Current Sum Digit by module Current Sum
     c) Return Current Node with Current Sum Digit as value and previous head node as next node AND Current Carry Value
-3) After recusive call, if there is carry over value, set as head node
+3) After recursive call, if there is carry over value, set as head node
 4) Return the head node
 ```
 
@@ -189,7 +189,7 @@ class Solution:
         # Add the linked lists recursively
         head, carry = self._addRecursively(l1, len1, l2, len2)
 
-        # After recusive call, if there is carry over value, set as head node
+        # After recursive call, if there is carry over value, set as head node
         if carry:
             head = ListNode(carry, head)
         
@@ -272,7 +272,7 @@ class Solution {
         int rem = logic(l1, l2, len1, len2, 0, 0);
         
 
-        // After recusive call, if there is carry over value, set as head node
+        // After recursive call, if there is carry over value, set as head node
         if(rem != 0) {
             return new ListNode(rem, l1);
         } else {

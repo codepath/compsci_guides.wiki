@@ -79,7 +79,7 @@ def partition(list, p):
   r = d.next
   while r and r.val < p:
     r = r.next
-  # 3: Loop until we run out of unkown values
+  # 3: Loop until we run out of unknown values
   while r.next:
         c = r.next
         if c >= p:
@@ -98,7 +98,7 @@ def partition(list, p):
 As we can see, the mix of understanding the ordering requirements of the algorithm and the dummy-head technique we were able to further simplify our problem by removing the need for the situation 4 or initialization of our `l` and `r` pointers and getting rid of `l` altogether (really it was just renamed to `d`).
 
 ### Review
-The very important, but too often skimped on, review stage is next. Unfortunately, most interviewees just skim through the code to say yeah that looks right, but that IS NOT what review means. It means go through it as if you are debugging it, assuming there is a bug. If you do you woudn't just be saying yep, thats what I'd meant to write. Instead, you would be bringing the big debugging "guns". Watchlist of variables and stepping through the code line by line are the typical tools of choice to go for this stage.
+The very important, but too often skimped on, review stage is next. Unfortunately, most interviewees just skim through the code to say yeah that looks right, but that IS NOT what review means. It means go through it as if you are debugging it, assuming there is a bug. If you do you wouldn't just be saying yep, that's what I'd meant to write. Instead, you would be bringing the big debugging "guns". Watchlist of variables and stepping through the code line by line are the typical tools of choice to go for this stage.
 
 #### Happy Path
 1. Start with an average or happy case example, `list = 1 -> 2 -> 5 -> 8 -> 3` and `p = 5`.
@@ -126,7 +126,7 @@ The very important, but too often skimped on, review stage is next. Unfortunatel
 4. The while loop doesn't proceed as `r` is `None`
 5. Now we get to the second while loop and we notice a problem, `r.next` would dereference `None` which is not allowed.
 6. We could fix this a number of ways, but we decide to just change the loop condition to be `while r and r.next`
-7. After making that change, we continue to step through the code and exit the while loop immediately becase `r == None`
+7. After making that change, we continue to step through the code and exit the while loop immediately because `r == None`
 8. At the last line, we return `d.next` or `None`, which satisfies the constraints of our algorithm.
 
 After our review of our algorithm we have the following code:
@@ -139,7 +139,7 @@ def partition(list, p):
   r = d.next
   while r and r.val < p:
     r = r.next
-  # 3: Loop until we run out of unkown values
+  # 3: Loop until we run out of unknown values
   while r and r.next:
         c = r.next
         if c.val >= p:

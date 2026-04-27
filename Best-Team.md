@@ -14,7 +14,7 @@
 # Step 1: Get all team scores together 
 
 1) Create an empty "scores" dict to hold a list of scores for each team
-2) For each "game" dict in the the input
+2) For each "game" dict in the input
   a) If team is not in "scores":
     i) Map team -> empty list in "scores"
   b) Append score to team -> list in "scores"

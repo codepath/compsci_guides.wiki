@@ -16,22 +16,22 @@ Graphs consist of a set of..
 ### Graph types
 
 #### Directed & undirected graphs
-A **directed** graph is a graph that in which all edges are associated with a direction. An example of a directed edge would be a one way street.
+A **directed** graph is a graph in which all edges are associated with a direction. An example of a directed edge would be a one way street.
 
 An **undirected** graph is a graph in which all edges do not have a direction. An example of this would be a friendship!
 
 <img src="https://i.imgur.com/JWL96oK.png" width="486" height="380"/>
 
 #### Cyclic & acyclic graphs
-Before going over the what cyclic and acyclic graphs are, there are two key terms to cover: **path** and **cycle**. A **path** is a sequence of vertices connected by edges and a **cycle**  a path whose first and last vertices are the same.
+Before going over what cyclic and acyclic graphs are, there are two key terms to cover: **path** and **cycle**. A **path** is a sequence of vertices connected by edges and a **cycle** is a path whose first and last vertices are the same.
 
-A **cyclic** graph means that there contains a least one cycle within the graph.
+A **cyclic** graph means that there is at least one cycle within the graph.
 
 An **acyclic** graph has no cycles within it.
 
 <img src="https://i.imgur.com/2z9J2E5.png" width="486" height="380"/>
 
-A commonly used phrase when referring to graphs is a **directed acylic graph (DAG)**, which is a directed graph in which there are *no* cycles. In a DAG, these two terms are commonly used to denote nodes with special properties:
+A commonly used phrase when referring to graphs is a **directed acyclic graph (DAG)**, which is a directed graph in which there are *no* cycles. In a DAG, these two terms are commonly used to denote nodes with special properties:
 * **Sink** nodes have no outgoing edges, only incoming edges
 * **Source** nodes only have outgoing edges, no incoming edges
 
@@ -54,7 +54,7 @@ An **adjacency matrix** represents a graph with _n_ nodes as a _n_ by _n_ boolea
 The representation of a graph is efficient for checking if an edge exists between a pair of vertices. However, it may be less efficient for search algorithms because it requires iterating through all the nodes in the graph to identify a node's neighbors.
 
 ### Runtime Analysis
-Below is a chart of the most common graph operations and their runtimes for each of the graph representations. In the chart below, _V_ represents the number of verticies in the graph and _E_ represents the number of edges in the graph.
+Below is a chart of the most common graph operations and their runtimes for each of the graph representations. In the chart below, _V_ represents the number of vertices in the graph and _E_ represents the number of edges in the graph.
 
 |  Representation       | Getting all adjacent edges for a vertex| Traversing entire graph | hasEdge(u, v) | Space    |
 | --------              | -------- | --------                | --------      | -------- |
@@ -71,15 +71,15 @@ Credit: [UC Berkeley data structures course](https://docs.google.com/presentatio
 4. **directed graph:** a graph in which all edges have direction
 5. **undirected graph:** a graph in which all edges have no direction
 6. **path:** a sequence of vertices connected by edges
-7. **cycle:** a paththat begins and ends at the same vertex
+7. **cycle:** a path that begins and ends at the same vertex
 8. **cyclic graph:** a graph which contains at least one cycle
-9. **acyclic graph:** a graph whichdoes not contain a cycle
+9. **acyclic graph:** a graph which does not contain a cycle
 10. **adjacency list:** an approach to representing graphs in which each node stores a list of its adjacent vertices
 11. **edge set/list:** an approach to representing graphs in which a graph is a collection of all its edges
-12. **adjacency matrix:** an approach to representing graphs in which a graph with _n_ nodes is storeed as an _n_ by _n_ boolean matrix, where matrix\[_u_\]\[_v_\] is true if an edge exists between node _u_ to node _v_.
+12. **adjacency matrix:** an approach to representing graphs in which a graph with _n_ nodes is stored as an _n_ by _n_ boolean matrix, where matrix\[_u_\]\[_v_\] is true if an edge exists between node _u_ to node _v_.
 13. **sink nodes:** in a DAG, a sink node has no outgoing edges
 14. **source nodes:** in a DAG, a source node only has outgoing edges
-15. **directed acylic graph (DAG):** a directed graph in which there are *no* cycles
+15. **directed acyclic graph (DAG):** a directed graph in which there are *no* cycles
 
 ## Extra graph algorithms
 **NOTE**: This section covers algorithms that will generally not come up in interviews.

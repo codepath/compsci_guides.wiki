@@ -211,4 +211,4 @@ class Solution {
 Assume `N` represents the size of array
 
 * **Time Complexity**: O(N) because we will run the algorithm once to process all logged commands
-* **Space Complexity**: O(1) because the recusive call does not need to be stored in memory. Technically this called Tail recursion, a recursion of a function where it does not consumes stack space and hence prevents stack overflow.
+* **Space Complexity**: O(1) because the recursive call does not need to be stored in memory. Technically this is called Tail recursion, a recursion of a function where it does not consume stack space and hence prevents stack overflow.

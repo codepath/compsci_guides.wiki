@@ -20,7 +20,7 @@
 - Can a root-to-leaf path be the root itself, if it has no children?
   - Yes, that can occur.
 - What are the time and space constraints for this problem?
-    - `O(N)` time and `O(1)` space excluding the recusive stack.
+    - `O(N)` time and `O(1)` space excluding the recursive stack.
 
 ```markdown
 HAPPY CASE

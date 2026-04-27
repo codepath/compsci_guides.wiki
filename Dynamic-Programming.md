@@ -91,7 +91,7 @@ Similar to other recursive algorithms; however, there can be some benefit to tra
 
 ## Time/Space Complexity
 
-There are three main variants of DP problems that you will see in programming interviews. They are distinguished by the way we will define our the subproblem that is the core of the recursion or iterative computation. The key to looking at this is to see what work is "left to do". The three main variants are:
+There are three main variants of DP problems that you will see in programming interviews. They are distinguished by the way we will define the subproblem that is the core of the recursion or iterative computation. The key to looking at this is to see what work is "left to do". The three main variants are:
 - Single Suffix/Prefix -- Where the subproblem solves for some position `i` and then recurses or iterates on the rest defined by either `f[:,i-1]` OR `f[i+1,:]`. This is often `O(N)`.
 - Subsequence -- You will solve for both ends of an interval in your sequence and be left to solve for `f[i, j]`. This is often `O(N**2)`.
 - Double Suffix/Prefix -- More rare, but sometimes you will solve for `i` and `j` separately and be left with work in two linear sequences `f[:,i-1]` and `g[:j-1]`. This is likely `O(N**2)`.
