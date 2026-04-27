@@ -23,7 +23,7 @@ An **undirected** graph is a graph in which all edges do not have a direction. A
 <img src="https://i.imgur.com/JWL96oK.png" width="486" height="380"/>
 
 #### Cyclic & acyclic graphs
-Before going over the what cyclic and acyclic graphs are, there are two key terms to cover: **path** and **cycle**. A **path** is a sequence of vertices connected by edges and a **cycle** is a path whose first and last vertices are the same.
+Before going over what cyclic and acyclic graphs are, there are two key terms to cover: **path** and **cycle**. A **path** is a sequence of vertices connected by edges and a **cycle** is a path whose first and last vertices are the same.
 
 A **cyclic** graph means that there is at least one cycle within the graph.
 
