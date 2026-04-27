@@ -3,7 +3,7 @@ A common problem we are posed with is to search for something in a given list. F
 
 If we didn't know that the list of winning numbers is sorted, we would have to look at every number. However, if we know the list is sorted, we can stop once we reach a number bigger than the one we're looking for.
 
-We can be even more efficient in our search by starting in the middle in the list, and moving left or right depending on whether the number we're looking for is smaller or bigger than the number we're currently comparing to.
+We can be even more efficient in our search by starting in the middle of the list, and moving left or right depending on whether the number we're looking for is smaller or bigger than the number we're currently comparing to.
 
 For example, if our list is `1, 2, 5, 10, 16, 20, 23, 36, 40, 41, 45` and we were looking for `18`, we would 
 - first compare 18 and 20 (because 20 is in the middle of the list)
@@ -62,9 +62,9 @@ If we were to put our winning lottery numbers into BST form, it could look somet
         1         10        23           45
 
 ## Pros and Cons
-BSTs are the best options when trying to optimize for **efficient searching and flexible updates**. Unsorted linked lists have O(1) insertion and deletion operations, but require O(N) for search operations. If an array is sorted, searching can be O(logN), but updating the array by adding or deleting elements is can be O(N) in the worst cases.
+BSTs are the best options when trying to optimize for **efficient searching and flexible updates**. Unsorted linked lists have O(1) insertion and deletion operations, but require O(N) for search operations. If an array is sorted, searching can be O(logN), but updating the array by adding or deleting elements can be O(N) in the worst cases.
 
-On the other hand, BSTs have more overhead and complexity to initialize and maintain. Arrays and linked lists are more straight forward due to their one dimensional structure. Trees require more thought due to its multi-dimension structure.
+On the other hand, BSTs have more overhead and complexity to initialize and maintain. Arrays and linked lists are more straight forward due to their one dimensional structure. Trees require more thought due to their multi-dimensional structure.
 
 ## Time and Space Complexity
 **Best cases:**
@@ -147,7 +147,7 @@ void printPostorder(TreeNode node) {
     System.out.println(node.data + " "); // process node
 }
 ```
-**Langauge: Python**
+**Language: Python**
 
 ```python
 def printPostorder(node:TreeNode):
@@ -174,7 +174,7 @@ void printInorder(TreeNode node) {
     printInorder(node.right); // process right
 }
 ```
-**Langauge: Python**
+**Language: Python**
 ```python
 def printInorder(node:TreeNode):
     if (node == None):
@@ -299,7 +299,7 @@ int getBinaryTreeHeight(TreeNode node) {
     }
 }
 ```
-**Langauge: Python**
+**Language: Python**
 ```python
 def getBinaryTreeHeight(node:TreeNode):
     if (node == None):

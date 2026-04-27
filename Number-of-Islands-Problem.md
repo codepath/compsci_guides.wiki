@@ -183,4 +183,4 @@ Assume`M` represents the number of columns in 2D-array.
 
 
 * **Time Complexity**: O(N * M) we need to view each item in the 2D-Array
-* **Space Complexity**: O(N * M) the recusive DFS solution will cost us O(N*M) space because we may place the entire grid in the the recursive call stack. 
+* **Space Complexity**: O(N * M) the recursive DFS solution will cost us O(N*M) space because we may place the entire grid in the recursive call stack. 

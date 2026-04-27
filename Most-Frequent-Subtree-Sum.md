@@ -102,7 +102,7 @@ class Solution {
         traverse(root.left,map);
         traverse(root.right,map); 
         // bottom-up
-        int sum=root.val; // after reaching the leaf node is is obvious that the subtree sum will be node's value itself
+        int sum=root.val; // after reaching the leaf node it is obvious that the subtree sum will be node's value itself
         if(root.left != null) sum+= root.left.val; // if not the leaf node we will calculate the subtree sum
         if(root.right != null) sum+= root.right.val;
         map.put(sum,map.getOrDefault(sum,0)+1); // tracking the frequency of the sunstree sum

@@ -52,7 +52,7 @@ For Linked List problems, we want to consider the following approaches:
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** (Approach 1: Recursion Advanced) Use the recusive stack to check last node against the first node and repeat. 
+**General Idea:** (Approach 1: Recursion Advanced) Use the recursive stack to check last node against the first node and repeat. 
 
 
 ```markdown

@@ -56,7 +56,7 @@ For Graph Problems, common solution patterns include:
 **General Idea:** Since all trust pairs are unique, we can ensure that any person with n-1 trust is the town judge, by reducing trust for the truster and increase trust for the trustee. This way a person who trust another person cannot achieve n-1 trust. 
 
 ```markdown
-1. Create a list of of person and their trust value
+1. Create a list of person and their trust value
 2. Increase trust value of trustee and decrease trust value of truster for each pair
 3. Check if anyone achieves n-1 trust. This person is the town judge
 4. If no one achieves n-1 trust, then there is no town judge. 
@@ -73,7 +73,7 @@ For Graph Problems, common solution patterns include:
 ```python
 class Solution:
     def findJudge(self, n: int, trust: List[List[int]]) -> int:
-        # Create a list of of person and their trust value
+        # Create a list of person and their trust value
         numTrust = [0] * (n + 1)
 
         # Increase trust value of trustee and decrease trust value of truster for each pair
@@ -95,7 +95,7 @@ class Solution {
         if (trust.length == 0 && n == 1) 
             return 1;
         
-        // Create a list of of person and their trust value
+        // Create a list of person and their trust value
         int[] count = new int[n + 1];
 
         // Increase trust value of trustee and decrease trust value of truster for each pair
