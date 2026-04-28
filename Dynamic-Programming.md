@@ -26,7 +26,7 @@ The problem statement suggests a recursive solution to this problem could be wri
 def f(n):
   if n < 2:
     return n
-  return fib(n-1) + fib(n-2)
+  return f(n-1) + f(n-2)
 ```
 
 We can look at the function call graph of this solution for `f(5)`:
@@ -69,6 +69,7 @@ That confirms our hypothesis that our complexity is more than `O(N)` and perhaps
 class FibMemo(Fib):
 
     def __init__(self):
+        super().__init__()
         self.cache = {}
 
     def f(self, n):

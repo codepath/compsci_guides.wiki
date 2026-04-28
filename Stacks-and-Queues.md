@@ -22,7 +22,7 @@ A **queue** is a data structure that stores objects in which the most stored obj
 It is important to be comfortable with the common operations of a queue.
 
 * enqueue: the function that is used to add elements into the queue
-* dequeue: the function that is used to remove the first element from the stack
+* dequeue: the function that is used to remove the first element from the queue
 * peek: a function that returns the first value (what is first in the queue), but does not remove it
 * isEmpty: a function that checks if the queue is empty or not — helpful when trying to clear all the elements from a queue
 * size: a function that returns the number of elements that are in a queue at any given time
