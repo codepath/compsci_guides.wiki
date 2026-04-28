@@ -59,7 +59,7 @@ Here we're nesting two loops. If our array has _n_ items, our outer loop runs _n
 
 ```java
 public void someFunction(int[] inputArray) {
-  for (int i = 1; i <= inputArray.length; i = i * 2) {
+  for (int i = 1; i < inputArray.length; i = i * 2) {
     System.out.println(inputArray[i]);
   }
 }

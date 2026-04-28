@@ -192,7 +192,7 @@ Good for converting BST into an array.
 
 ```java
 public void printBFS(TreeNode root) {
-    Queue<TreeNode> queue = new LinkedList<BinaryTree.TreeNode>();
+    Queue<TreeNode> queue = new LinkedList<TreeNode>();
     
     if (root == null)
         return;
