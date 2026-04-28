@@ -28,7 +28,7 @@ Binary trees are composed of **nodes**, where each node in the tree has at most 
 - right pointer
 
 
-```c
+```java
 class TreeNode {
     int data;
     TreeNode left;
@@ -109,7 +109,7 @@ There are 4 main methods for traversing binary trees: preorder, postorder, inord
 
 
 
-```c
+```java
 void printPreorder(TreeNode node) {	
     if (node == null) {
         return;
@@ -137,7 +137,7 @@ Example problems: copying a tree
 **Postorder**
 
 
-```c
+```java
 void printPostorder(TreeNode node) {
     if (node == null) {
         return;
@@ -164,7 +164,7 @@ Good for exploring leaves before roots.
 **Inorder**
 
 
-```c
+```java
 void printInorder(TreeNode node) {
     if (node == null) {
         return;
@@ -190,7 +190,7 @@ Good for converting BST into an array.
 **BFS**
 
 
-```c
+```java
 public void printBFS(TreeNode root) {
     Queue<TreeNode> queue = new LinkedList<BinaryTree.TreeNode>();
     
@@ -230,7 +230,7 @@ Output: 1 -> 2 -> 3 -> 4 -> 5
 
 
 
-```c
+```java
 public boolean doesNodeExistInBST(TreeNode bstRoot, int searchValue) {
     // if we've ran out of values to search for, return false
     if (bstRoot == null) {
@@ -283,7 +283,7 @@ The height of a tree is the length of the path from the root to the deepest node
 
 
 
-```c
+```java
 int getBinaryTreeHeight(TreeNode node) {
     if (node == null) {
         return -1;
