@@ -96,7 +96,7 @@ def __len__(self):
 ```
 
 ## Patterns List
-- [[Dummy Head]]
+- [[Temp Head]]
 - [[Multiple Pass]]
 - [[Linked List Two Pointer]]
 
