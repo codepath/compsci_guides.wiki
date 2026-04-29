@@ -11,8 +11,8 @@ The tree below **is** a binary tree
       4   5
       
 
-Binary trees are composed of **nodes**, where each node in the tree has **at most 2 children**. Nodes typically hold  the following properties:
-- data element (usually an integer,  but can be anything)
+Binary trees are composed of **nodes**, where each node in the tree has **at most 2 children**. Nodes typically hold the following properties:
+- data element (usually an integer, but can be anything)
 - left pointer
 - right pointer
 
@@ -49,7 +49,7 @@ If we were to put our winning lottery numbers into BST form, it could look somet
 
 #### Pros and Cons
 
-BSTs are the best options when trying to optimize for **efficient searching and flexible updates**. Unsorted linked lists have `O(1)` insertion and deletion operations, but require `O(N)` for search operations. If an array is sorted, searching can be` O(logN)`, but updating the array by adding or deleting elements is can be `O(N)` in the worst cases.
+BSTs are the best options when trying to optimize for **efficient searching and flexible updates**. Unsorted linked lists have `O(1)` insertion and deletion operations, but require `O(N)` for search operations. If an array is sorted, searching can be` O(logN)`, but updating the array by adding or deleting elements can be `O(N)` in the worst cases.
 
 On the other hand, BSTs have more overhead and complexity to initialize and maintain. Arrays and linked lists are more straight forward due to their one dimensional structure. Trees require more thought due to its multi-dimension structure.
 

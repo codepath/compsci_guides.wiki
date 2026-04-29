@@ -94,7 +94,7 @@ If the pivot happens to be the median of the list, then the list will be divided
 
 In the worst case, however, the list will be divided into an N - 1 length list and an empty list. Thus, in the worst possible case, quick sort has O(N<sup>2</sup>) performance, since we'll have to recursively quicksort (N - 1), (N - 2), ... many lists. However, on average and in practice, quick sort is still very fast due to how fast swapping array elements is.
 
-The space complexity for this version of quick sort os O(log N), due to the number of call stacks created during recursion, but an iterative version can make space complexity O(1).
+The space complexity for this version of quick sort is O(log N), due to the number of call stacks created during recursion, but an iterative version can make space complexity O(1).
 
 **Summary**
 * Worst case: O(N<sup>2</sup>)

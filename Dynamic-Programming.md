@@ -9,7 +9,7 @@ Which can show up as finding an optimal path through a maze, finding an optimal 
 
 ## Fibonacci Numbers
 
-The [Fibonacci numbers](https://en.wikipedia.org/wiki/Fibonacci_number) form a  useful numerical sequence that have been studied for a long time, since around 200 B.C. actually by an Indian mathematician despite the credited name. They also happen to be the "Hello World" of recursive computation, which is a great place to start to demonstrate the DP design technique.
+The [Fibonacci numbers](https://en.wikipedia.org/wiki/Fibonacci_number) form a useful numerical sequence that have been studied for a long time, since around 200 B.C. actually by an Indian mathematician despite the credited name. They also happen to be the "Hello World" of recursive computation, which is a great place to start to demonstrate the DP design technique.
 
 We will solve the following problem:
 ```
