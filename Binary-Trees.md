@@ -22,8 +22,8 @@ The tree below **is** a binary tree
       4   5
       
 
-Binary trees are composed of **nodes**, where each node in the tree has at most 2 children. Nodes typically hold  the following properties:
-- data element (usually an integer,  but can be anything)
+Binary trees are composed of **nodes**, where each node in the tree has at most 2 children. Nodes typically hold the following properties:
+- data element (usually an integer, but can be anything)
 - left pointer
 - right pointer
 
