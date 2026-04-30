@@ -16,7 +16,7 @@ Binary trees are composed of **nodes**, where each node in the tree has **at mos
 - left pointer
 - right pointer
 
-```c
+```java
 class TreeNode {
     int data;
     TreeNode left;
