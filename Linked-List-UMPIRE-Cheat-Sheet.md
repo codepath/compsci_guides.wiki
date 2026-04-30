@@ -59,7 +59,7 @@
 |---------------------|-----------|------------|
 | Accessing/Searching | O(1)      | O(N)       |
 | Inserting           | O(1)      | O(N)       |
-| Deleting            | (1)       | O(N)       |
+| Deleting            | O(1)      | O(N)       |
 
 **Note:** Best cases occur when the node is at the head of the list, and worst cases occur when the node is at the end of the list
 
