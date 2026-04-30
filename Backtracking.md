@@ -36,7 +36,7 @@ A backtracking algorithm has four components:
 To satisfy the requirement that the solution set cannot contain duplicate combinations (like [1, 3, 5] and [5, 3, 1]), we'll generate sub-solutions such that each sub-solution is in ascending order.
 
 ```python
-from typing import List  # type annotations require Python 3.5+
+from typing import List  # typing module requires Python 3.5+ (PEP 484)
 
 def combination_sum(k: int, n: int) -> List[List[int]]:
     def search(solutions: List[List[int]], sol: List[int], k: int, n: int) -> None:
