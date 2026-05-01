@@ -57,7 +57,7 @@ graph = {'A': ['B', 'C'],
 '''
   
 def breadth_first_search(graph, start):  
-    visited, queue = set(), deque(start)
+    visited, queue = set(), deque([start])
     while queue:
         vertex = queue.popleft()
         visited.add(vertex)
