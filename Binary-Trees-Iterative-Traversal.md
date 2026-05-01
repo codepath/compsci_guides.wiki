@@ -19,7 +19,7 @@ Recall the **recursive approach** for a preorder traversal:
 
 
 
-```c 
+```java
 void printPreorder(TreeNode node) {	
     if (node == null) {
         return;
@@ -89,7 +89,7 @@ Looking at what we've been doing, it looks like a pattern has emerged.
 
 
 
-```c
+```java
 public void preorderTraversal(TreeNode root) {
     TreeNode node = root;
     Stack<TreeNode> stack = new Stack<>();
