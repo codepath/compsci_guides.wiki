@@ -177,7 +177,7 @@ If we need to do literally anything else, convert it to an adjacency list. Think
   - Once we’ve converted our edge list to an adjacency list, we arrive at pattern 2. There are a few sub patterns within the adjacency list pattern.
   - Is there a Path? BFS/DFS
   - Shortest Path w/ Unweighted Edges? BFS
-  - Shortest Path w/ Weighted Edges? BFS w/ Max Heap
+  - Shortest Path w/ Weighted Edges? BFS w/ Min Heap
   - Ordering the nodes? Topological Sort
   - Detecting a cycle? Topological Sort or BFS/DFS
 * **Dijkstra Algorithm**
@@ -213,6 +213,6 @@ If we need to do literally anything else, convert it to an adjacency list. Think
 | Dijkstra's Algorithm 	    | `O(E log V)`   | `O(V^2)`       | 
 | Prim's Algorithm          | `O(E log V)`   | `O(V^2)`       |
 | Topological Sort          | `O(V + E)`     | `O(V + E)`     |
-| Bellman-Ford Algorithm    | `O(V + E)`     | `O(V + E)`     | 
+| Bellman-Ford Algorithm    | `O(V * E)`     | `O(V * E)`     | 
 | Floyd-Warshall Algorithm  | `O(V^3)`       | `O(V^3)`       |
 

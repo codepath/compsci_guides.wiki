@@ -78,7 +78,7 @@ def min_sub_array_length(nums, sum):
             subarray_sum += nums[end_idx]
             if subarray_sum >= sum:
                 min_length = min(min_length, end_idx - start_idx + 1)
-                continue
+                break
     return min_length if min_length != float("inf") else 0
 ```
 

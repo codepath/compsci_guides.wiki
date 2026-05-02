@@ -77,7 +77,7 @@ def quick_sort_helper(nums, left_idx, right_idx):
     if left_idx >= right_idx:
         return
     pivot_idx = partition(nums, left_idx, right_idx)
-    if left_idx < pivot_idx - 1:
+    if left_idx < pivot_idx:
         quick_sort_helper(nums, left_idx, pivot_idx)
     if right_idx > pivot_idx + 1:
         quick_sort_helper(nums, pivot_idx + 1, right_idx)
