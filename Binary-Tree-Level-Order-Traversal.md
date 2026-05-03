@@ -3,7 +3,7 @@
 * 🔗 **Leetcode Link:** [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) 
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 20 mins
-* 🛠️ **Topics**: Binary Trees, Breath-First-Search
+* 🛠️ **Topics**: Binary Trees, Breadth-First-Search
 * 🗒️ **Similar Questions**: [Find Largest Value in Each Tree Row](https://leetcode.com/problems/find-largest-value-in-each-tree-row/), [Binary Tree Level Order Traversal II](https://leetcode.com/problems/binary-tree-level-order-traversal-ii/), [Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/)
     
 ## 1: U-nderstand

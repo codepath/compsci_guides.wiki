@@ -118,7 +118,7 @@ class Solution:
         helper(root)
 
         # Return the balance
-          return balanced
+        return balanced
 ```
 ```java
 class Solution {
