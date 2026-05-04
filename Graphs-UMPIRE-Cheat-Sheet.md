@@ -213,6 +213,6 @@ If we need to do literally anything else, convert it to an adjacency list. Think
 | Dijkstra's Algorithm 	    | `O(E log V)`   | `O(V^2)`       | 
 | Prim's Algorithm          | `O(E log V)`   | `O(V^2)`       |
 | Topological Sort          | `O(V + E)`     | `O(V + E)`     |
-| Bellman-Ford Algorithm    | `O(V + E)`     | `O(V + E)`     | 
+| Bellman-Ford Algorithm    | `O(V * E)`     | `O(V * E)`     | 
 | Floyd-Warshall Algorithm  | `O(V^3)`       | `O(V^3)`       |
 
