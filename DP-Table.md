@@ -52,7 +52,7 @@ After this, I typically try to find what the base case would be or information w
 
 ```python
 def is_p(s, i, j):
-    if i == j:
+    if i >= j:
         return True
     return s[i] == s[j] and is_p(s, i+1, j-1)
 ```
