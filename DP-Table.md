@@ -45,16 +45,16 @@ In this case, I can see that looking at line 1 is interesting because a sub-stri
 
 ```python
 def is_p(s, i, j):
-    return s[i] == s[j] and is_p(i+1, j-1)
+    return s[i] == s[j] and is_p(s, i+1, j-1)
 ```
 
 After this, I typically try to find what the base case would be or information we can assume, and it feels safe to say that any string of single character is a palindrome. 
 
 ```python
 def is_p(s, i, j):
-    if i == j:
+    if i >= j:
         return True
-    return s[i] == s[j] and is_p(i+1, j-1)
+    return s[i] == s[j] and is_p(s, i+1, j-1)
 ```
 
 This seems fairly promising, but it doesn't directly tell us how to structure the recursion dependencies for that we again want to think of the computation DAG and topologically sort it, as we did with [[Bottom Up DP Technique]]. 

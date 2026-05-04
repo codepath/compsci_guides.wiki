@@ -170,7 +170,7 @@ void printInorder(TreeNode node) {
         return;
     }
     printInorder(node.left); // process left
-    System.out.println(node.value); // process node
+    System.out.println(node.data); // process node
     printInorder(node.right); // process right
 }
 ```
@@ -200,7 +200,7 @@ public void printBFS(TreeNode root) {
     queue.add(root);
     while(!queue.isEmpty()){
         TreeNode node = queue.remove();
-        System.out.print(node.element + " ");
+        System.out.print(node.data + " ");
         if(node.left != null) queue.add(node.left);
         if(node.right != null) queue.add(node.right);
     }
@@ -235,11 +235,11 @@ public boolean doesNodeExistInBST(TreeNode bstRoot, int searchValue) {
     // if we've ran out of values to search for, return false
     if (bstRoot == null) {
         return false;
-    } else if (bstRoot.value == searchValue) {
+    } else if (bstRoot.data == searchValue) {
         return true;
     } else {
         // if the node we're at is smaller than the value we're looking for, traverse on the right side
-        if (searchValue > bstRoot.value) {
+        if (searchValue > bstRoot.data) {
             return doesNodeExistInBST(bstRoot.right, searchValue);
         } else {
             // if the node we're at is bigger than the value we're looking for, traverse the left side
