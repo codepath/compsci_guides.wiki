@@ -53,7 +53,7 @@ Output: true
 If you are dealing with Binary Trees some common techniques you can employ to help you solve the problem:
 
 - Think about appropriate Tree Traversal: Pre-Order, In-Order, Post-Order, Level-Order
-    - Since we need to get the height of the tree, we will need to traverse all nodes down the tree, we should recursively return depth of each node upward to parent. a Pre-Order traversal would be appropriate
+    - Since we need to get the height of the tree, we will need to traverse all nodes down the tree, we should recursively return depth of each node upward to parent. A Post-Order traversal would be appropriate
 - Store nodes within a HashMap to refer to later
     - We don't need to access the nodes or their values after they have been processed, so this technique is not useful for this problem
 - Using Binary Search to find an element
@@ -118,7 +118,7 @@ class Solution:
         helper(root)
 
         # Return the balance
-          return balanced
+        return balanced
 ```
 ```java
 class Solution {
@@ -136,15 +136,15 @@ class Solution {
 
                 // Collect information regarding balance of node
 		int leftHeight = Height(root.left);
-		int rightHight = Height(root.right);
+		int rightHeight = Height(root.right);
 
                 // Recursively return the max between height of left node and right node and add one for current node.
                 // In case of left subtree or right subtree unbalanced, return -1...
-		if (leftHeight == -1 || rightHight == -1)  return -1;
+		if (leftHeight == -1 || rightHeight == -1)  return -1;
                 // If their heights differ by more than ‘1’, return -1...
-                if (Math.abs(leftHeight - rightHight) > 1)  return -1;
-                // Otherwise, return the height of this subtree as max(leftHeight, rightHight) + 1...
-		return Math.max(leftHeight, rightHight) + 1;
+                if (Math.abs(leftHeight - rightHeight) > 1)  return -1;
+                // Otherwise, return the height of this subtree as max(leftHeight, rightHeight) + 1...
+		return Math.max(leftHeight, rightHeight) + 1;
     }
 }
 ```

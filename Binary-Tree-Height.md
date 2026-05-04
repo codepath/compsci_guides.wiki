@@ -15,7 +15,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - Question: What is considered the height of a tree?
-    - Answer: The height of a tree is the number of edges on the longest path from the root to a leaf. An empty tree has a height of 0.
+    - Answer: The height of a tree is the number of nodes on the longest path from the root to a leaf. An empty tree has a height of 0.
 
 ```
 HAPPY CASE
