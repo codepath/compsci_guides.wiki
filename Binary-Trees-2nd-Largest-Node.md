@@ -5,7 +5,7 @@ Assume this is our definition for a tree node.
 
 
 
-```c
+```java
 public class TreeNode {
     int value;
     TreeNode left;
@@ -27,7 +27,7 @@ The first thing to note here is that we are given a binary search tree. Knowing 
 
 
 
-```c
+```java
 void printInorder(TreeNode node) {
     if (node == null) {
         return;
@@ -77,7 +77,7 @@ If we were looking for the largest element in the tree, our method can be more f
     2) if yes, recurse on the right child
     3) if no, return the current node.
 
-```c
+```java
 TreeNode getLargest(TreeNode node) {
     if (node.right != null) {
         return getLargest(node.right);
@@ -139,7 +139,7 @@ Following are steps we are going to take to solve the problem:
       b) else, return the parent of the largest element.
 
 
-```c
+```java
 public static TreeNode getSecondLargest(TreeNode node) { 
     
     // we are looking at the right-most element 
@@ -167,9 +167,14 @@ public static TreeNode getSecondLargest(TreeNode node) {
 **Language: Python**
 
 ```python
+def getLargest(node):
+    if node.right is not None:
+        return getLargest(node.right)
+    return node.data
+
 def getSecondLargest(root):
     if root.right == None and root.left != None:
-        return getSecondLargest(root.left)
+        return getLargest(root.left)
     if root.right != None and root.right.left == None and root.right.right == None:
         return root.data
     return getSecondLargest(root.right)

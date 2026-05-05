@@ -87,13 +87,15 @@ If you are dealing with Binary Trees some common techniques you can employ to he
 #         self.val = val
 #         self.left = left
 #         self.right = right
+from collections import deque
+
 class Solution:
     def levelOrder(self, root: Optional[TreeNode]) -> List[List[int]]:
         # Create a results array to store each level.
         results = []
 
         # Create a queue with root node and process until no more nodes in queue
-        queue = [root]
+        queue = deque([root])
         while queue:
             
             # Process the current number of nodes in queue to exclude new nodes added to queue. 
@@ -102,7 +104,7 @@ class Solution:
             for i in range(levelCount):
                 
                 # Store value of node into current level and add children from each node to queue, to be processed in next level.
-                node = queue.pop(0)
+                node = queue.popleft()
                 if node:
                     level.append(node.val)
                     queue.append(node.left)
