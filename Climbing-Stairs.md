@@ -70,7 +70,7 @@ We are working with a `n` steps to climb and the ability to take one step or two
 
 ⚠️ **Common Mistakes**
 
-* This problem looks quite simple at the first glance, however requires considering the need to recalculate step n-1 and step n-2 at each n. We need to use @cache or create a dictionary to store pass results in order to meet `O(n)` runtime expectations. Otherwise it will be `O(2^n)`, because the recursion tree branches into two calls at each step, reaching depth n. 
+* This problem looks quite simple at the first glance, however requires considering the need to recalculate step n-1 and step n-2 at each n. We need to use @cache or create a dictionary to store past results in order to meet `O(n)` runtime expectations. Otherwise it will be `O(2^n)`, because the recursion tree branches into two calls at each step, reaching depth n. 
 
 ## 4: I-mplement
 

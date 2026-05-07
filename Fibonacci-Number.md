@@ -108,7 +108,7 @@ Output: 0
 
 ⚠️ **Common Mistakes**
 
-* This problem looks quite simple at the first glance, however requires considering the need to recalculate fibonacci n-1 and fibonacci n-2 at recursive call. For example the 5th fibonacci will need to repeat calculation for at 4, 3, 2, 1.  We need to use @cache or create a dictionary to store pass results in order to meet `O(n)` runtime expectations. Otherwise it will be `O(2^n)`, because the recursion tree branches into two calls at each step, reaching depth n.
+* This problem looks quite simple at the first glance, however requires considering the need to recalculate fibonacci n-1 and fibonacci n-2 at recursive call. For example the 5th fibonacci will need to repeat calculation for at 4, 3, 2, 1.  We need to use @cache or create a dictionary to store past results in order to meet `O(n)` runtime expectations. Otherwise it will be `O(2^n)`, because the recursion tree branches into two calls at each step, reaching depth n.
 
 ## 4: I-mplement
 
