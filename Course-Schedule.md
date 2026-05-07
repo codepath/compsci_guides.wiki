@@ -149,10 +149,10 @@
             # create adjacency list
             ad_list = {i: set() for i in range(numCourses)}
             for prereq, course in prerequisites:
-                // add prereq to adjacency list
+                # add prereq to adjacency list
                 ad_list[course].add(prereq)
             
-            // check if there is a cycle
+            # check if there is a cycle
             while len(ad_list) > 0:
                 next_course = None
                 for course in ad_list:
