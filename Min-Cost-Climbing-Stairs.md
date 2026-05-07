@@ -77,7 +77,7 @@ Output: 0
 
 ⚠️ **Common Mistakes**
 
-* This problem looks quite simple at the first glance, however requires considering the need to recalculate minCostClimbingStairs n-1 and minCostClimbingStairs n-2. It will be `O(n!)`. So use DP to bring down the cost to `O(n)`
+* This problem looks quite simple at the first glance, however requires considering the need to recalculate minCostClimbingStairs n-1 and minCostClimbingStairs n-2. The naive recursive approach will be `O(2^n)` because the recursion tree branches into two calls at each step. So use DP to bring down the cost to `O(n)`
 
 ## 4: I-mplement
 
