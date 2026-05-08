@@ -85,10 +85,10 @@ class Solution:
 
 ```python
 class Solution:
-    def reverseString(self, s: List[str]) -> None:
-        output_str = "
-        for i in range(len(input_str) - 1, -1, -1):
-            output_str += input_str[i]
+    def reverseString(self, s: str) -> str:
+        output_str = ""
+        for i in range(len(s) - 1, -1, -1):
+            output_str += s[i]
         return output_str
 ```
 

@@ -40,9 +40,9 @@ Input: n = 1, edges = []
 Output: True
 Explanation: A single node without any edges is a valid tree.
 
-Input: n = 2, edges = [[0,1],[1,0]]
+Input: n = 2, edges = [[0,1]]
 Output: True
-Explanation: The two nodes are connected, forming a valid tree.
+Explanation: The two nodes are connected by a single edge, forming a valid tree.
 ~~~
 
 ## 2: M-atch

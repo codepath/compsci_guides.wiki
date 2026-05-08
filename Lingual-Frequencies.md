@@ -41,7 +41,7 @@ def find_most_frequent_word(text, illegibles):
     illegible_set = set(illegibles)
     
     # Remove punctuation by replacing them with spaces
-    cleaned_text = "
+    cleaned_text = ""
     for char in text:
         if char.isalnum() or char.isspace():
             cleaned_text += char

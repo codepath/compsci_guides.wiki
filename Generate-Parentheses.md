@@ -71,10 +71,10 @@ From the problem's description, recursion seems like the way to go. However, thi
 ```python
 class Solution:
     def generateParenthesis(self, n):
-        "
+        """
         :type n: int
         :rtype: List[str]
-        "
+        """
         OPEN = '('
         CLOSE = ')'
         
@@ -97,13 +97,13 @@ class Solution:
   
         res = []
         gen('', 0, 0, n, res)
-        return res:
+        return res
 ```
 ```java
 class Solution {
     public List<String> generateParenthesis(int n) {
         List<String> result = new ArrayList<String>();
-        generateParenthesis(n, n, result, ");
+        generateParenthesis(n, n, result, "");
         return result;
     }
     private void generateParenthesis(int left, int right, List<String> result, 

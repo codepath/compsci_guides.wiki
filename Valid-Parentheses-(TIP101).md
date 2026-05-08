@@ -40,7 +40,7 @@ Output: False
 Explanation: The input string has brackets that are not closed in the correct order.
 
 EDGE CASE
-Input: s = "
+Input: s = ""
 Output: True
 Explanation: An empty string is considered valid.
 ```

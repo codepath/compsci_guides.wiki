@@ -77,7 +77,7 @@ We can calculate the number of shifts on each position, by shifts[i] += shift[i+
 ```python
 class Solution:
     def shiftingLetters(self, s: str, shifts: List[int]) -> str:
-        res = "
+        res = ""
 		
 	# both lengths are equal
         length = len(shifts)
