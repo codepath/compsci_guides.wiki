@@ -43,7 +43,7 @@ The `Villager` object is instantiated correctly with the given attributes, and t
 
 EDGE CASE
 Input: 
-villager = Villager(", ", ")
+villager = Villager("", "", "")
 print(villager.name) 
 print(villager.species) 
 print(villager.catchphrase) 

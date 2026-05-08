@@ -49,7 +49,6 @@ For Array problems, we want to consider the following approaches:
     - Sort the array so we can skip repeated values.
 - Two pointer solutions (left and right pointer variables). 
     - It requires the array to be first sorted. To make sure the result contains unique triplets, we need to skip duplicate values. It is easy to do because repeating values are next to each other in a sorted array.
- ), sorting the array would not change the overall time complexity. Repeat until we reach index 0 for nums2.
 - Storing the elements of the array in a HashMap or a Set. 
     - A HashMap or Set just complicates our code.
 - Traversing the array with a sliding window. Similar to the two pointer solution. 
@@ -69,7 +68,7 @@ General Idea: use the two pointers pattern to make sure the result contains uniq
 ```markdown
 First, sort the array.
 Have two pointers l and r where l starts from i + 1 and r in reverse. ie len(nums)-1. Here i is the index of n.
-As the array is sorted, if n + nums[l] + nums[r] > 0 then decreare r or else decrease l.
+As the array is sorted, if n + nums[l] + nums[r] > 0 then decrease r or else increase l.
 If equal to zero, append to ans.
 
 
@@ -89,7 +88,7 @@ Here -1 is repeated. So for i = 2, n = -1, nums[i-1] == n. Thus move to next ste
 class Solution:
     def threeSum(self, nums: List[int]) -> List[List[int]]:
 
-        nums.sort()  # will make spoting of duplicates easy
+        nums.sort()  # will make spotting of duplicates easy
 
         triplets = []
         length = len(nums)
@@ -114,7 +113,7 @@ class Solution:
 
                 # if total is less than 0 we try to increase it's value
                 if total < 0:
-                    left += 1  # moving left to a lerger value
+                    left += 1  # moving left to a larger value
 
                 # if total is more than 0 we try to decrease it's value
                 elif total > 0:
@@ -196,5 +195,5 @@ class Solution {
 
 Given n elements, 
 
-* **Time Complexity**: O(n^2). Sorting the array takes O(nlog⁡n), so overall complexity is O(nlog⁡n+n2)+ n^2.
+* **Time Complexity**: O(n^2). Sorting the array takes O(n log n), but the two-pointer nested loop dominates at O(n²), so overall complexity is O(n²).
 * **Space Complexity**: O(n)

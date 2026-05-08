@@ -30,7 +30,7 @@
 def compress_string(my_str):
     if not my_str:
         return ""
-    result = "
+    result = ""
     count = 1
     current_char = my_str[0]
     for i in range(1, len(my_str)):

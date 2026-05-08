@@ -70,14 +70,14 @@ class Solution:
     def reverseWords(self, s: str) -> str:
         # Tokenize the input string to create a separate array 
         arr = []
-        temp = "
+        temp = ""
         for c in s:
             if c != " ":
                 temp += c 
-            elif temp != ":
+            elif temp != "":
                 arr.append(temp)
-                temp = "
-        if temp != ":
+                temp = ""
+        if temp != "":
             arr.append(temp)
 
         # Return a joined string version of the reversed array

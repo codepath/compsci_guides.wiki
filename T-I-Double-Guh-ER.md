@@ -61,7 +61,7 @@ def tiggerfy(s):
     remove_chars = "tiger"
     
     # Initialize an empty string to store the result
-    result = "
+    result = ""
     
     # Iterate through each character in the input string
     for char in s:

@@ -53,7 +53,7 @@ Output: "batman!"
 ```python
 def nanana_batman(x):
     # Initialize an empty string to accumulate the "na"s
-    na_string = "
+    na_string = ""
     
     # Use a for loop to repeat "na" x times
     for _ in range(x):

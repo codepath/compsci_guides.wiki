@@ -100,7 +100,7 @@ def word_freq(book, word):
 static int wordFreq(String[] book, String word)
 {
  // Check edge case if either parameter is null or empty
- if (book == null || word == null || book.length == 0 || word.equals(")) {
+ if (book == null || word == null || book.length == 0 || word.equals("")) {
   return -1;
  }
 

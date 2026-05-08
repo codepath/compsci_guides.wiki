@@ -86,7 +86,7 @@ class Solution:
 ```python
 class Solution:
     def reverseString(self, s: List[str]) -> None:
-        output_str = "
+        output_str = ""
         for i in range(len(input_str) - 1, -1, -1):
             output_str += input_str[i]
         return output_str

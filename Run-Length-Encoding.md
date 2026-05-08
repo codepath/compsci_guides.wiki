@@ -92,7 +92,7 @@ def printRLE(st):
   # Print character and its count
   print(st[i - 1] +
    str(count),
-   end = ")
+   end = "")
 
 # Driver code
 if __name__ == "__main__":

@@ -28,7 +28,7 @@ EDGE CASE
 Input: words = ["bear", "pooh"], s = "pb"
 Expected Output: False
 
-Input: words = [], s = "
+Input: words = [], s = ""
 Expected Output: True
 ```
 
@@ -62,7 +62,7 @@ def is_acronym(words, s):
     if len(s) != len(words):
         return False
     
-    acronym = "
+    acronym = ""
     
     # Iterate through each word in words and build the acronym
     for word in words:

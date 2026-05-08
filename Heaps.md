@@ -70,9 +70,9 @@ In the worst case scenario, the swapping procedure for insertions and deletions 
 
 **Bubble up**: the process of moving an element up within the heap by swapping it with its parent until it is placed in the proper position that satisfies the heap ordering.
 
-**Max heap**: tree based structure in which the root node contains the largest element and all the nodes in the heap contain elements that are greater than their child nodes.
+**Max heap**: tree based structure in which the root node contains the largest element and all the nodes in the heap contain elements that are greater than or equal to their child nodes.
 
-**Min heap**: tree based structure in which the root node contains the smallest element and all the nodes in the heap contain elements that are less than their child nodes.
+**Min heap**: tree based structure in which the root node contains the smallest element and all the nodes in the heap contain elements that are less than or equal to their child nodes.
 
 ## Example problems
 * [Top K frequent words](https://leetcode.com/problems/top-k-frequent-words/description/)

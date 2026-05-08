@@ -27,10 +27,10 @@ Output:
 Explanation: The properties of the `Player` object are correctly initialized.
 
 EDGE CASE
-Input: Player(", ")
+Input: Player("", "")
 Output: 
-    - character: "
-    - kart: "
+    - character: ""
+    - kart: ""
     - items: []
 Explanation: Even with empty strings as inputs, the properties should be correctly initialized.
 ~~~
