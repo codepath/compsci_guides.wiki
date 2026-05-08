@@ -219,5 +219,5 @@ Assume `N` represents the number of nodes in tree
 * **Solutions 1 & 2**
 
   * **Time Complexity**: `O(N)` because we need to visit each node in binary tree.
-  * **Space Complexity**: `O(N)` because we need to create a results array of all root-to-leaf paths which is `(n+1)/2` leafs.
+  * **Space Complexity**: `O(N)` because we need to create a results array of all root-to-leaf paths which is `(n+1)/2` leaves.
   
