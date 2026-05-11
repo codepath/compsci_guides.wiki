@@ -71,7 +71,7 @@ boolean empty(): Returns true if the intake and output stacks are both empty, fa
 
 ⚠️ **Common Mistakes**
 
-* It's easy to overlook a O(N) time stack transfer operation given the strict O(1) time constraints of the problem. Use timing and space constraints as rough guidelines - if you are ever stuck on a similar problem during an interview don't shy away from communicating the use of any helper functions outside of the given time constraints that may faciliate a solution to your problem. If you're not comfortable with the concept of amortized time complexity, definitely take note of how useful it can be!
+* It's easy to overlook a O(N) time stack transfer operation given the strict O(1) time constraints of the problem. Use timing and space constraints as rough guidelines - if you are ever stuck on a similar problem during an interview don't shy away from communicating the use of any helper functions outside of the given time constraints that may facilitate a solution to your problem. If you're not comfortable with the concept of amortized time complexity, definitely take note of how useful it can be!
 
 ## 4: I-mplement
 

@@ -22,7 +22,7 @@
    - The bare minimum health points corresponds with the healthiest path (aka. most energy preserving path)
 
 - How can we achieve the healthiest path?
-   - To achive the healthiest path, the knight needs to constantly choose: the cell that consumes the least energy of all available cells (aka. the cell with the least powerful demon) or even better, choose cells that provides the knight with more energy (aka. cells containing magical orbs).
+   - To achieve the healthiest path, the knight needs to constantly choose: the cell that consumes the least energy of all available cells (aka. the cell with the least powerful demon) or even better, choose cells that provides the knight with more energy (aka. cells containing magical orbs).
 
 
    

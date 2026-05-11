@@ -16,7 +16,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - Could there be an empty array?
-    - No, you may assume that there is at least one numbber in the array
+    - No, you may assume that there is at least one number in the array
 
 - What is the time and space complexity?
     - Squaring each element and sorting the new array is very trivial, could you find an O(n) time solution using a different approach?

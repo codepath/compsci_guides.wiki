@@ -68,7 +68,7 @@ For Array problems, we want to consider the following approaches:
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** We will use the idea of queue and stack to solve this problem. Our limiting data structure is the stack. So we need the queue of students to accommadate the stack. As long as have a count of student with round sandwich and square sandwich we can remove them from queue. It doesn't matter where they are in the queue. 
+**General Idea:** We will use the idea of queue and stack to solve this problem. Our limiting data structure is the stack. So we need the queue of students to accommodate the stack. As long as have a count of student with round sandwich and square sandwich we can remove them from queue. It doesn't matter where they are in the queue. 
 
 
 ```markdown

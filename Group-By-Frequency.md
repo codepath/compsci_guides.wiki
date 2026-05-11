@@ -19,7 +19,7 @@
   b) Add the num to the inverted dict's list for that frequency
 4) Return the inverted map
 ```
-*¹ see [[Frequency Count]] for psuedocode*
+*¹ see [[Frequency Count]] for pseudocode*
 
 ## I-mplement
 

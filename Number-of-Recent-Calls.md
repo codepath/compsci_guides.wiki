@@ -16,7 +16,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - Can we expect negative numbers in the pings?
-  - No, the pings will alway be positive numbers.
+  - No, the pings will always be positive numbers.
 - Can we expect numbers to be in increasing order?
   - It is guaranteed that every ping uses a strictly larger value of t than the previous ping.
 - Can we expect an empty array as input? What should we return in this case?

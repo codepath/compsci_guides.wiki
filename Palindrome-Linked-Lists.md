@@ -77,7 +77,7 @@ For Linked List problems, we want to consider the following approaches:
 
 **⚠️ Common Mistakes**
 
-* Mutiple passes will slow down code and make code more complex.
+* Multiple passes will slow down code and make code more complex.
 
 ## 4: I-mplement
 

@@ -87,7 +87,7 @@ class Solution:
         for j in range(len(nums) - 1,-1,-1):
             # Multiply right product with the left product stored in output array.
             output[j] *= rightProduct
-            # Mutiply product with the current number to develop right product
+            # Multiply product with the current number to develop right product
             rightProduct *= nums[j]
         
         # Return the output array
@@ -108,7 +108,7 @@ class Solution {
                 right *= nums[j];
                 // Multiply product with the current number to develop left product
                 result[i + 1] *= left;
-                // Mutiply product with the current number to develop right product
+                // Multiply product with the current number to develop right product
                 result[j - 1] *= right;
             }
         // Return the output array

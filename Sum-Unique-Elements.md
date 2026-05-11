@@ -20,7 +20,7 @@
 2) For each element in lst1, if the frequency is 1, add to sum
 3) Return the sum
 ```
-*¹ see [[Frequency Count]] for psuedocode*
+*¹ see [[Frequency Count]] for pseudocode*
 
 **⚠️ Common Mistakes**
 

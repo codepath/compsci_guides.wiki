@@ -17,7 +17,7 @@
 
 - Will there be negative numbers?
     - Yes, the number will be both negative and positive
-- Will there alway be a pivot point?
+- Will there always be a pivot point?
     - Yes, there will always be a pivot point
 - What is the space and time complexity?
     - We want O(logn) time and O(1) space. 

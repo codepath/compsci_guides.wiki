@@ -59,7 +59,7 @@ If you are dealing with Binary Trees some common techniques you can employ to he
 ```markdown
 1) Determine the size of the LL
 2) Keep a global reference to a head variable that can change
-3) Trigger Helper function with paramters 0 and size - 1 to indicate current scope
+3) Trigger Helper function with parameters 0 and size - 1 to indicate current scope
 4) Return Helper function value
 
 Helper
@@ -127,7 +127,7 @@ class Solution:
         global h
         h = head
 
-        # Trigger Helper function with paramters 0 and size - 1 to indicate current scope and Return Helper function value
+        # Trigger Helper function with parameters 0 and size - 1 to indicate current scope and Return Helper function value
         return helper(0, size - 1)
 ```
 ```java
@@ -136,7 +136,7 @@ class Solution {
     public TreeNode sortedListToBST(ListNode head) {
       // Keep a global reference to a head variable that can change
       this.head = head;
-      // Trigger Helper function with paramters 0 and size - 1 to indicate current scope and Return Helper function value
+      // Trigger Helper function with parameters 0 and size - 1 to indicate current scope and Return Helper function value
       return buildBST(0, length(head) - 1);
     }
 

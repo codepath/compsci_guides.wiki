@@ -166,7 +166,7 @@ class Solution {
 Assume `V` represents the number of vertices.
 Assume `E` represents the number of edges
 
-* **Time Complexity**: O(V+E) We will need to visit each vertice and their edges
+* **Time Complexity**: O(V+E) We will need to visit each vertex and their edges
 * **Space Complexity**: O(V) accounting for the use of a hash map to store all visited vertices. Also we are creating `V` nodes.
 
 

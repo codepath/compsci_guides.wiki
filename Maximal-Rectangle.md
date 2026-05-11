@@ -51,7 +51,7 @@ Output: 1
 * Since this problem tends to look like a Dynamic Programming problem, let’s try to match this problem with standard DP techniques we may have seen before:
 
 `2D Array Top-Left -> Bottom-Right, Bottom-Up DP Technique`:
-The square verison of this problem was solved through this pattern. However, now that we can create rectangles with unequal side lengths, this may create an issue with this solution pattern.
+The square version of this problem was solved through this pattern. However, now that we can create rectangles with unequal side lengths, this may create an issue with this solution pattern.
 
 * Knapsack-Type Approach
 There isn’t a Knapsack underlying problem-type to this problem.

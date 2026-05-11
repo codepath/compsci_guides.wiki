@@ -88,7 +88,7 @@ If you are dealing with Binary Trees some common techniques you can employ to he
     d. Add the number of ways we can get to TargetSum from this node, by checking the number of starting points that will get us to target
     e. Add this path to the cache as part of the pastPathSum
     f. Recursively check left child and right child
-    g. Release current path sum upon closing resursive call, because current path sum(Starting Point) will no longer be available.
+    g. Release current path sum upon closing recursive call, because current path sum(Starting Point) will no longer be available.
 2. Create variable to hold number of paths found
 3. Cache the first possible starting point of zero.
 4. Call the helper function to find the number of paths
@@ -183,7 +183,7 @@ class Solution(object):
             helper(root.left, target, currPathSum)
             helper(root.right, target, currPathSum)
 
-            # Release current path sum upon closing resursive call, because current path sum(Starting Point) will no longer be available.
+            # Release current path sum upon closing recursive call, because current path sum(Starting Point) will no longer be available.
             cache[currPathSum] -= 1
 
         # Create variable to hold number of paths found
@@ -229,7 +229,7 @@ class Solution {
         // Recursively check left child and right child
         res += helper(node.left, targetSum, preSum, map) + helper(node.right, targetSum, preSum, map);
         
-        // Release current path sum upon closing resursive call, because current path sum(Starting Point) will no longer be available.
+        // Release current path sum upon closing recursive call, because current path sum(Starting Point) will no longer be available.
         map.put(preSum, map.get(preSum) - 1);
 
         // Return the results

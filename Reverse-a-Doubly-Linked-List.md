@@ -63,7 +63,7 @@ For Linked Lists, some things we should consider are:
 ```markdown
 1. Create dummy node to reference new head 
 2. Create previous pod to point at next reversed pod
-3. Create current pod to be reveresed
+3. Create current pod to be reversed
 4. While there is a pod to be reversed repeat the following 
     1. Create pointer to the next pod
     2. If there is a next pod disconnect it from the current pod
@@ -93,7 +93,7 @@ def reverseListByPod(head: LinkedListNode, k: int) -> LinkedListNode:
     # Create previous pod to point at next reversed pod
     prevPod = dummyNode
     
-    # Create current pod to be reveresed
+    # Create current pod to be reversed
     currPod = head
     
     # While there is a pod to be reversed repeat the following 

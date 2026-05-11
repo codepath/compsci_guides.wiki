@@ -138,7 +138,7 @@ class Solution
         h= Math.max(l,r);//
         max= Math.max(max,l+r+1);//updating the maximum diameter 
         
-        h=h+1;//increasing heigh covering every node 
+        h=h+1;//increasing height covering every node 
         return h; //returning the maximum height 
     }
 

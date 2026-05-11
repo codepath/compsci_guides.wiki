@@ -88,7 +88,7 @@ For Graph Problems, common solution patterns include:
 3. BFS call to visit neighboring vertex
     a. If vertex was visited, then try the next vertex in queue
     b. We have a matching vertex to destination, return True
-    c. Add vertex to vistied set to not revisit visited vertex(avoid infinite loop)
+    c. Add vertex to visited set to not revisit visited vertex(avoid infinite loop)
     d. Add neighbors to queue.
 6. We have not visited destination vertex, return False
 ```
@@ -202,7 +202,7 @@ class Solution:
             elif vertex == destination:
                 return True
             
-            # Add vertex to vistied set to not revisit visited vertex(avoid infinite loop)
+            # Add vertex to visited set to not revisit visited vertex(avoid infinite loop)
             visited.add(vertex)
 
             # Add neighbors to queue
@@ -231,7 +231,7 @@ class Solution {
         // We have a matching vertex to destination, return True
         if (current == destination) return true;
 
-        // Add vertex to vistied set to not revisit visited vertex(avoid infinite loop)
+        // Add vertex to visited set to not revisit visited vertex(avoid infinite loop)
         visited[current] = true;
 
         for(int neighbor: graph.get(current)) {

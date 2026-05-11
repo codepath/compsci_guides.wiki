@@ -96,7 +96,7 @@ class Solution:
 ```java
 class Solution {
     public int uniquePaths(int m, int n) {
-        // grid MxN where each position is a number of pathes we need to reach this position
+        // grid MxN where each position is a number of paths we need to reach this position
         int[][] dp = new int[m+1][n+1];
         
         // traverse through all of cells in the grids

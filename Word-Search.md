@@ -81,7 +81,7 @@ For 2D-Array, common solution patterns include:
 ⚠️ **Common Mistakes**
 
 * How do you avoid having the Time Limit Exceeded?
-    * Perform the prelimiary checks and make sure the word can fit inside the 2D-Array. 
+    * Perform the preliminary checks and make sure the word can fit inside the 2D-Array. 
 
 ## 4: I-mplement
 

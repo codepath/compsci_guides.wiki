@@ -20,7 +20,7 @@
     - Yes, all values are unique.
 - Can the input tree be Null?
   - No, there is at least two node.
-- Will p and q alway exist in tree?
+- Will p and q always exist in tree?
     - Yes, p and q node will always exist in tree
 - What is the space and time complexity?
     - Time is `O(N)` and Space is `O(1)` excluding the recursion stack.
@@ -55,7 +55,7 @@ Output: 1
 If you are dealing with Binary Trees some common techniques you can employ to help you solve the problem:
 
 - Think about appropriate Tree Traversal: Pre-Order, In-Order, Post-Order, Level-Order
-    - Choosing a specific tree traversal helps identify a existant node.
+    - Choosing a specific tree traversal helps identify a existent node.
 - Store nodes within a HashMap to refer to later
     - We don’t have a specific way of referring to previous nodes in a path that could be used in a HashMap. So, a HashMap would not help us as much in this context.
 - Using Binary Search to find an element

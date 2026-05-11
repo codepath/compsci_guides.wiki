@@ -17,7 +17,7 @@
 
 - Will there be negative numbers?
     - Yes, the number will be both negative and positive
-- Will the array alway be rotated?
+- Will the array always be rotated?
     - Yes, the array will at least be rotated once. 
 - What is the space and time complexity?
     - We want O(logn) time and O(1) space. 
@@ -60,7 +60,7 @@ For Array problems, we want to consider the following approaches:
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** We can have a left and right pointer to create a mid point where we can distinguish between the smaller and larger half, with each iteration until we select the smaller half and exhaust our possiblities. Binary Search
+**General Idea:** We can have a left and right pointer to create a mid point where we can distinguish between the smaller and larger half, with each iteration until we select the smaller half and exhaust our possibilities. Binary Search
 
 
 ```markdown

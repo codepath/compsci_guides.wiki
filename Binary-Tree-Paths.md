@@ -117,7 +117,7 @@ class Solution:
             if not root:
                 return
 
-            # Recusive: Build Current Path 
+            # Recursive: Build Current Path 
             # Add the current node to the current path data structure
             currPath.append(str(root.val))
 

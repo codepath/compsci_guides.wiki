@@ -19,7 +19,7 @@
   a) If the word is word1, record a start index
     i) If the end index has already been found, update the minimum distance (if smaller)
   b) Otherwise if the word is word2, record a stop index
-    i) If the start index has already been foudn, update the minimum distance (if smaller)
+    i) If the start index has already been found, update the minimum distance (if smaller)
 3) If the minimum distance was at some point updated, return it
 4) Otherwise, return -1
 ```
