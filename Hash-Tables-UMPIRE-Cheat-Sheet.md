@@ -48,12 +48,12 @@
 
 #### Time Complexity
 
-When using a hashmap assume O(1) for lookup, insert, and delete. Only in special cases, like maxing out the hashmap results in an O(n) time complexity due to collision on every insert. Note that Lookup and Delete is still O(1), because we don't need to check every possible key for an opening to insert item into hashmap. 
+When using a hashmap, assume O(1) for lookup, insert, and delete on average. In the worst case where every key collides into the same bucket, all three operations degrade to O(n), because we have to scan the bucket to find (or confirm the absence of) the key before reading, inserting, or removing it.
 
 |            | Usual Case | Maxed Hashmap Case |
 |------------|-----------|------------|
-| Lookup 	   | O(1)      | O(1)       |
-| Insert     | O(1)      | O(N)       |
-| Delete     | O(1)      | O(1)       |
+| Lookup 	   | O(1)      | O(n)       |
+| Insert     | O(1)      | O(n)       |
+| Delete     | O(1)      | O(n)       |
 
 **Note:** Usual case assume that there are no collisions, maxed hashmap case assume that every entry is a collision

@@ -15,7 +15,7 @@ It is important to be comfortable with the common operations of a stack.
 * size: a function that returns the number of elements that are in a stack at any given time
 
 ## Queues
-A **queue** is a data structure that stores objects in which the most stored objects are the first ones to be removed. A helpful acronym associated with queues is FIFO, first in first out. An example to help you remember the mechanics of a queue is to associate it with queues in real life. With a queue of people waiting to get a seat in a restaurant, the first people to get in the queue will be the first people seated at that restaurant.
+A **queue** is a data structure that stores objects in which the earliest stored objects are the first ones to be removed. A helpful acronym associated with queues is FIFO, first in first out. An example to help you remember the mechanics of a queue is to associate it with queues in real life. With a queue of people waiting to get a seat in a restaurant, the first people to get in the queue will be the first people seated at that restaurant.
 
 ![](https://i.imgur.com/NKuZd0s.png)
 
