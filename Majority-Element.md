@@ -16,7 +16,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - Why is the n/2 element considered to be the middle one in an array of an odd length?
-    - Since majority element always exists and for sure it occurs more than half of the total size of the array, hence middle element (incase of odd) and (middle-1)th or (middle+1)th element (incase of even) will always be the majority element.
+    - Since majority element always exists and for sure it occurs more than half of the total size of the array, hence middle element (in case of odd) and (middle-1)th or (middle+1)th element (in case of even) will always be the majority element.
 - Can you sort the array?
     - After sorting the array, the majority element shows up in the middle point. This works for both odd and even lengths' arrays. The solution is based on the definition of the majority element: it should occur in the list more than [n / 2]. It means that if we have a sorted list, the element in the middle will always be the majority element. The list can have odd or even number of elements. Sorted list with odd number of elements: [1,1,2]. The middle element is the majority element. Sorted list with even number of elements: [1,1,1,3]. Both elements in the middle will be the majority element.
    

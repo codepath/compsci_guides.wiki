@@ -68,7 +68,7 @@ To handle the boundary cases, we add an extra row and an extra column to the dp 
 
 
 At [i,j], you can take a step right or down. Let us call the cost from these points to the destination as right and down. Remember cost is the least cumulative health. Between the two, you will pick a path which is larger of right or down since that path would require minimal initial health. For example, say right was -6 and down was -7, then we will choose right since that minimizes the health needed.
-Now what about the health of the new augmented path which should include grid[i.j]. With addition of this co-ordinate, the new cumulative cost is: max(right, down) + grid[i,j]
+Now what about the health of the new augmented path which should include grid[i.j]. With addition of this coordinate, the new cumulative cost is: max(right, down) + grid[i,j]
 However, grid[i,j] might be negative or less than max(right, down) + grid[i,j]. Therefore this will then define the total cost of this path. We thus have recurrence: cost[i,j] = min(max(right, down) + grid[i, j], grid[i,j])
 
 ## 4: I-mplement

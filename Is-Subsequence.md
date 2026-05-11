@@ -69,7 +69,7 @@ For Strings, common solution patterns include:
 1) Create two pointers to represent the character progression of string 's' and 't'
 2) While pointerS is less than length of string 's' and pointerT is less than length of string 't'
     a) Let's progress the pointerS every time we match with pointerT.
-    b) Let's progress pointerT everytime so we can get the next character. 
+    b) Let's progress pointerT every time so we can get the next character. 
 3) Return whether or not we reached the end of string 's' by matching pointerS to length of string 's'.
 ```
 
@@ -95,7 +95,7 @@ class Solution:
             if s[pointerS] == t[pointerT]:
                 pointerS += 1
 
-            # Let's progress pointerT everytime so we can get the next character
+            # Let's progress pointerT every time so we can get the next character
             pointerT += 1
         
         # Return whether or not we reached the end of string 's' by matching pointerS to length of string 's'
@@ -112,7 +112,7 @@ class Solution {
             // Let's progress the pointerS every time we match with pointerT
             if(s.charAt(i) == t.charAt(j)) i++;
 
-            // Let's progress pointerT everytime so we can get the next character
+            // Let's progress pointerT every time so we can get the next character
             j++;
         }
 

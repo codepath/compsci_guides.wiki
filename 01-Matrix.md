@@ -114,7 +114,7 @@ class Solution:
 ```java
 class Solution {
   public int[][] updateMatrix(int[][] mat) {
-  // Queue to hold the co-ordinates
+  // Queue to hold the coordinates
   Queue<int[]> queue = new LinkedList<>();
   for (int i = 0; i < mat.length; i++) {
     for (int j = 0; j < mat[i].length; j++) {
