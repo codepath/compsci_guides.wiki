@@ -48,8 +48,8 @@ def combination_sum(k: int, n: int) -> List[List[int]]:
 
         # Check whether `sol` is a valid solution. If so, add it to our solutions set.
         if len(sol) == k and sum_sol == n:
-            # Note: we have to make a *copy* of `s` to append to `solutions`, because
-            # soon after, we will be removing elements from `s`
+            # Note: we have to make a *copy* of `sol` to append to `solutions`, because
+            # soon after, we will be removing elements from `sol`
             solutions.append(list(sol))
             return
         
