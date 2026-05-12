@@ -111,7 +111,7 @@ class Solution {
             permutation.add(nums[i]);
             // start from next index psition.
             Function(list,permutation,nums,i+1);
-            // delete the last elment added.
+            // delete the last element added.
             permutation.remove(permutation.size()-1);
         }
     }

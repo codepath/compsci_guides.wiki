@@ -22,7 +22,7 @@
    - The bare minimum health points corresponds with the healthiest path (aka. most energy preserving path)
 
 - How can we achieve the healthiest path?
-   - To achive the healthiest path, the knight needs to constantly choose: the cell that consumes the least energy of all available cells (aka. the cell with the least powerful demon) or even better, choose cells that provides the knight with more energy (aka. cells containing magical orbs).
+   - To achieve the healthiest path, the knight needs to constantly choose: the cell that consumes the least energy of all available cells (aka. the cell with the least powerful demon) or even better, choose cells that provides the knight with more energy (aka. cells containing magical orbs).
 
 
    
@@ -68,7 +68,7 @@ To handle the boundary cases, we add an extra row and an extra column to the dp 
 
 
 At [i,j], you can take a step right or down. Let us call the cost from these points to the destination as right and down. Remember cost is the least cumulative health. Between the two, you will pick a path which is larger of right or down since that path would require minimal initial health. For example, say right was -6 and down was -7, then we will choose right since that minimizes the health needed.
-Now what about the health of the new augmented path which should include grid[i.j]. With addition of this co-ordinate, the new cumulative cost is: max(right, down) + grid[i,j]
+Now what about the health of the new augmented path which should include grid[i.j]. With addition of this coordinate, the new cumulative cost is: max(right, down) + grid[i,j]
 However, grid[i,j] might be negative or less than max(right, down) + grid[i,j]. Therefore this will then define the total cost of this path. We thus have recurrence: cost[i,j] = min(max(right, down) + grid[i, j], grid[i,j])
 
 ## 4: I-mplement

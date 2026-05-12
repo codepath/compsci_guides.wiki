@@ -105,7 +105,7 @@ class Solution {
             char ch = pattern.charAt(i);
              
             if(!myMap.containsKey(ch)) {
-                // we need to check the case that, we dont' have such a key in map but value already exists
+                // we need to check the case that, we don't have such a key in map but value already exists
                 // for example, pattern = "abab" && s = "dog dog dog dog"
                 if(myMap.containsValue(words[i])) return false;
                 

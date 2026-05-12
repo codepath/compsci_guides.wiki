@@ -62,7 +62,7 @@ The intuition behind this approach is that the given problem (s) can be divided 
     a) If the current index, i, in the DP boolean array is True we iterate from 
         i -> N as variable j
         i) If the substring input[i:j] is within the word bank, we mark DP[j] as true
-            - This signifies the substring of the input from 0 -> j (exlusive) is valid
+            - This signifies the substring of the input from 0 -> j (exclusive) is valid
     b) Continue to build the solution to the end
 4) The boolean value of the last index signifies whether the input string can 
     be broken

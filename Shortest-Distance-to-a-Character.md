@@ -19,7 +19,7 @@ Be sure that you clarify the input and output parameters of the problem:
 
 - How do we verify the distance away from a character?
     - We can check array for distance away from a character. 
-- What happens if a sting is of length 0?
+- What happens if a string is of length 0?
     - All strings will be 1 character or longer
 - What happens if c is not found in s?
     - c is guaranteed to occur at least once in s

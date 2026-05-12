@@ -55,9 +55,9 @@ For Array/Strings, common solution patterns include:
 ```markdown
 1. Create left, middle, and right pointers.
 2. While the middle pointer is less than or equal to right pointer, we have not visited each number and sorted the numbers
-    a)If middle pointer is pointing at a 0, then swap with the left pointer and move both left and middle pointers forward. Because we setup the left pointer spot to be ready for another zero. Middle pointer can go forward to try next number, because we are garanteed to use spot for left pointer.
+    a)If middle pointer is pointing at a 0, then swap with the left pointer and move both left and middle pointers forward. Because we setup the left pointer spot to be ready for another zero. Middle pointer can go forward to try next number, because we are guaranteed to use spot for left pointer.
     b)If middle pointer is pointing at a 1, then move middle pointer forward. Because, the 1 is in the right place for the middle pointer. 
-    c)If middle pointer is pointing at a 2, then swap with the right pointer and move the right pointer backwards. Because we setup the right pointer spot to be ready for another zero. Middle pointer needs to remain at the original spot because we cannot garanteed to that spot.
+    c)If middle pointer is pointing at a 2, then swap with the right pointer and move the right pointer backwards. Because we setup the right pointer spot to be ready for another zero. Middle pointer needs to remain at the original spot because we cannot guaranteed to that spot.
 3. Return the sorted array
 ```
 
@@ -81,7 +81,7 @@ class Solution:
         # While the middle pointer is less than or equal to right pointer, we have not visited each number and sorted the numbers
         while mid <= r:
 
-            # If middle pointer is pointing at a 0, then swap with the left pointer and move both left and middle pointers forward. Because we setup the left pointer spot to be ready for another zero. Middle pointer can go forward to try next number, because we are garenteed to use spot for left pointer.
+            # If middle pointer is pointing at a 0, then swap with the left pointer and move both left and middle pointers forward. Because we setup the left pointer spot to be ready for another zero. Middle pointer can go forward to try next number, because we are guaranteed to use spot for left pointer.
             if nums[mid] == 0:
                 nums[l], nums[mid] = nums[mid], nums[l]
                 l += 1
@@ -91,7 +91,7 @@ class Solution:
             elif nums[mid] == 1:
                 mid += 1
             
-            # If middle pointer is pointing at a 2, then swap with the right pointer and move the right pointer backwards. Because we setup the right pointer spot to be ready for another zero. Middle pointer needs to remain at the original spot because we cannot garanteed to that spot.
+            # If middle pointer is pointing at a 2, then swap with the right pointer and move the right pointer backwards. Because we setup the right pointer spot to be ready for another zero. Middle pointer needs to remain at the original spot because we cannot guaranteed to that spot.
             else:
                 nums[mid], nums[r] = nums[r], nums[mid]
                 r -= 1
@@ -106,11 +106,11 @@ class Solution {
 
         // While the middle pointer is less than or equal to right pointer, we have not visited each number and sorted the numbers
         while( mid <= r ) {
-            // If middle pointer is pointing at a 0, then swap with the left pointer and move both left and middle pointers forward. Because we setup the left pointer spot to be ready for another zero. Middle pointer can go forward to try next number, because we are garenteed to use spot for left pointer.
+            // If middle pointer is pointing at a 0, then swap with the left pointer and move both left and middle pointers forward. Because we setup the left pointer spot to be ready for another zero. Middle pointer can go forward to try next number, because we are guaranteed to use spot for left pointer.
             if( nums[mid] == 0 ) 
                 swap(nums, l++, mid++);
 
-            // If middle pointer is pointing at a 2, then swap with the right pointer and move the right pointer backwards. Because we setup the right pointer spot to be ready for another zero. Middle pointer needs to remain at the original spot because we cannot garanteed to that spot.
+            // If middle pointer is pointing at a 2, then swap with the right pointer and move the right pointer backwards. Because we setup the right pointer spot to be ready for another zero. Middle pointer needs to remain at the original spot because we cannot guaranteed to that spot.
             else if( nums[mid] == 2)
                 swap(nums, r--, mid);   
 

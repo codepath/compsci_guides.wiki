@@ -16,7 +16,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - Can the input array be empty?
-    - No, there will alway be at least one number.
+    - No, there will always be at least one number.
 - What is the space and time complexity?
     - We want O(logn) time and O(1) space. 
 

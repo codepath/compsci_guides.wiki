@@ -48,7 +48,7 @@ Explanation: 2^0 = 1
 
 > **Match**  what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
 
-For problems outside of the main catagories, we want to consider the input and output:
+For problems outside of the main categories, we want to consider the input and output:
 
 We are working with a number and checking if it is a power of three. We know for sure any number is a power of three if it can be divided by three until it becomes 1, along the way down it must also be divisible by three. 
 

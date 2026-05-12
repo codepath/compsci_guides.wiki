@@ -96,7 +96,7 @@ class Solution {
     Map<String, List<String>> data = new HashMap<>();
     List<List<String>> ans = new ArrayList<>();
     public List<List<String>> groupAnagrams(String[] strs) {
-        // clasify word
+        // classify word
         String sum = ";
         char[] num;
         // loop through the list group the same word and put to map

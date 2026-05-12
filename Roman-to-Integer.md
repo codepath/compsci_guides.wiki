@@ -64,7 +64,7 @@ For Array problems, we want to consider the following approaches:
 
 **⚠️ Common Mistakes**
 
-* A common mistake would be complicating a solution with multiple nested condtions. Another mistake can occur when an item doesn't exist in the map, and you get a null pointer exception.
+* A common mistake would be complicating a solution with multiple nested conditions. Another mistake can occur when an item doesn't exist in the map, and you get a null pointer exception.
 
 ## 4: I-mplement
 

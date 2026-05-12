@@ -84,7 +84,7 @@ Output: 0
 
 **Solution 3:**
 
-**General Idea:** Top-Down DP Technique, we will recursively build up to our answer using a functool called @cache to store our past results from recursive calls used to calculate our target fibonacci nunber.
+**General Idea:** Top-Down DP Technique, we will recursively build up to our answer using a functool called @cache to store our past results from recursive calls used to calculate our target fibonacci number.
 
 ```markdown
 1. Declare that we would like to cache for our function

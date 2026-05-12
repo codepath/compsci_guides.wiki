@@ -65,7 +65,7 @@ A slow and fast pointer may not help the problem.
 
 ⚠️ **Common Mistakes**
 
-*  Is it possible for `nums1[0]` + `nums2[k+1]` can be a candidate? This cannot be, because `nums1[0] + nums2[0....k]` is always smaller than `nums1[0] + nums2[k+1]`. Each time after we pick the pair with min sum, we put the new pair with the second index +1. ie, pick (0,0), we put back (0,1). Therefore, the heap alway maintains at most min(k, len(nums1)) elements.
+*  Is it possible for `nums1[0]` + `nums2[k+1]` can be a candidate? This cannot be, because `nums1[0] + nums2[0....k]` is always smaller than `nums1[0] + nums2[k+1]`. Each time after we pick the pair with min sum, we put the new pair with the second index +1. ie, pick (0,0), we put back (0,1). Therefore, the heap always maintains at most min(k, len(nums1)) elements.
 
 ## 4: I-mplement
 

@@ -45,11 +45,11 @@ Output: "9534330"
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Sort the array, the most "signficant" number will be at the front.
+**General Idea:** Sort the array, the most "significant" number will be at the front.
 
 ```markdown
 1. Convert each integer to a string. Then, we sort the array of strings.
-2. Once the array is sorted, the most "signficant" number will be at the front. There is a minor edge case that comes up when the array consists of only zeroes, so if the most significant number is 00, we can simply return 00. Otherwise, we build a string out of the sorted array and return it.
+2. Once the array is sorted, the most "significant" number will be at the front. There is a minor edge case that comes up when the array consists of only zeroes, so if the most significant number is 00, we can simply return 00. Otherwise, we build a string out of the sorted array and return it.
 ```
 
 **⚠️ Common Mistakes**

@@ -17,7 +17,7 @@
 
 - Will there be negative numbers?
     - No, the number will begin at 1 thru n.
-- Will the picked number alway be between 1 thru n?
+- Will the picked number always be between 1 thru n?
     - Yes, the picked number is always between 1 thru n.
 - What is the space and time complexity?
     - We want O(logn) time and O(1) space. 

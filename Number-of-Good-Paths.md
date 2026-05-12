@@ -95,7 +95,7 @@ We iterate through all the entries in the group and, for each key, get the value
 * Noticed that there exists a unique path between any 2 nodes in a tree
 * Notice that the only way it can run in time is to have linear time, a.k.a solution need to go through nodes and edges in linear time
 * Note that you want to sort the node because cheaper nodes can build up to the bigger node
-* The trick that does the magic here is that we focus on the edges instead of the vertices, we prioritize the edges that connect the node values (i.e compare the vertices of the edges, and prioritize the on that has the minimum max of the pair). So when we are merging the groups we know that the edge that is merging them is the one with the minimum maximum possible. Build the graph step by step from edges connecting nodes with smaller values to those connecting larger valued nodes. Every time, try to figure out wether the current largest valued pairs of nodes in the graph are connected.
+* The trick that does the magic here is that we focus on the edges instead of the vertices, we prioritize the edges that connect the node values (i.e compare the vertices of the edges, and prioritize the on that has the minimum max of the pair). So when we are merging the groups we know that the edge that is merging them is the one with the minimum maximum possible. Build the graph step by step from edges connecting nodes with smaller values to those connecting larger valued nodes. Every time, try to figure out whether the current largest valued pairs of nodes in the graph are connected.
 
  
 ## 4: I-mplement

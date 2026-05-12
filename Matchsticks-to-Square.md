@@ -66,7 +66,7 @@ To partition a list of nums (matchsticks) into k-buckets (4 sides in our case), 
 * Corner cases to consider: 
 
 1. If you write normal recursion code without pruning then it will fail,
-2. If we have choosen one matchstick for 1 side of square then we cannot consider this matchstick for forming other sides. It means if we visit one matchstick then we cannot visit it again. For checking this we can have a boolean array or Bitset, which will tell whether the matchstick element is taken or not.
+2. If we have chosen one matchstick for 1 side of square then we cannot consider this matchstick for forming other sides. It means if we visit one matchstick then we cannot visit it again. For checking this we can have a boolean array or Bitset, which will tell whether the matchstick element is taken or not.
 
 
 ## 4: I-mplement

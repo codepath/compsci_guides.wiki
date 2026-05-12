@@ -22,7 +22,7 @@
 4) Return the total number of pairs
 ```
 
-*¹ see [[Frequency Count]] for psuedocode*
+*¹ see [[Frequency Count]] for pseudocode*
 
 ### ⚠️ Common Mistakes
 

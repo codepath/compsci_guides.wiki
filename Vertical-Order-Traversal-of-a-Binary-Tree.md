@@ -86,7 +86,7 @@ Traverse through the tree and keep track of the horizontal distance to the cente
     b) Place node value in List with the proper 'hd' key
     c) Call left with 'hd - 1'
     d) Call right with 'hd + 1'
-4) Iterate from min_hd -> max_hd and trasfer data into a nested list
+4) Iterate from min_hd -> max_hd and transfer data into a nested list
 5) Return nested list
 ```
 

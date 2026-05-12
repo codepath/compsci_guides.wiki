@@ -66,7 +66,7 @@ For Graph Problems, common solution patterns include:
 
 
 ```markdown
-1) Build an adjency list.
+1) Build an adjacency list.
 2) BFS from the master node to get the shortest path from node to master.
 3) Calculate when the last resent time is, and how long it will take to reach the server after that.
 ```

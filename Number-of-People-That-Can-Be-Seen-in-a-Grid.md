@@ -69,7 +69,7 @@ class Solution:
                 num = heights[i][j]
                 idx = bisect.bisect_left(s, num)  # binary search on an increasing order sequence
                 ans[i][j] += idx + (idx < len(s)) # if `idx` is not out of bound, meaning the next element in `s` is the first one large than `num`, we can count it too
-                while s and s[0] <= num:          # keep a mono-descreasing stack
+                while s and s[0] <= num:          # keep a mono-decreasing stack
                     s.popleft()
                 s.appendleft(num)    
             s.clear()

@@ -90,7 +90,7 @@ Note: The difference is only in the traversal of DFS and BFS. DFS explores the d
 ⚠️ **Common Mistakes**
 
 * Because you need to copy each single node and assign the correct reference to the copied node, you can easily make a mistake in assigning a pointer to the old reference.
-* To avoid cycles, we would need the `visited` hash map in both the BFS/DFS approaches. We need this to to keep track of the nodes which have already been copied. By doing this we don't end up traversing them again.
+* To avoid cycles, we would need the `visited` hash map in both the BFS/DFS approaches. We need this to keep track of the nodes which have already been copied. By doing this we don't end up traversing them again.
  
 ## 4: I-mplement
 
@@ -166,7 +166,7 @@ class Solution {
 Assume `V` represents the number of vertices.
 Assume `E` represents the number of edges
 
-* **Time Complexity**: O(V+E) We will need to visit each vertice and their edges
+* **Time Complexity**: O(V+E) We will need to visit each vertex and their edges
 * **Space Complexity**: O(V) accounting for the use of a hash map to store all visited vertices. Also we are creating `V` nodes.
 
 

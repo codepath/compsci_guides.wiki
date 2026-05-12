@@ -18,7 +18,7 @@
 - Can the input tree be Null?
   - No, there will be at least one node. 
 - Will the total number of coins always be the total number of nodes?
-    - Yes, there will be alway be 1 coin for nodes.
+    - Yes, there will be always be 1 coin for nodes.
 - What is the time and space constraints for this problem?
     - `O(N)` time and `O(1)` space if we do not count the recursion stack.
 
@@ -170,7 +170,7 @@ class Solution
           coins+= 0;
       
         else //root node can contribute to its parent
-          coins+= root.val- 1;//excess coin are been transfered to the parent 
+          coins+= root.val- 1;//excess coin are been transferred to the parent 
     
         moves+= Math.abs(coins);
 

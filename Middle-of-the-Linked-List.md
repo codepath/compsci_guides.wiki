@@ -54,7 +54,7 @@ Output: [1]
 For Linked List problems, we want to consider the following approaches:
 
 - Multiple Pass. If we were able to take multiple passes of the linked list, would that help solve the problem?
-    - This may help us determine the length of the list, and help us get the middle node. However this is not the most efficent approach as this would require two pass.
+    - This may help us determine the length of the list, and help us get the middle node. However this is not the most efficient approach as this would require two pass.
 - Dummy Head. Would using a dummy head as a starting point help simplify our code and handle edge cases?
     - We are not rearranging the list. Rather, we are trying to determine the structure of the linked list.
 - Two Pointer. If we used two pointers to iterate through the list at different speeds, would that help us solve this problem?
@@ -76,7 +76,7 @@ For Linked List problems, we want to consider the following approaches:
 
 **⚠️ Common Mistakes**
 
-* Mutiple passes will slow down code and make code more complex.
+* Multiple passes will slow down code and make code more complex.
 
 ## 4: I-mplement
 

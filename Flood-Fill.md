@@ -64,7 +64,7 @@ For 2D-Array, common solution patterns include:
 1. Store our starting point color in a variable. We are given our starting point through the parameters `image`, `sr`, and `sc`. `sr` represents the row, and `sc` represents the column. 
 2. Starts from the starting pixel, changes itself to the new color which is ‘2’ in this case. 
 3. Using a dfs call we. can checks its neighbors (left, right, top, bottom), replaces those that had the same number as the one the starting pixel had (which is 1) before it changed to the new color (2). So it changes all the 1s to 2s as long as they are neighbors. Then moves to its left neighbor (1st column) to go through the same process.
-    a. Check if neighbor is inbound and is the same as the orginalColor.
+    a. Check if neighbor is inbound and is the same as the originalColor.
         i. if it is out of bound or a different color, then stop
         ii. else repeat.
 4. Return the doctored image
@@ -95,7 +95,7 @@ class Solution {
 
     // Using a dfs call we. can checks its neighbors (left, right, top, bottom), replaces those that had the same number as the one the starting pixel had (which is 1) before it changed to the new color (2). So it changes all the 1s to 2s as long as they are neighbors. Then moves to its left neighbor (1st column) to go through the same process.
     private void dfs(int[][] image, int sr, int sc, int originalColor, int newColor) {
-        // Check if neighbor is inbound and is the same as the orginalColor.
+        // Check if neighbor is inbound and is the same as the originalColor.
         // if it is out of bound or a different color, then stop
         if (sr < 0 || sr >= image.length || sc < 0 || sc >= image[0].length || image[sr][sc] != originalColor) return;
 
@@ -121,7 +121,7 @@ class Solution:
 
         # Using a dfs call we. can checks its neighbors (left, right, top, bottom), replaces those that had the same number as the one the starting pixel had (which is 1) before it changed to the new color (2). So it changes all the 1s to 2s as long as they are neighbors. Then moves to its left neighbor (1st column) to go through the same process.
         def dfs(i,j):
-            # Check if neighbor is inbound and is the same as the orginalColor.
+            # Check if neighbor is inbound and is the same as the originalColor.
             if i < 0 or i > m-1 or j < 0 or j > n-1 or image[i][j] != originalColor:
                 # if it is out of bound or a different color, then stop
                 return

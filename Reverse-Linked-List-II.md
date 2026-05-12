@@ -18,7 +18,7 @@
 - Can the input list be empty?
     - No. The linked list can have 1-500 nodes.
 - Can the left node be greater than the right node?
-    - No. The left node is alway lesser than or equal to right node.
+    - No. The left node is always lesser than or equal to right node.
 - What should we expect for time and space complexity?
     - Assume `N` represents the number of nodes in the linked list. `O(N)` time and `O(1)` Space, ignoring the recursive stack.
 

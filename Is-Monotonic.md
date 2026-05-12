@@ -13,7 +13,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Loop through each element in the list, and keep track of whether it consistently increases or descreases.
+**General Idea:** Loop through each element in the list, and keep track of whether it consistently increases or decreases.
 
 ```markdown
 1) By default, assume the list is both increasing AND decreasing

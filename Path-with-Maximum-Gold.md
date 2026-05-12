@@ -110,7 +110,7 @@ class Solution {
         int m = grid.length;
         int n = grid[0].length;
         
-        int res = 0; //Intialize the result. we will be updating it accordingly
+        int res = 0; //Initialize the result. we will be updating it accordingly
         
 		// Loop over all the valid points i.e. non zero places
         for(int i=0; i<m; i++){

@@ -46,7 +46,7 @@ For Array problems, we want to consider the following approaches:
 - Two pointer solutions (left and right pointer variables). 
     - We will need to sort the array first to use the two pointer solution, but it really isn't all that helpful when sort does the job.
 - Storing the elements of the array in a HashMap or a Set. 
-    - As we iterate through the array, we can store each number in a Hash Table and count the occurance of each number. Once we move through the array, we know if there are unique number of occurrences of each number 
+    - As we iterate through the array, we can store each number in a Hash Table and count the occurrence of each number. Once we move through the array, we know if there are unique number of occurrences of each number 
 - Traversing the array with a sliding window. Similar to the two pointer solution. 
     - We will need to sort the array first to use the sliding window, but it really isn't all that helpful when sort does the job.
 
@@ -54,7 +54,7 @@ For Array problems, we want to consider the following approaches:
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Create a Hash Table and count the occurance of each number. Once we move through the array, we know if there are unique number of occurrences of each number 
+**General Idea:** Create a Hash Table and count the occurrence of each number. Once we move through the array, we know if there are unique number of occurrences of each number 
 
 
 ```markdown
