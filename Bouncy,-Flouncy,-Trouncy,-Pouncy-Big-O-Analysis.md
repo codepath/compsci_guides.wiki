@@ -80,7 +80,7 @@ The space complexity of `bouncy_flouncy_trouncy_pouncy()` is **O(1)**.
 ### 3. Efficiency Comparison
 #### Using a Dictionary:
 - **Time Complexity**:
-  - Dictionary lookups for operation names (e.g., `""bouncy""`) occur in \(O(1)\).
+  - Dictionary lookups for operation names (e.g., `"bouncy"`) occur in \(O(1)\).
   - The loop iterates through the `operations` list, resulting in \(O(n)\) complexity overall.
 - **Advantages**:
   - Improves readability and maintainability by consolidating operation definitions.

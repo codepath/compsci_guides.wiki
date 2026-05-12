@@ -31,8 +31,8 @@ Input: "42 Wallaby Way, Sydney"
 Output: "yendyS ,yaW yballaW 24"
 
 EDGE CASE
-Input: "
-Output: "
+Input: ""
+Output: ""
 ```   
     
 ## 2: M-atch

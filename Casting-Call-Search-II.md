@@ -26,10 +26,10 @@
 ~~~
 HAPPY CASE
 Input: 
-lily = Node(""""Lily Gladstone"""")
-mark = Node(""""Mark Ruffalo"""")
-cillian = Node(""""Cillian Murphy"""")
-danielle = Node(""""Danielle Brooks"""")
+lily = Node("Lily Gladstone")
+mark = Node("Mark Ruffalo")
+cillian = Node("Cillian Murphy")
+danielle = Node("Danielle Brooks")
 lily.neighbors.extend([mark, danielle])
 mark.neighbors.extend([lily, cillian])
 cillian.neighbors.extend([danielle, mark])
@@ -38,7 +38,7 @@ Output: A deep copy of the seating arrangement graph starting from `lily`.
 
 EDGE CASE
 Input: 
-lily = Node(""""Lily Gladstone"""")
+lily = Node("Lily Gladstone")
 lily.neighbors = []
 Output: A copy of the node `lily` with no neighbors.
 ~~~
@@ -115,10 +115,10 @@ def copy_seating(seat):
 
 - Input: 
 ```python
-lily = Node(""""Lily Gladstone"""")
-mark = Node(""""Mark Ruffalo"""")
-cillian = Node(""""Cillian Murphy"""")
-danielle = Node(""""Danielle Brooks"""")
+lily = Node("Lily Gladstone")
+mark = Node("Mark Ruffalo")
+cillian = Node("Cillian Murphy")
+danielle = Node("Danielle Brooks")
 lily.neighbors.extend([mark, danielle])
 mark.neighbors.extend([lily, cillian])
 cillian.neighbors.extend([danielle, mark])

@@ -48,7 +48,7 @@ Explanation:
 
 For **Charizard's Battle Power Calculation**, we want to consider the following approaches:
 
-- **Dynamic Programming (DP)**: This is a variation of the ""Subset Sum"" problem, where we need to track the different sums that can be achieved by adding or subtracting elements.
+- **Dynamic Programming (DP)**: This is a variation of the "Subset Sum" problem, where we need to track the different sums that can be achieved by adding or subtracting elements.
 
 ## 3: P-lan
 

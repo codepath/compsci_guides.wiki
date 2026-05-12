@@ -17,7 +17,7 @@
 
 - Q: What does each value in the matrix `is_connected[i][j] = 1` represent?
     - A: It means that there is a direct flight between airport `i` and airport `j`.
-- Q: How do we define a ""region""?
+- Q: How do we define a "region"?
     - A: A region is a group of airports that are directly or indirectly connected to each other, and no airport outside the group is connected to any airport inside the group.
 - Q: What traversal method should we use to explore connected airports?
     - A: Depth First Search (DFS) is suitable for exploring all airports in a connected component (region).

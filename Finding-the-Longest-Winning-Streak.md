@@ -34,7 +34,7 @@ Output: 1
 Explanation: The longest streak of consecutive `S` is only one.
 
 EDGE CASE
-Input: "
+Input: ""
 Output: 0
 Explanation: An empty string has no challenges, so the longest streak is `0`.
 

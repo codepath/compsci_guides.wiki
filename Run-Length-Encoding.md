@@ -33,8 +33,8 @@ Output: “w4a3d1e1x6”
  
  
 EDGE CASE
-Input: "
-Output: "
+Input: ""
+Output: ""
 ```   
     
 ## 2: M-atch

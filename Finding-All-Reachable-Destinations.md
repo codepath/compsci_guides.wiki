@@ -27,25 +27,25 @@
 HAPPY CASE
 Input: 
 flights = {
-    ""Tokyo"": [""Sydney""],
-    ""Sydney"": [""Tokyo"", ""Beijing""],
-    ""Beijing"": [""Mexico City"", ""Helsinki""],
-    ""Helsinki"": [""Cairo"", ""New York""],
-    ""Cairo"": [""Helsinki"", ""Reykjavik""],
-    ""Reykjavik"": [""Cairo"", ""New York""],
-    ""Mexico City"": [""Sydney""]
+    "Tokyo": ["Sydney"],
+    "Sydney": ["Tokyo", "Beijing"],
+    "Beijing": ["Mexico City", "Helsinki"],
+    "Helsinki": ["Cairo", "New York"],
+    "Cairo": ["Helsinki", "Reykjavik"],
+    "Reykjavik": ["Cairo", "New York"],
+    "Mexico City": ["Sydney"]
 }
-start = ""Beijing""
+start = "Beijing"
 Output: ['Beijing', 'Mexico City', 'Helsinki', 'Sydney', 'Cairo', 'New York', 'Tokyo', 'Reykjavik']
 Explanation: Starting from Beijing, you can reach all other destinations through direct and connecting flights.
 
 EDGE CASE
 Input: 
 flights = {
-    ""Tokyo"": [""Sydney""],
-    ""Sydney"": [""Tokyo""]
+    "Tokyo": ["Sydney"],
+    "Sydney": ["Tokyo"]
 }
-start = ""Tokyo""
+start = "Tokyo"
 Output: ['Tokyo', 'Sydney']
 Explanation: Tokyo can only reach Sydney directly, and vice versa.
 ~~~
@@ -118,25 +118,25 @@ def get_all_destinations(flights, start):
 - Input: 
 ```python
 flights = {
-    ""Tokyo"": [""Sydney""],
-    ""Sydney"": [""Tokyo"", ""Beijing""],
-    ""Beijing"": [""Mexico City"", ""Helsinki""],
-    ""Helsinki"": [""Cairo"", ""New York""],
-    ""Cairo"": [""Helsinki"", ""Reykjavik""],
-    ""Reykjavik"": [""Cairo"", ""New York""],
-    ""Mexico City"": [""Sydney""]
+    "Tokyo": ["Sydney"],
+    "Sydney": ["Tokyo", "Beijing"],
+    "Beijing": ["Mexico City", "Helsinki"],
+    "Helsinki": ["Cairo", "New York"],
+    "Cairo": ["Helsinki", "Reykjavik"],
+    "Reykjavik": ["Cairo", "New York"],
+    "Mexico City": ["Sydney"]
 }
-print(get_all_destinations(flights, ""Beijing""))
+print(get_all_destinations(flights, "Beijing"))
 ```
 - Output: `['Beijing', 'Mexico City', 'Helsinki', 'Sydney', 'Cairo', 'New York', 'Tokyo', 'Reykjavik']`
 
 - Input: 
 ```python
 flights = {
-    ""Tokyo"": [""Sydney""],
-    ""Sydney"": [""Tokyo""]
+    "Tokyo": ["Sydney"],
+    "Sydney": ["Tokyo"]
 }
-print(get_all_destinations(flights, ""Tokyo""))
+print(get_all_destinations(flights, "Tokyo"))
 ```
 - Output: `['Tokyo', 'Sydney']`
 

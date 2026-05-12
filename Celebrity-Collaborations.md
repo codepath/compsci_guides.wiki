@@ -26,16 +26,16 @@ HAPPY CASE
 Input: 
 ```python
 collaborations = {
-    ""Chadwick Boseman"": [(""Lupita Nyong'o"", 2), (""Robert Downey Jr."", 3), (""Mark Ruffalo"", 2)],
-    ""Lupita Nyong'o"": [(""Chadwick Boseman"", 2), (""Robert Downey Jr."", 1)],
-    ""Robert Downey Jr."": [(""Chadwick Boseman"", 3), (""Lupita Nyong'o"", 1), (""Mark Ruffalo"", 3)],
-    ""Mark Ruffalo"": [(""Chadwick Boseman"", 2), (""Robert Downey Jr."", 3)]
+    "Chadwick Boseman": [("Lupita Nyong'o", 2), ("Robert Downey Jr.", 3), ("Mark Ruffalo", 2)],
+    "Lupita Nyong'o": [("Chadwick Boseman", 2), ("Robert Downey Jr.", 1)],
+    "Robert Downey Jr.": [("Chadwick Boseman", 3), ("Lupita Nyong'o", 1), ("Mark Ruffalo", 3)],
+    "Mark Ruffalo": [("Chadwick Boseman", 2), ("Robert Downey Jr.", 3)]
 }
-print(collaborations[""Chadwick Boseman""])
+print(collaborations["Chadwick Boseman"])
 ```
 Output:
 ```markdown
-[(""Lupita Nyong'o"", 2), (""Robert Downey Jr."", 3), (""Mark Ruffalo"", 2)]
+[("Lupita Nyong'o", 2), ("Robert Downey Jr.", 3), ("Mark Ruffalo", 2)]
 ```
 
 EDGE CASE
@@ -84,13 +84,13 @@ For **Weighted Graph** problems, we want to consider the following approaches:
 ```python
 # Example usage
 collaborations = {
-    ""Chadwick Boseman"": [(""Lupita Nyong'o"", 2), (""Robert Downey Jr."", 3), (""Mark Ruffalo"", 2)],
-    ""Lupita Nyong'o"": [(""Chadwick Boseman"", 2), (""Robert Downey Jr."", 1)],
-    ""Robert Downey Jr."": [(""Chadwick Boseman"", 3), (""Lupita Nyong'o"", 1), (""Mark Ruffalo"", 3)],
-    ""Mark Ruffalo"": [(""Chadwick Boseman"", 2), (""Robert Downey Jr."", 3)]
+    "Chadwick Boseman": [("Lupita Nyong'o", 2), ("Robert Downey Jr.", 3), ("Mark Ruffalo", 2)],
+    "Lupita Nyong'o": [("Chadwick Boseman", 2), ("Robert Downey Jr.", 1)],
+    "Robert Downey Jr.": [("Chadwick Boseman", 3), ("Lupita Nyong'o", 1), ("Mark Ruffalo", 3)],
+    "Mark Ruffalo": [("Chadwick Boseman", 2), ("Robert Downey Jr.", 3)]
 }
 
-print(collaborations[""Chadwick Boseman""])
+print(collaborations["Chadwick Boseman"])
 ```
  
 ## 5: R-eview
@@ -100,16 +100,16 @@ print(collaborations[""Chadwick Boseman""])
 - Input: 
 ```python
 collaborations = {
-    ""Chadwick Boseman"": [(""Lupita Nyong'o"", 2), (""Robert Downey Jr."", 3), (""Mark Ruffalo"", 2)],
-    ""Lupita Nyong'o"": [(""Chadwick Boseman"", 2), (""Robert Downey Jr."", 1)],
-    ""Robert Downey Jr."": [(""Chadwick Boseman"", 3), (""Lupita Nyong'o"", 1), (""Mark Ruffalo"", 3)],
-    ""Mark Ruffalo"": [(""Chadwick Boseman"", 2), (""Robert Downey Jr."", 3)]
+    "Chadwick Boseman": [("Lupita Nyong'o", 2), ("Robert Downey Jr.", 3), ("Mark Ruffalo", 2)],
+    "Lupita Nyong'o": [("Chadwick Boseman", 2), ("Robert Downey Jr.", 1)],
+    "Robert Downey Jr.": [("Chadwick Boseman", 3), ("Lupita Nyong'o", 1), ("Mark Ruffalo", 3)],
+    "Mark Ruffalo": [("Chadwick Boseman", 2), ("Robert Downey Jr.", 3)]
 }
-print(collaborations[""Chadwick Boseman""])
+print(collaborations["Chadwick Boseman"])
 ```
 - Output: 
 ```markdown
-[(""Lupita Nyong'o"", 2), (""Robert Downey Jr."", 3), (""Mark Ruffalo"", 2)]
+[("Lupita Nyong'o", 2), ("Robert Downey Jr.", 3), ("Mark Ruffalo", 2)]
 ```
 
 ## 6: E-valuate

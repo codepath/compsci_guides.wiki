@@ -22,21 +22,21 @@
 ~~~
 HAPPY CASE
 Input: 
-    pokemon = [""Pikachu"", ""Bulbasaur"", ""Charmander""]
+    pokemon = ["Pikachu", "Bulbasaur", "Charmander"]
     types = [0, 0, 1]
 Output: 
     ['Pikachu', 'Charmander']
 Explanation:
-    Ash can choose a subsequence like [""Pikachu"", ""Charmander""] because their types differ.
+    Ash can choose a subsequence like ["Pikachu", "Charmander"] because their types differ.
 
 EDGE CASE
 Input: 
-    pokemon = [""Squirtle"", ""Pidgey"", ""Rattata"", ""Gengar""]
+    pokemon = ["Squirtle", "Pidgey", "Rattata", "Gengar"]
     types = [1, 0, 1, 1]
 Output: 
     ['Squirtle', 'Pidgey', 'Rattata']
 Explanation:
-    Ash can select [""Squirtle"", ""Pidgey"", ""Rattata""] since their types alternate as required.
+    Ash can select ["Squirtle", "Pidgey", "Rattata"] since their types alternate as required.
 ~~~
 
 ## 2: M-atch
@@ -95,11 +95,11 @@ def team_battle_strategy(pokemon, types):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 Example 1:
-- Input: `pokemon = [""Pikachu"", ""Bulbasaur"", ""Charmander""], types = [0, 0, 1]`
+- Input: `pokemon = ["Pikachu", "Bulbasaur", "Charmander"], types = [0, 0, 1]`
 - Expected Output: `['Pikachu', 'Charmander']`
 
 Example 2:
-- Input: `pokemon = [""Squirtle"", ""Pidgey"", ""Rattata"", ""Gengar""], types = [1, 0, 1, 1]`
+- Input: `pokemon = ["Squirtle", "Pidgey", "Rattata", "Gengar"], types = [1, 0, 1, 1]`
 - Expected Output: `['Squirtle', 'Pidgey', 'Rattata']`
 
 ## 6: E-valuate

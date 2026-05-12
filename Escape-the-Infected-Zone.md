@@ -19,7 +19,7 @@
     - No, survivors can only move up, down, left, or right.
 - What happens if survivors start in the middle of the grid?
     - Survivors must find a path to both the Pacific and Atlantic Safety Zones by following the rules for safety levels.
-- What is the meaning of ""escape""?
+- What is the meaning of "escape"?
     - Escape means that survivors can reach both the Pacific Safety Zone (top/left edges) and the Atlantic Safety Zone (bottom/right edges).
 
 ~~~

@@ -21,7 +21,7 @@
     - Yes, as long as they aren't adjacent.
 
 - How is the problem structured?
-    - The problem is structured like a variation of the ""house robbery"" problem, where we cannot rob adjacent locations.
+    - The problem is structured like a variation of the "house robbery" problem, where we cannot rob adjacent locations.
 
 ~~~
 HAPPY CASE

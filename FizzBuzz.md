@@ -15,7 +15,7 @@
 
 ```markdown
 1) Loop from 1 to `n` (inclusive)
-  a) If the number is evenly divisible by both 3 and 5, print "Fizzbuzz"
+  a) If the number is evenly divisible by both 3 and 5, print "FizzBuzz"
   b) If the number is evenly divisible by 3, print "Fizz"
   c) If the number is evenly divisible by 5, print "Buzz"
   d) Otherwise, print the number

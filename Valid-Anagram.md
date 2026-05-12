@@ -19,22 +19,22 @@
 
 ~~~
 HAPPY CASE
-Input: s = ""anagram"", t = ""nagaram""
+Input: s = "anagram", t = "nagaram"
 Output: True
 Explanation: Both strings contain the same characters in different orders.
 
-Input: s = ""rat"", t = ""car""
+Input: s = "rat", t = "car"
 Output: False
 Explanation: These strings do not contain the same set of characters.
 ~~~
 
 ~~~
 EDGE CASE
-Input: s = """", t = """"
+Input: s = "", t = ""
 Output: True
 Explanation: Two empty strings are considered anagrams.
 
-Input: s = ""a"", t = ""aa""
+Input: s = "a", t = "aa"
 Output: False
 Explanation: Strings of different lengths can't be anagrams.
 ~~~
@@ -89,12 +89,12 @@ def is_anagram(s, t):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- **Input:** s = ""anagram"", t = ""nagaram""
+- **Input:** s = "anagram", t = "nagaram"
   - Length check passes.
   - Each character's count matches between the two strings.
   - **Output:** True
 
-- **Input:** s = ""rat"", t = ""car""
+- **Input:** s = "rat", t = "car"
   - Length check passes.
   - Counts of characters 'r' and 't' do not match.
   - **Output:** False

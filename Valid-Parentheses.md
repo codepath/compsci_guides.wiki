@@ -72,7 +72,7 @@ For brackets problems, we want to consider the following approaches:
 ```python
 class Solution:
     def isValid(self, s):
-        if s == ":
+        if s == "":
             return True
 
         # Create a Stack which will store the brackets.
@@ -135,6 +135,7 @@ class Solution {
             // 4. If encounter an opening bracket, push it onto the stack.
             stack.push(c);
           }
+        }
 
         // 5. In the end, if we are left with a stack still having elements, then this implies an invalid expression.
         return stack.isEmpty();

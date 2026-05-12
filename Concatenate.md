@@ -24,7 +24,7 @@ Output: "vengeancedarknessbatman"
 
 EDGE CASE
 Input: []
-Output: "
+Output: ""
 ```
     
 ## P-lan

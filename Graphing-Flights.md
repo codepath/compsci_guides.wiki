@@ -93,7 +93,7 @@ Example:
 ```python
 print(list(flights.keys()))  # ['JFK', 'LAX', 'DFW', 'ATL']
 print(list(flights.values()))  # [['LAX', 'DFW'], ['JFK'], ['ATL', 'JFK'], ['DFW']]
-print(flights[""JFK""])  # ['LAX', 'DFW']
+print(flights["JFK"])  # ['LAX', 'DFW']
 ```
 
 ## 6: E-valuate

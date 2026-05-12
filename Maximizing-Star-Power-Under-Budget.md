@@ -26,15 +26,15 @@ HAPPY CASE
 Input: 
 ```python
 collaboration_map = {
-    ""Leonardo DiCaprio"": [(""Brad Pitt"", 40, 300), (""Robert De Niro"", 30, 200)],
-    ""Brad Pitt"": [(""Leonardo DiCaprio"", 40, 300), (""Scarlett Johansson"", 20, 150)],
-    ""Robert De Niro"": [(""Leonardo DiCaprio"", 30, 200), (""Chris Hemsworth"", 50, 350)],
-    ""Scarlett Johansson"": [(""Brad Pitt"", 20, 150), (""Chris Hemsworth"", 30, 250)],
-    ""Chris Hemsworth"": [(""Robert De Niro"", 50, 350), (""Scarlett Johansson"", 30, 250)]
+    "Leonardo DiCaprio": [("Brad Pitt", 40, 300), ("Robert De Niro", 30, 200)],
+    "Brad Pitt": [("Leonardo DiCaprio", 40, 300), ("Scarlett Johansson", 20, 150)],
+    "Robert De Niro": [("Leonardo DiCaprio", 30, 200), ("Chris Hemsworth", 50, 350)],
+    "Scarlett Johansson": [("Brad Pitt", 20, 150), ("Chris Hemsworth", 30, 250)],
+    "Chris Hemsworth": [("Robert De Niro", 50, 350), ("Scarlett Johansson", 30, 250)]
 }
 
-start = ""Leonardo DiCaprio""
-target = ""Chris Hemsworth""
+start = "Leonardo DiCaprio"
+target = "Chris Hemsworth"
 budget = 500
 ```
 Output:
@@ -47,12 +47,12 @@ EDGE CASE
 Input: 
 ```python
 collaboration_map = {
-    ""Leonardo DiCaprio"": [(""Brad Pitt"", 40, 300)],
-    ""Brad Pitt"": [(""Leonardo DiCaprio"", 40, 300)]
+    "Leonardo DiCaprio": [("Brad Pitt", 40, 300)],
+    "Brad Pitt": [("Leonardo DiCaprio", 40, 300)]
 }
 
-start = ""Leonardo DiCaprio""
-target = ""Brad Pitt""
+start = "Leonardo DiCaprio"
+target = "Brad Pitt"
 budget = 100
 ```
 Output:
@@ -126,15 +126,15 @@ def find_max_star_power(collaboration_map, start, target, budget):
 - Input: 
 ```python
 collaboration_map = {
-    ""Leonardo DiCaprio"": [(""Brad Pitt"", 40, 300), (""Robert De Niro"", 30, 200)],
-    ""Brad Pitt"": [(""Leonardo DiCaprio"", 40, 300), (""Scarlett Johansson"", 20, 150)],
-    ""Robert De Niro"": [(""Leonardo DiCaprio"", 30, 200), (""Chris Hemsworth"", 50, 350)],
-    ""Scarlett Johansson"": [(""Brad Pitt"", 20, 150), (""Chris Hemsworth"", 30, 250)],
-    ""Chris Hemsworth"": [(""Robert De Niro"", 50, 350), (""Scarlett Johansson"", 30, 250)]
+    "Leonardo DiCaprio": [("Brad Pitt", 40, 300), ("Robert De Niro", 30, 200)],
+    "Brad Pitt": [("Leonardo DiCaprio", 40, 300), ("Scarlett Johansson", 20, 150)],
+    "Robert De Niro": [("Leonardo DiCaprio", 30, 200), ("Chris Hemsworth", 50, 350)],
+    "Scarlett Johansson": [("Brad Pitt", 20, 150), ("Chris Hemsworth", 30, 250)],
+    "Chris Hemsworth": [("Robert De Niro", 50, 350), ("Scarlett Johansson", 30, 250)]
 }
 
-start = ""Leonardo DiCaprio""
-target = ""Chris Hemsworth""
+start = "Leonardo DiCaprio"
+target = "Chris Hemsworth"
 budget = 500
 
 print(find_max_star_power(collaboration_map, start, target, budget))  # Expected output: 110

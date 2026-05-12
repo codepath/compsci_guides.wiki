@@ -27,25 +27,25 @@
 HAPPY CASE
 Input: 
 flights = {
-    ""Tokyo"": [""Sydney""],
-    ""Sydney"": [""Tokyo"", ""Beijing""],
-    ""Beijing"": [""Mexico City"", ""Helsinki""],
-    ""Helsinki"": [""Cairo"", ""New York""],
-    ""Cairo"": [""Helsinki"", ""Reykjavik""],
-    ""Reykjavik"": [""Cairo"", ""New York""],
-    ""Mexico City"": [""Sydney""]
+    "Tokyo": ["Sydney"],
+    "Sydney": ["Tokyo", "Beijing"],
+    "Beijing": ["Mexico City", "Helsinki"],
+    "Helsinki": ["Cairo", "New York"],
+    "Cairo": ["Helsinki", "Reykjavik"],
+    "Reykjavik": ["Cairo", "New York"],
+    "Mexico City": ["Sydney"]
 }
-start = ""Beijing""
+start = "Beijing"
 Output: ['Beijing', 'Mexico City', 'Sydney', 'Tokyo', 'Helsinki', 'Cairo', 'Reykjavik', 'New York']
 Explanation: Starting from Beijing, the DFS visits all reachable destinations in the order they are visited.
 
 EDGE CASE
 Input: 
 flights = {
-    ""Tokyo"": [""Sydney""],
-    ""Sydney"": [""Tokyo""]
+    "Tokyo": ["Sydney"],
+    "Sydney": ["Tokyo"]
 }
-start = ""Tokyo""
+start = "Tokyo"
 Output: ['Tokyo', 'Sydney']
 Explanation: From Tokyo, the DFS explores Sydney as the only destination and returns both airports.
 ~~~
@@ -113,25 +113,25 @@ def get_all_destinations(flights, start):
 - Input: 
 ```python
 flights = {
-    ""Tokyo"": [""Sydney""],
-    ""Sydney"": [""Tokyo"", ""Beijing""],
-    ""Beijing"": [""Mexico City"", ""Helsinki""],
-    ""Helsinki"": [""Cairo"", ""New York""],
-    ""Cairo"": [""Helsinki"", ""Reykjavik""],
-    ""Reykjavik"": [""Cairo"", ""New York""],
-    ""Mexico City"": [""Sydney""]
+    "Tokyo": ["Sydney"],
+    "Sydney": ["Tokyo", "Beijing"],
+    "Beijing": ["Mexico City", "Helsinki"],
+    "Helsinki": ["Cairo", "New York"],
+    "Cairo": ["Helsinki", "Reykjavik"],
+    "Reykjavik": ["Cairo", "New York"],
+    "Mexico City": ["Sydney"]
 }
-print(get_all_destinations(flights, ""Beijing""))
+print(get_all_destinations(flights, "Beijing"))
 ```
 - Output: `['Beijing', 'Mexico City', 'Sydney', 'Tokyo', 'Helsinki', 'Cairo', 'Reykjavik', 'New York']`
 
 - Input: 
 ```python
 flights = {
-    ""Tokyo"": [""Sydney""],
-    ""Sydney"": [""Tokyo""]
+    "Tokyo": ["Sydney"],
+    "Sydney": ["Tokyo"]
 }
-print(get_all_destinations(flights, ""Tokyo""))
+print(get_all_destinations(flights, "Tokyo"))
 ```
 - Output: `['Tokyo', 'Sydney']`
 

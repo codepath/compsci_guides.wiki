@@ -24,17 +24,17 @@
 ~~~
 HAPPY CASE
 Input: kingdom_map = [
-    [""""1"""", """"1"""", """"1"""", """"1"""", """"0""""],
-    [""""1"""", """"1"""", """"0"""", """"1"""", """"0""""],
-    [""""1"""", """"1"""", """"0"""", """"0"""", """"0""""],
-    [""""0"""", """"0"""", """"0"""", """"0"""", """"0""""]
+    ["1", "1", "1", "1", "0"],
+    ["1", "1", "0", "1", "0"],
+    ["1", "1", "0", "0", "0"],
+    ["0", "0", "0", "0", "0"]
 ]
 Output: 1
 Explanation: All the urban land squares are connected to each other, so there is only one distinct town.
 
 EDGE CASE
 Input: kingdom_map = [
-    [""""0"""", """"0"""", """"0"""", """"0"""", """"0""""]
+    ["0", "0", "0", "0", "0"]
 ]
 Output: 0
 Explanation: There are no urban land squares in the grid, so there are no towns.
@@ -120,23 +120,23 @@ def count_towns(grid):
     # Traverse the grid and perform union operations on adjacent urban lands (1's)
     for r in range(rows):
         for c in range(cols):
-            if grid[r][c] == ""1"":
+            if grid[r][c] == "1":
                 # Mark the cell as a part of a new town
                 uf.add_town()
                 
-                # Union with the right cell if it's also ""1""
-                if c + 1 < cols and grid[r][c + 1] == ""1"":
+                # Union with the right cell if it's also "1"
+                if c + 1 < cols and grid[r][c + 1] == "1":
                     uf.union(get_index(r, c), get_index(r, c + 1))
                 
-                # Union with the cell below if it's also ""1""
-                if r + 1 < rows and grid[r + 1][c] == ""1"":
+                # Union with the cell below if it's also "1"
+                if r + 1 < rows and grid[r + 1][c] == "1":
                     uf.union(get_index(r, c), get_index(r + 1, c))
 
     # After traversing the grid, count distinct town roots
     town_roots = set()
     for r in range(rows):
         for c in range(cols):
-            if grid[r][c] == ""1"":
+            if grid[r][c] == "1":
                 town_roots.add(uf.find(get_index(r, c)))
 
     return len(town_roots)
@@ -148,10 +148,10 @@ def count_towns(grid):
 
 Example 1:
 - Input: kingdom_map = [
-    [""""1"""", """"1"""", """"1"""", """"1"""", """"0""""],
-    [""""1"""", """"1"""", """"0"""", """"1"""", """"0""""],
-    [""""1"""", """"1"""", """"0"""", """"0"""", """"0""""],
-    [""""0"""", """"0"""", """"0"""", """"0"""", """"0""""]
+    ["1", "1", "1", "1", "0"],
+    ["1", "1", "0", "1", "0"],
+    ["1", "1", "0", "0", "0"],
+    ["0", "0", "0", "0", "0"]
 ]
 - Expected Output: 1
 - Watchlist:

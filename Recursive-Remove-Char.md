@@ -25,7 +25,7 @@ Explanation: All instances of 'a' are removed from the string.
 
 EDGE CASE
 Input: s = "aaaaa", char = "a"
-Output: "
+Output: ""
 Explanation: Removing 'a' from a string of only 'a's results in an empty string.
 ```
 

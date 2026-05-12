@@ -112,6 +112,8 @@ class Solution {
 Auto Cache
 
 ```python
+from functools import cache
+
 class Solution:
     # Store the step that we have already calculated for quick access.
     @cache

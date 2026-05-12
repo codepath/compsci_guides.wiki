@@ -22,19 +22,19 @@
 ~~~
 HAPPY CASE
 Input: 
-    s = ""12""
+    s = "12"
 Output: 
     2
 Explanation:
-    The code ""12"" can be decoded as ""AB"" or ""L"".
+    The code "12" can be decoded as "AB" or "L".
 
 EDGE CASE
 Input: 
-    s = ""06""
+    s = "06"
 Output: 
     0
 Explanation:
-    The code ""06"" is not valid because there is a leading zero that cannot be decoded.
+    The code "06" is not valid because there is a leading zero that cannot be decoded.
 ~~~
 
 ## 2: M-atch
@@ -101,15 +101,15 @@ def decode_pokemon_code(s):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 Example 1:
-- Input: `s = ""12""`
+- Input: `s = "12"`
 - Expected Output: `2`
 
 Example 2:
-- Input: `s = ""226""`
+- Input: `s = "226"`
 - Expected Output: `3`
 
 Example 3:
-- Input: `s = ""06""`
+- Input: `s = "06"`
 - Expected Output: `0`
 
 ## 6: E-valuate

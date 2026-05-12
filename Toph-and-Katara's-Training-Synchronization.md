@@ -24,19 +24,19 @@
 ~~~
 HAPPY CASE
 Input: 
-    katara_moves = ""waterbend"", toph_moves = ""earthbend""
+    katara_moves = "waterbend", toph_moves = "earthbend"
 Output: 
     5
 Explanation:
-    The longest common subsequence is ""bend"" and its length is 5.
+    The longest common subsequence is "bend" and its length is 5.
 
 EDGE CASE
 Input: 
-    katara_moves = ""fire"", toph_moves = ""air""
+    katara_moves = "fire", toph_moves = "air"
 Output: 
     0
 Explanation:
-    There is no common subsequence between ""fire"" and ""air"", so the result is 0.
+    There is no common subsequence between "fire" and "air", so the result is 0.
 ~~~
 
 ## 2: M-atch
@@ -94,15 +94,15 @@ def training_synchronization(katara_moves, toph_moves):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 Example 1:
-- Input: `katara_moves = ""waterbend"", toph_moves = ""earthbend""`
+- Input: `katara_moves = "waterbend", toph_moves = "earthbend"`
 - Expected Output: `5`
 
 Example 2:
-- Input: `katara_moves = ""bend"", toph_moves = ""bend""`
+- Input: `katara_moves = "bend", toph_moves = "bend"`
 - Expected Output: `4`
 
 Example 3:
-- Input: `katara_moves = ""fire"", toph_moves = ""air""`
+- Input: `katara_moves = "fire", toph_moves = "air"`
 - Expected Output: `0`
 
 ## 6: E-valuate

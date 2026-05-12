@@ -28,18 +28,18 @@ HAPPY CASE
 Input: 
 ```python
 bacon_network = {
-    ""Kevin Bacon"": [""Kyra Sedgewick"", ""Forest Whitaker"", ""Julia Roberts"", ""Tom Cruise""],
-    ""Kyra Sedgewick"": [""Kevin Bacon""],
-    ""Tom Cruise"": [""Kevin Bacon"", ""Kyra Sedgewick""],
-    ""Forest Whitaker"": [""Kevin Bacon"", ""Denzel Washington""],
-    ""Denzel Washington"": [""Forest Whitaker"", ""Julia Roberts""],
-    ""Julia Roberts"": [""Denzel Washington"", ""Kevin Bacon"", ""George Clooney""],
-    ""George Clooney"": [""Julia Roberts"", ""Vera Farmiga""],
-    ""Vera Farmiga"": [""George Clooney"", ""Max Theriot""],
-    ""Max Theriot"": [""Vera Farmiga"", ""Jennifer Lawrence""],
-    ""Jennifer Lawrence"": [""Max Theriot""]
+    "Kevin Bacon": ["Kyra Sedgewick", "Forest Whitaker", "Julia Roberts", "Tom Cruise"],
+    "Kyra Sedgewick": ["Kevin Bacon"],
+    "Tom Cruise": ["Kevin Bacon", "Kyra Sedgewick"],
+    "Forest Whitaker": ["Kevin Bacon", "Denzel Washington"],
+    "Denzel Washington": ["Forest Whitaker", "Julia Roberts"],
+    "Julia Roberts": ["Denzel Washington", "Kevin Bacon", "George Clooney"],
+    "George Clooney": ["Julia Roberts", "Vera Farmiga"],
+    "Vera Farmiga": ["George Clooney", "Max Theriot"],
+    "Max Theriot": ["Vera Farmiga", "Jennifer Lawrence"],
+    "Jennifer Lawrence": ["Max Theriot"]
 }
-print(bacon_number(bacon_network, ""Jennifer Lawrence""))
+print(bacon_number(bacon_network, "Jennifer Lawrence"))
 ```
 Output:
 ```markdown
@@ -51,11 +51,11 @@ EDGE CASE
 Input: 
 ```python
 bacon_network = {
-    ""Kevin Bacon"": [""Kyra Sedgewick"", ""Tom Cruise""],
-    ""Kyra Sedgewick"": [""Kevin Bacon""],
-    ""Tom Cruise"": [""Kevin Bacon""]
+    "Kevin Bacon": ["Kyra Sedgewick", "Tom Cruise"],
+    "Kyra Sedgewick": ["Kevin Bacon"],
+    "Tom Cruise": ["Kevin Bacon"]
 }
-print(bacon_number(bacon_network, ""Tom Cruise""))
+print(bacon_number(bacon_network, "Tom Cruise"))
 ```
 Output:
 ```markdown
@@ -101,8 +101,8 @@ from collections import deque
 
 def bacon_number(bacon_network, celeb):
     # BFS setup
-    queue = deque([(""Kevin Bacon"", 0)])  # Start from Kevin Bacon with Bacon Number 0
-    visited = set([""Kevin Bacon""])  # Keep track of visited actors
+    queue = deque([("Kevin Bacon", 0)])  # Start from Kevin Bacon with Bacon Number 0
+    visited = set(["Kevin Bacon"])  # Keep track of visited actors
     
     while queue:
         current_actor, bacon_num = queue.popleft()
@@ -128,20 +128,20 @@ def bacon_number(bacon_network, celeb):
 - Input: 
 ```python
 bacon_network = {
-    ""Kevin Bacon"": [""Kyra Sedgewick"", ""Forest Whitaker"", ""Julia Roberts"", ""Tom Cruise""],
-    ""Kyra Sedgewick"": [""Kevin Bacon""],
-    ""Tom Cruise"": [""Kevin Bacon"", ""Kyra Sedgewick""],
-    ""Forest Whitaker"": [""Kevin Bacon"", ""Denzel Washington""],
-    ""Denzel Washington"": [""Forest Whitaker"", ""Julia Roberts""],
-    ""Julia Roberts"": [""Denzel Washington"", ""Kevin Bacon"", ""George Clooney""],
-    ""George Clooney"": [""Julia Roberts"", ""Vera Farmiga""],
-    ""Vera Farmiga"": [""George Clooney"", ""Max Theriot""],
-    ""Max Theriot"": [""Vera Farmiga"", ""Jennifer Lawrence""],
-    ""Jennifer Lawrence"": [""Max Theriot""]
+    "Kevin Bacon": ["Kyra Sedgewick", "Forest Whitaker", "Julia Roberts", "Tom Cruise"],
+    "Kyra Sedgewick": ["Kevin Bacon"],
+    "Tom Cruise": ["Kevin Bacon", "Kyra Sedgewick"],
+    "Forest Whitaker": ["Kevin Bacon", "Denzel Washington"],
+    "Denzel Washington": ["Forest Whitaker", "Julia Roberts"],
+    "Julia Roberts": ["Denzel Washington", "Kevin Bacon", "George Clooney"],
+    "George Clooney": ["Julia Roberts", "Vera Farmiga"],
+    "Vera Farmiga": ["George Clooney", "Max Theriot"],
+    "Max Theriot": ["Vera Farmiga", "Jennifer Lawrence"],
+    "Jennifer Lawrence": ["Max Theriot"]
 }
 
-print(bacon_number(bacon_network, ""Jennifer Lawrence""))  # Expected output: 5
-print(bacon_number(bacon_network, ""Tom Cruise""))  # Expected output: 1
+print(bacon_number(bacon_network, "Jennifer Lawrence"))  # Expected output: 5
+print(bacon_number(bacon_network, "Tom Cruise"))  # Expected output: 1
 ```
 - Output: 
 ```markdown
