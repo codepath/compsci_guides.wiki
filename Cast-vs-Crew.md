@@ -25,14 +25,14 @@
 HAPPY CASE
 Input: 
 get_out_movie = {
-    ""Daniel Kaluuya"": [""Allison Williams""],
-    ""Allison Williams"": [""Daniel Kaluuya"", ""Catherine Keener"", ""Bradley Whitford""],
-    ""Bradley Whitford"": [""Allison Williams"", ""Catherine Keener""],
-    ""Catherine Keener"": [""Allison Williams"", ""Bradley Whitford""],
-    ""Jordan Peele"": [""Jason Blum"", ""Gregory Plotkin"", ""Toby Oliver""],
-    ""Toby Oliver"": [""Jordan Peele"", ""Gregory Plotkin""],
-    ""Gregory Plotkin"": [""Jason Blum"", ""Toby Oliver"", ""Jordan Peele""],
-    ""Jason Blum"": [""Jordan Peele"", ""Gregory Plotkin""]
+    "Daniel Kaluuya": ["Allison Williams"],
+    "Allison Williams": ["Daniel Kaluuya", "Catherine Keener", "Bradley Whitford"],
+    "Bradley Whitford": ["Allison Williams", "Catherine Keener"],
+    "Catherine Keener": ["Allison Williams", "Bradley Whitford"],
+    "Jordan Peele": ["Jason Blum", "Gregory Plotkin", "Toby Oliver"],
+    "Toby Oliver": ["Jordan Peele", "Gregory Plotkin"],
+    "Gregory Plotkin": ["Jason Blum", "Toby Oliver", "Jordan Peele"],
+    "Jason Blum": ["Jordan Peele", "Gregory Plotkin"]
 }
 
 Output:
@@ -109,14 +109,14 @@ def get_groups(cast_and_crew):
 - Input: 
 ```python
 get_out_movie = {
-    ""Daniel Kaluuya"": [""Allison Williams""],
-    ""Allison Williams"": [""Daniel Kaluuya"", ""Catherine Keener"", ""Bradley Whitford""],
-    ""Bradley Whitford"": [""Allison Williams"", ""Catherine Keener""],
-    ""Catherine Keener"": [""Allison Williams"", ""Bradley Whitford""],
-    ""Jordan Peele"": [""Jason Blum"", ""Gregory Plotkin"", ""Toby Oliver""],
-    ""Toby Oliver"": [""Jordan Peele"", ""Gregory Plotkin""],
-    ""Gregory Plotkin"": [""Jason Blum"", ""Toby Oliver"", ""Jordan Peele""],
-    ""Jason Blum"": [""Jordan Peele"", ""Gregory Plotkin""]
+    "Daniel Kaluuya": ["Allison Williams"],
+    "Allison Williams": ["Daniel Kaluuya", "Catherine Keener", "Bradley Whitford"],
+    "Bradley Whitford": ["Allison Williams", "Catherine Keener"],
+    "Catherine Keener": ["Allison Williams", "Bradley Whitford"],
+    "Jordan Peele": ["Jason Blum", "Gregory Plotkin", "Toby Oliver"],
+    "Toby Oliver": ["Jordan Peele", "Gregory Plotkin"],
+    "Gregory Plotkin": ["Jason Blum", "Toby Oliver", "Jordan Peele"],
+    "Jason Blum": ["Jordan Peele", "Gregory Plotkin"]
 }
 
 print(get_groups(get_out_movie))  # Expected output: cast and crew groups as separate lists

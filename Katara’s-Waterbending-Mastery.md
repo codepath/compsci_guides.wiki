@@ -24,8 +24,8 @@
 ~~~
 HAPPY CASE
 Input: 
-    form1 = ""tide""
-    form2 = ""wave""
+    form1 = "tide"
+    form2 = "wave"
 Output: 
     3
 Explanation:
@@ -35,12 +35,12 @@ Explanation:
 
 EDGE CASE
 Input: 
-    form1 = """"
-    form2 = ""wave""
+    form1 = ""
+    form2 = "wave"
 Output: 
     4
 Explanation:
-    An empty string requires four insertions to match ""wave"".
+    An empty string requires four insertions to match "wave".
 ~~~
 
 ## 2: M-atch
@@ -113,11 +113,11 @@ def waterbending_mastery(form1, form2):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 Example 1:
-- Input: `form1 = ""tide""`, `form2 = ""wave""`
+- Input: `form1 = "tide"`, `form2 = "wave"`
 - Expected Output: `3`
 
 Example 2:
-- Input: `form1 = ""intention""`, `form2 = ""execution""`
+- Input: `form1 = "intention"`, `form2 = "execution"`
 - Expected Output: `5`
 
 ## 6: E-valuate

@@ -22,20 +22,20 @@
 ~~~
 HAPPY CASE
 Input: kingdom = [
-    [""a"", ""a"", ""a"", ""a""],
-    [""a"", ""b"", ""b"", ""a""],
-    [""a"", ""b"", ""b"", ""a""],
-    [""a"", ""a"", ""a"", ""a""]
+    ["a", "a", "a", "a"],
+    ["a", "b", "b", "a"],
+    ["a", "b", "b", "a"],
+    ["a", "a", "a", "a"]
 ]
 Output: True
 Explanation: There is a cycle involving the 'a' roads along the outer edge of the kingdom.
 
 EDGE CASE
 Input: kingdom = [
-    [""c"", ""c"", ""c"", ""a""],
-    [""c"", ""d"", ""c"", ""c""],
-    [""c"", ""c"", ""e"", ""c""],
-    [""f"", ""c"", ""c"", ""c""]
+    ["c", "c", "c", "a"],
+    ["c", "d", "c", "c"],
+    ["c", "c", "e", "c"],
+    ["f", "c", "c", "c"]
 ]
 Output: True
 Explanation: There is a cycle involving the 'c' roads in the center of the kingdom.
@@ -124,10 +124,10 @@ def detect_cyclical_roads(kingdom):
 
 Example 1:
 - Input: kingdom = [
-    [""a"", ""a"", ""a"", ""a""],
-    [""a"", ""b"", ""b"", ""a""],
-    [""a"", ""b"", ""b"", ""a""],
-    [""a"", ""a"", ""a"", ""a""]
+    ["a", "a", "a", "a"],
+    ["a", "b", "b", "a"],
+    ["a", "b", "b", "a"],
+    ["a", "a", "a", "a"]
 ]
 - Expected Output: True
 - Watchlist:

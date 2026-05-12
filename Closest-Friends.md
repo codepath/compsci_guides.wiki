@@ -24,19 +24,19 @@
 ~~~
 HAPPY CASE
 Input: contacts = [
-                    [""Lupita Nyong'o"", ""Jordan Peele""],
-                    [""Meryl Streep"", ""Jordan Peele""],
-                    [""Meryl Streep"", ""Lupita Nyong'o""],
-                    [""Greta Gerwig"", ""Meryl Streep""],
-                    [""Ali Wong"", ""Greta Gerwig""]
+                    ["Lupita Nyong'o", "Jordan Peele"],
+                    ["Meryl Streep", "Jordan Peele"],
+                    ["Meryl Streep", "Lupita Nyong'o"],
+                    ["Greta Gerwig", "Meryl Streep"],
+                    ["Ali Wong", "Greta Gerwig"]
                   ]
-celebrity = ""Lupita Nyong'o""
+celebrity = "Lupita Nyong'o"
 Output: ['Jordan Peele', 'Meryl Streep']
 Explanation: Lupita Nyong'o is directly connected to Jordan Peele and Meryl Streep, so they are her closest friends.
 
 EDGE CASE
 Input: contacts = []
-celebrity = ""Lupita Nyong'o""
+celebrity = "Lupita Nyong'o"
 Output: []
 Explanation: There are no connections, so the result is an empty list.
 ~~~
@@ -97,19 +97,19 @@ def get_close_friends(contacts, celeb):
 - Input: 
 ```python
 contacts = [
-    [""Lupita Nyong'o"", ""Jordan Peele""],
-    [""Meryl Streep"", ""Jordan Peele""],
-    [""Meryl Streep"", ""Lupita Nyong'o""],
-    [""Greta Gerwig"", ""Meryl Streep""],
-    [""Ali Wong"", ""Greta Gerwig""]
+    ["Lupita Nyong'o", "Jordan Peele"],
+    ["Meryl Streep", "Jordan Peele"],
+    ["Meryl Streep", "Lupita Nyong'o"],
+    ["Greta Gerwig", "Meryl Streep"],
+    ["Ali Wong", "Greta Gerwig"]
 ]
-print(get_close_friends(contacts, ""Lupita Nyong'o""))
+print(get_close_friends(contacts, "Lupita Nyong'o"))
 ```
 - Output: `['Jordan Peele', 'Meryl Streep']`
 
 - Input: 
 ```python
-print(get_close_friends(contacts, ""Greta Gerwig""))
+print(get_close_friends(contacts, "Greta Gerwig"))
 ```
 - Output: `['Meryl Streep', 'Ali Wong']`
 

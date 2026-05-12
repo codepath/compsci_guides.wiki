@@ -24,19 +24,19 @@
 ~~~
 HAPPY CASE
 Input: boarding_passes = [
-                    (""JFK"", ""ATL""),
-                    (""SFO"", ""JFK""),
-                    (""ATL"", ""ORD""),
-                    (""LAX"", ""SFO"")]
+                    ("JFK", "ATL"),
+                    ("SFO", "JFK"),
+                    ("ATL", "ORD"),
+                    ("LAX", "SFO")]
 Output: ['LAX', 'SFO', 'JFK', 'ATL', 'ORD']
 Explanation: The correct itinerary starts at LAX and proceeds through all destinations.
 
 EDGE CASE
 Input: boarding_passes = [
-                    (""LAX"", ""DXB""),
-                    (""DFW"", ""JFK""),
-                    (""LHR"", ""DFW""),
-                    (""JFK"", ""LAX"")]
+                    ("LAX", "DXB"),
+                    ("DFW", "JFK"),
+                    ("LHR", "DFW"),
+                    ("JFK", "LAX")]
 Output: ['LHR', 'DFW', 'JFK', 'LAX', 'DXB']
 Explanation: The itinerary proceeds through the correct order starting from LHR.
 ~~~
@@ -117,16 +117,16 @@ def find_itinerary(boarding_passes):
 - Input: 
 ```python
 boarding_passes_1 = [
-                    (""JFK"", ""ATL""),
-                    (""SFO"", ""JFK""),
-                    (""ATL"", ""ORD""),
-                    (""LAX"", ""SFO"")]
+                    ("JFK", "ATL"),
+                    ("SFO", "JFK"),
+                    ("ATL", "ORD"),
+                    ("LAX", "SFO")]
 
 boarding_passes_2 = [
-                    (""LAX"", ""DXB""),
-                    (""DFW"", ""JFK""),
-                    (""LHR"", ""DFW""),
-                    (""JFK"", ""LAX"")]
+                    ("LAX", "DXB"),
+                    ("DFW", "JFK"),
+                    ("LHR", "DFW"),
+                    ("JFK", "LAX")]
 
 print(find_itinerary(boarding_passes_1))  # Output: ['LAX', 'SFO', 'JFK', 'ATL', 'ORD']
 print(find_itinerary(boarding_passes_2))  # Output: ['LHR', 'DFW', 'JFK', 'LAX', 'DXB']

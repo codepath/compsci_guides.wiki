@@ -18,7 +18,7 @@
     - No, the entrance and the safehouse cannot be flipped.
 - What happens if there is already no path between the entrance and the safehouse?
     - If no path exists initially, the city is already disconnected, and the answer is `True`.
-- How do we define ""disconnected""?
+- How do we define "disconnected"?
     - Disconnected means that no path exists between the entrance `(0, 0)` and the safehouse `(m - 1, n - 1)`.
 
 ~~~

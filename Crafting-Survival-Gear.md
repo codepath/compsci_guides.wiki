@@ -22,19 +22,19 @@
 ~~~
 HAPPY CASE
 Input: 
-gear = [""weapon""]
-components = [[""metal"", ""wood""]]
-supplies = [""metal"", ""wood"", ""rope""]
-Output: [""weapon""]
-Explanation: You can craft ""weapon"" because you already have the required components ""metal"" and ""wood.""
+gear = ["weapon"]
+components = [["metal", "wood"]]
+supplies = ["metal", "wood", "rope"]
+Output: ["weapon"]
+Explanation: You can craft "weapon" because you already have the required components "metal" and "wood."
 
 EDGE CASE
 Input: 
-gear = [""weapon"", ""trap""]
-components = [[""metal"", ""wood""], [""weapon"", ""wire""]]
-supplies = [""metal"", ""wood"", ""wire""]
-Output: [""weapon"", ""trap""]
-Explanation: First, you craft ""weapon"" because the components ""metal"" and ""wood"" are in your supplies. Then you can craft ""trap"" using ""weapon"" and ""wire.""
+gear = ["weapon", "trap"]
+components = [["metal", "wood"], ["weapon", "wire"]]
+supplies = ["metal", "wood", "wire"]
+Output: ["weapon", "trap"]
+Explanation: First, you craft "weapon" because the components "metal" and "wood" are in your supplies. Then you can craft "trap" using "weapon" and "wire."
 ~~~
     
 ## 2: M-atch
@@ -128,8 +128,8 @@ def craftable_gear(gear, components, supplies):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 Example 1:
-- Input: gear = [""weapon""], components = [[""metal"", ""wood""]], supplies = [""metal"", ""wood"", ""rope""]
-- Expected Output: [""weapon""]
+- Input: gear = ["weapon"], components = [["metal", "wood"]], supplies = ["metal", "wood", "rope"]
+- Expected Output: ["weapon"]
 - Watchlist:
     - Ensure that gear dependencies are correctly represented in the graph.
     - Verify that BFS correctly processes gear in topological order.

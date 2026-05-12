@@ -22,29 +22,29 @@
 ~~~
 HAPPY CASE
 Input: 
-    names = [""Henry"", ""Elizabeth"", ""George"", ""Mary"", ""Charles"", ""William""]
-    relationships = [[""Henry"", ""Mary""], [""Elizabeth"", ""Mary""], [""George"", ""Mary""], [""Charles"", ""William""], [""William"", ""Mary""]]
+    names = ["Henry", "Elizabeth", "George", "Mary", "Charles", "William"]
+    relationships = [["Henry", "Mary"], ["Elizabeth", "Mary"], ["George", "Mary"], ["Charles", "William"], ["William", "Mary"]]
 Output: 
 {
-    ""Henry"": [],
-    ""Elizabeth"": [],
-    ""George"": [],
-    ""Mary"": [""Elizabeth"", ""George"", ""Henry"", ""William""],
-    ""Charles"": [],
-    ""William"": [""Charles""]
+    "Henry": [],
+    "Elizabeth": [],
+    "George": [],
+    "Mary": ["Elizabeth", "George", "Henry", "William"],
+    "Charles": [],
+    "William": ["Charles"]
 }
 
 EDGE CASE
 Input: 
-    names = [""Alice"", ""Bob"", ""Catherine"", ""Diana"", ""Edward""]
-    relationships = [[""Alice"", ""Bob""], [""Alice"", ""Catherine""], [""Bob"", ""Diana""], [""Catherine"", ""Diana""], [""Diana"", ""Edward""]]
+    names = ["Alice", "Bob", "Catherine", "Diana", "Edward"]
+    relationships = [["Alice", "Bob"], ["Alice", "Catherine"], ["Bob", "Diana"], ["Catherine", "Diana"], ["Diana", "Edward"]]
 Output:
 {
-    ""Alice"": [],
-    ""Bob"": [""Alice""],
-    ""Catherine"": [""Alice""],
-    ""Diana"": [""Alice"", ""Bob"", ""Catherine""],
-    ""Edward"": [""Alice"", ""Bob"", ""Catherine"", ""Diana""]
+    "Alice": [],
+    "Bob": ["Alice"],
+    "Catherine": ["Alice"],
+    "Diana": ["Alice", "Bob", "Catherine"],
+    "Edward": ["Alice", "Bob", "Catherine", "Diana"]
 }
 ~~~
 
@@ -123,17 +123,17 @@ def find_kingdom_lineage(names, relationships):
 
 Example 1:
 - Input: 
-    names = [""Henry"", ""Elizabeth"", ""George"", ""Mary"", ""Charles"", ""William""]
-    relationships = [[""Henry"", ""Mary""], [""Elizabeth"", ""Mary""], [""George"", ""Mary""], [""Charles"", ""William""], [""William"", ""Mary""]]
+    names = ["Henry", "Elizabeth", "George", "Mary", "Charles", "William"]
+    relationships = [["Henry", "Mary"], ["Elizabeth", "Mary"], ["George", "Mary"], ["Charles", "William"], ["William", "Mary"]]
 - Expected Output: 
 ```markdown
 {
-    ""Henry"": [],
-    ""Elizabeth"": [],
-    ""George"": [],
-    ""Mary"": [""Elizabeth"", ""George"", ""Henry"", ""William""],
-    ""Charles"": [],
-    ""William"": [""Charles""]
+    "Henry": [],
+    "Elizabeth": [],
+    "George": [],
+    "Mary": ["Elizabeth", "George", "Henry", "William"],
+    "Charles": [],
+    "William": ["Charles"]
 }
 ```
 - Watchlist:

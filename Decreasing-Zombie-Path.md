@@ -14,7 +14,7 @@
 > - Have fully understood the problem and have no clarifying questions.
 > - Have you verified any Time/Space Constraints for this problem?
 
-- How is the path considered ""decreasing""?
+- How is the path considered "decreasing"?
     - The number of zombies in each subsequent area traveled must be strictly less than the number in the preceding area.
 - Can we revisit cells during the same path?
     - No, you cannot revisit any cells during the same path.

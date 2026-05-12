@@ -28,9 +28,9 @@
 ~~~
 HAPPY CASE
 Input: 
-    dna1 = ""aabcc""
-    dna2 = ""dbbca""
-    dna3 = ""aadbbcbcac""
+    dna1 = "aabcc"
+    dna2 = "dbbca"
+    dna3 = "aadbbcbcac"
 Output: 
     True
 Explanation:
@@ -38,9 +38,9 @@ Explanation:
 
 EDGE CASE
 Input: 
-    dna1 = """"
-    dna2 = """"
-    dna3 = """"
+    dna1 = ""
+    dna2 = ""
+    dna3 = ""
 Output: 
     True
 Explanation:
@@ -116,15 +116,15 @@ def genetic_fusion(dna1, dna2, dna3):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 Example 1:
-- Input: `dna1 = ""aabcc""`, `dna2 = ""dbbca""`, `dna3 = ""aadbbcbcac""`
+- Input: `dna1 = "aabcc"`, `dna2 = "dbbca"`, `dna3 = "aadbbcbcac"`
 - Expected Output: `True`
 
 Example 2:
-- Input: `dna1 = ""aabcc""`, `dna2 = ""dbbca""`, `dna3 = ""aadbbbaccc""`
+- Input: `dna1 = "aabcc"`, `dna2 = "dbbca"`, `dna3 = "aadbbbaccc"`
 - Expected Output: `False`
 
 Example 3:
-- Input: `dna1 = """"`, `dna2 = """"`, `dna3 = """"`
+- Input: `dna1 = ""`, `dna2 = ""`, `dna3 = ""`
 - Expected Output: `True`
 
 ## 6: E-valuate

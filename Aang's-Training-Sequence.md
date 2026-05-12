@@ -22,21 +22,21 @@
 ~~~
 HAPPY CASE
 Input: 
-    sequence = ""airairwater""
-    move = ""air""
+    sequence = "airairwater"
+    move = "air"
 Output: 
     2
 Explanation:
-    ""airair"" is a substring that repeats ""air"" twice in the sequence.
+    "airair" is a substring that repeats "air" twice in the sequence.
 
 EDGE CASE
 Input: 
-    sequence = ""waterfire""
-    move = ""air""
+    sequence = "waterfire"
+    move = "air"
 Output: 
     0
 Explanation:
-    ""air"" does not appear in the sequence, so its k-repeating value is 0.
+    "air" does not appear in the sequence, so its k-repeating value is 0.
 ~~~
 
 ## 2: M-atch
@@ -85,20 +85,20 @@ def max_k_repeating(sequence, move):
 
 Example 1:
 - Input: 
-    sequence = ""airairwater""
-    move = ""air""
+    sequence = "airairwater"
+    move = "air"
 - Expected Output: `2`
 
 Example 2:
 - Input: 
-    sequence = ""fireearthfire""
-    move = ""fire""
+    sequence = "fireearthfire"
+    move = "fire"
 - Expected Output: `1`
 
 Example 3:
 - Input: 
-    sequence = ""waterfire""
-    move = ""air""
+    sequence = "waterfire"
+    move = "air"
 - Expected Output: `0`
 
 ## 6: E-valuate

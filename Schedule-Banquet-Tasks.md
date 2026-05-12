@@ -23,13 +23,13 @@
 
 ~~~
 HAPPY CASE
-Input: tasks = [""set_table"", ""prepare_dessert""], prerequisites = [[""prepare_dessert"", ""set_table""]]
-Output: [""set_table"", ""prepare_dessert""]
+Input: tasks = ["set_table", "prepare_dessert"], prerequisites = [["prepare_dessert", "set_table"]]
+Output: ["set_table", "prepare_dessert"]
 Explanation: You need to set the table before you can prepare dessert.
 
 EDGE CASE
-Input: tasks = [""only_task""], prerequisites = []
-Output: [""only_task""]
+Input: tasks = ["only_task"], prerequisites = []
+Output: ["only_task"]
 Explanation: There's only one task, so no ordering is required.
 ~~~
     
@@ -109,8 +109,8 @@ def prepare_banquet(tasks, prerequisites):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 Example 1:
-- Input: tasks = [""set_table"", ""prepare_dessert""], prerequisites = [[""prepare_dessert"", ""set_table""]]
-- Expected Output: [""set_table"", ""prepare_dessert""]
+- Input: tasks = ["set_table", "prepare_dessert"], prerequisites = [["prepare_dessert", "set_table"]]
+- Expected Output: ["set_table", "prepare_dessert"]
 - Watchlist:
     - Ensure the topological sort correctly handles task dependencies.
     - Verify that tasks with no prerequisites are processed first.

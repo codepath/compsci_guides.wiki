@@ -28,14 +28,14 @@ HAPPY CASE
 Input: 
 ```python
 collaboration_map = {
-    ""Leonardo DiCaprio"": [(""Brad Pitt"", 40), (""Robert De Niro"", 30)],
-    ""Brad Pitt"": [(""Leonardo DiCaprio"", 40), (""Scarlett Johansson"", 20)],
-    ""Robert De Niro"": [(""Leonardo DiCaprio"", 30), (""Chris Hemsworth"", 50)],
-    ""Scarlett Johansson"": [(""Brad Pitt"", 20), (""Chris Hemsworth"", 30)],
-    ""Chris Hemsworth"": [(""Robert De Niro"", 50), (""Scarlett Johansson"", 30)]
+    "Leonardo DiCaprio": [("Brad Pitt", 40), ("Robert De Niro", 30)],
+    "Brad Pitt": [("Leonardo DiCaprio", 40), ("Scarlett Johansson", 20)],
+    "Robert De Niro": [("Leonardo DiCaprio", 30), ("Chris Hemsworth", 50)],
+    "Scarlett Johansson": [("Brad Pitt", 20), ("Chris Hemsworth", 30)],
+    "Chris Hemsworth": [("Robert De Niro", 50), ("Scarlett Johansson", 30)]
 }
 
-print(find_max_star_power(collaboration_map, ""Leonardo DiCaprio"", ""Chris Hemsworth""))
+print(find_max_star_power(collaboration_map, "Leonardo DiCaprio", "Chris Hemsworth"))
 ```
 Output:
 ```markdown
@@ -47,11 +47,11 @@ EDGE CASE
 Input: 
 ```python
 collaboration_map = {
-    ""Leonardo DiCaprio"": [(""Brad Pitt"", 40)],
-    ""Brad Pitt"": [(""Leonardo DiCaprio"", 40)]
+    "Leonardo DiCaprio": [("Brad Pitt", 40)],
+    "Brad Pitt": [("Leonardo DiCaprio", 40)]
 }
 
-print(find_max_star_power(collaboration_map, ""Leonardo DiCaprio"", ""Brad Pitt""))
+print(find_max_star_power(collaboration_map, "Leonardo DiCaprio", "Brad Pitt"))
 ```
 Output:
 ```markdown
@@ -125,14 +125,14 @@ def find_max_star_power(collaboration_map, costar_a, costar_b):
 - Input: 
 ```python
 collaboration_map = {
-    ""Leonardo DiCaprio"": [(""Brad Pitt"", 40), (""Robert De Niro"", 30)],
-    ""Brad Pitt"": [(""Leonardo DiCaprio"", 40), (""Scarlett Johansson"", 20)],
-    ""Robert De Niro"": [(""Leonardo DiCaprio"", 30), (""Chris Hemsworth"", 50)],
-    ""Scarlett Johansson"": [(""Brad Pitt"", 20), (""Chris Hemsworth"", 30)],
-    ""Chris Hemsworth"": [(""Robert De Niro"", 50), (""Scarlett Johansson"", 30)]
+    "Leonardo DiCaprio": [("Brad Pitt", 40), ("Robert De Niro", 30)],
+    "Brad Pitt": [("Leonardo DiCaprio", 40), ("Scarlett Johansson", 20)],
+    "Robert De Niro": [("Leonardo DiCaprio", 30), ("Chris Hemsworth", 50)],
+    "Scarlett Johansson": [("Brad Pitt", 20), ("Chris Hemsworth", 30)],
+    "Chris Hemsworth": [("Robert De Niro", 50), ("Scarlett Johansson", 30)]
 }
 
-print(find_max_star_power(collaboration_map, ""Leonardo DiCaprio"", ""Chris Hemsworth""))  # Expected output: 90
+print(find_max_star_power(collaboration_map, "Leonardo DiCaprio", "Chris Hemsworth"))  # Expected output: 90
 ```
 - Output: 
 ```markdown
