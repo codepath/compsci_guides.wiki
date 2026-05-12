@@ -24,7 +24,7 @@ Output: 5
 Explanation: The string "hello" has 5 characters.
 
 EDGE CASE
-Input: "
+Input: ""
 Output: 0
 Explanation: An empty string has 0 characters.
 ```

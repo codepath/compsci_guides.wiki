@@ -34,7 +34,7 @@ Explanation: The entire string is harmonious because both 'B' and 'b' appear.
 
 EDGE CASE
 Input: notes = "c"
-Output: "
+Output: ""
 Explanation: A single note cannot be harmonious.
 
 Input: notes = "aAbBcCdDeEfFgG"
@@ -98,7 +98,7 @@ def longest_harmonious_subsequence(notes):
 
     def divide_and_conquer(notes):
         if len(notes) < 2:
-            return "
+            return ""
         
         if is_harmonious(notes):
             return notes
@@ -113,7 +113,7 @@ def longest_harmonious_subsequence(notes):
                 else:
                     return right_result
         
-        return "
+        return ""
 
     return divide_and_conquer(notes)
 ```

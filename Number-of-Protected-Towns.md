@@ -14,7 +14,7 @@
 > - Have fully understood the problem and have no clarifying questions.
 > - Have you verified any Time/Space Constraints for this problem?
 
-- What defines a ""protected"" town?
+- What defines a "protected" town?
     - A protected town is a connected group of `0`s (towns) that are completely surrounded by `1`s (land) on all sides, including diagonally adjacent cells.
 - Can a town touch the grid's border and still be protected?
     - No, if any part of the town touches the border, it is not protected.

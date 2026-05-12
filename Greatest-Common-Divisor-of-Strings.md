@@ -30,7 +30,7 @@ Explanation: "AB" is the largest string that divides both "ABABAB" and "ABAB".
 
 EDGE CASE
 Input: str1 = "LEET", str2 = "CODE"
-Output: "
+Output: ""
 Explanation: There is no common divisor string that divides both "LEET" and "CODE".
 ```
     
@@ -84,7 +84,7 @@ def gcd_of_strings(str1, str2):
     
     if is_divisible(str1, candidate) and is_divisible(str2, candidate):
         return candidate
-    return "
+    return ""
 ```
  
 ## 5: R-eview

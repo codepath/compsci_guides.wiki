@@ -37,7 +37,7 @@ Input: "madamweb"
 Expected Output: False
 
 EDGE CASE
-Input: "
+Input: ""
 Expected Output: True
 ```
 

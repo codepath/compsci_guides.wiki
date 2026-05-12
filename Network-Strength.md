@@ -16,7 +16,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - Q: What does the adjacency dictionary represent?
-    - A: Each key is a celebrity, and its value is a list of other celebrities they ""like"".
+    - A: Each key is a celebrity, and its value is a list of other celebrities they "like".
 - Q: What does it mean for a group of celebrities to be strongly connected?
     - A: It means every celebrity in the network can reach every other celebrity, either directly or indirectly.
 - Q: What traversal method should we use to verify strong connectivity?
@@ -26,9 +26,9 @@
 HAPPY CASE
 Input: 
 celebrities1 = {
-    ""Dev Patel"": [""Meryl Streep"", ""Viola Davis""],
-    ""Meryl Streep"": [""Dev Patel"", ""Viola Davis""],
-    ""Viola Davis"": [""Meryl Streep"", ""Viola Davis""]
+    "Dev Patel": ["Meryl Streep", "Viola Davis"],
+    "Meryl Streep": ["Dev Patel", "Viola Davis"],
+    "Viola Davis": ["Meryl Streep", "Viola Davis"]
 }
 Output: True
 Explanation: Every celebrity can reach every other celebrity directly or indirectly.
@@ -36,13 +36,13 @@ Explanation: Every celebrity can reach every other celebrity directly or indirec
 EDGE CASE
 Input: 
 celebrities2 = {
-    ""John Cho"": [""Rami Malek"", ""Zoe Saldana"", ""Meryl Streep""],
-    ""Rami Malek"": [""John Cho"", ""Zoe Saldana"", ""Meryl Streep""],
-    ""Zoe Saldana"": [""Rami Malek"", ""John Cho"", ""Meryl Streep""],
-    ""Meryl Streep"": []
+    "John Cho": ["Rami Malek", "Zoe Saldana", "Meryl Streep"],
+    "Rami Malek": ["John Cho", "Zoe Saldana", "Meryl Streep"],
+    "Zoe Saldana": ["Rami Malek", "John Cho", "Meryl Streep"],
+    "Meryl Streep": []
 }
 Output: False
-Explanation: ""Meryl Streep"" cannot reach anyone, and no one can reach her, making the network not strongly connected.
+Explanation: "Meryl Streep" cannot reach anyone, and no one can reach her, making the network not strongly connected.
 ~~~
     
 ## 2: M-atch
@@ -126,16 +126,16 @@ def is_strongly_connected(celebrities):
 - Input: 
 ```python
 celebrities1 = {
-    ""Dev Patel"": [""Meryl Streep"", ""Viola Davis""],
-    ""Meryl Streep"": [""Dev Patel"", ""Viola Davis""],
-    ""Viola Davis"": [""Meryl Streep"", ""Viola Davis""]
+    "Dev Patel": ["Meryl Streep", "Viola Davis"],
+    "Meryl Streep": ["Dev Patel", "Viola Davis"],
+    "Viola Davis": ["Meryl Streep", "Viola Davis"]
 }
 
 celebrities2 = {
-    ""John Cho"": [""Rami Malek"", ""Zoe Saldana"", ""Meryl Streep""],
-    ""Rami Malek"": [""John Cho"", ""Zoe Saldana"", ""Meryl Streep""],
-    ""Zoe Saldana"": [""Rami Malek"", ""John Cho"", ""Meryl Streep""],
-    ""Meryl Streep"": []
+    "John Cho": ["Rami Malek", "Zoe Saldana", "Meryl Streep"],
+    "Rami Malek": ["John Cho", "Zoe Saldana", "Meryl Streep"],
+    "Zoe Saldana": ["Rami Malek", "John Cho", "Meryl Streep"],
+    "Meryl Streep": []
 }
 
 print(is_strongly_connected(celebrities1))  # Output: True

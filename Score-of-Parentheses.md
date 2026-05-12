@@ -28,7 +28,7 @@ Input: "(()(()))"
 Output: 6
 
 EDGE CASE (Empty String)
-Input: "
+Input: ""
 Output: 0 
 ```   
     

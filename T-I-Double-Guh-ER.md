@@ -24,7 +24,7 @@ Expected Output: "suspcous"
 
 EDGE CASE
 Input: "Trigger"
-Expected Output: "
+Expected Output: ""
 
 Input: "Hunny"
 Expected Output: "Hunny"

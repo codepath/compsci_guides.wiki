@@ -20,7 +20,7 @@
     - No, walls (`1`s) are impassable.
 - What if the grid contains no gates?
     - The distances for all empty rooms should remain `float('inf')`.
-- What is the meaning of ""distance""?
+- What is the meaning of "distance"?
     - The number of steps required to reach the nearest gate by moving up, down, left, or right.
 
 ~~~

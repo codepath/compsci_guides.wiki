@@ -34,8 +34,8 @@ Output: "spell"
 Explanation: The string "lleps" reversed is "spell".
 
 EDGE CASE
-Input: "
-Output: "
+Input: ""
+Output: ""
 Explanation: An empty string should return an empty string.
 ~~~
     

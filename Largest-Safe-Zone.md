@@ -14,7 +14,7 @@
 > - Have fully understood the problem and have no clarifying questions.
 > - Have you verified any Time/Space Constraints for this problem?
 
-- What is a ""connected"" group of safe zones?
+- What is a "connected" group of safe zones?
     - A group of adjacent `1`s (safe zones) that are connected horizontally or vertically.
 - Can safe zones be connected diagonally?
     - No, only horizontal and vertical connections are valid.

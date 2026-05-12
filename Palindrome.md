@@ -52,5 +52,5 @@ def first_palindrome(words):
     for word in words:
         if is_palindrome(word):
             return word
-    return "
+    return ""
 ```

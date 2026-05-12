@@ -34,7 +34,7 @@ Output: False
 Explanation: The string "ling" does not read the same forward and backward, so it is not a palindrome.
 
 EDGE CASE
-Input: "
+Input: ""
 Output: True
 Explanation: An empty string is considered a palindrome by definition.
 

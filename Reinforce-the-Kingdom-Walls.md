@@ -15,7 +15,7 @@
 > - Have fully understood the problem and have no clarifying questions.
 > - Have you verified any Time/Space Constraints for this problem?
 
-- How do we define the ""border"" of a fortified section?
+- How do we define the "border" of a fortified section?
     - The border consists of squares that are adjacent to a square with a different defensive strength or lie on the outer edges of the kingdom.
 - Can two sections have the same defensive strength but be disconnected?
     - Yes, two sections can have the same defensive strength but be separate regions.

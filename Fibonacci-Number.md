@@ -203,6 +203,8 @@ class Solution {
 **Solution 3:**
 
 ```python
+from functools import cache
+
 class Solution:
     @cache
     def fib(self, n: int) -> int:
