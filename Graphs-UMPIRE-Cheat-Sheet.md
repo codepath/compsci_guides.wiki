@@ -29,7 +29,7 @@ An **undirected** graph is a graph in which all edges do not have a direction. A
 
 ##### Cyclic & acyclic graphs
 
-Before going over the what cyclic and acyclic graphs are, there are two key terms to cover: **path** and **cycle**. A **path** is a sequence of vertices connected by edges and a **cycle** is a path whose first and last vertices are the same.
+Before going over what cyclic and acyclic graphs are, there are two key terms to cover: **path** and **cycle**. A **path** is a sequence of vertices connected by edges and a **cycle** is a path whose first and last vertices are the same.
 
 A **cyclic** graph means that there is at least one cycle within the graph.
 
@@ -65,10 +65,10 @@ The graph above have the following qualities:
 Adjacency list:
 
 graph = {
-  'A': ['B', 'C']
-  'B': ['C', 'E']
-  'C': ['D']
-  'D': ['E']
+  'A': ['B', 'C'],
+  'B': ['C', 'E'],
+  'C': ['D'],
+  'D': ['E'],
   'E': []
 }
 ```
