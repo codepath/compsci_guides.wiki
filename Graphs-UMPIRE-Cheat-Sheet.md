@@ -29,7 +29,7 @@ An **undirected** graph is a graph in which all edges do not have a direction. A
 
 ##### Cyclic & acyclic graphs
 
-Before going over the what cyclic and acyclic graphs are, there are two key terms to cover: **path** and **cycle**. A **path** is a sequence of vertices connected by edges and a **cycle** is a path whose first and last vertices are the same.
+Before going over what cyclic and acyclic graphs are, there are two key terms to cover: **path** and **cycle**. A **path** is a sequence of vertices connected by edges and a **cycle** is a path whose first and last vertices are the same.
 
 A **cyclic** graph means that there is at least one cycle within the graph.
 
@@ -47,7 +47,7 @@ In this section we discuss two potential ways graphs are represented in text. Fo
 
 ![Image of graph directed graph with 5 nodes A, B, C, D, and E| 300](https://i.imgur.com/1vp5F8z.png)
 
-The graph above have the following qualities:
+The graph above has the following qualities:
 * Total of 5 nodes with the data values A, B, C, D, and E.
 * Node A points towards two nodes: Node B and Node C
 * Node B points towards two nodes: Node C and Node E
@@ -65,10 +65,10 @@ The graph above have the following qualities:
 Adjacency list:
 
 graph = {
-  'A': ['B', 'C']
-  'B': ['C', 'E']
-  'C': ['D']
-  'D': ['E']
+  'A': ['B', 'C'],
+  'B': ['C', 'E'],
+  'C': ['D'],
+  'D': ['E'],
   'E': []
 }
 ```
@@ -172,9 +172,9 @@ If we need to do literally anything else, convert it to an adjacency list. Think
   * The last pattern is an adjacency matrix and is not that common, so I’ll keep this section short.
   * The key here is to remember to iterate over the rows and the columns using Python’s enumerate. The index of the row will represent node_1 and the index of the column will represent node_2. The value at the matrix[row][col] will tell us whether or not there is an edge connecting these two nodes.
 * **Graph coloring/Bipartition**
-  * Problems asks to check if its possible to divide the graph nodes into 2 groups
+  * Problems ask to check if it's possible to divide the graph nodes into 2 groups
 * **Topological Sort**
-  * Check if its directed acyclic graph and we have to arrange the elements in an order in which we need to select the most independent node at first. 
+  * Check if it's a directed acyclic graph and we have to arrange the elements in an order in which we need to select the most independent node at first. 
 * **Adjacency List**
   - Once we’ve converted our edge list to an adjacency list, we arrive at pattern 2. There are a few sub patterns within the adjacency list pattern.
   - Is there a Path? BFS/DFS

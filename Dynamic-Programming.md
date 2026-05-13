@@ -99,7 +99,7 @@ There are three main variants of DP problems that you will see in programming in
 
 
 ## Glossary
- * **Memoization** use an auxiliary cache structure to return early from a function if the result of the function is already stored in the cache. The cache is often implemented as a hash.
+ * **Memoization** uses an auxiliary cache structure to return early from a function if the result of the function is already stored in the cache. The cache is often implemented as a hash.
  * **Recursion** a function that calls itself.
  * **Subproblem** a recursion can be split into given conditions (base cases) and the rest that you have to compute or subproblem.
  * **Suffix** the rest of a sequence from the current position to the end.
