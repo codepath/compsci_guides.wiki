@@ -16,7 +16,7 @@ Arrays commonly come up in interviews, so it's important to review the array lib
 **Strings** are a special kind of array, one that only contains characters. They commonly come up in interview questions, so it's important to go through the string library for the language you're most comfortable with. You should know common operations such as: getting the length, getting a substring, splitting a string based on a delimiter, etc.
 
 It's important to note that whenever you manipulate a string, a new copy of the string is created. There are different ways to reduce the space utilized depending on the language:
-* In Python, you can represent a string as a list of characters and operate on the list of character instead.
+* In Python, you can represent a string as a list of characters and operate on the list of characters instead.
 * In Java, you can utilize the [StringBuilder](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/StringBuilder.html) class to mitigate the amount of space utilized if you need to manipulate a string.
 
 <br>
@@ -54,7 +54,7 @@ In Strings/Arrays, common problem patterns include:
 * **Pre-computation**
   * For questions where summation or multiplication of a subarray is involved, pre-computation using hashing or a prefix/suffix sum/product might be useful. 
 * **Sliding Window**
-  * Master the sliding window technique that applies to many subarray/substring problems. In a sliding window, the two pointers usually move in the same direction will never overtake each other. This ensures that each value is only visited at most twice and the time complexity is still O(n).
+  * Master the sliding window technique that applies to many subarray/substring problems. In a sliding window, the two pointers usually move in the same direction and will never overtake each other. This ensures that each value is only visited at most twice and the time complexity is still O(n).
 * **Traversing the array more than once**
   * Traversing the array twice/thrice (as long as fewer than n times) is still O(n). Sometimes traversing the array more than once can help you solve the problem while keeping the time complexity to O(n).
 

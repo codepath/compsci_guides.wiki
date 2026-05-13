@@ -9,7 +9,7 @@ Complexity is measured in two dimensions: _time_ (how long a function takes to c
 
 ## Examples
 
-In all of the following examples, we'll consider a single function that takes an array of items as input and has no output: a method with the signature `void someFunction(int[] inputArray)`. So in all the following examples, _n_ will represent the length of `inputArray`, and we'll express the complexity the method's body using Big O in relation to _n_.
+In all of the following examples, we'll consider a single function that takes an array of items as input and has no output: a method with the signature `void someFunction(int[] inputArray)`. So in all the following examples, _n_ will represent the length of `inputArray`, and we'll express the complexity of the method's body using Big O in relation to _n_.
 
 ### _O(1)_ - Constant Complexity
 

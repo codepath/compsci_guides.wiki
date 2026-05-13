@@ -15,7 +15,7 @@ In order to understand the runtimes of heap operations, it is vital to understan
 ### Insertion
 When a new element is inserted into a heap, it is added in the next empty spot in the heap, in the right most position in the last level of the heap, in order to maintain the full shape of the heap. However, this new item may violate the other key property of the heap, its ordering.
 
-In a min heap, if the parent of the new element is greater than it, it gets swapped with the parent. This element keeps getting **bubbled up** in the tree until it either reaches the root of the heap or it has been placed in the right order. This same process applies to max heaps as well, but the check to ensure that the node is in the proper position is that the parent node is greater than the new node.
+In a min heap, if the parent of the new element is greater than it, it gets swapped with the parent. This element keeps getting **bubbled up** in the tree until it either reaches the root of the heap or it has been placed in the right order. The same process applies to max heaps as well, but the comparison is reversed: if the parent of the new element is less than it, the element is swapped with the parent, and this repeats until the element is less than or equal to its parent (or it reaches the root).
 
 <img src="https://i.imgur.com/kx7DM60.png" width="700" height="681"/>
 

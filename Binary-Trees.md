@@ -232,7 +232,7 @@ Output: 1 -> 2 -> 3 -> 4 -> 5
 
 ```java
 public boolean doesNodeExistInBST(TreeNode bstRoot, int searchValue) {
-    // if we've ran out of values to search for, return false
+    // if we've run out of values to search for, return false
     if (bstRoot == null) {
         return false;
     } else if (bstRoot.data == searchValue) {
@@ -252,7 +252,7 @@ public boolean doesNodeExistInBST(TreeNode bstRoot, int searchValue) {
 
 ```python
 def doesNodeExistInBST(bstRoot:TreeNode, searchValue:int):
-    # if we've ran out of values to search for, return false
+    # if we've run out of values to search for, return false
     if (bstRoot == None):
         return False
     elif (bstRoot.data == searchValue):

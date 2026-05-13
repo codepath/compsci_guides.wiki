@@ -87,7 +87,7 @@ Prerequisites that you should be familiar with before: Recursion, stack, queue
   * You are given two nodes and you have to return their ancestor at as least depth possible.
 * Depth First Search
   * When the problem asks the traversal of a tree, you should think about Depth First Search (DFS) pattern and using it in combination with a recursive approach. Most tree DFS problems can be solved by in-order, pre-order, or post-order traversal. Hence, the first step to solve this problem is to decide which kind of traversal we should apply.
-  * It is quite obvious that the in-order traversal is a more suitable way as a path contains nodes starting from root to leaf, which is a top-down traversal. Therefore, the algorithm process will be like:
+  * It is quite obvious that the pre-order traversal is a more suitable way as a path contains nodes starting from root to leaf, which is a top-down traversal. Therefore, the algorithm process will be like:
 
   ```markdown
   See if the current node is a leaf and whether the accumulated sum, i.e. path sum, is equal to our target.
