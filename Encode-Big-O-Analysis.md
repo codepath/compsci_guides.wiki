@@ -94,7 +94,7 @@
 > **Review** the scenarios and validate with examples.
 
 1. Input: `message = "code"`, `indices = [3, 0, 1, 2]`
-   - Expected Output: `"eodc"`
+   - Expected Output: `"odec"`
    - Observed Complexity: \(O(n)\) for iterating over `indices`, \(O(n)\) space for the new string.
 
 2. Input: `message = "hello"`, `indices = [4, 3, 2, 1, 0]`

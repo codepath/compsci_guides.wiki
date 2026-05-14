@@ -16,7 +16,7 @@ Arrays commonly come up in interviews, so it's important to review the array lib
 
 It's important to note that whenever you manipulate a string, a new copy of the string is created. There are different ways to reduce the space utilized depending on the language:
 * In Python, you can represent a string as a list of characters and operate on the list of character instead by using `join()`. Read about this operation [here](https://docs.python.org/3/library/string.html).
-* In Java, you can utilize the [StringBuffer](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/StringBuffer.html) class to mitigate the amount of space utilized if you need to manipulate a string.
+* In Java, you can utilize the [StringBuilder](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/StringBuilder.html) class to mitigate the amount of space utilized if you need to manipulate a string. (Oracle recommends `StringBuilder` over `StringBuffer` for single-threaded use; `StringBuffer` is the older, synchronized variant.)
 
 ## Patterns List
 * [Two pointer](https://guides.codepath.com/compsci/Two-pointer)
