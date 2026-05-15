@@ -90,7 +90,7 @@ Therefore, the other alternative left to us is to generate all the possible path
 
 > **Implement** the code to solve the algorithm.
 
-```python
+```java
 class Solution {
     public int minPathSum(int[][] grid) {
        

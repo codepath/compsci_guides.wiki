@@ -106,7 +106,7 @@ class Solution:
                 stack.append(asteroid)
         return stack
 ```
-```java
+```python
 class Solution:
     def asteroidCollision(self, asteroids: List[int]) -> List[int]:
         stack = []
