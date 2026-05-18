@@ -105,7 +105,7 @@ class Solution:
 ```python
 class Solution:
     def transpose(self, matrix: List[List[int]]) -> List[List[int]]:
-        # Use list comprehesion to access the column, to gather elements in row by column
+        # Use list comprehension to access the column, to gather elements in row by column
         return [[matrix[i][j] for i in range(len(matrix))] for j in range(len(matrix[0]))]
 ```
 

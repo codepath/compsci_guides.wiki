@@ -18,9 +18,9 @@
 - Is there anything we need to check before changing the head?
     - Before changing head, check for the cases like empty list and list with only one node.
 - What is the structure of a doubly linked list?
-    - A double linked list contains two pointers: a pointer to store the address of the next node (same as in singly linked list) and a pointer to store the address of the previous node.
+    - A doubly linked list contains two pointers: a pointer to store the address of the next node (same as in singly linked list) and a pointer to store the address of the previous node.
 - How is list reversal different in a singly linked list and a doubly linked list?
-    - In a doubly linkst list, we have to reverse 2 links for each nodes.
+    - In a doubly linked list, we have to reverse 2 links for each node.
 - How do we swap nodes in a doubly linked list?
     - In a doubly linked list, each node stores reference to both next and previous nodes. For reversing a doubly linked list, for each node previous and next references should be swapped.
 ```markdown

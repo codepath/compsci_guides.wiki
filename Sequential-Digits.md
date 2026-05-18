@@ -74,7 +74,7 @@ For problems involving number generation, we want to consider the following appr
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def sequential_digits(low, high):
     result = []
     

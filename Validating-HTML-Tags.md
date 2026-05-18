@@ -29,13 +29,13 @@
    c) If the tag is a closing tag (starts with `/`), check if the stack is not empty and if the top of the stack matches the corresponding opening tag.
    d) If it matches, pop the stack; otherwise, return `False`.
 3) After the loop, if the stack is empty, return `True`; otherwise, return `False`.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to check for mismatched or improperly nested tags.
 - Not correctly handling cases where the stack is empty when a closing tag is encountered.
 - Assuming that the input string is always valid without accounting for edge cases.
-```
 
 ## I-mplement
 

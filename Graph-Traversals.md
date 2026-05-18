@@ -38,7 +38,7 @@ def depth_first_search(graph, start):
 * [Detect a cycle in a graph](https://www.geeksforgeeks.org/detect-cycle-in-a-graph/) 
 
 ## Breadth first search
-In **breadth first search**, we pick an arbitrary node as the root and explore each of its neighbors before visiting their children. Breadth first search is the better suited at finding the shortest path between two nodes.
+In **breadth first search**, we pick an arbitrary node as the root and explore each of its neighbors before visiting their children. Breadth first search is better suited at finding the shortest path between two nodes.
 
 <img src="https://i.imgur.com/S0369iR.png" width="679" height="350"/>
 
@@ -56,17 +56,17 @@ graph = {'A': ['B', 'C'],
  'E': ['F']}
 '''
   
-def breadth_first_search(graph, start):  
-    visited, queue = set(), deque([start])
+def breadth_first_search(graph, start):
+    visited, queue = {start}, deque([start])
     while queue:
         vertex = queue.popleft()
-        visited.add(vertex)
-        # If a node with no outgoing edges won't be 
+        # If a node with no outgoing edges won't be
         # included in the adjacency list, we need to check
         if vertex in graph:
-           for neighbor in graph[vertex]:
-              if neighbor not in visited:
-                 queue.append(neighbor)
+            for neighbor in graph[vertex]:
+                if neighbor not in visited:
+                    visited.add(neighbor)
+                    queue.append(neighbor)
     return visited
 ```
 
