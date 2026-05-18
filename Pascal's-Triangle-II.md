@@ -73,7 +73,7 @@ Output: [1]
 
 ⚠️ **Common Mistakes**
 
-* This problem may looks quite simple at the first glance, however we are using the fundamentals of dynamic programming to record past results to be reused in future calculation. Here we reuse the previous row to save memory.
+* This problem may look quite simple at first glance, however we are using the fundamentals of dynamic programming to record past results to be reused in future calculation. Here we reuse the previous row to save memory.
 
 ## 4: I-mplement
 

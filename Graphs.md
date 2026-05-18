@@ -76,7 +76,7 @@ Credit: [UC Berkeley data structures course](https://docs.google.com/presentatio
 9. **acyclic graph:** a graph which does not contain a cycle
 10. **adjacency list:** an approach to representing graphs in which each node stores a list of its adjacent vertices
 11. **edge set/list:** an approach to representing graphs in which a graph is a collection of all its edges
-12. **adjacency matrix:** an approach to representing graphs in which a graph with _n_ nodes is stored as an _n_ by _n_ boolean matrix, where matrix\[_u_\]\[_v_\] is true if an edge exists between node _u_ to node _v_.
+12. **adjacency matrix:** an approach to representing graphs in which a graph with _n_ nodes is stored as an _n_ by _n_ boolean matrix, where matrix\[_u_\]\[_v_\] is true if an edge exists from node _u_ to node _v_.
 13. **sink nodes:** in a DAG, a sink node has no outgoing edges
 14. **source nodes:** in a DAG, a source node only has outgoing edges
 15. **directed acyclic graph (DAG):** a directed graph in which there are *no* cycles

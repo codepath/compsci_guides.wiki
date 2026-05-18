@@ -63,10 +63,10 @@ def breadth_first_search(graph, start):
         # If a node with no outgoing edges won't be
         # included in the adjacency list, we need to check
         if vertex in graph:
-           for neighbor in graph[vertex]:
-              if neighbor not in visited:
-                 visited.add(neighbor)
-                 queue.append(neighbor)
+            for neighbor in graph[vertex]:
+                if neighbor not in visited:
+                    visited.add(neighbor)
+                    queue.append(neighbor)
     return visited
 ```
 
