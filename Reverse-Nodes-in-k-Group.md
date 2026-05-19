@@ -72,25 +72,25 @@ A slow and fast pointer may not help the problem.
 
 ```python
 class Solution:
-    def reverseKGroup(self, head: ListNode, k: int) -> ListNode:	
-	# move min(k, len(list)) times
+    def reverseKGroup(self, head: ListNode, k: int) -> ListNode:
+        # move min(k, len(list)) times
         cur = head
         count = 0                  
         while cur and count < k:        
             cur = cur.next
             count += 1
         
-	# this check is needed in case remaining list is shorter than k
-	# then we want to return head directly (no reversing)
+        # this check is needed in case remaining list is shorter than k
+        # then we want to return head directly (no reversing)
         if count == k: 
-	    # recursively get the first node of the next k nodes, call it `last`
-	    # after we are done reversing current k, we point last of the current k node to `last`
+            # recursively get the first node of the next k nodes, call it `last`
+            # after we are done reversing current k, we point last of the current k node to `last`
             last = self.reverseKGroup(cur, k) 
             cur = head
             prev = None
 
-	    # standard reverse linked list except condition is not while node but for count times
-	    # https://www.geeksforgeeks.org/reverse-a-linked-list/ <- animation really helpful 
+            # standard reverse linked list except condition is not while node but for count times
+            # https://www.geeksforgeeks.org/reverse-a-linked-list/ <- animation really helpful 
             for _ in range(count):
                 next = cur.next
                 cur.next = prev

@@ -25,7 +25,7 @@ HAPPY CASE
 Input: head = [1,2,3,4,5]
 Output: [5,4,3,2,1]
 
-Input: head = [5,4,3,2,1], left = 1, right = 5
+Input: head = [5,4,3,2,1]
 Output: [1,2,3,4,5]
 
 EDGE CASE

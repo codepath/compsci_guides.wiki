@@ -20,7 +20,7 @@
 2) Initialize two pointers: left at the start and right at the end of the string.
 3) While left pointer is less than right pointer:
   a) If characters at the two pointers are different:
-     i) Replace the character at the higher index with the smaller character of the two.
+     i) Replace the larger of the two characters with the smaller one (regardless of which pointer it sits at).
   b) Increment the left pointer and decrement the right pointer.
 4) Join the list of characters back into a string and return it.
 ```
@@ -40,7 +40,7 @@ def make_palindrome(s):
 
     while left < right:
         if chars[left] != chars[right]:
-            # Replace the character at the higher index with the smaller of the two
+            # Replace the larger of the two characters with the smaller one
             if chars[left] > chars[right]:
                 chars[left] = chars[right]
             else:

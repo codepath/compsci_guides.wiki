@@ -58,13 +58,13 @@ For Linked List problems, we want to consider the following approaches:
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Take a pass through the linked list and keep a counter of how many nodes we've seen. If the counter exceeds 1000 (the max nodes allowed), then we know there was a cycle.
+**General Idea:** Take a pass through the linked list and keep a counter of how many nodes we've seen. If the counter exceeds 10000 (the max nodes allowed), then we know there was a cycle.
 
 
 ```markdown
 1) Initialize a variable counter to 0
 2) Iterate through LL (while the node is not Null)
-    a) If the counter > 1000, return True
+    a) If the counter > 10000, return True
     b) If the node is not Null, increment the counter
 3) Return False (the while loop condition has been broken, we have reached the end of the list)
 ```

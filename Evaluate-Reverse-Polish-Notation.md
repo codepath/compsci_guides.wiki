@@ -81,35 +81,34 @@ For Array problems, we want to consider the following approaches:
 ```python
 class Solution:
     def evalRPN(self, tokens):
-    # 1) Create a Stack which will store the numbers.
-    stack = []
+        # 1) Create a Stack which will store the numbers.
+        stack = []
 
-    for token in tokens:
-        if token not in "+-/*":
-            stack.append(int(token))
-            continue
+        for token in tokens:
+            if token not in "+-/*":
+                stack.append(int(token))
+                continue
 
-        # 2) When you come across an operator, pop the top two elements from the stack.
-        number_2 = stack.pop()
-        number_1 = stack.pop()
+            # 2) When you come across an operator, pop the top two elements from the stack.
+            number_2 = stack.pop()
+            number_1 = stack.pop()
 
-        # 3) Create a switch case which will act based on the type of the operator.
-        # 4) For each switch case, perform their operations on the two variables and push the result into the stack again.
-        result = 0
-        if token == "+":
-            result = number_1 + number_2
-        elif token == "-":
-            result = number_1 - number_2
-        elif token == "*":
-            result = number_1 * number_2
-        else:
-            result = int(number_1 / number_2)
+            # 3) Create a switch case which will act based on the type of the operator.
+            # 4) For each switch case, perform their operations on the two variables and push the result into the stack again.
+            result = 0
+            if token == "+":
+                result = number_1 + number_2
+            elif token == "-":
+                result = number_1 - number_2
+            elif token == "*":
+                result = number_1 * number_2
+            else:
+                result = int(number_1 / number_2)
 
-        stack.append(result)
+            stack.append(result)
 
-    # 5) At the end of the traversal, the element at the top of the stack is the result.
-    return stack.pop()
-        
+        # 5) At the end of the traversal, the element at the top of the stack is the result.
+        return stack.pop()
 ```
 ```java
 class Solution {

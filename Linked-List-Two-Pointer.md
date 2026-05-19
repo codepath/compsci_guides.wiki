@@ -35,10 +35,10 @@ print(has_cycle_with_aux(my_list))
 ```
 
 #### Output:
-```python
-"List 5 --> 7 --> None"
+```
+List 5 --> 7 --> None
 False
-"List 5 --> 7 --> 5"
+List 5 --> 7 --> 5
 True
 ```
 
@@ -67,9 +67,9 @@ print(has_cycle(my_list))
 ```
 
 #### Output:
-```python
-"List 5 --> 7 --> None"
+```
+List 5 --> 7 --> None
 False
-"List 5 --> 7 --> 5"
+List 5 --> 7 --> 5
 True
 ```

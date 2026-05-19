@@ -7,8 +7,7 @@ One use of a hash table would be to implement a phone book. In this scenario, th
 address_book = {}
 address_book["Bob"] = "111-222-3333"
 address_book["Alice"] = "444-555-6666"
-address_book.get("Bob")
-'111-222-3333'
+address_book.get("Bob")  # returns '111-222-3333'
 ```
 
 Hash tables are very efficient – their insertion, deletion, and get operations take, on average, constant time.

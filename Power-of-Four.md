@@ -37,7 +37,7 @@ Output: false
 
 Input: n = 1
 Output: true
-Explanation: 2^0 = 1
+Explanation: 4^0 = 1
 ```   
     
 ## 2: M-atch

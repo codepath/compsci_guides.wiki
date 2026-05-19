@@ -20,7 +20,7 @@
 - Can I assume the tree will be complete?
   - No. A node may have less than 2 children
 - Can I expect to receive an empty tree as input?
-  - Yes, the input tree can have 1-10000 nodes.
+  - No, the input tree will have between 1 and 10000 nodes.
 - What is the time and space constraints for this problem?
     - `O(n)` time complexity and `O(1)` excluding the recursion call stack.
    
