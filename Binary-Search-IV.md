@@ -79,7 +79,7 @@ def binary_search(nums, left, right, target):
 
 def binary_search_recursive(nums, target):
     # Initial call to the external binary search function
-    return binary_search(nums, 0, len(nums) - 1, target)"
+    return binary_search(nums, 0, len(nums) - 1, target)
 ```
 
 ## 5: R-eview

@@ -14,7 +14,7 @@
 > - Have fully understood the problem and have no clarifying questions.
 > - Have you verified any Time/Space Constraints for this problem?
 
-- Q: How should the function handle an list of a single element?
+- Q: How should the function handle a list of a single element?
   - A: The function should return the list as-is since a single-element list is already sorted.
 
 ```
