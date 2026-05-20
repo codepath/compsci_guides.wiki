@@ -34,13 +34,12 @@
    d) If `current_sum` is less than `target`, increment `left_pointer`.
    e) If `current_sum` is greater than or equal to `target`, decrement `right_pointer`.
 6) Return `best_pair`.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to check if there are fewer than two elements in `break_times`.
 - Not handling ties correctly when multiple pairs have the same closest sum.
-
-```
 
 ## I-mplement
 

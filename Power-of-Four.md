@@ -80,8 +80,9 @@ class Solution:
         if n == 0 or n % 4 != 0:
             return False
 
-        # Return the recursive function n/4 
-        return self.isPowerOfFour(n/4)
+        # Use // (floor division) so n stays an int, matching the n: int annotation
+        # and the parallel Java code (where n/4 on ints is integer division).
+        return self.isPowerOfFour(n // 4)
 ```
 ```java
 class Solution {

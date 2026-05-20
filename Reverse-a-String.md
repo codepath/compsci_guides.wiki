@@ -81,7 +81,7 @@ class Solution:
         return s
 ```
 
-**Approach #1: Iterative**
+**Approach #2: Iterative**
 
 ```python
 class Solution:
