@@ -100,7 +100,7 @@ def merge(left, right):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Test with input [5,3,8,6,2,7,1,4] to ensure it sorts correctly to [1,2,3,4,5,6,7,8].
-- Check with an list of identical elements [1,1,1,1] to confirm correct handling.
+- Check with a list of identical elements [1,1,1,1] to confirm correct handling.
 
 ## 6: E-valuate
 

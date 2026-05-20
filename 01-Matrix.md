@@ -23,15 +23,13 @@
 
 ```markdown
 HAPPY CASE
-Input: image = [[1,1,1],[1,1,0],[1,0,1]], sr = 1, sc = 1, color = 2
-Output: [[2,2,2],[2,2,0],[2,0,1]]
+Input: mat = [[0,0,0],[0,1,0],[0,0,0]]
+Output: [[0,0,0],[0,1,0],[0,0,0]]
+Explanation: Each cell's value is the distance to the nearest 0.
 
-Input: image = [[0,0,0],[0,0,0]], sr = 0, sc = 0, color = 0
-Output: [[0,0,0],[0,0,0]]
-
-EDGE CASE
-Input: [[1,0,0],[0,1,0],[0,0,1]], sr = 0, sc = 0, color = 0
-Output: [[0,0,0],[0,1,0],[0,0,1]]
+Input: mat = [[0,0,0],[0,1,0],[1,1,1]]
+Output: [[0,0,0],[0,1,0],[1,2,1]]
+Explanation: The center-bottom cell is two edges away from the nearest 0.
 ```   
     
 ## 2: M-atch

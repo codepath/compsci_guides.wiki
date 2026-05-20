@@ -96,8 +96,9 @@ Use list comprehension to access the column, to gather elements in row by column
 ```python
 class Solution:
     def transpose(self, matrix: List[List[int]]) -> List[List[int]]:
-        # Use zip function on the unpacked matrix array, to gather the first elements together and form a group and so forth. 
-        return zip(*matrix)
+        # zip() returns an iterator of tuples, so wrap each row in list() and
+        # collect into a list to match the declared List[List[int]] return type.
+        return [list(row) for row in zip(*matrix)]
 ```
 
 **Solution 2:**
