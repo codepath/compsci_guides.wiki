@@ -75,7 +75,7 @@ For Array and Two Pointer problems, we want to consider the following approaches
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def max_area(height):
     left = 0
     right = len(height) - 1

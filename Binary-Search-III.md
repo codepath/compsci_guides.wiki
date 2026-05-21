@@ -15,7 +15,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - Q: What should the function do if the target is not found?
-  - A: If the target is not found, the function should return -1 to indicate its absence in the list.
+  - A: If the target is not found, the function should return False to indicate its absence in the list.
 
 ```
 HAPPY CASE
