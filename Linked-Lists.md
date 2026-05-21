@@ -40,17 +40,21 @@ Lists do not do well when you want to support random access, i.e., work at any a
 We also don't like to store large amounts of information in linked lists because for every value you store you pay an extra storage penalty of Node object that decorates the item you want to store. Let's summarize the complexity tradeoffs as follows:
 
 ## Time and Space Complexity
-**Best cases:**
-Accessing / Search : `O(1)`
-Inserting at head: `O(1)`
-Deleting at head: `O(1)`
+The table below is for a singly linked list of `N` nodes. The time column is the worst case, and assumes you do **not** already hold a pointer to the target node — i.e., the cost includes walking from the head to find it. Auxiliary space is the extra memory the operation itself uses beyond the list.
 
-**Worst cases:**
-Accessing / Searching : `O(N)`
-Inserting: `O(N)`
-Deleting: `O(N)`
+| Operation | Time | Auxiliary Space |
+| --- | --- | --- |
+| Access by index / search by value | `O(N)` | `O(1)` |
+| Insert at head | `O(1)` | `O(1)` |
+| Insert at tail (no tail pointer) | `O(N)` | `O(1)` |
+| Insert at arbitrary position | `O(N)` | `O(1)` |
+| Delete at head | `O(1)` | `O(1)` |
+| Delete at tail | `O(N)` | `O(1)` |
+| Delete at arbitrary position | `O(N)` | `O(1)` |
 
-**Best Case** occurs when the node is at the head of the list and **Worst Case** is when the node is at the end of the list.
+Access and search are `O(N)` because a singly linked list does not support random access — you walk from the head one node at a time. Insert and delete are constant time *only* when you already have a pointer to the predecessor node; the head is the common case where that is true. If you have to find the node first, the traversal cost dominates and the operation becomes `O(N)`.
+
+**Storage**: a list of `N` nodes uses `O(N)` total space. Each node carries at least one extra pointer in addition to the stored value, which is the per-element overhead noted in the previous section.
 
 ## Glossary
  * **Node** - a position in a list that contains the value of whatever is stored at the position as well as at least one reference to another node.
