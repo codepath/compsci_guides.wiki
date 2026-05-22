@@ -111,7 +111,7 @@ class RecentCounter {
     Queue<Integer> q;
     public RecentCounter() {
         // Create a new queue
-        q = new LinkedList();
+        q = new LinkedList<>();
     }
 
     public int ping(int t) {

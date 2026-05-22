@@ -103,7 +103,7 @@ def gcd_of_strings(str1, str2):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-Assume `N` represents the length of the shorter string.
+Assume `M` and `N` represent the lengths of `str1` and `str2` respectively.
 
-* **Time Complexity**: `O(N)` because we need to check divisibility and find the GCD of the lengths.
-* **Space Complexity**: `O(1)` because we only use a constant amount of extra space.
+* **Time Complexity**: `O(M + N)` because each `is_divisible` call builds the repeated candidate via string multiplication and compares it to the input — both linear in the input length — so the two checks together take `O(M + N)`. The Euclidean GCD on the integer lengths is `O(log(min(M, N)))`, which is dominated by the divisibility checks.
+* **Space Complexity**: `O(M + N)` because the repeated string built inside `is_divisible` has the same length as the input being checked.

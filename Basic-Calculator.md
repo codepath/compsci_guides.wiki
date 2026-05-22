@@ -4,7 +4,7 @@
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 20 mins
 * 🛠️ **Topics**: String
-* 🗒️ **Similar Questions**: [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/), [Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/
+* 🗒️ **Similar Questions**: [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/), [Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/)
     
 ## 1: U-nderstand
  
@@ -47,7 +47,7 @@ Output: 23
 
 For this string problem, we can think about the following techniques:
 
-- Sort If the given string is given in a proper order, the string can be are sorted in a specified arrangement.
+- Sort If the given string is given in a proper order, the string can be sorted in a specified arrangement.
 
 - Two pointer solutions (left and right pointer variables) A two pointer solution would be used if you are searching pairs in a sorted array.
 

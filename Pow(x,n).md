@@ -138,4 +138,4 @@ class Solution {
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
     
 * **Time Complexity**: O(logN), because we used fast modulo exponentiation that takes logarithmic time to compute the exponent over a base. We can also intuitively find the time complexity. Since we have divided the exponent until it became 0. Thus the time required is dependent on logN, where N is the exponent.
-* **Space Complexity**: O(1), since we have used a single variable to store the answer, the space complexity is constant.
+* **Space Complexity**: O(logN), because the recursion stack grows in proportion to the recursion depth. Since the exponent is halved at each recursive call, the depth—and therefore the auxiliary space—is O(logN). An iterative implementation can bring this down to O(1).
