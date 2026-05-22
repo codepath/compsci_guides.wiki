@@ -67,7 +67,7 @@ For problems involving powers, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def is_power_of_four(n):
     if n <= 0:
         return False

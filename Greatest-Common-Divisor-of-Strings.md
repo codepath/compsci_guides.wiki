@@ -66,7 +66,7 @@ For String problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def gcd_of_strings(str1, str2):
     def is_divisible(s, t):
         if len(s) % len(t) != 0:

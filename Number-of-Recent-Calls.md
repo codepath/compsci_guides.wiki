@@ -38,8 +38,8 @@ recentCounter.ping(3001);  // requests = [1, 100, 3001], range is [1,3001], retu
 recentCounter.ping(3002);  // requests = [1, 100, 3001, 3002], range is [2,3002], return 3
 
 Input
-["RecentCounter", "ping", "ping", "ping", "ping"]
-[[], [1], [100], [300], [400],[4000]]
+["RecentCounter", "ping", "ping", "ping", "ping", "ping"]
+[[], [1], [100], [300], [400], [4000]]
 Output
 [null, 1, 2, 3, 4, 1]
 

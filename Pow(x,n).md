@@ -17,7 +17,7 @@
 
 Be sure that you clarify the input and output parameters of the problem:
 
-- How do we stimulate the operation of evaluating exponents?
+- How do we simulate the operation of evaluating exponents?
     * An exponent can easily be evaluated by multiplying the base exponent number of times. So, we can easily simulate this using a loop.
 - What if either exponent is equal to the maximum value of integer or minimum value of integer?
     * When we have exponent as the minimum value of integer, the answer can be either 1 or 0. If the base is 1 or -1, having exponent as integer’s minimum value, will have answer as 1 otherwise 0. Similarly we can have only 1 with exponent as maximum value of integer, because of the constraint on the output is below 10000.
@@ -36,7 +36,7 @@ Output: 9.26100
 EDGE CASE 
 Input: x = 2.00000, n = -2
 Output: 0.25000
-Explanation: 2-2 = 1/22 = 1/4 = 0.25
+Explanation: 2^-2 = 1/2^2 = 1/4 = 0.25
 ```   
     
 ## 2: M-atch
