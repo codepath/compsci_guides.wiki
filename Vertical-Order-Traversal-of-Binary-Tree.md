@@ -120,7 +120,7 @@ def vertical_order(root):
     return result
 ```
 
-## 5: R-e-view
+## 5: R-eview
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 

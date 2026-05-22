@@ -112,7 +112,7 @@ class Solution {
         root.right = prevRoot;
         root.left = null;
 
-        prevRoot = root
+        prevRoot = root;
     }
 }
 ```

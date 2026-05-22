@@ -30,7 +30,7 @@ HAPPY CASE
   3  2 4  5
 
 Input: root
-Output: 50
+Output: 100
 Explanation: The evaluation proceeds as follows:
 - Evaluate left subtree [+ 3 2] -> 3 + 2 = 5
 - Evaluate right subtree [* 4 5] -> 4 * 5 = 20
