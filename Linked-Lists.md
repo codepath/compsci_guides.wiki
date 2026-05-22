@@ -40,17 +40,18 @@ Lists do not do well when you want to support random access, i.e., work at any a
 We also don't like to store large amounts of information in linked lists because for every value you store you pay an extra storage penalty of Node object that decorates the item you want to store. Let's summarize the complexity tradeoffs as follows:
 
 ## Time and Space Complexity
-**Best cases:**
-Accessing / Search : `O(1)`
-Inserting at head: `O(1)`
-Deleting at head: `O(1)`
+For a singly linked list with `N` nodes:
 
-**Worst cases:**
-Accessing / Searching : `O(N)`
-Inserting: `O(N)`
-Deleting: `O(N)`
+| Operation | Time | Auxiliary space |
+| --- | --- | --- |
+| Access by index | `O(N)` | `O(1)` |
+| Search by value | `O(N)` | `O(1)` |
+| Insert / delete at head | `O(1)` | `O(1)` |
+| Insert / delete elsewhere (tail or arbitrary position) | `O(N)` | `O(1)` |
 
-**Best Case** occurs when the node is at the head of the list and **Worst Case** is when the node is at the end of the list.
+Access and search are linear because each node must be reached by walking from the head — there is no random access by index the way an array has. Insertion and deletion at the head are constant-time pointer updates; anywhere else they require first traversing to the target node, so the cost is dominated by the walk.
+
+The list itself takes `O(N)` space to hold `N` nodes. As noted above, each node also carries pointer overhead on top of its value, which can dominate the total size when the stored values are small.
 
 ## Glossary
  * **Node** - a position in a list that contains the value of whatever is stored at the position as well as at least one reference to another node.
