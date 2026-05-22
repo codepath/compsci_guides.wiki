@@ -167,4 +167,4 @@ class Solution {
 Assume `N` represents the number of nodes in the linked list 1. `M` represents the number of nodes in the linked list 2. 
 
 * **Time Complexity**: `O(N + M)` because we  need to traverse all numbers in both linked list
-* **Space Complexity**: `O(N or M)` because the maximum number of digits we need to store is the number of digits in the longer list plus one more digit. I.E. 999 + 999 = 8991 or 1 + 99 = 001
+* **Space Complexity**: `O(N or M)` because the maximum number of digits we need to store is the number of digits in the longer list plus one more digit. I.E. 999 + 999 = 1998 or 1 + 99 = 100
