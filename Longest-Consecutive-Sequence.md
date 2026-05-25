@@ -163,7 +163,7 @@ Assume `N` represents the number of items in the array.
 
 **Approach #1 (Sort and find subsequence length):**
 * **Time Complexity**: `O(N log N)` because the sort dominates; the subsequent linear pass is `O(N)`.
-* **Space Complexity**: `O(1)` extra space if we sort in place (Python's built-in `sort` uses `O(N)` auxiliary memory in the worst case, but the algorithmic concept is in-place sorting).
+* **Space Complexity**: For the Python implementation shown, `O(N)` — `nums.sort()` uses Timsort, which needs up to `O(N)` auxiliary memory in the worst case. An algorithmically in-place sort (e.g., heap sort) would bring the extra space down to `O(1)`.
 
 **Approach #2 (Hash set):**
 * **Time Complexity**: `O(N)`. At first glance, the while loop inside the for loop may seem like the time complexity is `O(N * N)`. However, the while loop is only entered when `num - 1` is not in the set (i.e., `num` is the first of a subsequence), so across the entire run the while loop body executes at most `N` times in total. So the runtime is `O(N + N) = O(N)`.
