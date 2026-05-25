@@ -82,7 +82,7 @@ For Array problems, we want to consider the following approaches:
 ```
 **⚠️ Common Mistakes**
 
-* If there is a runtime constraint of O(n), the second solution. If there is a memory constraint O(1), the first solution.
+* If there is a runtime constraint of O(N), use the second solution. If there is a memory constraint of O(1), use the first solution.
 
 ## 4: I-mplement
 
@@ -161,5 +161,10 @@ class Solution:
 
 Assume `N` represents the number of items in the array.
 
-* **Time Complexity**: `O(N)` because at the first glance, the while loop inside the for loop may seem like the time complexity is O(n * n). However, the while loop is only reached when the currentNum is the first of a subsequence, the while loop can only run for n iterations throughout the entire runtime of the function. So the runtime is actually O(n+n) = O(n).
-* **Space Complexity**: `O(N)` because we store the numbers in a hashset. 
+**Approach #1 (Sort and find subsequence length):**
+* **Time Complexity**: `O(N log N)` because the sort dominates; the subsequent linear pass is `O(N)`.
+* **Space Complexity**: `O(1)` extra space if we sort in place (Python's built-in `sort` uses `O(N)` auxiliary memory in the worst case, but the algorithmic concept is in-place sorting).
+
+**Approach #2 (Hash set):**
+* **Time Complexity**: `O(N)`. At first glance, the while loop inside the for loop may seem like the time complexity is `O(N * N)`. However, the while loop is only entered when `num - 1` is not in the set (i.e., `num` is the first of a subsequence), so across the entire run the while loop body executes at most `N` times in total. So the runtime is `O(N + N) = O(N)`.
+* **Space Complexity**: `O(N)` because we store the numbers in a hash set.

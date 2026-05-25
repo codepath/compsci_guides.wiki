@@ -20,7 +20,7 @@
 Be sure that you clarify the input and output parameters of the problem:
 
 - Is a recursive solution acceptable here?
-  - The problem statement clearly mentions that we are not to use any additional space for our solution. So no, a recursive solution is not acceptable here because of the space utilized by the recursion stack. 
+  - Yes, a recursive solution is acceptable for the main problem. The problem does include a follow-up asking whether you can solve it in **O(1) extra memory space**, which would rule out recursion because the recursion stack uses **O(N/k)** space. The Python solution below uses recursion for clarity; the Java solution below is iterative and meets the O(1) follow-up.
 - What if there are < k nodes left in the linked list?
   - The problem statement mentions that if there are < k nodes left in the linked list, then we don't have to reverse them
 
