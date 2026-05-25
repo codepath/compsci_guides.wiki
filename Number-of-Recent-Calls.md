@@ -37,11 +37,20 @@ recentCounter.ping(100);   // requests = [1, 100], range is [-2900,100], return 
 recentCounter.ping(3001);  // requests = [1, 100, 3001], range is [1,3001], return 3
 recentCounter.ping(3002);  // requests = [1, 100, 3001, 3002], range is [2,3002], return 3
 
+HAPPY CASE 2
 Input
-["RecentCounter", "ping", "ping", "ping", "ping"]
-[[], [1], [100], [300], [400],[4000]]
+["RecentCounter", "ping", "ping", "ping", "ping", "ping"]
+[[], [1], [100], [300], [400], [4000]]
 Output
 [null, 1, 2, 3, 4, 1]
+
+Explanation
+RecentCounter recentCounter = new RecentCounter();
+recentCounter.ping(1);     // requests = [1], range is [-2999,1], return 1
+recentCounter.ping(100);   // requests = [1, 100], range is [-2900,100], return 2
+recentCounter.ping(300);   // requests = [1, 100, 300], range is [-2700,300], return 3
+recentCounter.ping(400);   // requests = [1, 100, 300, 400], range is [-2600,400], return 4
+recentCounter.ping(4000);  // requests = [4000] (others fell outside [1000,4000]), return 1
 
 EDGE CASE
 Input
@@ -111,7 +120,7 @@ class RecentCounter {
     Queue<Integer> q;
     public RecentCounter() {
         // Create a new queue
-        q = new LinkedList();
+        q = new LinkedList<>();
     }
 
     public int ping(int t) {

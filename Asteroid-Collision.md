@@ -47,7 +47,7 @@ Explanation: The 2 and -5 collide resulting in -5. The 10 and -5 collide resulti
 
 For this string problem, we can think about the following techniques:
 
-- Sort If the given string is given in a proper order, the string can be are sorted in a specified arrangement.
+- Sort If the given string is given in a proper order, the string can be sorted in a specified arrangement.
 
 - Two pointer solutions (left and right pointer variables) A two pointer solution would be used if you are searching pairs in a sorted array.
 

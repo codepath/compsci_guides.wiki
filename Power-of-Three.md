@@ -17,7 +17,7 @@
 
 Be sure that you clarify the input and output parameters of the problem:
 
-- How do we stimulate the operation of evaluating exponents?
+- How do we simulate the operation of evaluating exponents?
     * An exponent can easily be evaluated by multiplying the base exponent number of times. So, we can easily simulate this using a loop.
 - What time and space complexity are we attempting to achieve?
     * `N` being the number, `O(logN)` time and `O(1)` space.
@@ -32,7 +32,7 @@ Explanation: 27 = 3^3
 
 Input: n = -1
 Output: false
-Explanation: There is no x where 3x = (-1).
+Explanation: There is no x where 3^x = (-1).
 
 EDGE CASE 
 Input: n = 0
@@ -41,7 +41,7 @@ Explanation: There is no x where 3^x = 0.
 
 Input: n = 1
 Output: true
-Explanation: 2^0 = 1
+Explanation: 3^0 = 1
 ```   
     
 ## 2: M-atch

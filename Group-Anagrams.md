@@ -43,7 +43,7 @@ Output: []
 
 For this string problem, we can think about the following techniques:
 
-- Sort If the given string is given in a proper order, the string can be are sorted in a specified arrangement. We can use the sort technique to validate if two words are composed of the same characters set.
+- Sort If the given string is given in a proper order, the string can be sorted in a specified arrangement. We can use the sort technique to validate if two words are composed of the same characters set.
 
 - Two pointer solutions (left and right pointer variables) A two pointer solution would be used if you are searching pairs in a sorted array.
 

@@ -66,7 +66,7 @@ For String problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def gcd_of_strings(str1, str2):
     def is_divisible(s, t):
         if len(s) % len(t) != 0:
@@ -103,7 +103,7 @@ def gcd_of_strings(str1, str2):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-Assume `N` represents the length of the shorter string.
+Assume `M` and `N` represent the lengths of `str1` and `str2` respectively.
 
-* **Time Complexity**: `O(N)` because we need to check divisibility and find the GCD of the lengths.
-* **Space Complexity**: `O(1)` because we only use a constant amount of extra space.
+* **Time Complexity**: `O(M + N)` because each `is_divisible` call builds the repeated candidate via string multiplication and compares it to the input — both linear in the input length — so the two checks together take `O(M + N)`. The Euclidean GCD on the integer lengths is `O(log(min(M, N)))`, which is dominated by the divisibility checks.
+* **Space Complexity**: `O(max(M, N))` because the two `is_divisible` calls run sequentially and only one repeated string exists at a time; the larger of the two has length equal to the longer input string.

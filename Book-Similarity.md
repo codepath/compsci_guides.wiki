@@ -32,7 +32,7 @@ Input:
 Output: 
     - 2
 Explanation: 
-    - 0 and 1 are similar, 3 and 4 are similar, so [0, 1] and and [3, 4] are the similar components.
+    - 0 and 1 are similar, 3 and 4 are similar, so [0, 1] and [3, 4] are the similar components.
 ```
     
 ## 2: M-atch

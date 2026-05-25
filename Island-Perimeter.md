@@ -15,7 +15,7 @@
 > - Have fully understood the problem and have no clarifying questions.
 > - Have you verified any Time/Space Constraints for this problem?
 
-- Can the input grid be blank??
+- Can the input grid be blank?
     - Let’s assume the grid is not blank. We don’t need to consider empty inputs.
 - Could there be more than one island?
     - Let's assume there is only one island.
@@ -52,9 +52,9 @@ Output: 4
 For 2D-Array, common solution patterns include:
 
 - Perform a BFS/DFS Search through the 2D Array
-    - A search through the 2D Array (either BFS or DFS) can help us determine the parameter of the island. Which of these two traversals will better help us count the parameter of each piece of land?
+    - A search through the 2D Array (either BFS or DFS) can help us determine the perimeter of the island. Which of these two traversals will better help us count the perimeter of each piece of land?
 - Hash the 2D Array in some way to help with the Strings
-    - Hashing would not directly help us find the parameter of the island. However, we could hash where we have counted the parameter for land. 
+    - Hashing would not directly help us find the perimeter of the island. However, we could hash where we have counted the perimeter for land. 
 - Create/Utilize a Trie
     - A Trie would not help us much in this problem since we are not trying to determine anything about a sequence of characters.
 
@@ -62,12 +62,12 @@ For 2D-Array, common solution patterns include:
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Perform a DFS on the island in the grid and recursively we can count every piece of land's perimeter. If it is either a boarder or water return 1. If land was accounted for return 0. If it's unaccounted land, then recursively return perimeter of it's neighbors. 
+**General Idea:** Perform a DFS on the island in the grid and recursively we can count every piece of land's perimeter. If it is either a border or water return 1. If land was accounted for return 0. If it's unaccounted land, then recursively return perimeter of its neighbors. 
 
 ```markdown
 main function:
 1) Iterate over the grid
-2) If a '1' is seen then "explore" the island from this '1' using dfs and return parameter
+2) If a '1' is seen then "explore" the island from this '1' using dfs and return perimeter
 
 dfs function:
 1) Basecase 1: for out of bound items, return 1, because the boundary of the square suggest perimeter

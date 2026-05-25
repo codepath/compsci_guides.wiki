@@ -17,7 +17,7 @@
 
 Be sure that you clarify the input and output parameters of the problem:
 
-- How do we stimulate the operation of evaluating exponents?
+- How do we simulate the operation of evaluating exponents?
     * An exponent can easily be evaluated by multiplying the base exponent number of times. So, we can easily simulate this using a loop.
 
 

@@ -114,11 +114,10 @@ class Solution:
         # Shift head node and E until they meet and return
         e = slow
         h = head
-        while e.next:
-            if e == h:
-                return e
+        while e != h:
             e = e.next
             h = h.next
+        return e
 ```
 ```java
 public class Solution {

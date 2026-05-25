@@ -12,7 +12,7 @@ This greedy approach can also be applied to a handful of common problems. When a
 - Efficiency: Greedy algorithms usually don't involve having to store a lot of data or going through multiple passes of the input. 
 
 ### Disadvantages:
-- Hard to design: The hard part often lies in trying picture the problem in a way that would allow you to solve it greedily.
+- Hard to design: The hard part often lies in trying to picture the problem in a way that would allow you to solve it greedily.
 - Proving correctness: Proving that the greedy approach will be correct in all cases can also be a challenge. Greedy algorithms don't work for some problems. 
 
 ### Common problems that can be solved with the greedy approach
