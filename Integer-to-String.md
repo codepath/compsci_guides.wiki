@@ -78,26 +78,26 @@ Output: "0"
 
 ```python
 class Solution:
-    def int_to_string(num: int) -> str:
-    if num == 0:
-        return "0"
-    
-    # Set a negative flag if input value is negative
-    negative_flag = num < 0
-    num = abs(num)
-    
-    # Create an array
-    arr = []
-    
-    # Iterate through the integer backwards through divide by 10 and modulus method
-    while num != 0:
-        # Append element to array
-        arr.append(chr(num % 10 + ord('0')))
-        num = num // 10
-        
-    # Reverse the array and join the elements into a string
-    arr.reverse()
-    return "-" + ".join(arr) if negative_flag else ".join(arr) 
+    def int_to_string(self, num: int) -> str:
+        if num == 0:
+            return "0"
+
+        # Set a negative flag if input value is negative
+        negative_flag = num < 0
+        num = abs(num)
+
+        # Create an array
+        arr = []
+
+        # Iterate through the integer backwards through divide by 10 and modulus method
+        while num != 0:
+            # Append element to array
+            arr.append(chr(num % 10 + ord('0')))
+            num = num // 10
+
+        # Reverse the array and join the elements into a string
+        arr.reverse()
+        return "-" + "".join(arr) if negative_flag else "".join(arr)
 ```
     
 ## 5: R-eview

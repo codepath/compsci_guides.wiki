@@ -100,7 +100,7 @@ def print_leaf_nodes(self, root: TreeNode) -> None:
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-Assume `N` represents the number of nodes in the in the binary tree. `H` represents the height of the binary tree
+Assume `N` represents the number of nodes in the binary tree. `H` represents the height of the binary tree
 
 * **Time Complexity**: `O(N)` because we will need to access each node in the binary tree.
-* **Space Complexity**: `O(H)` because we only need space to hold the recursive stack, which is dependent on the height of the binary tree. 
+* **Space Complexity**: `O(H)` because we only need space to hold the recursive stack, which is dependent on the height of the binary tree.

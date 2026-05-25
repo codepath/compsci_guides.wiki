@@ -67,7 +67,7 @@ For Array problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def max_profit(prices):
     # Initialize variables
     min_price = float('inf')

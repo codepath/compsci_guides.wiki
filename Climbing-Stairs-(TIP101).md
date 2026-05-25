@@ -73,7 +73,7 @@ For Dynamic Programming problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def climb_stairs(n):
     if n == 0:
         return 1

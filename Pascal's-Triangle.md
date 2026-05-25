@@ -18,8 +18,8 @@ Be sure that you clarify the input and output parameters of the problem:
 
 - At most, how many rows of the pascal triangle do we generate?
     - 30
-- What are the minimum row?
-    - 1 row, there is no need to account for edges case of zero row.
+- What is the minimum number of rows?
+    - 1 row, there is no need to account for the edge case of zero rows.
 - What is the time and space complexity for this problem?
     - `O(n^2)` time and `O(n^2)` space will do. 
 
@@ -66,12 +66,12 @@ Output: [[1]]
     b. For each item in row, set it to be itself plus the next number.
     c. Remove the last zero, because we only need one new number
     d. Append the new row to results.
-7. Return the results
+3. Return the results
 ```
 
 ⚠️ **Common Mistakes**
 
-* This problem may looks quite simple at the first glance, however we are using the fundamentals of dynamic programming to record past results to be reused in future calculation.
+* This problem may look quite simple at the first glance, however we are using the fundamentals of dynamic programming to record past results to be reused in future calculation.
 
 ## 4: I-mplement
 
