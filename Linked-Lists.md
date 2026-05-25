@@ -40,17 +40,17 @@ Lists do not do well when you want to support random access, i.e., work at any a
 We also don't like to store large amounts of information in linked lists because for every value you store you pay an extra storage penalty of Node object that decorates the item you want to store. Let's summarize the complexity tradeoffs as follows:
 
 ## Time and Space Complexity
-**Best cases:**
-Accessing / Search : `O(1)`
-Inserting at head: `O(1)`
-Deleting at head: `O(1)`
 
-**Worst cases:**
-Accessing / Searching : `O(N)`
-Inserting: `O(N)`
-Deleting: `O(N)`
+| Operation | Best case | Worst case |
+|---|---|---|
+| Access (by index) | `O(1)` | `O(N)` |
+| Search (by value) | `O(1)` | `O(N)` |
+| Insert | `O(1)` | `O(N)` |
+| Delete | `O(1)` | `O(N)` |
 
-**Best Case** occurs when the node is at the head of the list and **Worst Case** is when the node is at the end of the list.
+**Best case** corresponds to operating on the head of the list — `O(1)` access reads the head pointer directly, and `O(1)` search only applies when the value you are looking for happens to be at the head (the very first comparison hits). **Worst case** is reaching the tail; for search, this also covers the case where the value is absent and the entire list is scanned.
+
+**Space:** `O(N)` for a list of `N` nodes — each node stores its value plus at least one `next` pointer, so memory grows linearly with the number of elements. This is the storage penalty noted in the previous section. Each individual operation needs only `O(1)` auxiliary space (a few temporary pointers, regardless of list size).
 
 ## Glossary
  * **Node** - a position in a list that contains the value of whatever is stored at the position as well as at least one reference to another node.
