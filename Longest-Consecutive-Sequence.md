@@ -82,7 +82,7 @@ For Array problems, we want to consider the following approaches:
 ```
 **⚠️ Common Mistakes**
 
-* If there is a runtime constraint of O(N), use the second solution. If there is a memory constraint of O(1), use the first solution.
+* If there is a runtime constraint of `O(N)`, use the second (hash set) solution. The first (sort-based) solution can reach `O(1)` extra space only with an algorithmically in-place sort — the Python `nums.sort()` shown here is Timsort, which can use up to `O(N)` auxiliary memory, so pick a language or sort implementation that sorts in place if a hard `O(1)` extra-memory constraint applies.
 
 ## 4: I-mplement
 

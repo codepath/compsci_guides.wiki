@@ -126,4 +126,4 @@ def min_depth(root):
 
 ### Space Complexity:
 - **O(N)**, where N is the number of nodes in the tree.
-- BFS space is `O(W)` where `W` is the maximum width of the tree. The worst case is a fully balanced tree, whose bottom level holds up to `N/2` nodes — so the queue can hold up to `O(N)` nodes at once. (For a fully skewed/unbalanced tree, each level has only one node, so BFS would only use `O(1)` space.)
+  - This bound comes from the BFS queue, whose size is `O(W)` (the maximum width of the tree). The worst case is a fully balanced tree, whose bottom level holds up to `N/2` nodes — so the queue can hold up to `O(N)` nodes at once. (For a fully skewed/unbalanced tree, each level has only one node, so BFS would only use `O(1)` space.)

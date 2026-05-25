@@ -43,12 +43,14 @@ We also don't like to store large amounts of information in linked lists because
 
 | Operation | Best case | Worst case |
 |---|---|---|
-| Access (by index) | `O(1)` | `O(N)` |
-| Search (by value) | `O(1)` | `O(N)` |
-| Insert | `O(1)` | `O(N)` |
-| Delete | `O(1)` | `O(N)` |
+| Access by index | `O(1)` (head) | `O(N)` (tail) |
+| Search by value | `O(1)` (value at head) | `O(N)` (value at tail or absent) |
+| Insert at a known position | `O(1)` | `O(N)` |
+| Delete at a known position | `O(1)` | `O(N)` |
 
 **Best case** corresponds to operating on the head of the list — `O(1)` access reads the head pointer directly, and `O(1)` search only applies when the value you are looking for happens to be at the head (the very first comparison hits). **Worst case** is reaching the tail; for search, this also covers the case where the value is absent and the entire list is scanned.
+
+For insert/delete, the **best-case `O(1)`** applies when the position is already known — for example, when inserting/deleting at the head, or when you already hold a pointer to the target node (and, for a singly-linked list, the node before it). If you must first locate the position by traversing from the head, the total cost is `O(N)`.
 
 **Space:** `O(N)` for a list of `N` nodes — each node stores its value plus at least one `next` pointer, so memory grows linearly with the number of elements. This is the storage penalty noted in the previous section. Each individual operation needs only `O(1)` auxiliary space (a few temporary pointers, regardless of list size).
 
