@@ -7,7 +7,7 @@
 * ⏰ **Time to complete**: 10 mins
 * 🛠️ **Topics**: Binary Trees, Depth First Search, Breadth First Search
 * 🗒️ **Similar Questions**: [Leaf-Similar Trees](https://leetcode.com/problems/leaf-similar-trees/), [Symmetric Tree
-](https://leetcode.com/problems/symmetric-tree/), [Same Trees](https://leetcode.com/problems/minimum-depth-of-binary-tree/) 
+](https://leetcode.com/problems/symmetric-tree/), [Same Tree](https://leetcode.com/problems/same-tree/) 
     
 ## 1: U-nderstand
  

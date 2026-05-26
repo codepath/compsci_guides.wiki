@@ -85,9 +85,9 @@ For Array problems, we want to consider the following approaches:
 ```python
 class Solution:
     def merge(self, nums1: List[int], m: int, nums2: List[int], n: int) -> None:
-        "
+        """
         Do not return anything, modify nums1 in-place instead.
-        "
+        """
         # Initialize three pointers
             # a.point at last number in nums1
             # b.point at the last number of nums2

@@ -3,7 +3,7 @@
 * 🔗 **Leetcode Link:** [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/)
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 25 mins
-* 🛠️ **Topics**: Array, 2D-Array, DFS
+* 🛠️ **Topics**: Array, Matrix, Simulation
 * 🗒️ **Similar Questions**: [Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/), [Spiral Matrix III](https://leetcode.com/problems/spiral-matrix-iii/), [Spiral Matrix IV](https://leetcode.com/problems/spiral-matrix-iv/)
     
 ## 1: U-nderstand

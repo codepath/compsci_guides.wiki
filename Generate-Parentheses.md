@@ -16,8 +16,8 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - If solved recursively, what is the time complexity?
-  - The time complexity is O(2^n). For every index there can be two options { or }. So it can be said that the upper bound of time complexity is O(2^n) or it has exponential time complexity
-0 How do we apply the divide and conquer principle to this problem?
+  - The time complexity is O(2^n). For every index there can be two options ( or ). So it can be said that the upper bound of time complexity is O(2^n) or it has exponential time complexity
+- How do we apply the divide and conquer principle to this problem?
   - The combinations can be obtained by dividing the string into two parts, the left part would be embraced by a pair of parenthesis, and then appended with the right without parenthesis, we get a combination.
 
 Run through a set of example cases:
@@ -32,7 +32,7 @@ Output: ["()"]
 
 EDGE CASE 
 Input: n = 0
-Output:  ["]
+Output: []
 ```   
     
 ## 2: M-atch
