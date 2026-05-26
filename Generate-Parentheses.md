@@ -16,7 +16,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - If solved recursively, what is the time complexity?
-  - For input `n` (the number of pairs), the generated strings have length `2n`. For every one of those `2n` positions there can be two options (`(` or `)`), so the naive upper bound is O(2^(2n)) = O(4^n). The number of *valid* sequences is the n-th [Catalan number](https://en.wikipedia.org/wiki/Catalan_number) C_n, which grows asymptotically as O(4^n / n^(3/2)). Writing each length-`2n` string costs O(n), so the total time to enumerate all valid sequences is O(C_n · n) = O(4^n / sqrt(n)).
+  - For input `n` (the number of pairs), the generated strings have length `2n`. A naive brute-force that enumerates *every* length-`2n` string over `(` and `)` and writes each one out runs in O(2^(2n) · n) = O(4^n · n) time (2^(2n) candidate strings, O(n) to build each). The number of *valid* sequences is the n-th [Catalan number](https://en.wikipedia.org/wiki/Catalan_number) C_n, which grows asymptotically as O(4^n / n^(3/2)). Since the backtracking solution only constructs the valid sequences (each costing O(n) to write), the total enumeration time is O(C_n · n) = O(4^n / sqrt(n)).
 - How do we apply the divide and conquer principle to this problem?
   - The combinations can be obtained by dividing the string into two parts, the left part would be embraced by a pair of parenthesis, and then appended with the right without parenthesis, we get a combination.
 
