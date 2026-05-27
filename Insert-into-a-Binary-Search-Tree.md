@@ -64,7 +64,7 @@ If you are dealing with Binary Trees some common techniques you can employ to he
 1) Base Case: Check if the tree is empty. If it is, return a new TreeNode with node value of val
 2) Recursively traverse the tree in pre-order fashion
     a) Compare the input value with the node values
-        i) If input value > node.val: traverse the left subtree
+        i) If input value < node.val: traverse the left subtree
         ii) Else traverse the right subtree
 3) Return the root of the tree
 ```

@@ -104,6 +104,8 @@ def inorder_traversal(root, nodes):
         inorder_traversal(root.right, nodes)
 
 def increasing_bst(root):
+    if root is None:
+        return None
     nodes = []
     inorder_traversal(root, nodes)
     

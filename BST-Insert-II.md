@@ -33,7 +33,7 @@ Explanation: As 20 is a duplicate, it's added to the right subtree of the existi
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
 
-This problem is a typical binary search tree insertion, which is fundamental for operations in a sorted data structure. Handling duplicates by placing them consistently in the left subtree ensures order and retrievability.
+This problem is a typical binary search tree insertion, which is fundamental for operations in a sorted data structure. Handling duplicates by placing them consistently in the right subtree ensures order and retrievability.
 
 ## 3: P-lan
 
