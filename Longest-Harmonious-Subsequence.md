@@ -25,8 +25,8 @@
 ```markdown
 HAPPY CASE
 Input: notes = "GadaAg"
-Output: "aAa"
-Explanation: The longest harmonious subsequence is "aAa" because both 'A' and 'a' appear.
+Output: "aA"
+Explanation: The longest contiguous segment in which every note has its case-swapped counterpart is "aA" (positions 3 and 4). The surrounding notes 'G', 'd', and 'g' each lack a partner within any longer span containing them, so the algorithm trims them away.
 
 Input: notes = "Bb"
 Output: "Bb"
@@ -123,7 +123,12 @@ def longest_harmonious_subsequence(notes):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 * Trace through your code with the input `notes = "GadaAg"`:
-  * The divide-and-conquer approach should correctly identify "aAa" as the longest harmonious subsequence.
+  * `is_harmonious("GadaAg")` returns `False` because `'d'.swapcase() == 'D'` is not in the set of unique notes.
+  * The loop walks the string; `'G'` and `'a'` each have their case-swapped counterparts (`'g'` and `'A'`) present, so the iteration continues past them.
+  * At index 2 (`'d'`), the case-swapped version `'D'` is missing, so the function recurses on `"Ga"` (left) and `"aAg"` (right).
+  * `"Ga"` returns `""` because `'G'` is split out and only single-character pieces remain.
+  * `"aAg"` recurses again at the trailing `'g'` and returns the harmonious segment `"aA"`.
+  * The longer of `""` and `"aA"` is `"aA"`, which is the final result.
 
 ## 6: E-valuate
 

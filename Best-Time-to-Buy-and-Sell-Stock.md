@@ -82,7 +82,7 @@ Output: 0
 
 ⚠️ **Common Mistakes**
 
-* This problem may looks quite simple at the first glance, however we are using the fundamentals of dynamic programming to record past results to be reused in future calculation. We were able to bring down the cost from O(n^2) to O(n), by avoiding a seek for lowest possible buy price for each sell price. 
+* This problem may look quite simple at first glance, but we are using the fundamentals of dynamic programming to record past results to be reused in future calculations. We were able to bring down the cost from O(n^2) to O(n), by avoiding a seek for the lowest possible buy price for each sell price.
 
 ## 4: I-mplement
 

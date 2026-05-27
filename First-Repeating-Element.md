@@ -49,7 +49,7 @@ def find_min_index_of_repeating(nums):
 def find_min_index_of_repeating(nums):
     # Dictionary to store the first occurrence index of elements
     first_occurrence = {}
-    min_index = None  # Initialize min_index to infinity
+    min_index = None  # Initialize min_index to None
     
     # Traverse the list from right to left to ensure the minimum index of the first repeating element is found
     for i in range(len(nums)-1, -1, -1):
