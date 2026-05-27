@@ -21,12 +21,14 @@
   * Return an empty string since a single note cannot form a harmonious subsequence.
 * Can there be multiple valid harmonious subsequences with the same length?
   * Yes, in that case, return the one that appears first.
+* Does the returned harmonious subsequence have to be contiguous in `notes`?
+  * Yes — the result must be a contiguous slice of `notes`. (The problem is a renaming of the classic "longest nice substring" task, where every letter that appears in the slice must appear in both its uppercase and lowercase forms.)
 
 ```markdown
 HAPPY CASE
-Input: notes = "GadaAg"
-Output: "aA"
-Explanation: The longest contiguous segment in which every note has its case-swapped counterpart is "aA" (positions 3 and 4). The surrounding notes 'G', 'd', and 'g' each lack a partner within any longer span containing them, so the algorithm trims them away.
+Input: notes = "YazaAay"
+Output: "aAa"
+Explanation: The longest contiguous harmonious substring is "aAa" (positions 3-5). Only 'a'/'A' appear in it, and both cases are present. The surrounding 'Y', 'z', and 'y' all lack their case-swapped counterparts inside any substring that contains them.
 
 Input: notes = "Bb"
 Output: "Bb"
@@ -122,13 +124,11 @@ def longest_harmonious_subsequence(notes):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-* Trace through your code with the input `notes = "GadaAg"`:
-  * `is_harmonious("GadaAg")` returns `False` because `'d'.swapcase() == 'D'` is not in the set of unique notes.
-  * The loop walks the string; `'G'` and `'a'` each have their case-swapped counterparts (`'g'` and `'A'`) present, so the iteration continues past them.
-  * At index 2 (`'d'`), the case-swapped version `'D'` is missing, so the function recurses on `"Ga"` (left) and `"aAg"` (right).
-  * `"Ga"` returns `""` because `'G'` is split out and only single-character pieces remain.
-  * `"aAg"` recurses again at the trailing `'g'` and returns the harmonious segment `"aA"`.
-  * The longer of `""` and `"aA"` is `"aA"`, which is the final result.
+* Trace through your code with the input `notes = "YazaAay"`:
+  * `is_harmonious("YazaAay")` returns `False` because `'z'` has no `'Z'` counterpart.
+  * The loop finds `'z'` at index 2 and recurses on `"Ya"` (which yields `""`, since `'Y'` has no `'y'` in that slice) and `"aAay"`.
+  * Inside `"aAay"`, `'y'` at index 3 forces another split: the left half `"aAa"` is harmonious and is returned; the right half is empty.
+  * The divide-and-conquer approach therefore returns `"aAa"` as the longest harmonious substring.
 
 ## 6: E-valuate
 

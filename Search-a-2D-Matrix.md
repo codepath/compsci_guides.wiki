@@ -3,7 +3,7 @@
 * 🔗 **Leetcode Link:** [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) 
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 20 mins
-* 🛠️ **Topics**: Array, 2D-Array, DFS, BFS
+* 🛠️ **Topics**: Array, 2D-Array, Binary Search
 * 🗒️ **Similar Questions**: [Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/), [Split Message Based on Limit](https://leetcode.com/problems/split-message-based-on-limit/)
     
 ## 1: U-nderstand
