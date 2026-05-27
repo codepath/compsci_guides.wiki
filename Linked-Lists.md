@@ -40,18 +40,19 @@ Lists do not do well when you want to support random access, i.e., work at any a
 We also don't like to store large amounts of information in linked lists because for every value you store you pay an extra storage penalty of Node object that decorates the item you want to store. Let's summarize the complexity tradeoffs as follows:
 
 ## Time and Space Complexity
-For a singly linked list with `N` nodes:
 
-| Operation | Time | Auxiliary space |
-| --- | --- | --- |
-| Access by index | `O(N)` | `O(1)` |
-| Search by value | `O(N)` | `O(1)` |
-| Insert / delete at head | `O(1)` | `O(1)` |
-| Insert / delete elsewhere (tail or arbitrary position) | `O(N)` | `O(1)` |
+| Operation | Best case | Worst case |
+|---|---|---|
+| Access by index | `O(1)` (head) | `O(N)` (tail) |
+| Search by value | `O(1)` (value at head) | `O(N)` (value at tail or absent) |
+| Insert at a known position | `O(1)` | `O(N)` |
+| Delete at a known position | `O(1)` | `O(N)` |
 
-Access and search are linear because each node must be reached by walking from the head — there is no random access by index the way an array has. Insertion and deletion at the head are constant-time pointer updates; anywhere else they require first traversing to the target node, so the cost is dominated by the walk.
+**Best case** corresponds to operating on the head of the list — `O(1)` access reads the head pointer directly, and `O(1)` search only applies when the value you are looking for happens to be at the head (the very first comparison hits). **Worst case** is reaching the tail; for search, this also covers the case where the value is absent and the entire list is scanned.
 
-The list itself takes `O(N)` space to hold `N` nodes. As noted above, each node also carries pointer overhead on top of its value, which can dominate the total size when the stored values are small.
+For insert/delete, the **best-case `O(1)`** applies when the position is already known — for example, when inserting/deleting at the head, or when you already hold a pointer to the target node (and, for a singly-linked list, the node before it). If you must first locate the position by traversing from the head, the total cost is `O(N)`.
+
+**Space:** `O(N)` for a list of `N` nodes — each node stores its value plus at least one `next` pointer, so memory grows linearly with the number of elements. This is the storage penalty noted in the previous section. Each individual operation needs only `O(1)` auxiliary space (a few temporary pointers, regardless of list size).
 
 ## Glossary
  * **Node** - a position in a list that contains the value of whatever is stored at the position as well as at least one reference to another node.

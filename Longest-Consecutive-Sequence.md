@@ -82,7 +82,7 @@ For Array problems, we want to consider the following approaches:
 ```
 **⚠️ Common Mistakes**
 
-* If there is a runtime constraint of O(n), the second solution. If there is a memory constraint O(1), the first solution.
+* If there is a runtime constraint of `O(N)`, use the second (hash set) solution. The first (sort-based) solution can reach `O(1)` extra space only with an algorithmically in-place sort — the Python `nums.sort()` shown here is Timsort, which can use up to `O(N)` auxiliary memory, so pick a language or sort implementation that sorts in place if a hard `O(1)` extra-memory constraint applies.
 
 ## 4: I-mplement
 
@@ -161,5 +161,10 @@ class Solution:
 
 Assume `N` represents the number of items in the array.
 
-* **Time Complexity**: `O(N)` because at the first glance, the while loop inside the for loop may seem like the time complexity is O(n * n). However, the while loop is only reached when the currentNum is the first of a subsequence, the while loop can only run for n iterations throughout the entire runtime of the function. So the runtime is actually O(n+n) = O(n).
-* **Space Complexity**: `O(N)` because we store the numbers in a hashset. 
+**Approach #1 (Sort and find subsequence length):**
+* **Time Complexity**: `O(N log N)` because the sort dominates; the subsequent linear pass is `O(N)`.
+* **Space Complexity**: For the Python implementation shown, `O(N)` — `nums.sort()` uses Timsort, which needs up to `O(N)` auxiliary memory in the worst case. An algorithmically in-place sort (e.g., heap sort) would bring the extra space down to `O(1)`.
+
+**Approach #2 (Hash set):**
+* **Time Complexity**: `O(N)`. At first glance, the while loop inside the for loop may seem like the time complexity is `O(N * N)`. However, the while loop is only entered when `num - 1` is not in the set (i.e., `num` is the first of a subsequence), so across the entire run the while loop body executes at most `N` times in total. So the runtime is `O(N + N) = O(N)`.
+* **Space Complexity**: `O(N)` because we store the numbers in a hash set.

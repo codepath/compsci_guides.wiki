@@ -125,4 +125,4 @@ def is_clone(guest1, guest2):
 Assume `N` represents the number of nodes in the trees.
 
 * **Time Complexity**: `O(N)` because each node in both trees must be visited once.
-* **Space Complexity**: `O(N)` due to the recursive call stack in the worst case, assuming a balanced tree.
+* **Space Complexity**: `O(H)` due to the recursive call stack, where `H` is the height of the tree. This is `O(log N)` for a balanced tree and `O(N)` in the worst case for a fully unbalanced (skewed) tree.
