@@ -19,7 +19,7 @@
 1) Loop through the middle elements of the list (skip the beginning/end)
 2) Compare each element to the next element 
   a) If the next element is bigger, keep looking
-  b) If the next element is smaller, return the current element
+  b) If the next element is smaller, return the current index (the peak's position in the list)
 ```
 
 ## I-mplement

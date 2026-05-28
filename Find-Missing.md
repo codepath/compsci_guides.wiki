@@ -44,7 +44,7 @@ This problem is a variant of the classic binary search:
 **General Idea:** Use binary search to efficiently find the missing number in a series that is nearly complete.
 
 ```markdown
-1) Establish binary search bounds with `left` at 0 and `right` at the last index of the array.
+1) Establish binary search bounds with `left` at 0 and `right` at `len(nums)` (one past the last index, so the answer can land on `n` when nothing is missing in `[0, n-1]`).
 2) While `left` is less than `right`:
    - Compute the middle index.
    - If the element at the middle index matches the index, adjust `left` to `mid + 1`.
