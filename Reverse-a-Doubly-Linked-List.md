@@ -78,7 +78,11 @@ For Linked Lists, some things we should consider are:
 
 **⚠️ Common Mistakes**
 
-* Look out to pop and push element to the right Stack
+* Forgetting to update both the `next` and `prev` pointers when reversing — each node in a doubly linked list has two links, so a correct reversal must swap both.
+* Not disconnecting the current pod from the rest of the list before reversing it. If the link to the next pod is left intact, the reversal walks past the pod boundary.
+* Overwriting a pointer before saving its original value in a temporary, which loses the reference to the next node or next pod.
+* Forgetting to rejoin the previous pod's tail to the new head of the reversed pod, which leaves the result as disconnected segments instead of one list.
+
 ## 4: I-mplement
 
 > **Implement** the code to solve the algorithm.

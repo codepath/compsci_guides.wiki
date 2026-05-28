@@ -56,8 +56,10 @@ Move both pointers inward.
 
 **⚠️ Common Mistakes**
 
-- Incorrectly formatting the strings (ensure they match exactly).
-- Forgetting to handle characters not listed in the table.
+- Checking only lowercase vowels and leaving uppercase vowels untouched — the vowel set must include `'A', 'E', 'I', 'O', 'U'` as well as `'a', 'e', 'i', 'o', 'u'`.
+- Trying to swap characters in the input string directly — Python strings are immutable, so convert to a list first and `''.join(...)` the result at the end.
+- Forgetting the `left < right` guard inside the inner scanning loops, which lets the pointers cross past each other and can produce an out-of-bounds index or an incorrect swap.
+- Skipping the post-swap pointer advancement (`left += 1; right -= 1`) — without it the same pair of vowels is swapped repeatedly and the outer loop never terminates.
 
 ## I-mplement
 

@@ -15,7 +15,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - Q: What should be the return value if the target is not found in the list?
-  - A: The function should return `-1` indicating that the target is not present in the list.
+  - A: The function should return `False` indicating that the target is not present in the list.
 
 ```
 HAPPY CASE
@@ -67,12 +67,12 @@ def binary_search_iterative(arr, target):
     while left <= right:
         mid = (left + right) // 2
         if arr[mid] == target:
-            return mid
+            return True
         elif arr[mid] < target:
             left = mid + 1
         else:
             right = mid - 1
-    return -1
+    return False
 
 ```
     

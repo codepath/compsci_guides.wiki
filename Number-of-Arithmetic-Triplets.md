@@ -108,15 +108,14 @@ class Solution:
 ```java
 class Solution {
     public int arithmeticTriplets(int[] nums, int diff) {
-        # create variable to count the number of triplets
+        // Mark every value that appears in nums in a boolean lookup table
         final var arr = new boolean[201];
 
-        # loop through nums backwards
         for (int i : nums)
             arr[i] = true;
         int cnt = 0, t = 0;
 
-        # if both of these are in nums, we have a triplet
+        // For each value, check whether value - diff and value - 2*diff are also present
         for (int i : nums)
             if ( (t = i - diff) >= 0 && arr[t] && (t -= diff) >= 0 && arr[t])
                 cnt++;

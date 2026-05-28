@@ -23,10 +23,6 @@
 - What are the Time/Space Constraints Considerations?
     - Try to seek different uses of O(N) space to solve this problem!
 
-How would you modify the solution if the input was an infinite streak of points?
-Time/Space Constraints Considerations:
-Try to seek different uses of O(N) space to solve this problem!
-
 
 Run through a set of example cases:
 

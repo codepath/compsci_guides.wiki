@@ -16,8 +16,8 @@
 ```markdown
 1) First, create a dictionary to track character occurrences
 2) Loop through each character of the input string
-  a) Add the character to the dictionary with one occurrence if it's new
-  b) Add one to the occurrence of the character in the dictionary
+  a) If the character is already in the dictionary, increment its count by 1
+  b) Otherwise, add the character to the dictionary with a count of 1
 3) Loop through each character of the input string again, but also track the current index
   a) If that character occurs once, return the current index
 4) If no character with value 1 is found in the dictionary, return -1

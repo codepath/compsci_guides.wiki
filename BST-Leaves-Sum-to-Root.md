@@ -83,6 +83,10 @@ def leaf_sum(root):
     if root is None:
         return False
 
+    # A tree with only a root has no leaves separate from the root to sum, so it cannot match.
+    if root.left is None and root.right is None:
+        return False
+
     # Calculate the sum of all leaves using the external helper function
     total_leaf_sum = calculate_leaf_sum(root)
 

@@ -24,9 +24,9 @@ Input:
     nums = [1, 2, [3, 4], [5], 6]
     target = 7
 Output: 
-    [(1, 6), (2, 5), (3, 4)]
+    [(3, 4), (2, 5), (1, 6)]
 Explanation:
-    The pairs of numbers that add up to 7 are (1, 6), (2, 5), and (3, 4).
+    The pairs of numbers that add up to 7 are (3, 4), (2, 5), and (1, 6).
 
 EDGE CASE
 Input: 
@@ -99,8 +99,8 @@ def find_pairs(nums, target):
 Example 1:
 - Input: nums = [1, 2, [3, 4], [5], 6]
          target = 7
-- Expected Output: [(1, 6), (2, 5), (3, 4)]
-- Observed Output: [(1, 6), (2, 5), (3, 4)]
+- Expected Output: [(3, 4), (2, 5), (1, 6)]
+- Observed Output: [(3, 4), (2, 5), (1, 6)]
 
 Example 2:
 - Input: nums = []
