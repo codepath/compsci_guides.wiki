@@ -44,7 +44,7 @@ For Array problems, we want to consider the following approaches:
 - Sort. 
     - The runtime will already be nlogn with the first sort, this is over our runtime expectations.
 - Two pointer solutions (left and right pointer variables). 
-    - We appoarch this array from both sides, but that requires sorting.
+    - We approach this array from both sides, but that requires sorting.
 - Storing the elements of the array in a HashMap or a Set. 
     - A HashMap or Set just complicates our code.
 - Traversing the array with a sliding window. Similar to the two pointer solution. 
@@ -79,12 +79,12 @@ class Solution:
         heap = [-num for num in nums]
         heapq.heapify(heap)
 
-        # Remove k items from heap
+        # Remove the top k-1 items so the kth largest is at the top
         for _ in range(1,k):
             heapq.heappop(heap)
         
-        # Return the top of the heap.
-        return neg(heap[0])
+        # Return the top of the heap (negated back to the original value).
+        return -heap[0]
 ```
 ```java
 class Solution {

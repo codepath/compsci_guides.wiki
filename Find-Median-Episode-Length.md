@@ -26,13 +26,13 @@
 2) Find the middle index `mid` as `n // 2`, where `n` is the length of the sorted list.
 3) If the list length `n` is odd, return the element at index `mid`.
 4) If the list length `n` is even, return the average of the elements at indices `mid - 1` and `mid`.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to sort the list before finding the median, leading to incorrect results.
 - Not handling the case where the list length is even, which requires calculating the average of two middle values.
 - Assuming the list has an odd number of elements without considering even-length lists.
-```
 
 ## I-mplement
 
