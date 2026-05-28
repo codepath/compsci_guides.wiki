@@ -25,8 +25,6 @@
 - Q: Can the matrix be empty or have rows of varying lengths?
   - A: The problem assumes the matrix is not empty and that all rows have the same number of columns (i.e., the matrix is well-formed).
 
-- The function `print_catchphrase()` should take a single parameter, character, and print the corresponding catchphrase based on the given character. If the character does not match any in the table, it should print a default message.
-
 ```
 HAPPY CASE
 Example 1:
@@ -79,11 +77,6 @@ Example: []
 - Incorrectly indexing the matrix, leading to out-of-bounds errors.
 - Forgetting to check all elements in the matrix, missing potential carrots.
 - Confusing row and column indices, leading to incorrect checks.
-
-**⚠️ Common Mistakes**
-
-- Incorrectly formatting the strings (ensure they match exactly).
-- Forgetting to handle characters not listed in the table.
 
 ## I-mplement
 
