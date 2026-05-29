@@ -91,24 +91,23 @@ class Solution:
 ```java
 class Solution {
     public int[][] flipAndInvertImage(int[][] A) {
-        int row = A.length;
-        int col = A[0].length;
-        int[][] result = new int[row][col];
-        
-		// Use the reverse function on each row
-        for(int i = 0; i < row; i++){
-            for(int j = 0; j < col; j++){
-                result[i][j] = A[i][col-j-1];
+        // Reverse + invert each row in-place using two pointers and XOR.
+        // Swapping a[i] and a[j] reverses the row; XOR with 1 inverts each bit.
+        for (int[] row : A) {
+            int i = 0, j = row.length - 1;
+            while (i < j) {
+                int tmp = row[i] ^ 1;
+                row[i] = row[j] ^ 1;
+                row[j] = tmp;
+                i++;
+                j--;
+            }
+            if (i == j) {
+                row[i] ^= 1; // middle element of an odd-length row
             }
         }
-        // For each row flip each item from 0 to 1 and 0 to 1.
-        for(int i = 0; i < row; i++){
-            for(int j = 0; j < col; j++){
-                result[i][j] = result[i][j] == 1 ? 0 : 1;
-            }
-        }
-        return result;
-    }   
+        return A;
+    }
 }
 ```
 
