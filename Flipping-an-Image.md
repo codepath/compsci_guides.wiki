@@ -62,7 +62,7 @@ For 2D-Array, common solution patterns include:
 
 ```markdown
 1) Use the reverse function on each row
-2) For each row flip each item from 0 to 1 and 0 to 1
+2) For each row flip each item from 0 to 1 and 1 to 0
 ```
 
 ⚠️ **Common Mistakes**
@@ -79,7 +79,7 @@ class Solution:
         for row in image:
             row.reverse()
 
-            # For each row flip each item from 0 to 1 and 0 to 1.
+            # For each row flip each item from 0 to 1 and 1 to 0.
             for i, element in enumerate(row):
                 if element == 1:
                     row[i] = 0

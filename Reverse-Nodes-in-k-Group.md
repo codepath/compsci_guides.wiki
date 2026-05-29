@@ -64,7 +64,8 @@ A slow and fast pointer may not help the problem.
 
 ⚠️ **Common Mistakes**
 
-* A base condition to pay attention to is: if k number of nodes are not left from node head, then return head itself as we don't have to reverse them. Write out the main recursion function, and in the base case advance k steps forwards, then if meet a null node return the current node, else goes into the recursion call which is made up simply by calling the main recursion function again with respect to the k-steps-forward node, then just call the reverseK function to reverse the next k nodes, and return the result of the reverseK function call.
+* Forgetting the base case where fewer than `k` nodes remain. The problem requires those trailing nodes to remain in their original order rather than be reversed. Walk `k` steps from the current head first; if you hit `null` before counting `k` nodes, return the segment as-is.
+* After reversing a group of `k` nodes, failing to connect the previous group's tail to the new head of the reversed segment, and the reversed segment's tail to the next group's new head. Skipping either link leaves the list disconnected.
 
 ## 4: I-mplement
 

@@ -1,9 +1,9 @@
 ## Problem Highlights
 
 * 🔗 **Leetcode Link:** [Shortest Unsorted Continuous Subarray](https://leetcode.com/problems/shortest-unsorted-continuous-subarray/) 
-* 💡 **Problem Difficulty:** Mediumw
+* 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 30 mins
-* 🛠️ **Topics**: Strings, Two Pointer
+* 🛠️ **Topics**: Array, Two Pointers
 * 🗒️ **Similar Questions**: [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/), [Maximum Product of the Length of Two Palindromic Subsequences](https://leetcode.com/problems/maximum-product-of-the-length-of-two-palindromic-subsequences/), [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/)
     
 ## 1: U-nderstand
@@ -88,7 +88,7 @@ def sort(arr):
     # find the maximum and minimum of the subarray
     subarrayMax = -float('inf')
     subarrayMin = float('inf')
-    for k in range(low, high):
+    for k in range(low, high + 1):
       subarrayMax = max(subarrayMax, arr[k])
       subarrayMin = min(subarrayMin, arr[k])
 

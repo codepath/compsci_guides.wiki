@@ -64,17 +64,17 @@ This problem is an application of the binary search technique in a slightly diff
 ```python
 def find_floor(lst, x):
     low, high = 0, len(lst) - 1
-    floor_idx = -1  # index of the largest element <= x
+    floor_value = None  # largest element <= x
 
     while low <= high:
         mid = (low + high) // 2
         if lst[mid] <= x:
-            floor_idx = mid        # mid is a candidate; try to find a larger one
+            floor_value = lst[mid]  # lst[mid] is a candidate; try to find a larger one
             low = mid + 1
         else:
             high = mid - 1
 
-    return floor_idx
+    return floor_value
 
 ```
     
