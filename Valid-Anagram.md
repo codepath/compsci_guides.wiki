@@ -96,7 +96,7 @@ def is_anagram(s, t):
 
 - **Input:** s = "rat", t = "car"
   - Length check passes.
-  - Counts of characters 'r' and 't' do not match.
+  - Counts of characters 'c' and 't' do not match ('c' appears in `t` but not `s`; 't' appears in `s` but not `t`).
   - **Output:** False
 
 ## 6: E-valuate

@@ -16,6 +16,9 @@
 ## I-mplement
 
 ```python
+def sum(a, b):
+    return a + b
+
 summed = sum(13, 27)
 result = sum(summed, summed)
 print(result) # Output: 80

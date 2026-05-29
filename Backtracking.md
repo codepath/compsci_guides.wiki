@@ -25,7 +25,7 @@ Output: [[1,2,6], [1,3,5], [2,3,4]]
 A backtracking algorithm has four components:
 
 1. Given a current sub-solution state, what are all the candidates I can choose to move to a new possible sub-solution state?
-   - For example, in Example 2 with k = 3, n = 9, if we have the partial solution [1], then to add another element to the sub-solution, we could choose any of [2, 3, 5, 6] as candidates
+   - For example, in Example 2 with k = 3, n = 9, if we have the partial solution [1], then to add another element to the sub-solution, we could choose any of [2, 3, 4, 5, 6, 7, 8, 9] as candidates (per the `range(start, 10)` loop in the code below; the optional optimization `range(start, min(10, n - sum_sol + 1))` further trims this to [2, 3, 4, 5, 6, 7, 8])
 2. Decide if all possible solutions derived from the current sub-solution state will be invalid
    - For example, for k = 3, n = 9, [1, 8] and [1, 2, 4] are bad sub-solutions because they can't derive valid solutions.
 3. Efficiently backtrack from any current sub-solution state to a previous sub-solution state

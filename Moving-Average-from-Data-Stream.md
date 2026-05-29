@@ -1,9 +1,9 @@
 ## Problem Highlights
 
-* 🔗 **Leetcode Link:**  [Moving Average from Data Streamstack](https://leetcode.com/problems/moving-average-from-data-stream/)
+* 🔗 **Leetcode Link:**  [Moving Average from Data Stream](https://leetcode.com/problems/moving-average-from-data-stream/)
 * 💡 **Difficulty:** Easy
 * ⏰ **Time to complete**: 20 mins
-* 🛠️ **Topics**: Array, Stack
+* 🛠️ **Topics**: Array, Queue
 * 🗒️ **Similar Questions**: [K Radius Subarray Averages](https://leetcode.com/problems/k-radius-subarray-averages/), [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/)
 ## 1: U-nderstand
  
@@ -78,7 +78,7 @@ Following this intuition, by definition of the moving window, at each step, we a
 
 **⚠️ Common Mistakes**
 
-* Look out to pop and push element to the right Stack
+* Remember to subtract the oldest element from the running total when the queue exceeds the window size, before adding the new element — recalculating the sum from scratch each call would be O(window size) per call rather than O(1).
 ## 4: I-mplement
 
 > **Implement** the code to solve the algorithm.

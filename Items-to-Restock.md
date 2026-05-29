@@ -30,8 +30,8 @@
 ```python
 def get_items_to_restock(products, restock_threshold):
     if not products:
-	return []
-	
+        return []
+
     restock_list = []
     for product, quantity in products.items():
         if quantity < restock_threshold:

@@ -100,7 +100,7 @@ node_two.next = node_three
 # Input List: 5 -> 6 -> 7
 print_linked_list(halve_list(node_one))
 
-Expected Output: 2.5 -> 3 -> 3.5
+Expected Output: 2.5 -> 3.0 -> 3.5
 ```
 
 ## 6: E-valuate

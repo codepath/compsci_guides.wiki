@@ -155,7 +155,7 @@ def pruneTree(self, root):
             # 2) the leftSubTree contains a 1
             # 3) the rightSubTree contains a 1
         # The parent node will use this return value to determine if its child should be pruned or not
-        return node.value == 1 or leftSubTreeContains1 or rightSubTreeContains1
+        return node.val == 1 or leftSubTreeContains1 or rightSubTreeContains1
     
     # calling pruneHelper on the root tells us if the tree has a 1 or not
     treeHas1 = pruneHelper(root)
