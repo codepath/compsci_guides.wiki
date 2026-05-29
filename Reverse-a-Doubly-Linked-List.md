@@ -145,29 +145,25 @@ def getNextPod(node: LinkedListNode, k: int) -> LinkedListNode:
     return node
 
 def reverseList(head: LinkedListNode) -> (LinkedListNode, LinkedListNode):
-    # Reverse Linked List and return the head and tail node
+    # Reverse the (already-isolated) doubly linked list segment and
+    # return (new_head, new_tail). The original head becomes the new
+    # tail after reversal, so capture it before the loop walks past it.
     if not head:
-        return None
-    dummyNode = LinkedListNode("H")
-    dummyNode.next = head
-    prev, curr = dummyNode, head
-    
+        return None, None
+    tail = head
+    prev, curr = None, head
     while curr:
-        next = curr.next
+        next_node = curr.next
+        # Flip both links on the current node in one step.
         curr.next = prev
-        prev.prev = curr
+        curr.prev = next_node
         prev = curr
-        curr = next
-    head = prev
-
-    # get tail node
-    tail = dummyNode.prev
-    # remove link from head node 
-    head.prev = None
-    # remove link to and from dummyNode
-    dummyNode.prev.next = None
-    dummyNode.next = None
-    return (head, tail)
+        curr = next_node
+    # `prev` now points to the original tail, which is the new head.
+    # On the first iteration `tail.next` was set to None (prev was None),
+    # and on the final iteration `new_head.prev` was set to None
+    # (next_node was None), so no boundary fix-up is needed.
+    return prev, tail
 
 class LinkedListNode:
     def __init__(self, val, next=None, prev=None):
