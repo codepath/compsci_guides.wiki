@@ -103,7 +103,7 @@ class Solution {
                 return new int[] {numToIndex.get(target - nums[i]), i};
             }
             
-            // Store the counterpart of the number we have seen and current index
+            // Store the current number with its index so a future iteration can look it up as a counterpart
             numToIndex.put(nums[i], i);
         }
         return new int[] {};

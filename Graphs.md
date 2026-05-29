@@ -60,7 +60,7 @@ Below is a chart of the most common graph operations and their runtimes for each
 | --------              | -------- | --------                | --------      | -------- |
 | **Adjacency matrix**  | O(V)     | O(V<sup>2</sup>)        | O(1)          | O(V<sup>2</sup>)|
 | **Edge Set**          | O(E)     | O(E)                    | O(E)          | O(E)
-| **Adjacency List**    | O(1)     | O(V + E)                | O(max number of edges a vertex has)  | O(E + V)
+| **Adjacency List**    | O(degree(v))     | O(V + E)                | O(max number of edges a vertex has)  | O(E + V)
 
 Credit: [UC Berkeley data structures course](https://docs.google.com/presentation/d/1GOOt1Ierm9jJFq9o26uRW20GdU6E5hrAZvsoQIreJew)
 

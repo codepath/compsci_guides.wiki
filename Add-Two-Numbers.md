@@ -72,7 +72,9 @@ For Linked Lists problems, we want to consider the following approaches:
 
 **⚠️ Common Mistakes**
 
-- Which of the above would provide us with an optimal solution?
+- Forgetting to include the carry in the loop condition. Looping `while l1 or l2:` (without `or remainder`) drops the final carry, so an input like `9->9, 1` returns `0->0` instead of `0->0->1`.
+- Looping only while *both* lists are non-null (`while l1 and l2:`). When one list is longer, the leftover digits get silently truncated. Use `or` and read each value as `l1.val if l1 else 0`.
+- Forgetting to advance `curr` after attaching the new node, which causes every subsequent digit to overwrite the same position in the result list.
 
 ## 4: I-mplement
 
