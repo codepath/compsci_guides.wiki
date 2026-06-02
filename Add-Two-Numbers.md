@@ -17,8 +17,8 @@
 
 - Can either input list be empty?
   - No. Each list will have anywhere from 1 to 100 nodes
-- Will the node values be valid
-  - Yes. The node values will be between 0 and 9
+- Will the node values be valid?
+  - Yes. The node values will be between 0 and 9.
 - Can the list represent a number that has leading zeroes?
   - No. The lists will not represent a number with leading zeroes.
    
@@ -61,7 +61,7 @@ For Linked Lists problems, we want to consider the following approaches:
 1) Create a dummy head. This will be our reference to our return list.
 2) Create a curr pointer that helps us build the return list
 3) Initialize a variable to store the remainder value, if any, as we compute the sum. 
-4) Traverse the two lists while our two pointers are not null and remainder is not 0.
+4) Traverse the two lists while either pointer is not null OR remainder is not 0.
     a) Find the values at each pointer
     b) Find and store their sum
     c) Calculate the carry over value, if any
@@ -72,7 +72,9 @@ For Linked Lists problems, we want to consider the following approaches:
 
 **⚠️ Common Mistakes**
 
-- Which of the above would provide us with an optimal solution?
+- Forgetting to handle a final carry once both lists are exhausted (e.g. `999 + 1` requires an extra node beyond the longer list).
+- Stopping the loop when one list runs out instead of continuing through the longer list.
+- Not advancing `l1` / `l2` only when non-null, causing a null-pointer/None error after the shorter list ends.
 
 ## 4: I-mplement
 
@@ -87,7 +89,7 @@ class Solution:
         # Initialize a variable to store the remainder value, if any, as we compute the sum. 
         remainder = 0
         
-        # Traverse the two lists while our two pointers are not null and remainder is not 0.
+        # Traverse the two lists while either pointer is not null or remainder is not 0.
         while l1 or l2 or remainder:
             
             # Find the values at each pointer
@@ -126,7 +128,7 @@ class Solution {
         // Initialize a variable to store the remainder value, if any, as we compute the sum
         int remainder = 0;
         
-        // Traverse the two lists while our two pointers are not null and remainder is not 0
+        // Traverse the two lists while either pointer is not null or remainder is not 0
         while (l1 != null || l2 != null || remainder != 0) {
             
             // Find the values at each pointer
@@ -166,5 +168,5 @@ class Solution {
 
 Assume `N` represents the number of nodes in the linked list 1. `M` represents the number of nodes in the linked list 2. 
 
-* **Time Complexity**: `O(N + M)` because we  need to traverse all numbers in both linked list
-* **Space Complexity**: `O(N or M)` because the maximum number of digits we need to store is the number of digits in the longer list plus one more digit. I.E. 999 + 999 = 1998 or 1 + 99 = 100
+* **Time Complexity**: `O(N + M)` because we need to traverse all numbers in both linked lists.
+* **Space Complexity**: `O(max(N, M))` because the maximum number of digits we need to store is the number of digits in the longer list plus one more digit. I.E. 999 + 999 = 1998 or 1 + 99 = 100.

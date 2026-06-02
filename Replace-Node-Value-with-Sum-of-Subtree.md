@@ -39,7 +39,7 @@ Output: root
 0   0
 
 Explanation: 
-- Node with value 1: left subtree sum = 9, right subtree sum = 0, new value = 9
+- Node with value 1: left subtree sum = 11, right subtree sum = 3, new value = 14
 - Node with value 2: left subtree sum = 4, right subtree sum = 5, new value = 9
 - Node with value 3: left subtree sum = 0, right subtree sum = 0, new value = 0
 - Node with value 4: new value = 0

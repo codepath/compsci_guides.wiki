@@ -4,7 +4,7 @@
 * 💡 **Difficulty:** Medium
 * ⏰ **Time to complete**: __ mins
 * 🛠️ **Topics**: Greedy
-* 🗒️ **Similar Questions**: [TBD
+* 🗒️ **Similar Questions**: TBD
     
 ## 1: U-nderstand
  
@@ -45,7 +45,7 @@ Output: 11
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
 
-* Greedy Algorithm: Greedily put as many rabbits into the same color as possible, until it is not possible to fit, create a new color. If rabbits share same answer, we can put at most rabbits in this color group. Because the result is min of rabbits count, so put as many rabbits in same color group as possible.
+* Greedy Algorithm: Greedily put as many rabbits into the same color as possible, until it is not possible to fit, create a new color. If rabbits share the same answer `x`, we can put at most `x+1` rabbits in this color group. Because the result is min of rabbits count, so put as many rabbits in same color group as possible.
 
 
 ## 3: P-lan
@@ -84,7 +84,7 @@ To minimize the total number of rabbits, we can divide these y rabbits into grou
 class Solution(object):
     def numRabbits(self, answers):
         count = collections.Counter(answers)
-        return sum(-v % (k+1) + v for k, v in count.iteritems())
+        return sum(-v % (k+1) + v for k, v in count.items())
 ```
 ```java
 class Solution {

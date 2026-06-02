@@ -133,4 +133,4 @@ def level_sum(root):
 
 ### Space Complexity:
 - **O(N)**, where N is the number of nodes in the tree.
-- This is because the queue could hold up to N nodes in the worst case (when the tree is completely unbalanced).
+- This is because the queue could hold up to N/2 nodes in the worst case (when the tree is a complete binary tree and the last level is full).
