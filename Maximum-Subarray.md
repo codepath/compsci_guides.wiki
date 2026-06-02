@@ -56,9 +56,10 @@ maxSubarray will be our final return value. Continuously update it whenever we f
 
 **⚠️ Common Mistakes**
 
-* What are some common pitfalls students might have when implementing this solution?
-
-The algorithm will find the continuous subarray in the 1D integer array which has the largest sum possible. The first approach for everyone after understanding the problem statement will be applying the brute-force approach and solving the problem. But by doing so, the time complexity of the solution will be O(N^2) which isn't ideal. We need to solve the problem by traversing over the whole array using two variables to track the sum so far and maximum total.
+* Initializing `current_subarray` and `max_subarray` to `0` instead of `nums[0]`. On an all-negative input such as `[-3, -2, -5, -1]`, the correct answer is `-1`, but a zero-initialized version returns `0` because it never picks a negative element.
+* Resetting `current_subarray` to `0` when it goes negative instead of taking `max(num, current_subarray + num)`. Resetting to zero has the same all-negative-array bug; taking the max correctly restarts the window at the current element.
+* Updating `max_subarray` only after the loop (or only when `current_subarray` resets), which misses the running maximum on inputs whose best subarray sits in the middle (e.g. `[-2, 1, -3, 4, -1, 2, 1, -5, 4]`).
+* Reaching for an `O(N^2)` brute-force "sum every contiguous subarray" first. Kadane's algorithm gets the same answer in a single `O(N)` pass.
 
 ## 4: I-mplement
 
