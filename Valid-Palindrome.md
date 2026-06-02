@@ -85,7 +85,7 @@ class Solution:
             while l < r and not s[r].isalnum():
                 r -= 1
             
-            # Return false when left if greater than right or not equal
+            # Return false when left is greater than right or not equal
             if l > r or s[l] != s[r]:
                 return False
 
