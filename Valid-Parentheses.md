@@ -63,7 +63,8 @@ For brackets problems, we want to consider the following approaches:
 
 **⚠️ Common Mistakes**
 
-* Look out for edge case
+* Peeking or popping the stack without first checking that it's non-empty. A closing bracket at the start of the string (e.g. `")"`) hits this — the stack is empty and `stack.pop()` raises an error.
+* Returning `True` at the end of the loop without checking that the stack is empty. An input like `"((("` leaves unmatched opening brackets on the stack and must be rejected.
 
 ## 4: I-mplement
 

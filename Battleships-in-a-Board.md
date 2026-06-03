@@ -27,7 +27,7 @@
 HAPPY CASE
 Input: board = [["X",".",".","X"],[".",".",".","X"],[".",".",".","X"]]
 Output: 2
-Explanation: The answer is not 11, because the island must be connected 4-directionally.
+Explanation: The answer is 2, representing the two battleships — one horizontal at row 0 (the single 'X' at column 0) and one vertical down column 3.
 ```
 
 ![Image1](https://assets.leetcode.com/uploads/2021/04/10/battelship-grid.jpg)
@@ -113,8 +113,8 @@ class Solution {
             for (int j = 0; j < cols; j++) {
                 // If a 'X' is seen and if the left side and the up side is ocean or at the boarder, then it's the head of a ship and add one to the count.
                 if (board[i][j] == 'X'
-						&& (j == cols - 1 || board[i][j + 1] == '.')
-                        && (i == rows - 1 || board[i + 1][j] == '.')) {
+                        && (j == 0 || board[i][j - 1] == '.')
+                        && (i == 0 || board[i - 1][j] == '.')) {
                     numberOfBattleships++;
                 }
             }

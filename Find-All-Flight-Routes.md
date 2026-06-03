@@ -130,5 +130,5 @@ print(find_all_flight_routes(flight_routes_2))  # Expected output: [[0, 4], [0, 
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(V + E)`, where `V` is the number of airports (vertices) and `E` is the number of flights (edges). Each airport and its connections are visited once in the DFS traversal.
-* **Space Complexity**: `O(V)` for storing the current path and the recursion stack.
+* **Time Complexity**: `O(2^V · V)` in the worst case, where `V` is the number of airports (vertices). The algorithm enumerates every distinct path from `0` to `n - 1`; for a complete DAG the number of such paths is up to `2^V`, and constructing/copying each path of length up to `V` costs `O(V)`. (Standard single-traversal DFS is `O(V + E)`, but here the same edge can be retraced once per path that uses it.)
+* **Space Complexity**: `O(V)` for the recursion stack and the current `path` list (excluding the output). Including the output, total space can reach `O(2^V · V)` to hold all paths.

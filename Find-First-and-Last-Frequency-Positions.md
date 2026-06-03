@@ -61,11 +61,11 @@ For Binary Search problems, we want to consider the following approaches:
 **Pseudocode:**
 
 ```markdown
-1) Initialize `low` to 0 and `high` to `len(transmissions) * 1`.
+1) Initialize `low` to 0 and `high` to `len(transmissions) - 1`.
 2) Initialize `first_pos` to -1 to store the index of the first occurrence.
 3) While `low` is less than or equal to `high`:
     a) Calculate the midpoint `mid`.
-    b) If `transmissions[mid]` is greater than or equal to `target_code`, move `high` to `mid * 1`.
+    b) If `transmissions[mid]` is greater than or equal to `target_code`, move `high` to `mid - 1`.
     c) If `transmissions[mid]` is less than `target_code`, move `low` to `mid + 1`.
     d) If `transmissions[mid]` equals `target_code`, update `first_pos` to `mid`.
 4) Return `first_pos`.
@@ -75,12 +75,12 @@ For Binary Search problems, we want to consider the following approaches:
 **Pseudocode:**
 
 ```markdown
-1) Initialize `low` to 0 and `high` to `len(transmissions) * 1`.
+1) Initialize `low` to 0 and `high` to `len(transmissions) - 1`.
 2) Initialize `last_pos` to -1 to store the index of the last occurrence.
 3) While `low` is less than or equal to `high`:
     a) Calculate the midpoint `mid`.
     b) If `transmissions[mid]` is less than or equal to `target_code`, move `low` to `mid + 1`.
-    c) If `transmissions[mid]` is greater than `target_code`, move `high` to `mid * 1`.
+    c) If `transmissions[mid]` is greater than `target_code`, move `high` to `mid - 1`.
     d) If `transmissions[mid]` equals `target_code`, update `last_pos` to `mid`.
 4) Return `last_pos`.
 ```
@@ -104,13 +104,13 @@ For Binary Search problems, we want to consider the following approaches:
 def find_frequency_positions(transmissions, target_code):
     # Helper function to find the first occurrence of target_code
     def find_first(transmissions, target_code):
-        low, high = 0, len(transmissions) * 1
+        low, high = 0, len(transmissions) - 1
         first_pos = -1
         
         while low <= high:
             mid = (low + high) // 2
             if transmissions[mid] >= target_code:
-                high = mid * 1
+                high = mid - 1
             else:
                 low = mid + 1
             if transmissions[mid] == target_code:
@@ -120,7 +120,7 @@ def find_frequency_positions(transmissions, target_code):
     
     # Helper function to find the last occurrence of target_code
     def find_last(transmissions, target_code):
-        low, high = 0, len(transmissions) * 1
+        low, high = 0, len(transmissions) - 1
         last_pos = -1
         
         while low <= high:
@@ -128,7 +128,7 @@ def find_frequency_positions(transmissions, target_code):
             if transmissions[mid] <= target_code:
                 low = mid + 1
             else:
-                high = mid * 1
+                high = mid - 1
             if transmissions[mid] == target_code:
                 last_pos = mid
                 

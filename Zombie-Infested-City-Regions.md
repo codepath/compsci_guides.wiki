@@ -23,12 +23,12 @@
 
 ~~~
 HAPPY CASE
-Input: grid = [""/ "", ""/ ""]
+Input: grid = [" /", "/ "]
 Output: 2
 Explanation: The fences split the grid into two distinct regions.
 
 EDGE CASE
-Input: grid = ["" ""]
+Input: grid = ["  ", "  "]
 Output: 1
 Explanation: The grid has no fences, so the entire area is one region.
 ~~~
@@ -125,7 +125,7 @@ def count_regions(grid):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 Example 1:
-- Input: grid = [""/ "", ""/ ""]
+- Input: grid = [" /", "/ "]
 - Expected Output: 2
 - Watchlist:
     - Ensure that all fences are correctly marked in the expanded 3x3 grid.

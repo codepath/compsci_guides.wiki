@@ -17,7 +17,7 @@ Example:
 The problem is asking us to sort a list of integers, so we could potentially use an algorithm like merge sort or quick sort. 
 
 **Time and space complexity**
-With a sorting algorithm such as is O(N log N) in the worst case. The space complexity is O(1) since we sort in place.
+With a sorting algorithm such as merge sort or quick sort, the time complexity is O(N log N) in the worst case. The space complexity is O(1) since we sort in place.
 
 ## Approach #2: Counting sort
 **Approach**
@@ -76,7 +76,7 @@ def sort_colors(colors):
 
 
 **Time and space complexity**
-This solution has also has complexity O(N), but only takes one pass since it uses two pointers that stop moving when one moves past the other.
+This solution also has complexity O(N), but only takes one pass since it uses two pointers that stop moving when one moves past the other.
 
 It is slightly faster than the counting sort and is O(1) space, since it is in-place.
 

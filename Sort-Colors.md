@@ -3,7 +3,7 @@
 * 🔗 **Leetcode Link:** [Sort Colors](https://leetcode.com/problems/sort-colors/) 
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 25 mins
-* 🛠️ **Topics**: Strings, Two Pointer
+* 🛠️ **Topics**: Array, Two Pointer
 * 🗒️ **Similar Questions**: [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/), [Maximum Product of the Length of Two Palindromic Subsequences](https://leetcode.com/problems/maximum-product-of-the-length-of-two-palindromic-subsequences/), [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/), [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/)
     
 ## 1: U-nderstand
@@ -57,7 +57,7 @@ For Array/Strings, common solution patterns include:
 2. While the middle pointer is less than or equal to right pointer, we have not visited each number and sorted the numbers
     a)If middle pointer is pointing at a 0, then swap with the left pointer and move both left and middle pointers forward. Because we setup the left pointer spot to be ready for another zero. Middle pointer can go forward to try next number, because we are guaranteed to use spot for left pointer.
     b)If middle pointer is pointing at a 1, then move middle pointer forward. Because, the 1 is in the right place for the middle pointer. 
-    c)If middle pointer is pointing at a 2, then swap with the right pointer and move the right pointer backwards. Because we setup the right pointer spot to be ready for another zero. Middle pointer needs to remain at the original spot because we cannot guaranteed to that spot.
+    c)If middle pointer is pointing at a 2, then swap with the right pointer and move the right pointer backwards. Because we setup the right pointer spot to be ready for another two. Middle pointer needs to remain at the original spot because we cannot guaranteed to that spot.
 3. Return the sorted array
 ```
 
@@ -91,12 +91,10 @@ class Solution:
             elif nums[mid] == 1:
                 mid += 1
             
-            # If middle pointer is pointing at a 2, then swap with the right pointer and move the right pointer backwards. Because we setup the right pointer spot to be ready for another zero. Middle pointer needs to remain at the original spot because we cannot guaranteed to that spot.
+            # If middle pointer is pointing at a 2, then swap with the right pointer and move the right pointer backwards. Because we setup the right pointer spot to be ready for another two. Middle pointer needs to remain at the original spot because we cannot guaranteed to that spot.
             else:
                 nums[mid], nums[r] = nums[r], nums[mid]
                 r -= 1
-        
-        return nums
 ```
 ```java
 class Solution {
@@ -110,7 +108,7 @@ class Solution {
             if( nums[mid] == 0 ) 
                 swap(nums, l++, mid++);
 
-            // If middle pointer is pointing at a 2, then swap with the right pointer and move the right pointer backwards. Because we setup the right pointer spot to be ready for another zero. Middle pointer needs to remain at the original spot because we cannot guaranteed to that spot.
+            // If middle pointer is pointing at a 2, then swap with the right pointer and move the right pointer backwards. Because we setup the right pointer spot to be ready for another two. Middle pointer needs to remain at the original spot because we cannot guaranteed to that spot.
             else if( nums[mid] == 2)
                 swap(nums, r--, mid);   
 
