@@ -105,7 +105,7 @@ class Solution {
         }
 
         // Check if anyone achieves n-1 trust. This person is the town judge
-        for (int person = 0; person < count.length; person++) {
+        for (int person = 1; person < count.length; person++) {
             if (count[person] == n - 1) return person;
         }
 

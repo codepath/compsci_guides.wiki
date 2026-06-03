@@ -5,7 +5,7 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - What will the function output?
-  - It should return the reversed string.
+  - It should return a string with only the letters reversed, keeping non-letter characters in their original positions.
 
 ## P-lan
 

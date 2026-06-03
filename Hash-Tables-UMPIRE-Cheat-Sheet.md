@@ -52,8 +52,8 @@ When using a hashmap, assume O(1) for lookup, insert, and delete on average. In 
 
 |            | Usual Case | Maxed Hashmap Case |
 |------------|-----------|------------|
-| Lookup 	   | O(1)      | O(n)       |
+| Lookup     | O(1)      | O(n)       |
 | Insert     | O(1)      | O(n)       |
 | Delete     | O(1)      | O(n)       |
 
-**Note:** Usual case assume that there are no collisions, maxed hashmap case assume that every entry is a collision
+**Note:** Usual case assumes a good hash function with collisions rare/bounded on average; maxed hashmap case assumes every entry collides into the same bucket.

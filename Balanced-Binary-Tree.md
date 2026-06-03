@@ -4,8 +4,7 @@
 * 💡 **Problem Difficulty:** Easy
 * ⏰ **Time to complete**: 15 mins
 * 🛠️ **Topics**: Binary Trees, Depth First Search
-* 🗒️ **Similar Questions**: [Leaf-Similar Trees](https://leetcode.com/problems/leaf-similar-trees/), [Symmetric Tree
-](https://leetcode.com/problems/symmetric-tree/), [Same Tree](https://leetcode.com/problems/same-tree/), [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/), [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/), [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/)
+* 🗒️ **Similar Questions**: [Leaf-Similar Trees](https://leetcode.com/problems/leaf-similar-trees/), [Symmetric Tree](https://leetcode.com/problems/symmetric-tree/), [Same Tree](https://leetcode.com/problems/same-tree/), [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/), [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/), [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/)
 
 ## 1: U-nderstand
  
@@ -21,8 +20,8 @@
 - Can I assume the tree will be complete?
   - No. A node may have less than 2 children
 - Can I expect to receive an empty tree as input?
-  - Yes, the input tree can have 1-10000 nodes.
-- What is the time and space constraints for this problem?
+  - Yes, the input tree can have 0-10000 nodes.
+- What are the time and space constraints for this problem?
     - `O(n)` time complexity and `O(1)` excluding the recursion call stack.
    
 ```markdown
@@ -59,7 +58,7 @@ If you are dealing with Binary Trees some common techniques you can employ to he
 - Using Binary Search to find an element
     - We are not looking to find an element in this problem so this technique is not useful for this problem
 - Applying a level-order traversal with a queue
-    - Since we need to find the height of the tree, we could get nodes by level. However, we need to do so for each node to check the balance at each node. a level-order traversal using a queue would not be appropriate
+    - Since we need to find the height of the tree, we could get nodes by level. However, we need to do so for each node to check the balance at each node. A level-order traversal using a queue would not be appropriate.
 
 ## 3: P-lan
 

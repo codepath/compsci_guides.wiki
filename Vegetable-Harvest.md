@@ -48,12 +48,6 @@ Input:
 ]
 Output: 0
 Explanation: There are no 'c' in the vegetable patch.
-
-EDGE CASE
-If the matrix is empty, the function should return 0.
-Example: []
-
-
 ```
     
 ## P-lan

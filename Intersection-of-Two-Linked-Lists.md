@@ -67,7 +67,7 @@ For Linked List problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def find_intersection(headA, headB):
     if not headA or not headB:
         return None

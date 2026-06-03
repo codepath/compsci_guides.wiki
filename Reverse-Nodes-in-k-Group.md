@@ -64,8 +64,9 @@ A slow and fast pointer may not help the problem.
 
 ⚠️ **Common Mistakes**
 
-* Forgetting the base case where fewer than `k` nodes remain. The problem requires those trailing nodes to remain in their original order rather than be reversed. Walk `k` steps from the current head first; if you hit `null` before counting `k` nodes, return the segment as-is.
-* After reversing a group of `k` nodes, failing to connect the previous group's tail to the new head of the reversed segment, and the reversed segment's tail to the next group's new head. Skipping either link leaves the list disconnected.
+* Reversing without first confirming that `k` nodes remain. If fewer than `k` nodes are left, the original order must be preserved — counting up front and only reversing when `count == k` avoids partially reversing the tail.
+* Forgetting to reconnect the tail of the reversed group to the next group's head (e.g., missing `head.next = last` after the in-place reversal), which leaves the list split into disconnected segments.
+* Off-by-one errors in the inner reversal loop — iterating `k + 1` times consumes one extra node from the next group, and iterating `k - 1` times leaves one node unreversed.
 
 ## 4: I-mplement
 
@@ -178,4 +179,4 @@ class Solution {
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
     
 * **Time Complexity**: O(N), since we process each node exactly twice. 
-* **Space Complexity**: O(1)
+* **Space Complexity**: O(1) for the iterative Java solution. The recursive Python solution uses O(N/k) extra space for the recursion stack — one frame per group of `k` nodes.
