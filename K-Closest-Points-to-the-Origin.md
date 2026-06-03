@@ -146,5 +146,5 @@ class Solution {
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
     
-* **Time Complexity**: O(1) for all stack operations
-* **Space Complexity**: O(N) total stack space used
+* **Time Complexity**: O(N log K), where N is the number of points. We push/pop on a heap that is capped at size K, and each operation is O(log K).
+* **Space Complexity**: O(K) for the heap (plus O(K) for the output).
