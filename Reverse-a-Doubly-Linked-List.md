@@ -145,23 +145,26 @@ def getNextPod(node: LinkedListNode, k: int) -> LinkedListNode:
     return node
 
 def reverseList(head: LinkedListNode) -> (LinkedListNode, LinkedListNode):
-    # Reverse the doubly linked list segment and return (new_head, new_tail).
+    # Reverse a doubly linked list and return (new_head, new_tail).
+    # After reversal, the original head is the new tail.
     if not head:
         return (None, None)
-    # The original head will be the new tail after reversal.
-    new_tail = head
+
+    # Capture the new tail up front: it's whichever node was the input head.
+    tail = head
 
     prev, curr = None, head
     while curr:
+        # For each node, swap its next and prev pointers, then advance via the
+        # original next pointer (saved in nxt before we overwrite curr.next).
         nxt = curr.next
-        # Swap both links on the current node.
         curr.next = prev
         curr.prev = nxt
         prev = curr
         curr = nxt
 
-    new_head = prev
-    return (new_head, new_tail)
+    # When the loop ends, prev points at the original last node — the new head.
+    return (prev, tail)
 
 class LinkedListNode:
     def __init__(self, val, next=None, prev=None):

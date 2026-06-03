@@ -130,4 +130,4 @@ def get_level_range(root, start_level, end_level):
 
 ### Space Complexity:
 - **O(N)**, where N is the number of nodes in the tree.
-- This is because the queue and result list could hold up to N nodes in the worst case (when the tree is completely unbalanced).
+- This is because the result list can store up to N node values, and the queue itself peaks at the widest level of the tree — up to about N/2 nodes when the tree is balanced.

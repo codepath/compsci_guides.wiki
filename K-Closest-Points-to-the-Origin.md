@@ -146,5 +146,5 @@ class Solution {
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
     
-* **Time Complexity**: O(N log K). Each of the N points performs a heap push (or `heappushpop`) on a heap of size at most K, costing O(log K).
-* **Space Complexity**: O(K) for the heap itself (the output array is separate).
+* **Time Complexity**: O(N log K), where N is the number of points. We push/pop on a heap that is capped at size K, and each operation is O(log K).
+* **Space Complexity**: O(K) for the heap (plus O(K) for the output).

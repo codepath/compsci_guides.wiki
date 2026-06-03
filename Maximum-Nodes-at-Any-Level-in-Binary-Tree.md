@@ -129,4 +129,4 @@ def level_max(root):
 
 ### Space Complexity:
 - **O(N)**, where N is the number of nodes in the tree.
-- This is because the queue could hold up to N nodes in the worst case (when the tree is completely unbalanced).
+- This is because the queue peaks at the widest level of the tree, which can contain up to about N/2 nodes when the tree is balanced (so the queue alone is O(N)). A skewed tree is the best case for the queue (O(1) at a time).
