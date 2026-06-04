@@ -15,19 +15,23 @@ Two commonly used terms in sorting are:
 
 ### Implementation
 
-The key operation in merge sort is `merge`, which is a function that takes two sorted lists and returns a single list which is sorted.
+The key operation in merge sort is `merge`, which is a function that takes two sorted lists and returns a single list which is sorted. It uses two pointers (`i` and `j`) to walk through the inputs in lockstep, appending the smaller front element to the result and advancing only that pointer. Once one list is exhausted, the remaining tail of the other is appended.
 ```python
 def merge(list1, list2):
-    if len(list1) == 0:
-        return list2
-    if len(list2) == 0:
-        return list1
-    if list1[0] <= list2[0]:
-        return [list1[0]] + merge(list1[1:], list2)
-    else:
-        return [list2[0]] + merge(list1, list2[1:])
+    merged = []
+    i, j = 0, 0
+    while i < len(list1) and j < len(list2):
+        if list1[i] <= list2[j]:
+            merged.append(list1[i])
+            i += 1
+        else:
+            merged.append(list2[j])
+            j += 1
+    merged.extend(list1[i:])
+    merged.extend(list2[j:])
+    return merged
 ```
-This is a recursive implementation of `merge`, but an iterative implementation will also work.
+Every iteration of the loop appends one element to `merged` and advances exactly one pointer, and the two trailing `extend` calls together copy the remaining elements once. This makes `merge` run in O(N) time, where N is the combined length of the inputs. A recursive implementation will also work, but care is needed to avoid per-call list copies (for example, `list1[1:]` slicing) which would make each merge O(N<sup>2</sup>).
 
 Given this `merge` operation, writing merge sort is quite simple.
 
