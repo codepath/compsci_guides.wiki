@@ -26,6 +26,7 @@
    - If it does, move to the next index by incrementing `i`.
    - If it doesn't, return `i + 1` as the smallest missing positive integer.
 3) If the loop completes, return `i + 1` as the smallest missing positive integer because all elements matched their expected values.
+```
 
 **⚠️ Common Mistakes**
 

@@ -56,7 +56,7 @@ For Array problems, we want to consider the following approaches:
 
 **⚠️ Common Mistakes**
 
-* The requirements asks to return all the triplets `[nums[i], nums[j], nums[k]]` such that `i != j`, `i != k`, and `j != k`, and `nums[i] + nums[j] + nums[k] == 0`. You may notice that there a solution where `j == k` is possible. `i`, `j` and `k` are indexes and not the elements of the array. You cannot use same element more than once in the triplet, but you can definitely use same number on different indexes. Remember you've to return triplet of elements and not triplet of indexes unlike the two sum problem where you've to return pair of indexes.
+* The requirements asks to return all the triplets `[nums[i], nums[j], nums[k]]` such that `i != j`, `i != k`, and `j != k`, and `nums[i] + nums[j] + nums[k] == 0`. You may notice that there is a solution where `j == k` is possible. `i`, `j` and `k` are indexes and not the elements of the array. You cannot use same element more than once in the triplet, but you can definitely use same number on different indexes. Remember you've to return triplet of elements and not triplet of indexes unlike the two sum problem where you've to return pair of indexes.
 
 
 ## 3: P-lan

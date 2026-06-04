@@ -4,7 +4,7 @@
 * 💡 **Problem Difficulty:** Easy
 * ⏰ **Time to complete**: 15 mins
 * 🛠️ **Topics**: Graph 
-* 🗒️ **Similar Questions**: [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer), [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/)
+* 🗒️ **Similar Questions**: [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/)
     
 ## 1: U-nderstand
  

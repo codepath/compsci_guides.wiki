@@ -50,14 +50,12 @@ To partition a list of nums (matchsticks) into k-buckets (4 sides in our case), 
 
 
 ```markdown
-1) Calculate sum of the array. If sum/4 is odd, there can not be four subsets with equal sum, so return false.
+1) Calculate sum of the array. If sum is not divisible by 4, there can not be four subsets with equal sum, so return false.
 
-2) If sum of array elements is even, calculate sum/4 and check if there are subsets of array with sum equal to sum/4 in a recursive manner.
+2) Otherwise, calculate sum/4 (the target side length) and check if there are four subsets of the array with sum equal to sum/4 in a recursive manner.
 ```
 
 **⚠️ Common Mistakes**
-
-* What are some common pitfalls students might have when implementing this solution?
 
 * When attempting to add a piece to the current group, we can obviously skip pieces that are larger than the remaining space, as well as pieces that have already been used. Normally, this would require some kind of additional array or set to keep track of the used pieces, but we can use an in-place approach with M and just replace the used values with a value larger than side. This will simplify the check to skip elements to just one conditional.
 
@@ -75,10 +73,10 @@ To partition a list of nums (matchsticks) into k-buckets (4 sides in our case), 
 
 ```python
 def makesquare(self, nums):
-    "
+    """
     :type nums: List[int]
     :rtype: bool
-    "
+    """
     target, rem = divmod(sum(nums), 4)
     if rem:
         return False
@@ -121,8 +119,8 @@ public class Solution {
         for (int i = 0; i < n; i++)
             sum += nums[i];
  
-        // If sum is odd, there cannot be two subsets
-        // with equal sum
+        // If sum is not divisible by 4, there cannot be
+        // four subsets with equal sum
         if (sum%4 != 0)
             return false;
         
@@ -170,7 +168,7 @@ public class Solution {
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
 
-The complexity analysis based on how many elements there are in generateParenthesis(n).
+Let N be the length of the matchsticks array.
 
-* **Time Complexity**: O(2^N) where N is the length of M for the attempted combinations of elements in M
+* **Time Complexity**: O(2^N) where N is the length of the matchsticks array, for the attempted combinations of elements
 * **Space Complexity**: O(N) for the recursion stack
