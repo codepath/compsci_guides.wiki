@@ -22,7 +22,7 @@
   - Minimum height tree is rooted at the mid point of the longest path in the tree. The root of minimum height tree is the middle point of the longest path in the tree; hence there are at most two minimum height tree roots. Remember a tree has n nodes and n-1 edges.
 
 - What is the degree of the node?
-  - A degree of node is basically the number of edges connected to for from the node. This is the case for an undirected graph.
+  - A degree of node is basically the number of edges connected to or from the node. This is the case for an undirected graph.
         
     
 ```markdown

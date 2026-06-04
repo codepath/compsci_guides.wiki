@@ -93,7 +93,7 @@ class Solution {
         return image;
   }
 
-    // Using a dfs call we. can checks its neighbors (left, right, top, bottom), replaces those that had the same number as the one the starting pixel had (which is 1) before it changed to the new color (2). So it changes all the 1s to 2s as long as they are neighbors. Then moves to its left neighbor (1st column) to go through the same process.
+    // Using a dfs call we can check its neighbors (left, right, top, bottom), replaces those that had the same number as the one the starting pixel had (which is 1) before it changed to the new color (2). So it changes all the 1s to 2s as long as they are neighbors. Then moves to its left neighbor (1st column) to go through the same process.
     private void dfs(int[][] image, int sr, int sc, int originalColor, int newColor) {
         // Check if neighbor is inbound and is the same as the originalColor.
         // if it is out of bound or a different color, then stop
@@ -119,7 +119,7 @@ class Solution:
         # Store our starting point color in a variable. We are given our starting point through the parameters `image`, `sr`, and `sc`. `sr` represents the row, and `sc` represents the column. 
         m, n, originalColor = len(image), len(image[0]), image[sr][sc]
 
-        # Using a dfs call we. can checks its neighbors (left, right, top, bottom), replaces those that had the same number as the one the starting pixel had (which is 1) before it changed to the new color (2). So it changes all the 1s to 2s as long as they are neighbors. Then moves to its left neighbor (1st column) to go through the same process.
+        # Using a dfs call we can check its neighbors (left, right, top, bottom), replaces those that had the same number as the one the starting pixel had (which is 1) before it changed to the new color (2). So it changes all the 1s to 2s as long as they are neighbors. Then moves to its left neighbor (1st column) to go through the same process.
         def dfs(i,j):
             # Check if neighbor is inbound and is the same as the originalColor.
             if i < 0 or i > m-1 or j < 0 or j > n-1 or image[i][j] != originalColor:
