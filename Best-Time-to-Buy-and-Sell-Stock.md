@@ -40,7 +40,7 @@ Output: 0
 Explanation: In this case, no transactions are done and the max profit = 0.
 
 EDGE CASE 
-Input: cost = [1]
+Input: prices = [1]
 Output: 0
 ```   
     

@@ -34,7 +34,7 @@ Output: ["b","l","u","e"," ","i","s"," ","s","k","y"," ","t","h","e"]
 Input: ["h","e","l","l","o"," ","w","o","r","l","d"]
 Output: ["w","o","r","l","d"," ","h","e","l","l","o"]
 
-EDGE CASE (Multiple Spaces)
+EDGE CASE
 Input: s = ["a"]
 Output: ["a"]
 ```   

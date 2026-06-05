@@ -31,7 +31,7 @@ def merge(list1, list2):
     merged.extend(list2[j:])
     return merged
 ```
-Every iteration of the loop appends one element to `merged` and advances exactly one pointer, and the two trailing `extend` calls together copy the remaining elements once. This makes `merge` run in O(N) time, where N is the combined length of the inputs. A recursive implementation will also work, but care is needed to avoid per-call list copies (for example, `list1[1:]` slicing) which would make each merge O(N<sup>2</sup>).
+Every iteration of the loop appends one element to `merged` and advances exactly one pointer, and the two trailing `extend` calls together copy the remaining elements once. This makes `merge` run in O(N) time, where N is the combined length of the inputs. The `<=` (rather than `<`) is what makes the sort stable: on a tie, the element from `list1` is taken first, so equal-keyed elements that appeared earlier in the input remain earlier in the output. Switching to a strict `<` would still produce a correctly sorted list, but it would no longer preserve the relative order of equal keys. A recursive implementation will also work, but care is needed to avoid per-call list copies (for example, `list1[1:]` slicing) which would make each merge O(N<sup>2</sup>).
 
 Given this `merge` operation, writing merge sort is quite simple.
 
