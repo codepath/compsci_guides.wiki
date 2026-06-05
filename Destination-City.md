@@ -36,7 +36,7 @@ Explanation: All possible trips are:
 "A". 
 Clearly the destination city is "A".
 
-EDGE CASE (Multiple Spaces)
+EDGE CASE
 Input: paths = [["A","Z"]]
 Output: "Z"
 ```   

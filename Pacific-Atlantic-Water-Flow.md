@@ -46,8 +46,8 @@ Note that there are other possible paths for these cells to flow to the Pacific 
 ![Image1](https://assets.leetcode.com/uploads/2021/06/08/waterflow-grid.jpg)
 
 ```markdown
-Input: grid = [[0,2,2,0]]
-Output: [[0,0],[0,1],[0,2][0,3]]
+Input: heights = [[0,2,2,0]]
+Output: [[0,0],[0,1],[0,2],[0,3]]
 
 EDGE CASE
 Input: heights = [[1]]

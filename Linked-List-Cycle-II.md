@@ -80,9 +80,9 @@ For Linked List problems, we want to consider the following approaches:
     
     e. When slow catches fast, slow traveled H + D and fast traveled 2(H + D)
     f. Assume fast traveled n loops in cycle
-        - 2H + 2D = H + D + L
+        - 2H + 2D = H + D + nL
         - H + D = nL
-        - H = nl - D
+        - H = nL - D
     g. Therefore if two pointers start from head and the other from X, both reaches E at the same time, because slow and fast met at -D. 
 3. Shift head node and E until they meet and return
 ```
