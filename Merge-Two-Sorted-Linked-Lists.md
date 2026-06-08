@@ -2,7 +2,7 @@
 
 ## Problem Highlights
 
-* 💡 **Difficulty:** Medium
+* 💡 **Difficulty:** Easy
 * ⏰ **Time to complete**: 30 mins
 * 🛠️ **Topics**: Linked Lists, Merging
     

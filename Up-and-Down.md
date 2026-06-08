@@ -64,7 +64,7 @@ Expected Output: -1
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def up_and_down(lst):
     # Initialize counters for odd and even numbers
     odd_count = 0

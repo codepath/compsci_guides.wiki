@@ -12,6 +12,8 @@
   - A: The output is a boolean value: `True` if the tags are properly nested and closed, `False` otherwise.
 - Q: What assumptions are made about the tags?
   - A: Tags are well-formed and can be nested but not improperly overlapped (e.g., `<div><p></div></p>` is invalid).
+- Q: Do tags contain attributes (e.g., `<a href="...">`)?
+  - A: No. Each tag here is `<` + name + `>` (opening) or `</` + name + `>` (closing) — no attributes, whitespace, or self-closing slashes. The stack-based algorithm below treats the entire substring between `<` and `>` as the tag name, so a real-HTML start tag like `<a href="...">` would be pushed as `a href="..."` and never match `</a>`. Per the WHATWG HTML syntax spec, attributes may appear in a start tag but never in an end tag, so extending the algorithm to handle attributes would require splitting the start-tag contents on ASCII whitespace and using only the first token as the name.
 - Q: How should nested tags be handled?
   - A: Tags should be checked to ensure they are nested properly with corresponding closing tags in the correct order.
 
