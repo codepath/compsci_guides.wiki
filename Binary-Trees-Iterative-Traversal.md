@@ -82,7 +82,7 @@ At this point, we've printed `1` and our stack looks like this:
 Looking at what we've been doing, it looks like a pattern has emerged.
 1.  Create an empty stack 
 2.  Push root node onto stack
-2.  While our stack is not empty:
+3.  While our stack is not empty:
     a. pop node from the stack and print it
     b. push right child of popped node to stack.
     c. push left child of popped node to stack

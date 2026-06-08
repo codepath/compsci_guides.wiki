@@ -20,8 +20,8 @@
 ~~~
 HAPPY CASE
 Input: head = Node(4) -> Node(8) -> Node(12)
-Output: Node(2) -> Node(4) -> Node(6)
-Explanation: Each value in the linked list is divided by two.
+Output: Node(2.0) -> Node(4.0) -> Node(6.0)
+Explanation: Each value in the linked list is divided by two. Python 3's `/` operator returns a float even when dividing integers exactly, so the resulting values are floats.
 
 EDGE CASE
 Input: head = None

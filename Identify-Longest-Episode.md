@@ -26,12 +26,12 @@
 2) Iterate through the `durations` list:
    a) If the current duration is greater than `max_duration`, update `max_duration` to this value.
 3) After iterating through the list, return `max_duration`, which now holds the longest episode duration.
+```
 
 **⚠️ Common Mistakes**
 
 - Not initializing the `max_duration` correctly, which could lead to incorrect comparisons.
 - Forgetting to handle edge cases such as an empty list or all durations being the same.
-```
 
 ## I-mplement
 

@@ -166,4 +166,3 @@ print(sweet_difference(chocolate_box))  # [0, 11, 8]
 
 - **Space Complexity**: `O(N)`
   - **Explanation**: The queue used for BFS may contain up to the entire last level of the tree, leading to a space complexity proportional to the number of nodes.
-~~~

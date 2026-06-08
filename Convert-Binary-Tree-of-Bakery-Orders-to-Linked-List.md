@@ -151,8 +151,8 @@ def flatten_orders(orders):
 
 ### Time Complexity:
 
-- **Time Complexity**: `O(N)` where `N` is the number of nodes in the tree.
-  - **Explanation**: Each node is visited once during the recursion, and each operation (adjusting pointers) is done in constant time.
+- **Time Complexity**: `O(N^2)` in the worst case (e.g., a left-skewed tree), `O(N log N)` on average for a balanced tree.
+  - **Explanation**: After flattening the left subtree, the `while current.right` loop re-walks the newly-attached chain to reach its tail before splicing on the right subtree. A node already converted into the chain can be re-traversed by each of its ancestors, so the total traversal work is super-linear. An O(N) variant tracks the tail (or uses an iterative reverse-preorder pass) instead of re-walking.
 
 ### Space Complexity:
 
@@ -161,4 +161,3 @@ def flatten_orders(orders):
       - **Explanation**: The recursion stack will have a depth equal to the height of the tree.
     - **Unbalanced Tree**: `O(N)` where `N` is the number of nodes in the tree.
       - **Explanation**: In the worst case (e.g., a skewed tree), the recursion stack could go as deep as the number of nodes in the tree.
-~~~

@@ -87,7 +87,7 @@ def search_cabin(cabins, preferred_deck, left, right):
     if left > right:
         return left
     
-    mid = left + (right + left) // 2
+    mid = (left + right) // 2
     
     if cabins[mid] == preferred_deck:
         return mid
