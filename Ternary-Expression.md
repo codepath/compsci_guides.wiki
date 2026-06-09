@@ -83,7 +83,7 @@ def evaluate_ternary_expression_recursive(expression):
     def helper(i):
         # Base case: return a digit or boolean value if it's just that.
         # Advance past the consumed character so the caller's index stays in sync.
-        if i >= len(expression) or expression[i] not in 'TF?' or (expression[i] in 'TF' and (i + 1 >= len(expression) or expression[i + 1] != '?')):
+        if expression[i] not in 'TF?' or (expression[i] in 'TF' and (i + 1 >= len(expression) or expression[i + 1] != '?')):
             return expression[i], i + 1
 
         # Current character should be a condition (either 'T' or 'F')
