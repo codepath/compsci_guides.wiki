@@ -79,9 +79,9 @@ For Linked Lists problems, we want to consider the following approaches:
 
 **⚠️ Common Mistakes**
 
-- Which of the above would provide us with an optimal solution?
-    - First of all, the only way to add the numbers without reversing the linked list is to progress through the linked list recursively to use the memory stack as our reverse.
-    - We will also need to go with multiple passes. Once we know the length of the linked list, we can adding digits that are in the same position. For example 456 + 23, we can skip 4 and add 56 and 23. 
+- Forgetting to add a leading node for the final carry when the sum produces a digit beyond the longest input (e.g. `999 + 1` needs an extra leading `1`).
+- In the recursive approach, advancing both `l1` and `l2` even when their lengths differ — the longer list must advance alone until the remaining lengths are equal, otherwise the digits get misaligned.
+- Stopping the iteration as soon as one list is exhausted instead of continuing through the longer list (and the trailing carry).
 
 ## 4: I-mplement
 

@@ -40,8 +40,8 @@ Explanation: The conditional expressions group right-to-left, and the result is 
 
 EDGE CASE
 Input: "F?9:T?F:0"
-Output: "0"
-Explanation: The conditional expressions group right-to-left, and the result is "0".
+Output: "F"
+Explanation: The conditional expressions group right-to-left, so this parses as `F ? 9 : (T ? F : 0)`. The inner `T ? F : 0` evaluates to `F`, then the outer condition `F` selects the false branch, giving `F`.
 ~~~
     
 ### 2: M-atch
@@ -81,9 +81,10 @@ Recursive Approach:
 ```python
 def evaluate_ternary_expression_recursive(expression):
     def helper(i):
-        # Base case: return a digit or boolean value if it's just that
-        if i >= len(expression) or expression[i] not in 'TF?' or (expression[i] in 'TF' and (i + 1 >= len(expression) or expression[i + 1] != '?')):
-            return expression[i], i
+        # Base case: return a digit or boolean value if it's just that.
+        # Advance past the consumed character so the caller's index stays in sync.
+        if expression[i] not in 'TF?' or (expression[i] in 'TF' and (i + 1 >= len(expression) or expression[i + 1] != '?')):
+            return expression[i], i + 1
 
         # Current character should be a condition (either 'T' or 'F')
         condition = expression[i]

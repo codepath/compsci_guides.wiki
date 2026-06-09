@@ -117,39 +117,35 @@ class Solution:
         return diameter
 ```
 ```java
-class Solution 
-{
+class Solution {
     // Create variable to hold diameter information
-    int max;
-    // Create function to return the height of tree and collect diameter at each node
-    public int getDiameter(TreeNode root)
-    {
-        // Basecase is a Null Node, return 0
-        int h= 0; 
-        if(root == null)
-           return 0;
-        
-        // Collect information regarding diameter of node
-        int l= getDiameter(root.left);
-        int r= getDiameter(root.right);
-        
-        // Recursively return the max between height of left node and right node and add one for current node
+    int diameter;
 
-        h= Math.max(l,r);//
-        max= Math.max(max,l+r+1);//updating the maximum diameter 
-        
-        h=h+1;//increasing height covering every node 
-        return h; //returning the maximum height 
+    // Create function to return the height of tree and collect diameter at each node
+    public int getDiameter(TreeNode root) {
+        // Basecase is a Null Node, return 0
+        if (root == null) {
+            return 0;
+        }
+
+        // Collect information regarding diameter of node
+        int leftHeight = getDiameter(root.left);
+        int rightHeight = getDiameter(root.right);
+        diameter = Math.max(diameter, leftHeight + rightHeight);
+
+        // Recursively return the max between height of left node and right node and add one for current node
+        return Math.max(leftHeight, rightHeight) + 1;
     }
 
-    public int diameterOfBinaryTree(TreeNode root) 
-    {
-        max= Integer.MIN_VALUE;
+    public int diameterOfBinaryTree(TreeNode root) {
+        // Create variable to hold diameter information
+        diameter = 0;
+
         // Call the function to check diameter of each node
         getDiameter(root);
 
         // Return the diameter
-        return max-1; //node=edge+1, i.e; edge=node-1
+        return diameter;
     }
 }
 ```

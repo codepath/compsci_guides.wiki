@@ -28,13 +28,13 @@
    b) Store the sum in `total_waste` with `item` as the key.
 3) Identify the food item with the maximum waste using `max()` on the `total_waste` dictionary.
 4) Return the food item with the highest waste.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to correctly sum the values in the waste list, leading to inaccurate totals.
 - Assuming that all food items will have waste records, not handling empty lists or missing items.
 - Misunderstanding the input format, which could result in incorrect processing of the waste data.
-```
 
 ## I-mplement
 
