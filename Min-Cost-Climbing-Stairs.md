@@ -86,6 +86,9 @@ Output: 0
 ```python
 class Solution:
     def minCostClimbingStairs(self, cost: List[int]) -> int:
+        # Manage edge case of empty input (matches documented EDGE CASE: cost = [] -> 0)
+        if not cost:
+            return 0
         # Manage edge case of 2 steps and under
         if len(cost) <= 2:
             return min(cost)
@@ -102,6 +105,8 @@ class Solution:
 ```java
 class Solution {
     public int minCostClimbingStairs(int[] cost) {
+      // Manage edge case of empty input (matches documented EDGE CASE: cost = [] -> 0)
+      if (cost.length == 0) return 0;
       // Reuse the cost array to build up to our answer
       int n = cost.length ;
       for(int i=2 ; i<n ; i++){
