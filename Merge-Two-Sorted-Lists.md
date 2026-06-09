@@ -57,7 +57,9 @@ For Linked Lists problems, we want to consider the following approaches:
 
 **⚠️ Common Mistakes**
 
-- Which of the above would provide us with an optimal solution?
+- Forgetting to attach the tail of the non-exhausted list once the other list runs out — without this step, the longer list's remaining nodes are dropped from the result.
+- Returning the dummy node itself instead of `dummyNode.next`, which leaks the placeholder `0`-valued head into the output.
+- Creating new nodes and copying values into them instead of splicing the existing nodes by rewiring `next` pointers, which the U-nderstand section explicitly disallows.
 
 
 ## 3: P-lan
