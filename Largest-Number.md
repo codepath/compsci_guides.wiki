@@ -20,7 +20,7 @@
 - Why is it that when input is 2048, and "8420" is returned, that is the wrong answer?
   - You cannot arrange the individual numbers. you can only change the order of given numbers but not their digits.
 - What are the constraints?
-  - Constraints: 1 <= nums.length <= 100 and 0 <= nums[i] <= 109
+  - Constraints: 1 <= nums.length <= 100 and 0 <= nums[i] <= 10^9
    
 ```markdown
 HAPPY CASE

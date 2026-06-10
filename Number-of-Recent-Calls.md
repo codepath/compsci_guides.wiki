@@ -54,7 +54,7 @@ recentCounter.ping(4000);  // requests = [4000] (others fell outside [1000,4000]
 
 EDGE CASE
 Input
-["RecentCounter", "ping", "ping", "ping", "ping"]
+["RecentCounter", "ping"]
 [[], [1]]
 Output
 [null, 1]

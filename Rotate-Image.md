@@ -89,9 +89,9 @@ For 2D-Array, common solution patterns include:
 ```python
 class Solution:
     def rotate(self, matrix: List[List[int]]) -> None:
-        "
+        """
         Do not return anything, modify matrix in-place instead.
-        "
+        """
         def helper(top_left, bottom_right):
             # Basecase: Single square 
             if bottom_right <= top_left:
