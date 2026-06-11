@@ -53,8 +53,8 @@ All lowercase alphabet letters.
     
     For graphs, some of the top things we want to consider are:
 
-- BFS: We cannot use BFS to traverse the graph because we may visit exit nodes in the first traversal.
-- DFS: We can use DFS to traverse the graph until we find a valid itinerary, ensuring we choose the lexicographically least itinerary.
+- BFS: We can use BFS to explore word transformations level by level, so the first time we reach endWord we have found a shortest transformation sequence.
+- DFS: DFS would follow one transformation chain to exhaustion before trying others, so it does not naturally find the shortest sequence this problem asks for.
 - Adjacency List: We can use an adjacency list to store the graph, especially when the graph is sparse.
 - Adjacency Matrix: We can use an adjacency matrix to store the graph, but a sparse graph will cause an unneeded worst-case runtime.
 - Topological Sort: We can use topological sort when a directed graph is used and returns an array of the nodes where each node appears before all the nodes it points to. In order to have a topological sorting, the graph must not contain any cycles.
@@ -146,8 +146,8 @@ All lowercase alphabet letters.
                             queue.append([candidate, length + 1])
                             visited.add(candidate)
         
-         # if endWord was not found, return 0
-         return 0
+        # if endWord was not found, return 0
+        return 0
 ```
     
 ## 5: R-eview
