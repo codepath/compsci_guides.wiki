@@ -76,7 +76,7 @@ For Trees, some things we should consider are:
 > **Implement** the code to solve the algorithm.
 
 ```python
-def print_leaf_nodes(self, root: TreeNode) -> None:
+def print_leaf_nodes(root: TreeNode) -> None:
     # Basecase: If the current node is Null, return
     if not root:
         return
@@ -86,8 +86,8 @@ def print_leaf_nodes(self, root: TreeNode) -> None:
         print(root.val, end = " ")
         
     # Recurse Left and Recurse Right
-    self.print_leaf_nodes(root.left)
-    self.print_leaf_nodes(root.right)
+    print_leaf_nodes(root.left)
+    print_leaf_nodes(root.right)
 ```
 ## 5: R-eview
 
