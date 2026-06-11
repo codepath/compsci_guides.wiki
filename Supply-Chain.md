@@ -31,12 +31,12 @@
 5) While the `deque` is not empty:
    a) Dequeue the first element from the `deque` and append it to `processed_supplies`.
 6) Return the `processed_supplies` list.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to correctly sort the supplies by their priority level.
 - Mismanaging the deque operations (enqueue and dequeue).
-```
 
 ## I-mplement
 

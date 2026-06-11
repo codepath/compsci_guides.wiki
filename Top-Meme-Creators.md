@@ -29,12 +29,12 @@
    b) If the `creator` is already in `creator_count`, increment the count.
    c) If the `creator` is not in `creator_count`, add them with a count of 1.
 3) Return the `creator_count` dictionary.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to initialize the creator count correctly when encountering a creator for the first time.
 - Assuming that the `"creator"` key will always be present in the dictionaries without verifying.
-```
 
 ## I-mplement
 

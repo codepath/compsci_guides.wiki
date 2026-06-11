@@ -32,13 +32,13 @@
       - If `pattern` stops repeating, break the loop.
    d) If `repeat_count` is greater than 1 and the total repeated length is within bounds, update `max_pattern` and `max_repeats`.
 3) Return `max_pattern` and `max_repeats`.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to check the full length of the repeating pattern and its total occurrences.
 - Not correctly handling the case where multiple patterns of the same length are found.
 
-```
 
 ## I-mplement
 

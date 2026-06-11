@@ -31,6 +31,7 @@
    c) Compute the gap between the two.
    d) If this gap is smaller than `smallest_gap`, update `smallest_gap`.
 5) Return the `smallest_gap`.
+```
 
 **⚠️ Common Mistakes**
 
@@ -38,7 +39,6 @@
 - Not correctly converting the time from 24-hour format to minutes.
 - Assuming the smallest gap should be a positive number; if sessions are continuous, the gap can be zero.
 
-```
 
 ## I-mplement
 

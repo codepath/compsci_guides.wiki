@@ -28,12 +28,12 @@
    a) Extract the value associated with the "name" key.
    b) Append this value to the `nft_names` list.
 3) Return the `nft_names` list as the output.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to handle cases where the input list is empty.
 - Assuming that the "name" key will always be present in the dictionaries without verifying.
-```
 
 ## I-mplement
 

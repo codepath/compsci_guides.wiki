@@ -28,13 +28,13 @@
    a) Calculate the sum of the current hour and the next two hours.
    b) If this sum is greater than `max_sum`, update `max_sum` to this value and `start_hour` to the current index.
 3) Return `start_hour` and `max_sum` as a tuple.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to stop the loop early enough to avoid index errors.
 - Not properly updating the `max_sum` and `start_hour` when a new maximum is found.
 
-```
 
 ## I-mplement
 

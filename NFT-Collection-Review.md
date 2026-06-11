@@ -26,11 +26,11 @@
 1) Identify the incorrect usage of `+=` in the code.
 2) Replace it with the `append()` method to ensure the full name string is added to the list.
 3) Test the function with the provided examples to ensure correctness.
+```
 
 **⚠️ Common Mistakes**
 
 - Using `+=` with a list and a string can lead to unintended behavior where each character of the string is added separately to the list.
-```
 
 ## I-mplement
 

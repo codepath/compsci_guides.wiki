@@ -27,12 +27,12 @@
 2) For each `app, time` in `screen_time.items()`:
    a) If `time` is greater than `max_time`, update `max_time` to `time` and `most_used` to `app`.
 3) Return `most_used`.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to handle the case where the input dictionary is empty (though it's assumed there is at least one app in the input).
 - Not properly updating the `max_time` and `most_used` variables, leading to incorrect results.
-```
 
 ## I-mplement
 

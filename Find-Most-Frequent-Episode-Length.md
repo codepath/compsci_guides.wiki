@@ -30,13 +30,13 @@
    a) If the current length's frequency is higher than `max_frequency`, update `max_frequency` and set `most_frequent` to this length.
    b) If the current length's frequency is equal to `max_frequency` but the length is smaller than `most_frequent`, update `most_frequent`.
 5) Return `most_frequent`.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to correctly handle ties, resulting in the incorrect length being returned.
 - Not initializing or updating the frequency map properly, leading to incorrect counts.
 - Assuming that there will always be a unique most frequent length without considering ties.
-```
 
 ## I-mplement
 

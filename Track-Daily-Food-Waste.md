@@ -27,13 +27,13 @@
    a) Calculate the sum of the `waste_list`.
    b) Store the sum in `total_waste` with `date` as the key.
 3) Return `total_waste`.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to correctly sum the values in the waste list, leading to inaccurate totals.
 - Assuming that all dates will have waste records, not handling empty lists or missing dates.
 - Misunderstanding the input format, which could result in incorrect processing of the waste data.
-```
 
 ## I-mplement
 

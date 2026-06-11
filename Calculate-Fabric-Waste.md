@@ -30,12 +30,12 @@
    b) Subtract the `required_length` from the chosen roll and add the difference to `total_waste`.
    c) Mark the chosen roll as used by setting it to 0 or removing it from the list.
 4) Return the `total_waste`.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to update the fabric roll after it has been used.
 - Mismanaging the fabric rolls, leading to inefficient allocation and increased waste.
-```
 
 ## I-mplement
 

@@ -30,12 +30,12 @@
    b) Append these two elements as a tuple to the `pairs` list.
 4) If there is one fabric roll left unpaired, append it to the `pairs` list as a single element.
 5) Return the `pairs` list.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to handle the case where there is an odd number of rolls, leaving one unpaired.
 - Not correctly sorting the rolls, which can lead to suboptimal pairing.
-```
 
 ## I-mplement
 

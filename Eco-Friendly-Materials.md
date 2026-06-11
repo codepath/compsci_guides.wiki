@@ -29,12 +29,12 @@
       i) If the `material` is already in `material_count`, increment its count.
       ii) If the `material` is not in `material_count`, add it with a count of 1.
 3) Return the `material_count` dictionary.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to correctly initialize the material count when encountering a material for the first time.
 - Assuming that all brands will have materials without verifying.
-```
 
 ## I-mplement
 

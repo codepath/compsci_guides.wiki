@@ -30,13 +30,13 @@
 5) Iterate through `frequency_map`:
    a) Add each space to `most_frequent` if its count equals `max_visits`.
 6) Return the `most_frequent` list.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to account for ties, resulting in only one space being returned when multiple should be.
 - Not correctly initializing or updating the frequency dictionary.
 - Assuming the input list is always non-empty.
-```
 
 ## I-mplement
 

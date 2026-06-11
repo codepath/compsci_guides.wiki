@@ -30,12 +30,12 @@
    c) Add each pair to the dictionary `pair_count`, incrementing the count if it already exists.
 3) After processing all posts, iterate through the `pair_count` dictionary and collect pairs that have a count greater than one.
 4) Return the list of trending pairs.
+```
 
 **⚠️ Common Mistakes**
 
 - Generating duplicate pairs or self-pairs, which leads to incorrect frequency counts.
 - Not ensuring pairs are stored in a consistent order, which can cause the same pair to be counted multiple times in different orders.
-```
 
 ## I-mplement
 

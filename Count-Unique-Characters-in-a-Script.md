@@ -26,12 +26,12 @@
 2) Iterate over the `script` dictionary:
    a) For each key (character name), add it to the `unique_characters` set.
 3) After iterating through all the keys, return the size of the `unique_characters` set, which represents the number of unique characters.
+```
 
 **⚠️ Common Mistakes**
 
 - Assuming that dictionaries can have duplicate keys, which is not the case in Python.
 - Not correctly understanding that each key in a dictionary is unique by definition.
-```
 
 ## I-mplement
 
@@ -66,3 +66,4 @@ script_with_redundant_keys = {
 }
 print(count_unique_characters(script_with_redundant_keys))  
 # Output: 2
+```

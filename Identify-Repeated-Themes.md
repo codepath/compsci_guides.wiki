@@ -27,13 +27,13 @@
    a) Extract the theme from each scene and update its count in `theme_count`.
 3) Create a list `repeated_themes` containing themes that have a count greater than one.
 4) Return the `repeated_themes` list.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to correctly update the count for each theme, leading to incorrect identification of repeated themes.
 - Assuming that all themes are unique without handling cases where themes appear more than once.
 - Not considering that the input might contain no repeated themes, which should result in an empty list being returned.
-```
 
 ## I-mplement
 

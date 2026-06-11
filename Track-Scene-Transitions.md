@@ -28,12 +28,12 @@
    b) Peek at the next scene in the queue (next_scene).
    c) Print the transition from `current_scene` to `next_scene`.
 3) Continue until all transitions have been printed.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to handle cases where there are fewer than two scenes, which would result in no transitions to print.
 - Not correctly dequeuing or peeking the next scene, which could lead to incorrect transitions.
-```
 
 ## I-mplement
 

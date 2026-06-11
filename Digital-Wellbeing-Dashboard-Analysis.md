@@ -34,13 +34,13 @@
 4) Determine `busiest_day` by finding the key in `daily_totals` with the maximum value.
 5) Determine `most_used_category` by finding the key in `total_category_usage` with the maximum value.
 6) Return a dictionary containing `total_category_usage`, `busiest_day`, and `most_used_category`.
+```
 
 **⚠️ Common Mistakes**
 
 - Not correctly summing the total time across categories or days.
 - Misidentifying the busiest day or most-used category due to incorrect comparisons.
 
-```
 
 ## I-mplement
 

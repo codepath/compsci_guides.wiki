@@ -31,12 +31,12 @@
 5) While the `stack` is not empty:
    a) Pop the top element from `stack` and append it to `organized_fabrics`.
 6) Return the `organized_fabrics` list.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to correctly sort the fabrics by their eco-friendliness rating.
 - Not correctly implementing the stack operations (push and pop).
-```
 
 ## I-mplement
 

@@ -30,13 +30,13 @@
    b) If the current waste amount is not less than `previous_waste`, return `False`.
    c) Update `previous_waste` with the current waste amount.
 5) If all records show a decreasing trend, return `True`.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to correctly dequeue elements from the queue, which could lead to incorrect comparisons.
 - Assuming that the queue will always have multiple records, not handling the case of a single record or an empty list.
 - Misunderstanding the input format, leading to incorrect processing of the records.
-```
 
 ## I-mplement
 

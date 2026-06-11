@@ -27,12 +27,12 @@
 2) For each `meme` in `memes`:
    a) If the length of `meme` is less than or equal to `max_length`, append it to `filtered_memes`.
 3) Return the `filtered_memes` list.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to handle cases where the input list is empty.
 - Incorrectly calculating the length of the memes, leading to filtering errors.
-```
 
 ## I-mplement
 

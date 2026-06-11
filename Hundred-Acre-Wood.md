@@ -27,12 +27,12 @@
 ```markdown
 1) Define the function `welcome()`.
 2) Inside the function, use the `print` statement to output the desired string.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to include the exact string format specified in the problem.
 - Adding extra spaces or characters in the string.
-```
 
 ## I-mplement
 

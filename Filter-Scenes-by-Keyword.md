@@ -26,13 +26,13 @@
 2) Iterate through each scene in the `scenes` list:
    a) If the keyword is not found in the scene, add the scene to `filtered_scenes`.
 3) Return the `filtered_scenes` list.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to check for the keyword as a substring, which could lead to incorrect filtering.
 - Not considering case sensitivity, although this is not required by the problem as stated.
 - Assuming that every scene will contain the keyword, which might not be true.
-```
 
 ## I-mplement
 

@@ -27,12 +27,12 @@
 2) For each `brand` in `brands`:
    a) If the `criterion` is in the `brand["criteria"]`, append the `brand["name"]` to `sustainable_brands`.
 3) Return the `sustainable_brands` list.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to handle cases where the list of brands is empty.
 - Not correctly checking the presence of the criterion in the criteria list.
-```
 
 ## I-mplement
 

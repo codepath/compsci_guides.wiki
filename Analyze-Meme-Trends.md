@@ -30,12 +30,12 @@
    b) Calculate the average of these repost counts.
    c) If this average is higher than `max_average`, update `max_average` and `trending_meme`.
 4) After processing all memes, return the `trending_meme`.
+```
 
 **⚠️ Common Mistakes**
 
 - Incorrectly slicing the repost counts, leading to wrong averages.
 - Forgetting to account for the possibility of a tie in averages, although the function naturally handles this by selecting the first occurrence.
-```
 
 ## I-mplement
 

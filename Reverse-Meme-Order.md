@@ -28,12 +28,12 @@
 3) Iterate through each meme in the input list and push it onto the stack.
 4) While the stack is not empty, pop memes from the stack and append them to `reversed_memes`.
 5) Return the `reversed_memes` list as the output.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to handle cases where the input list is empty.
 - Using a method that does not actually reverse the list order correctly.
-```
 
 ## I-mplement
 

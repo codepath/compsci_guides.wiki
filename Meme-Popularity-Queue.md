@@ -31,12 +31,12 @@
    c) Decrement the repost count.
    d) If the repost count is greater than 0, re-enqueue the meme with the updated count.
 4) Return the `final_order` list.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to decrement the repost count before re-enqueuing a meme.
 - Mishandling the queue operations, leading to incorrect final orders.
-```
 
 ## I-mplement
 

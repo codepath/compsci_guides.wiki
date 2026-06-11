@@ -29,12 +29,12 @@
    b) Increment the count for this creator in the `creator_count` dictionary.
 3) After iterating through the collection, create a list `popular_creators` of all creators who have more than one NFT.
 4) Return the `popular_creators` list as the output.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to initialize the creator's count in the dictionary.
 - Not correctly identifying creators with more than one NFT.
-```
 
 ## I-mplement
 

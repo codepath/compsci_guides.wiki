@@ -26,13 +26,13 @@
 2) For each scene, compare its `timestamp` with the `timestamp` of the previous scene.
    a) If the current scene's `timestamp` is less than the previous scene's `timestamp`, return `False`.
 3) If the loop completes without finding any out-of-order timestamps, return `True`.
+```
 
 **⚠️ Common Mistakes**
 
 - Not correctly comparing consecutive timestamps, leading to incorrect identification of continuity gaps.
 - Assuming that timestamps are always in order without checking, which could result in incorrect output.
 - Forgetting to handle edge cases such as a single scene or an empty list, which are trivially continuous.
-```
 
 ## I-mplement
 

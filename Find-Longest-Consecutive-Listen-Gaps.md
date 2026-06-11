@@ -25,13 +25,13 @@
    a) For each pair of consecutive timestamps, calculate the gap as `timestamps[i + 1] - timestamps[i]`.
    b) If the calculated gap is greater than `max_gap`, update `max_gap` to this value.
 3) Return `max_gap` after the loop completes.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting that the list is already sorted and attempting unnecessary sorting operations.
 - Not correctly updating the `max_gap` when a larger gap is found.
 - Assuming that there will always be more than one timestamp in the list without considering edge cases.
-```
 
 ## I-mplement
 

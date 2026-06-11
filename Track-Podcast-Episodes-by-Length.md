@@ -28,13 +28,13 @@
    b) If the episode length is between 30 and 60 minutes (inclusive), increment `between_30_and_60`.
    c) If the episode length is greater than 60 minutes, increment `more_than_60`.
 3) Return a tuple containing the three counters: `(less_than_30, between_30_and_60, more_than_60)`.
+```
 
 **⚠️ Common Mistakes**
 
 - Misclassifying episodes that are exactly 30 or 60 minutes.
 - Incorrectly updating the counters or initializing them improperly.
 - Not considering edge cases, such as an empty list or episodes all falling into one category.
-```
 
 ## I-mplement
 

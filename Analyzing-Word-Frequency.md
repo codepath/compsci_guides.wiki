@@ -33,13 +33,13 @@
 7) Initialize a list `most_frequent_words` to store words with the highest frequency.
 8) Iterate through `frequency_dict` and add words with the maximum frequency to `most_frequent_words`.
 9) Return `frequency_dict` and `most_frequent_words`.
+```
 
 **⚠️ Common Mistakes**
 
 - Not handling punctuation correctly, leading to incorrect word counts.
 - Forgetting to account for case insensitivity when counting word frequencies.
 - Not correctly identifying all words with the highest frequency in case of ties.
-```
 
 ## I-mplement
 

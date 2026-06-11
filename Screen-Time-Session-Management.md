@@ -30,13 +30,13 @@
       - If not, return `False`.
       - If yes, pop the app from the stack.
 3) After processing all actions, return `True` if the stack is empty, otherwise return `False`.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to check if the stack is empty before popping an app during a `"CLOSE"` action.
 - Not handling the case where an app is closed before being opened.
 
-```
 
 ## I-mplement
 

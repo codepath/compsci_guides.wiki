@@ -25,13 +25,13 @@
 1) Use the `sorted()` function or the `sort()` method on the list `waste_records`.
 2) Specify the sort key as the first element of each tuple (the date).
 3) Return the sorted list.
+```
 
 **⚠️ Common Mistakes**
 
 - Not realizing that the dates can be compared directly as strings due to their format.
 - Overcomplicating the sort logic by attempting a manual implementation instead of using Python's efficient built-in sorting functions.
 - Assuming the input might have duplicate dates, which is handled naturally by the sorting process.
-```
 
 ## I-mplement
 

@@ -30,12 +30,12 @@
       i) If empty, return `False`.
       ii) If not empty, pop the top of the stack.
 3) After the loop, return `True` if the stack is empty, otherwise return `False`.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to return `False` if a `"remove"` action occurs with an empty stack.
 - Not ensuring the stack is empty at the end to confirm all `"add"` actions were matched.
-```
 
 ## I-mplement
 

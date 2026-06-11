@@ -31,12 +31,12 @@
    c) If `nft_values[mid]` is less than the budget, update `closest_below` and move `left` to `mid + 1`.
    d) If `nft_values[mid]` is greater than the budget, update `closest_above` and move `right` to `mid - 1`.
 4) Return the tuple `(closest_below, closest_above)`.
+```
 
 **⚠️ Common Mistakes**
 
 - Not handling edge cases where the budget is outside the range of the list values.
 - Mismanaging the binary search pointers, leading to incorrect results or infinite loops.
-```
 
 ## I-mplement
 
