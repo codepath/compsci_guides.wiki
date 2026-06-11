@@ -29,13 +29,13 @@
 4) Iterate through `destination_info`:
    a) If the current destination has a higher visit count or the same count but a more recent visit date, update `max_count`, `popular_destination`, and `latest_date`.
 5) Return a tuple `(popular_destination, max_count)`.
+```
 
 **⚠️ Common Mistakes**
 
 - Not correctly updating the latest visit date for destinations.
 - Forgetting to handle ties by checking the latest visit date.
 - Assuming the input list is always non-empty or well-formed.
-```
 
 ## I-mplement
 

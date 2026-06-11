@@ -29,13 +29,13 @@
    b) If the current waste amount is not less than `previous_waste`, return `False`.
    c) Update `previous_waste` to the current waste amount for the next iteration.
 4) If all days show a decrease, return `True`.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to correctly compare the waste amounts, which could result in an incorrect determination of the trend.
 - Assuming that the list will always have multiple records, not handling the case of a single record or an empty list.
 - Misunderstanding the input format, leading to incorrect processing of the records.
-```
 
 ## I-mplement
 

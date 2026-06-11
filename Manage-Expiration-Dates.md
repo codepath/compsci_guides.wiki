@@ -30,13 +30,13 @@
    b) If `current_date` is greater than `previous_date`, return `False`.
    c) Update `previous_date` to `current_date`.
 5) If all dates are in the correct order, return `True`.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to correctly compare dates, which could lead to inaccurate results.
 - Assuming that the stack will always have multiple elements, not handling the case of a single item or an empty stack.
 - Misunderstanding the input format, leading to incorrect processing of the dates.
-```
 
 ## I-mplement
 

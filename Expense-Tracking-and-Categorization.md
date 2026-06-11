@@ -29,13 +29,13 @@
    b) If `category` is not in `expense_dict`, set `expense_dict[category]` to `amount`.
    c) If the updated total for `category` is greater than `max_expense`, update `max_category` and `max_expense`.
 4) Return the `expense_dict` and `max_category`.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to initialize the category in the dictionary before adding amounts.
 - Not updating `max_category` and `max_expense` correctly as expenses are summed.
 - Assuming categories are unique when they may not be.
-```
 
 ## I-mplement
 

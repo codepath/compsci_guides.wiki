@@ -26,13 +26,13 @@
 2) Iterate over the `stack` using its indices:
    a) For each index `i`, place `stack[i]` in `reordered_stack[indices[i]]`.
 3) Return `reordered_stack`, which now contains the episodes in the new order.
+```
 
 **⚠️ Common Mistakes**
 
 - Misinterpreting the `indices` list, leading to incorrect placements.
 - Not correctly initializing the new list to store the reordered episodes.
 - Assuming the indices list has duplicate or out-of-range values, which are not allowed by the problem constraints.
-```
 
 ## I-mplement
 

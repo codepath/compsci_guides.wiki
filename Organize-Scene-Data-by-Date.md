@@ -25,12 +25,12 @@
 1) Use the `sorted()` function or the `sort()` method on the list to sort the `scene_records` by the date field.
    a) Specify the sort key as the first element of each tuple (the date).
 2) Return the sorted list.
+```
 
 **⚠️ Common Mistakes**
 
 - Incorrectly assuming that dates need special handling for sorting when they can be sorted as strings due to the `YYYY-MM-DD` format.
 - Overcomplicating the sort logic by attempting to manually implement a sorting algorithm when Python's built-in sorting is sufficient and optimized.
-```
 
 ## I-mplement
 

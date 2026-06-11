@@ -30,6 +30,7 @@
    b) If `complement` is in `task_set`, return `True`.
    c) Otherwise, add `time` to `task_set`.
 3) If no such pair is found after the loop, return `False`.
+```
 
 **⚠️ Common Mistakes**
 
@@ -37,7 +38,6 @@
 - Assuming the task list is sorted when it may not be.
 - Not considering edge cases where the list is empty or has only one task.
 
-```
 
 ## I-mplement
 

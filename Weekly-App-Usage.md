@@ -28,13 +28,13 @@
    a) Calculate the difference between `max(usage)` and `min(usage)`.
    b) If this difference is greater than `max_difference`, update `max_difference` to this value and `varied_app` to `app`.
 3) Return `varied_app`.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to correctly calculate the difference for each app.
 - Not handling the case where multiple apps have the same maximum difference (though any one of them is acceptable).
 
-```
 
 ## I-mplement
 

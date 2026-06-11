@@ -32,12 +32,12 @@
 4) For each `material, count` in `material_count.items()`:
    a) If `count` > 1, append the `material` to `trending_materials`.
 5) Return the `trending_materials` list.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to correctly initialize the material count when encountering a material for the first time.
 - Not checking that a material appears more than once before marking it as trending.
-```
 
 ## I-mplement
 

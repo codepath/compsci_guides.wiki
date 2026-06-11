@@ -32,12 +32,12 @@
    c) If the sum exceeds the budget, move the `right` pointer to the left to reduce the sum.
    d) If the sum is within the budget, move the `left` pointer to the right to explore larger sums.
 5) Return the `best_pair`.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to handle edge cases where no pair can be found within the budget.
 - Mismanaging the pointers, leading to incorrect pairs being selected.
-```
 
 ## I-mplement
 

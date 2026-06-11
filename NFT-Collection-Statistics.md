@@ -29,12 +29,12 @@
    a) Add the value of the NFT to `total_value`.
 4) Calculate the average value by dividing `total_value` by the number of NFTs in the collection.
 5) Return the average value.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to check if the collection is empty before performing calculations.
 - Miscalculating the average by using incorrect numerator or denominator.
-```
 
 ## I-mplement
 

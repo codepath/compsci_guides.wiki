@@ -29,13 +29,13 @@
    a) Pop the top element from the stack and add it to `recent_episodes`.
    b) Decrement `n` by 1.
 5) Return `recent_episodes`, which now contains the most recent `n` episodes in the reverse order of their addition.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to handle the case where `n` is greater than the number of episodes.
 - Not reversing the order of the retrieved episodes.
 - Assuming the list of episodes will always have at least `n` elements.
-```
 
 ## I-mplement
 

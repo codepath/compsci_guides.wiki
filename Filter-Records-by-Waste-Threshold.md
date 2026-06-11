@@ -26,13 +26,13 @@
 2) Iterate over each `record` in `waste_records`:
    a) If the waste amount in the record is greater than or equal to the `threshold`, add the record to `filtered_records`.
 3) Return `filtered_records`.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to compare the waste amount correctly, which could result in filtering out valid records.
 - Not preserving the order of the records when filtering, although this is naturally handled by the iteration.
 - Assuming that the input might contain no records that meet the threshold, which should result in an empty list being returned.
-```
 
 ## I-mplement
 

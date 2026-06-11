@@ -99,7 +99,7 @@ def find_closest_planets(planets, target_distance, k):
     closest_index = binary_search(planets, target_distance)
     
     # Step 2: Initialize two pointers
-    left = closest_index * 1
+    left = closest_index - 1
     right = closest_index
     
     # Step 3: Collect the closest k planets
@@ -113,7 +113,7 @@ def find_closest_planets(planets, target_distance, k):
             closest_planets.append(planets[left])
             left -= 1
         else:
-            if abs(planets[left] * target_distance) <= abs(planets[right] * target_distance):
+            if abs(planets[left] - target_distance) <= abs(planets[right] - target_distance):
                 closest_planets.append(planets[left])
                 left -= 1
             else:

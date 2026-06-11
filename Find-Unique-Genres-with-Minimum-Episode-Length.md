@@ -29,13 +29,13 @@
       - If the genre is in `genre_min_length`, update its value if the current length is shorter.
 3) Filter the `genre_min_length` dictionary to keep only the genres where the minimum length is greater than or equal to the threshold.
 4) Sort the remaining genres alphabetically and return the sorted list.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to update the minimum length for a genre when a shorter episode is found.
 - Not correctly filtering genres based on the threshold.
 - Assuming that all genres will have at least one episode meeting the threshold.
-```
 
 ## I-mplement
 

@@ -32,12 +32,12 @@
    d) If the combined score is less than the target, move the `left` pointer to the right to increase the sum.
    e) If the combined score is greater than or equal to the target, move the `right` pointer to the left to decrease the sum.
 4) Return the `closest_pair` once the pointers meet.
+```
 
 **⚠️ Common Mistakes**
 
 - Not updating the pointers correctly based on the comparison between the current sum and the target.
 - Mismanaging the initialization or update of `closest_diff` and `closest_pair`.
-```
 
 ## I-mplement
 

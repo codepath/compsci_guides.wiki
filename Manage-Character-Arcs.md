@@ -29,13 +29,13 @@
 4) While the stack is not empty:
    a) Pop an event from the stack and add it to `processed_arc`.
 5) Return `processed_arc`, which now contains the events in the correct sequence.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to reverse the order of events when pushing them onto the stack, leading to incorrect sequencing.
 - Not correctly popping all events off the stack, which could leave the character arc incomplete.
 - Assuming that the stack operations are unnecessary when they are essential to the problem's requirements.
-```
 
 ## I-mplement
 

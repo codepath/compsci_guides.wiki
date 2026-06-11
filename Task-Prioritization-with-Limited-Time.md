@@ -29,13 +29,13 @@
    b) If it will not exceed the limit, add the task's duration to `current_time` and increment `completed_tasks`.
    c) If it will exceed the limit, stop the iteration.
 4) Return `completed_tasks`, which now holds the maximum number of tasks that can be completed within the time limit.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to sort the task durations before trying to maximize the number of tasks.
 - Not correctly updating the current time and task count as tasks are added.
 - Assuming tasks can only be completed in the order they are given rather than sorting them.
-```
 
 ## I-mplement
 

@@ -28,12 +28,12 @@
    a) If `app` is already in `screen_time`, increment its value by `time`.
    b) If `app` is not in `screen_time`, add it with `time` as the initial value.
 3) Return the `screen_time` dictionary.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to initialize the app's total time correctly when encountering it for the first time.
 - Not handling the case where the logs list is empty.
-```
 
 ## I-mplement
 

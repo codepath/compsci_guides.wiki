@@ -28,13 +28,13 @@
 3) Identify the maximum frequency in `keyword_freq`.
 4) Create a list `most_frequent_keywords` containing all keywords with the maximum frequency.
 5) Return `most_frequent_keywords`.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to handle ties correctly, leading to only one keyword being returned instead of all keywords with the highest frequency.
 - Not correctly updating the frequency of keywords, which could lead to inaccurate results.
 - Assuming the input dictionary is always non-empty or well-formed without considering edge cases.
-```
 
 ## I-mplement
 

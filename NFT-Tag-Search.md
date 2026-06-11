@@ -28,12 +28,12 @@
    a) For each `nft` in `collection`:
       i) If `tag` is in `nft["tags"]`, append `nft["name"]` to `matching_nfts`.
 3) Return the `matching_nfts` list.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to check all collections for the specified tag.
 - Not handling the case where the list of tags is empty or missing.
-```
 
 ## I-mplement
 

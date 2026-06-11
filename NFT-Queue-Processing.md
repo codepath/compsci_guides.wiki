@@ -29,12 +29,12 @@
    a) Dequeue the first NFT from the queue.
    b) Append the NFT's name to `processing_order`.
 4) Return the `processing_order` list.
+```
 
 **⚠️ Common Mistakes**
 
 - Forgetting to use the correct data structure (queue) to maintain the FIFO order.
 - Misunderstanding the role of processing time in determining the order (processing time does not affect the order in this problem).
-```
 
 ## I-mplement
 
