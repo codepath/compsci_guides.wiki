@@ -2,7 +2,7 @@
 
 * 🔗 **Leetcode Link:** [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) 
 * 💡 **Problem Difficulty:** Medium
-* ⏰ **Time to complete**: __ mins
+* ⏰ **Time to complete**: 15 mins
 * 🛠️ **Topics**: Array, Sorting, Heap
 * 🗒️ **Similar Questions**: [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/), [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/)
     
