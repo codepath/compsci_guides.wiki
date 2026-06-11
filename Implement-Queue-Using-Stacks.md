@@ -81,31 +81,30 @@ boolean empty(): Returns true if the intake and output stacks are both empty, fa
 class MyQueue:
 
     def __init__(self):
-		# we either add to the add or remove from queue.
+        # addStack receives incoming pushes; popStack serves pops/peeks in queue order
         self.addStack, self.popStack = [], []
-        
 
     def push(self, x):
-		# When we add to the queue, we want to add to the addStack
-		# if we previously popped, we want to move all items from the popStack to the addStack
-        while self.popStack:
-            self.addStack.append(self.popStack.pop())
-        self.addStack.append(x)  
-                    
+        # When we add to the queue, we always push onto the addStack
+        self.addStack.append(x)
+
     def pop(self):
-	    # when we pop from the queue, we need to migrate items from addstack to popstack
-		# doing this allows us to properly utilize a stack by using the FILO (first in last out) ideology
-        while self.addStack:
-            self.popStack.append(self.addStack.pop())
+        # Only when the popStack is empty do we migrate items from the addStack;
+        # reversing the order once is what makes pop amortized O(1)
+        if not self.popStack:
+            while self.addStack:
+                self.popStack.append(self.addStack.pop())
         return self.popStack.pop()
 
     def peek(self):
-		# if we previously added, look at the last item in the AddStack
-		# if we previously popped, look at the first item in the PopStack
-        return self.popStack[-1] if self.popStack else self.addStack[0]
+        # Same migration rule as pop, but only look at the top of the popStack
+        if not self.popStack:
+            while self.addStack:
+                self.popStack.append(self.addStack.pop())
+        return self.popStack[-1]
 
     def empty(self):
-		# check to see if either stack has items
+        # check to see if either stack has items
         return True if not self.addStack and not self.popStack else False
 ```
 ```java

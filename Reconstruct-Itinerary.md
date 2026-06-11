@@ -2,7 +2,7 @@
 
 * 🔗 **Leetcode Link:** [https://leetcode.com/problems/reconstruct-itinerary/](https://leetcode.com/problems/reconstruct-itinerary/)
 * 💡 **Problem Difficulty:** Hard
-* ⏰ **Time to complete**: __ mins
+* ⏰ **Time to complete**: 30 mins
 * 🛠️ **Topics**: Graphs, Depth-First Search, Adjacency List
 * 🗒️ **Similar Questions**: [Longest Common Subpath](https://leetcode.com/problems/longest-common-subpath/), [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/)
     

@@ -79,7 +79,7 @@ For problems involving traversing binary trees in level order, we can consider t
     b) Append the node's value to the result list.
     c) If the node has a left child, enqueue it.
     d) If the node has a right child, enqueue it.
-4) Print the result list.
+4) Return the result list.
 ```
 
 ## 4: I-mplement
@@ -109,7 +109,7 @@ def print_design(design):
         if node.right:
             queue.append(node.right)
     
-    print(result)
+    return result
 ```
 
 ## 5: R-eview

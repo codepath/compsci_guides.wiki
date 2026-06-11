@@ -1,10 +1,10 @@
 ## Problem Highlights
 
-* 🔗 **Leetcode Link:** [https://www.geeksforgeeks.org/find-whether-it-is-possible-to-finish-all-tasks-or-not-from-given-dependencies](https://www.geeksforgeeks.org/find-whether-it-is-possible-to-finish-all-tasks-or-not-from-given-dependencies)
+* 🔗 **Geeksforgeeks Link:** [https://www.geeksforgeeks.org/find-whether-it-is-possible-to-finish-all-tasks-or-not-from-given-dependencies](https://www.geeksforgeeks.org/find-whether-it-is-possible-to-finish-all-tasks-or-not-from-given-dependencies)
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: __ mins
 * 🛠️ **Topics**: Graphs, Depth-First Search
-* 🗒️ **Similar Questions**: [Find Minimum Time to Finish All Jobs II](https://leetcode.com/problems/find-minimum-time-to-finish-all-jobs-ii/)
+* 🗒️ **Similar Questions**: [Course Schedule](https://leetcode.com/problems/course-schedule/)
 
 ## 1: **U-nderstand**
 
@@ -51,7 +51,7 @@ Since pair is inconvenient for the implementation of graph algorithms, we first 
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Generate all possible tasks distribution among workers and compare with previous best result
+**General Idea:** Build a directed graph from the prerequisite pairs, then use DFS to check whether the graph contains a cycle; the tasks can all be finished only if there is no cycle
     
 ```
 1) in each visit, we start from a node and keep visiting its neighbors, 
@@ -69,15 +69,15 @@ Since pair is inconvenient for the implementation of graph algorithms, we first 
     
 ```java
     // returns adjacency list representation from a list of pairs
-    static ArrayList<ArrayList<Integer>> make_graph(int numTasks, Vector<pair> prerequisites) {
+    static ArrayList<ArrayList<Integer>> make_graph(int numTasks, int[][] prerequisites) {
         ArrayList<ArrayList<Integer>> graph = new ArrayList<ArrayList<Integer>>(numTasks);
  
         for(int i=0; i<numTasks; i++){
             graph.add(new ArrayList<Integer>());
         }
  
-        for (pair pre : prerequisites)
-            graph.get(pre.second).add(pre.first);
+        for (int[] pre : prerequisites)
+            graph.get(pre[1]).add(pre[0]);
  
         return graph;
     }
@@ -96,7 +96,7 @@ Since pair is inconvenient for the implementation of graph algorithms, we first 
     }
      
     // main function to check whether possible to finish all tasks or not
-    static boolean canFinish(int numTasks, Vector<pair> prerequisites) {
+    static boolean canFinish(int numTasks, int[][] prerequisites) {
         ArrayList<ArrayList<Integer>> graph = make_graph(numTasks, prerequisites);
          
         boolean onpath[] = new boolean[numTasks];
@@ -118,18 +118,20 @@ def make_graph(numTasks, prerequisites):
         graph.append([])
  
     for pre in prerequisites:
-        graph[pre.second].append(pre.first)
+        graph[pre[1]].append(pre[0])
  
     return graph
  
 # a DFS based function to check if there is a cycle in the directed graph
 def dfs_cycle(graph, node, onpath, visited):
     if visited[node]:
-        return false
+        return False
     onpath[node] = visited[node] = True
     for neigh in graph[node]:
         if (onpath[neigh] or dfs_cycle(graph, neigh, onpath, visited)):
-            return true
+            return True
+    # take the node off the current DFS path before backtracking
+    onpath[node] = False
     return False
  
 def canFinish(numTasks, prerequisites):

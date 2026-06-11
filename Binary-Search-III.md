@@ -4,7 +4,7 @@
 
 * 💡 **Difficulty:** Medium
 * ⏰ **Time to complete**: 15 mins
-* 🛠️ **Topics**: Binary Search, Recursive Algorithms, Arrays
+* 🛠️ **Topics**: Binary Search, Iterative Algorithms, Arrays
     
 ## 1: U-nderstand
  
@@ -33,10 +33,10 @@ Explanation: The target value 2 does not exist in the list, so the function retu
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
 
-This problem is a classic application of binary search, using recursion to reduce the search space efficiently:
+This problem is a classic application of binary search, using iteration to reduce the search space efficiently:
 
 - Understanding the fundamental properties of binary search.
-- Implementing it in a recursive fashion, which is a common approach in algorithmic problem solving.
+- Implementing it in an iterative fashion, which keeps the space complexity constant.
 
 ## 3: P-lan
 

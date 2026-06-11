@@ -105,9 +105,9 @@ def max_area(height):
 
 - Trace through your code with an input to check for the expected output.
 - Example: Trace with height = [1, 8, 6, 2, 5, 4, 8, 3, 7]
-    - left = 0, right = 8, current_area = 49
-    - max_water updated to 49
-    - Move right pointer to 7, continue
+    - left = 0, right = 8, current_area = min(1, 7) * 8 = 8; max_water = 8; height[0] < height[8], so move left to 1
+    - left = 1, right = 8, current_area = min(8, 7) * 7 = 49
+    - max_water updated to 49; height[1] > height[8], so move right pointer to 7, continue
     - Continue until left and right pointers meet
 
 ## 6: E-valuate

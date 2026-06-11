@@ -30,9 +30,9 @@ Input: [1, 2, 3, 4, 5]
 Output:
         3
        / \
-      2   4
-     /     \
-    1       5
+      1   4
+       \   \
+        2   5
 
 Input: [1, 2, 3, 4, 5, 6, 7, 8]
 Output:
@@ -44,6 +44,10 @@ Output:
               \
                8
 (Note the subtrees differ in height by 1, but not more than 1)
+(These are the trees built by the Java code below, which always picks the left
+middle of a subarray. The Python code picks the right middle on even-length
+halves, producing a different — equally valid — height-balanced BST, and
+LeetCode accepts any valid answer.)
 
 EDGE CASE (No elements)
 Input: []

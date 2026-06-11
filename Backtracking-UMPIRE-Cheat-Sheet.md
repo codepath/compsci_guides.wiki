@@ -32,11 +32,12 @@ Backtracking Algorithm
 
 ```markdown
 Backtrack(x)
-    if x is not a solution
-        return false
+    if x can no longer lead to a valid solution
+        return
     if x is a new solution
         add to list of solutions
-    backtrack(expand x)
+    for each candidate c that extends x
+        Backtrack(c)
 ```
 
 Tips:

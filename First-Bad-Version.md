@@ -39,7 +39,6 @@ Explanation:
 call isBadVersion(3) -> false
 call isBadVersion(5) -> true
 call isBadVersion(4) -> false
-call isBadVersion(5) -> true
 Then 5 is the first bad version.
 
 

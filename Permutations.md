@@ -20,6 +20,8 @@ Be sure that you clarify the input and output parameters of the problem:
     * A permutation is nothing but an arrangement of given integers.
 * What permutations are we returning in this problem?
     * We return all possible arrangements of the given sequence.
+* Can the input contain duplicate numbers?
+    * No. All the integers of nums are unique; [Permutations II](https://leetcode.com/problems/permutations-ii/) is the variant with duplicates.
 
 Run through a set of example cases:
 
@@ -80,7 +82,9 @@ class Solution:
                 res.append(perm.copy())
                 return None
             for i in range(len(nums)):
-                # To do that we keep track of current which is the currently available integers, and permutation, which is the currently generated permutation.
+                # Skip values already used in perm. This works because the problem
+                # guarantees all integers in nums are unique; with duplicate inputs this
+                # check would wrongly skip repeated values (use a used-index array instead).
                 if nums[i] in perm: continue
 
                 # Generate all the permutations for the remaining list and append them to the first element

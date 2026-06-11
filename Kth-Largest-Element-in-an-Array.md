@@ -50,7 +50,7 @@ For Array problems, we want to consider the following approaches:
 - Traversing the array with a sliding window. Similar to the two pointer solution. 
     - A sliding window doesn't really help us here.
 - Heap
-    - Lets use a heap to and remove k times, this removes k largest elements and puts the kth largest element at the top of the heap. The cost is O(k) time which is constant and less than or equal to O(n) time. That will meet our runtime expectations.
+    - Lets use a heap and remove k-1 times, this removes the k-1 largest elements and puts the kth largest element at the top of the heap. Heapifying costs O(n) and each removal costs O(logn), for O(n + k*logn) total, which is cheaper than fully sorting the array.
 
 ## 3: P-lan
 
@@ -66,7 +66,7 @@ For Array problems, we want to consider the following approaches:
 
 **⚠️ Common Mistakes**
 
-* We want to ask for space/time complexity. Yes this is an easy problem if we had O(nlogn) time. But the interviewer wants to solve this problem in O(k) time.
+* We want to ask for space/time complexity. Yes this is an easy problem if we had O(nlogn) time. But the interviewer wants to solve this problem faster than O(nlogn) time.
 
 ## 4: I-mplement
 
@@ -90,12 +90,13 @@ class Solution:
 class Solution {
     public int findKthLargest(int[] nums, int k) 
     {
-        // Heapify the num array, create new array with negative values for each num
+        // Build a min-heap holding the first k elements
         PriorityQueue<Integer> minheap=new PriorityQueue<>();
         for (int i = 0; i < k; i++)
             minheap.add(nums[i]);
         
-        // Remove len(nums) - k items from heap
+        // For each remaining element, replace the heap top whenever a larger value appears,
+        // so the heap always holds the k largest values seen so far
         for (int i = k; i < nums.length; i++)
         {
             if (nums[i]>minheap.peek())
@@ -124,5 +125,5 @@ class Solution {
 
 Assume `N` represents the number of items in the array.
 
-* **Time Complexity**: The time complexity of your solution is `O(k + (n - k) * log(k))`. This is because you first heapify the new array, which takes `O(n)` time. Then, you remove k elements from the heap, which takes `O(k * log(k))` time. Finally, you return the top of the heap, which takes `O(1)` time. In total, the time complexity of your solution is `O(n + k * log(k))`.
-* **Space Complexity**: `O(N)` because we need to generate and store a heap. 
+* **Time Complexity**: Python solution: `O(N + k * log(N))` — heapifying the array takes `O(N)` time, each of the `k - 1` removals from the size-`N` heap takes `O(log(N))`, and reading the top takes `O(1)`. Java solution: `O(N * log(k))` — we keep a min-heap bounded to size `k`, and each of the `N` elements costs at most `O(log(k))` to add or replace.
+* **Space Complexity**: Python solution: `O(N)` because we generate and store a heap of all `N` values. Java solution: `O(k)` for the bounded heap. 
