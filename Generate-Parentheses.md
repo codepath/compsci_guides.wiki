@@ -108,27 +108,19 @@ class Solution {
     }
     private void generateParenthesis(int left, int right, List<String> result, 
                                     String currString){
+        // left and right are the counts of "(" and ")" still available to place
         if(left == 0 && right == 0){
             result.add(currString);
             return;
         }
-        if(left == right || (left < right && left > 0)){
+        if(left > 0){
             // we open a bracket
             generateParenthesis(left - 1, right, result, currString + "(");
-            if(left == 0) return;
-            if(left == right) return;
-            // time to close the remaining opened bracket n - 1 left
-            else generateParenthesis(left, right - 1, result, currString + ")");
-           
         }
-        else if(left == 0 && right > left){
-            // we close a bracket
+        if(right > left){
+            // more "(" have been placed than ")", so we may close a bracket
             generateParenthesis(left, right - 1, result, currString + ")");
-            if(left == 0) return;
-            // time to close the remaining opened bracket n - 1 left
-            else generateParenthesis(left, right - 1, result, currString + ")");
         }
-        
     }
 }
 
