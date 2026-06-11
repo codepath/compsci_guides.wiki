@@ -22,7 +22,7 @@
 - Can the list represent a number that has leading zeroes?
   - No. The lists will not represent a number with leading zeroes.
 - Can I reverse the input list and solve like Add Two Numbers?
-    - No. You may not reverse the input list.
+    - Yes, reversing works — the iterative solution below does exactly that. The problem's follow-up asks whether you can solve it without reversing the inputs, which the recursive solution below handles.
 - What is the runtime and space complexity?
     - The runtime is constant O(n) and space is O(1) not counting memory stack.
 
