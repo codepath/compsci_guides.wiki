@@ -13,7 +13,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Create a function that counts how many even numbers are in a list of integers.
+**General Idea:** Create a function that returns a list of the odd numbers found in a list of integers.
 
 ```markdown
 1) Create an empty list to store the results

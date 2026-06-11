@@ -108,7 +108,7 @@ class Solution:
                 right -= 1
                 
         # Return the reversed resultant array
-        return reversed(res)
+        return list(reversed(res))
 ```
 
 ```python

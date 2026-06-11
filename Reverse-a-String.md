@@ -107,7 +107,13 @@ class Solution:
 ## 6: E-valuate
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
-    
-* **Time Complexity**: O(n), traversing is done on every character, until the pointers meet in the middle. Time complexity will be O(n) (where n is the length of the given string).
 
-* **Space Complexity**: O(n), we need memory to hold new string or new array, because python strings are immutable. 
+**Approach #1 (Two Pointer):**
+
+* **Time Complexity**: `O(n)` — we walk inward from both ends performing `n/2` swaps, where `n` is the length of the input.
+* **Space Complexity**: `O(1)` auxiliary — the input list is mutated in place, so only a constant number of index variables are used.
+
+**Approach #2 (Iterative concatenation):**
+
+* **Time Complexity**: `O(n^2)` — Python strings are immutable, so each `output_str += s[i]` allocates a new string and copies all previously accumulated characters. Per the Python language reference, "building up a sequence by repeated concatenation will have a quadratic runtime cost in the total sequence length."
+* **Space Complexity**: `O(n)` — a new output string of length `n` is produced.
