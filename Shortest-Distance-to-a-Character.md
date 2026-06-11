@@ -4,7 +4,7 @@
 * 💡 **Problem Difficulty:** Easy
 * ⏰ **Time to complete**: 15 mins
 * 🛠️ **Topics**: Recursion
-* 🗒️ **Similar Questions**: [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/), [Valid Palindrome IV](https://leetcode.com/problems/valid-palindrome-iv/), [Check Distances Between Same Letters](https://leetcode.com/problems/check-distances-between-same-letters/)
+* 🗒️ **Similar Questions**: [Check Distances Between Same Letters](https://leetcode.com/problems/check-distances-between-same-letters/)
     
 ## 1: U-nderstand
  
