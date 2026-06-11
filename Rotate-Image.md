@@ -1,6 +1,6 @@
 ## Problem Highlights
 
-* 🔗 **Leetcode Link:** [Rotate Image](https://leetcode.com/problems/Rotate-Image/)
+* 🔗 **Leetcode Link:** [Rotate Image](https://leetcode.com/problems/rotate-image/)
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 25 mins
 * 🛠️ **Topics**: Array, 2D-Array
@@ -76,7 +76,7 @@ For 2D-Array, common solution patterns include:
 2) Run helper function starting at the outermost layer
 ```
 
-![Image3](https://leetcode.com/problems/Rotate-Image/Figures/48/48_angles.png)
+![Image3](https://leetcode.com/problems/rotate-image/Figures/48/48_angles.png)
 ![Image4](https://assets.leetcode.com/users/images/a78a7f44-35f0-47ab-9b29-f4011a11e0f5_1614901732.2911437.png)
 
 ⚠️ **Common Mistakes**
