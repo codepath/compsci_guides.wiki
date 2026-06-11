@@ -4,7 +4,7 @@
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 25 mins
 * 🛠️ **Topics**: Array, Two Pointer
-* 🗒️ **Similar Questions**: [Reverse String](https://leetcode.com/problems/reverse-string/), [Reverse String II](https://leetcode.com/problems/reverse-string-ii/), [Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii/)
+* 🗒️ **Similar Questions**: [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/), [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/)
     
 ## 1: U-nderstand
  
