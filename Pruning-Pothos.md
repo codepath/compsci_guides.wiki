@@ -36,9 +36,9 @@ Input:
     pothos2 = TreeNode("Healthy", TreeNode("Aphids", TreeNode("Aphids", TreeNode("NewGrowth"))), TreeNode("Aphids"))
     target = "Aphids"
 Output: 
-    TreeNode("Healthy", TreeNode("Aphids", None, TreeNode("NewGrowth")), None)
+    TreeNode("Healthy", TreeNode("Aphids", TreeNode("Aphids", TreeNode("NewGrowth"))), None)
 Explanation: 
-    The "Aphids" nodes are pruned, but the remaining "Aphids" with a child is not pruned.
+    Only the right "Aphids" leaf is pruned. The two left "Aphids" nodes are kept because the "NewGrowth" leaf below them means they never become leaves.
 ~~~
     
 ## 2: M-atch
@@ -117,10 +117,10 @@ def prune(root, target):
         `pothos2 = TreeNode("Healthy", TreeNode("Aphids", TreeNode("Aphids", TreeNode("NewGrowth"))), TreeNode("Aphids"))`
         `target = "Aphids"`
     - Execution: 
-        - Perform postorder traversal, pruning "Aphids" nodes.
-        - The final tree should retain the "NewGrowth" node under "Aphids".
+        - Perform postorder traversal, pruning "Aphids" leaves.
+        - The final tree should retain the "Aphids" chain leading down to "NewGrowth".
     - Output: 
-        TreeNode("Healthy", TreeNode("Aphids", None, TreeNode("NewGrowth")), None)
+        TreeNode("Healthy", TreeNode("Aphids", TreeNode("Aphids", TreeNode("NewGrowth"))), None)
 ~~~
 
 ## 6: E-valuate
