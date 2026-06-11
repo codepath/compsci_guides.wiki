@@ -55,6 +55,8 @@ For this string problem, we can think about the following techniques:
 
 - Traversing the array with a sliding window Using a sliding window is iterable and ordered and is normally used for a longest, shortest or optimal sequence that satisfies a given condition.
 
+- Stack A stack is the natural fit for nested expressions: when we reach a `(` we save the running result and pending sign onto stacks, and when we reach a `)` we pop them back to combine with the inner result. None of the techniques above handle this nesting — the stack approach is what both implementations below use.
+
 
 ## 3: P-lan
 
@@ -96,7 +98,8 @@ Now we have processed the whole input string and we have running sum -10 at the 
 > **Implement** the code to solve the algorithm.
 
 ```python
-def calculate(self, s: str) -> int:
+class Solution:
+    def calculate(self, s: str) -> int:
         nums_stack = []
         ops_stack =[]
         
