@@ -59,14 +59,12 @@ For Array problems, we want to consider the following approaches:
 **General Idea:** Approach #1 Sort the array and find the number 
 
 ```markdown
-1. Sort the array
-2. Keep a counter of number of times seen
-3. Loop through the sorted array
-4. If current number is equal to previous number increase n
-5. else check 
-    - if n equals k then return number
-    - else reset seen to 0 and continue
-6. If seen never equals k then return None
+1. Sort the array so that equal elements form contiguous runs
+2. Walk the sorted array one run at a time:
+    a. Let i mark the start of the current run; advance j until nums[j] != nums[i]
+    b. The run length is j - i; if it equals k, return nums[i]
+    c. Otherwise continue at i = j
+3. If no run has length k, return None
 ```
 
 **General Idea:** Approach #2 Use a hash map to find number. 
@@ -91,26 +89,21 @@ For Array problems, we want to consider the following approaches:
 ```python
 class Solution:
     def topKFrequent(self, nums: List[int], k: int) -> int:
-        # Sort the array
+        # Sort the array so equal elements form contiguous runs
         nums.sort()
-        
-        # Keep a counter of number of times seen
-        seen = 0
-        
-        # Loop through the sorted array
-        for i in range(len(nums)):
-            # If current number is equal to previous number increase n
-            if nums[i] == nums[i - 1]:
-                seen += 1
-            else:
-                # if seen equals k then return the number
-                if seen == k:
-                    return nums[i - 1]
-                # else reset seen to 0 and continue
-                else:
-                    seen = 0
 
-        # If seen never equals k then return None
+        # Walk runs of equal elements; the run starting at i has length j - i
+        i = 0
+        while i < len(nums):
+            j = i
+            while j < len(nums) and nums[j] == nums[i]:
+                j += 1
+            # If this run has length exactly k, return its value
+            if j - i == k:
+                return nums[i]
+            i = j
+
+        # If no run has length k, return None
         return None
 ```
 ```python
@@ -128,7 +121,7 @@ class Solution:
                 hashmap[nums[i]] = 1
         
         # Loop through hashmap to check if seen is equal to k
-        for num, seen in hashmap.items:
+        for num, seen in hashmap.items():
             # Return number if found
             if seen == k:
                 return num
@@ -150,5 +143,12 @@ class Solution:
 
 Assume `N` represents the number of items in array.
 
-* **Time Complexity**: `O(N)` because we loop through the array once.
-* **Space Complexity**: `O(N)` because if each number in array is seen once, then each number in array is stored in hashmap.
+Approach #1 (sort + walk runs):
+
+* **Time Complexity**: `O(N log N)` because sorting dominates; the run-walk is `O(N)`.
+* **Space Complexity**: `O(N)` auxiliary space — Python's `list.sort` (Timsort) allocates a temporary array up to the input size. A truly in-place sort (e.g., heapsort) would be `O(1)` extra, but the snippet above uses `list.sort`.
+
+Approach #2 (hashmap):
+
+* **Time Complexity**: `O(N)` because we loop through the array once to build the map and once over the map.
+* **Space Complexity**: `O(N)` because in the worst case each number is distinct and is stored as its own key.

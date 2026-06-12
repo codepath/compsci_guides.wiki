@@ -20,7 +20,7 @@
 ```
 HAPPY CASE
 Input: TreeNode(10, TreeNode(5), TreeNode(15, TreeNode(12), TreeNode(20))), key = 15
-Output: TreeNode structure with TreeNode(12) replacing the deleted node (15).
+Output: TreeNode structure with TreeNode(20) replacing the deleted node (15); 12 remains as the left child of the new node.
 Explanation: Node 15 is replaced by its in-order successor, 20.
 
 EDGE CASE
@@ -57,7 +57,6 @@ This problem is a classic node deletion scenario in a binary search tree, which 
 > **Implement** the code to solve the algorithm.
 
 ```python
-def remove_bst(root, key):
 class TreeNode:
     def __init__(self, key, value=None, left=None, right=None):
         self.key = key

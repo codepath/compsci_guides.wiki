@@ -15,8 +15,8 @@
 > - Have fully understood the problem and have no clarifying questions.
 > - Have you verified any Time/Space Constraints for this problem?
 
-- Does the graph have to a connected graph?
-  - Yes, this graph does not need to be a connected graph. There would be no town judge if graph is disconnected.
+- Does the graph have to be a connected graph?
+  - No, this graph does not need to be a connected graph. There would be no town judge if the graph is disconnected.
 - How many people could there be in town?
     - Between 1 and 1000 people
 - Are all trust pairs unique, there are no duplicate pairs correct?
@@ -43,7 +43,7 @@ Output: 1
 
 For Graph Problems, common solution patterns include:
 
-- DFS/BFS: This may not a connected graph, a DFS/BFS approach will be less optimal in identifying the town judge.
+- DFS/BFS: This may not be a connected graph, so a DFS/BFS approach will be less optimal in identifying the town judge.
 - Adjacency List: We already have an adjacency list known as trust that we can use.
 - Adjacency Matrix: We can use an adjacency matrix to store the graph, but this will make the problem more complicated
 - Topological Sort: In order to have a topological sorting, the graph must not contain any cycles. We cannot apply this sort to this problem because we can have cycles in our graph.
