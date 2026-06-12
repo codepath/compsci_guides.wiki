@@ -42,10 +42,11 @@ This problem is a typical recursive traversal problem, where the task is to veri
 **General Idea:** Use recursion to traverse the tree and check if all node values are less than the given value.
 
 ```
-1) Start at the root. If the root is None, return False (an empty tree cannot satisfy the condition).
-2) If the root's value is greater than or equal to the given value, return False.
-3) Recursively check the left subtree and the right subtree.
-4) Return True if both subtrees satisfy the condition.
+1) At the top-level call, if the root is None, return False (an empty input tree cannot satisfy the condition).
+2) Otherwise hand off to an inner recursive helper:
+   a) If the current node is None, return True (a missing child is vacuously "all lesser").
+   b) If the node's value is greater than or equal to the given value, return False.
+   c) Recursively check the left subtree and the right subtree; return True only if both are True.
 ```
 
 **⚠️ Common Mistakes**
@@ -63,18 +64,19 @@ def is_lesser(root, val):
     If the tree is empty, return False.
     """
 
+    # An empty input tree returns False per the spec.
     if root is None:
-        return False  # An empty tree should return False according to the specification
-
-    # Check the value of the current node
-    if root.val >= val:
         return False
 
-    # Recursively check the left and right subtrees
-    left_check = is_lesser(root.left, val)
-    right_check = is_lesser(root.right, val)
+    # Inner recursion: a missing child is vacuously "all lesser", so it returns True.
+    def all_lesser(node):
+        if node is None:
+            return True
+        if node.val >= val:
+            return False
+        return all_lesser(node.left) and all_lesser(node.right)
 
-    return left_check and right_check
+    return all_lesser(root)
 ```
 
 ## 5: R-eview
