@@ -1,140 +1,119 @@
-The **two pointer method** is a helpful technique to keep in mind when working with strings and arrays. It's a clever optimization that can help reduce time complexity with no added space complexity (a win-win!) by utilizing extra pointers to avoid repetitive operations.
+The **two pointer method** is a key optimization technique for problems on sorted arrays and strings. The variant covered on this page uses **two pointers moving toward each other from opposite ends of the input** — often called the *converging* or *opposing-ends* pattern. By replacing a nested-loop pair search with a single linear pass, it turns many O(n²) brute-force solutions into O(n) with O(1) extra space.
 
-This approach is best demonstrated through a walkthrough, as done below.
+> A different two-pointer variant — same-direction pointers that grow and shrink a window over the input, also known as the *sliding window* pattern — is walked through on the [[Two-Pointer]] page. Both share the "two pointer" name but have distinct setups and use cases.
 
-## Problem: Minimum size subarray sum
+This page demonstrates the converging variant with a walkthrough.
 
-Given an array of n positive integers and a positive integer s, find the minimal length of a contiguous subarray of which the sum ≥ s. If there isn't one, return 0 instead.
+## Problem: Pair with target sum (sorted array)
+
+Given a sorted array of integers and a target value, return whether any pair of elements in the array sums to the target.
 
 **Example:**
 ```python
->>> min_sub_array_length([2,3,1,2,4,3], 7)
-2
+>>> has_pair_with_sum([-3, -1, 0, 1, 2, 4], 3)
+True
 ```
 
-Explanation: the subarray [4,3] has the minimal length under the problem constraint.
+Explanation: the pair `(-1, 4)` sums to `3`, so the function returns `True`. The pair `(1, 2)` would also satisfy the condition.
 
 ## Solution #1: Brute Force
 ### Approach
 
-When first given a problem, if an optimal solution is not immediately clear, it's better to have any solution that works than be stuck. With this problem, a brute force solution would be to generate all possible subarrays and find the length of the shortest subarray that sums up to a sum that is greater than or equal to the given number.
+When an optimal solution isn't immediately clear, it helps to start from any correct one. Here the brute-force approach is to consider every pair `(i, j)` with `i < j` and check whether `arr[i] + arr[j]` equals the target.
 
 ### Implementation
 ```python
-def min_sub_array_length(nums, sum):
-    min_length = float("inf")
-    for start_idx in range(len(nums)):
-        for end_idx in range(start_idx, len(nums)):
-            subarray_sum = get_sum(nums, start_idx, end_idx)
-            if subarray_sum >= sum:
-                min_length = min(min_length, end_idx - start_idx + 1)
-    return min_length if min_length != float("inf") else 0
-
-def get_sum(nums, start_index, end_index):
-    result = 0
-    for i in range(start_index, end_index + 1):
-        result += nums[i]
-    return result
+def has_pair_with_sum(arr, target):
+    for i in range(len(arr)):
+        for j in range(i + 1, len(arr)):
+            if arr[i] + arr[j] == target:
+                return True
+    return False
 ```
 
 ### Time and space complexity
 
-The time complexity of this solution would be O(n<sup>3</sup>). The double for loop results in O(n<sup>2</sup>) calls to get_sum and each call to get_sum has a worst case run time of O(n), which results in a O(n<sup>2</sup> * n) = **O(n<sup>3</sup>) runtime**.
+The outer loop runs O(n) times and the inner loop runs up to O(n) times for each `i`, so the total runtime is **O(n<sup>2</sup>)**.
 
-The space complexity would be **O(1)** because the solution doesn't create new data structures.
+The space complexity is **O(1)** because no auxiliary data structures are allocated.
+
+Notice that the brute force ignores the fact that the input is sorted — every signal the sortedness provides is thrown away.
 
 ## Improvements
 #### Optimization #1:
-**Keep track of a running sum instead of running `get_sum` in each iteration of the inner `end_idx` for loop**
+**Use a hash set to find each complement in constant time**
 
-In the brute solution, a lot of repetitive calculations are done in the inner `end_idx` for loop with the `get_sum` function. Instead of recalculating the sum from elements `start_idx` to `end_idx` in every iteration of the `end_idx` loop, we can store a `subarray_sum` variable to save calculations from previous iterations and simply add to it in each iteration of the `end_idx` loop.
-
-```python
-def min_sub_array_length(nums, sum):
-    min_length = float("inf")
-    for start_idx in range(len(nums)):
-        subarray_sum = 0
-        for end_idx in range(start_idx, len(nums)):
-            subarray_sum += nums[end_idx]
-            if subarray_sum >= sum:
-                min_length = min(min_length, end_idx - start_idx + 1)
-    return min_length if min_length != float("inf") else 0
-```
-
-This optimization reduces the time complexity from O(N<sup>3</sup>) to O(N<sup>2</sup>) with the addition of a variable to store the accumulating sum.
-
-
-#### Optimization #2:
-**Reduce number of calculations by terminating the inner `end_idx` for loop early**
-
-With the improved solution, we can further reduce the number of iterations in the inner for loop by terminating it early. Once we have a `subarray_sum` that is equal to or greater than the target sum, we can simply move to the next iteration of the outer for loop. This is because the questions asks for minimum length subarray and any further iterations of the inner for loop would only cause an increase in the subarray length.
+For each element we really only need to ask "does the complement `target - element` exist elsewhere in the array?" A hash set lets us answer that in O(1) per lookup as we scan once through the list.
 
 ```python
-def min_sub_array_length(nums, sum):
-    min_length = float("inf")
-    for start_idx in range(len(nums)):
-        subarray_sum = 0
-        for end_idx in range(start_idx, len(nums)):
-            subarray_sum += nums[end_idx]
-            if subarray_sum >= sum:
-                min_length = min(min_length, end_idx - start_idx + 1)
-                break
-    return min_length if min_length != float("inf") else 0
+def has_pair_with_sum(arr, target):
+    seen = set()
+    for value in arr:
+        if target - value in seen:
+            return True
+        seen.add(value)
+    return False
 ```
 
-This is a minor time complexity improvement and this solution will still have a worst case runtime of O(n<sup>2</sup>). The improvement is nice, but to reduce the runtime from O(n<sup>2</sup>) to O(n), we would need to somehow eliminate the inner for loop.
-
+This brings the time complexity down to **O(n)**, but the hash set adds **O(n)** auxiliary space — and the algorithm still doesn't exploit sortedness. On a sorted input we can match the O(n) time without the extra space.
 
 ## Solution #2: Two pointer approach
-### Approach:
+### Approach
 
-The optimal, two pointer approach to this problem utilizing the observations we made in the previous section. The main idea of this approach is that we grow and shrink an interval as we loop through the list, while keeping a running sum that we update as we alter the interval.
+Place a `left` pointer at the start of the array and a `right` pointer at the end. At each step look at `arr[left] + arr[right]` and let the sortedness decide which pointer to move:
 
-There will be two pointers, one to track the start of the interval and the other to track the end. They will both start at the beginning of the list and move dynamically to the right until they hit the end of the list.
+- If the sum equals the target, return `True`.
+- If the sum is **less than** the target, the only way to grow it is to move `left` forward — every element strictly to the left of `right` is no larger than `arr[right]`, so pairing the current `arr[left]` with any of them would give an even smaller sum.
+- If the sum is **greater than** the target, the only way to shrink it is to move `right` backward — by symmetric reasoning, every element strictly to the right of `left` is no smaller than `arr[left]`, so no pair involving the current `arr[right]` can shrink the sum further.
 
-First, we grow the interval to the right until it exceeds the minimum sum. Once we find that interval, we move the start pointer right as much as we can to shrink the interval until it sums to a number that is smaller than the target sum.
+Each step rules out exactly one element: either no pair involving the current `arr[left]` can ever reach the target, or no pair involving the current `arr[right]` can. Because ruled-out elements are never revisited, the pointers together touch each index at most once.
 
-Then, we move the end pointer to once again to try and hit the sum with new intervals. If growing the interval by moving the end pointer leads to an interval that sums up to at least the target sum, we need to repeat the process of trying to shrink the interval again by moving the start pointer before further moving the end pointer.
-
-As we utilize these two pointers to determine which intervals to evaluate, we have a variable to keep track of the current sum of the interval as we go along to avoid recalculating it every time one of the pointers moves to the right, and another variable to store the length of the shortest interval that sums up to >= the target sum.
-
-This push and pull of the end and start pointer will continue until we finish looping through the list.
+This continues until either a matching pair is found or the pointers cross, at which point every candidate pair has been considered.
 
 ### Implementation
 ```python
-def min_sub_array_length(nums, sum):
-    start_idx = 0
-    min_length, subarray_sum = float('inf'), 0
+def has_pair_with_sum(arr, target):
+    left, right = 0, len(arr) - 1
 
-    for end_idx in range(len(nums)):
-        subarray_sum += nums[end_idx]
-        while subarray_sum >= sum:
-            min_length = min(min_length, end_idx - start_idx + 1)
-            subarray_sum -= nums[start_idx]
-            start_idx += 1
-    if min_length == float('inf'):
-        return 0
-    return min_length
+    while left < right:
+        current_sum = arr[left] + arr[right]
+        if current_sum == target:
+            return True
+        elif current_sum < target:
+            left += 1
+        else:
+            right -= 1
+    return False
 ```
 
 ### Time and space complexity
-The time complexity of this solution is **O(n)** because each element is visited at most twice. In the worst case scenario, all elements will be visited once by the start pointer and another  time by the end pointer.
 
-The space complexity would be **O(1)** because the solution doesn't create new data structures.
+The time complexity is **O(n)** because each iteration advances exactly one pointer and the pointers can move at most `n - 1` times in total before they cross.
+
+The space complexity is **O(1)** because the algorithm only stores the two pointers.
 
 ### Walkthrough
-Take the example of `min_sub_array_length([2,3,1,2,4,3], 7)`. The left pointer starts at 0 and the right doesn't exist yet.
 
-As we start looping through the list, our first interval is [2]. We won't fulfill the while loop condition until the list reaches `[2, 3, 1, 2]` whose sum, 8 is >= 7. We then set the `min_length` to 4.
+Take the example of `has_pair_with_sum([-3, -1, 0, 1, 2, 4], 3)`. The pointers start at `left = 0` (value `-3`) and `right = 5` (value `4`).
 
-Now, we shrink the interval to `[3, 1, 2]` by increasing `start_idx` by 1. This new interval sums up to less than the target sum, 7 so we need to grow the interval. In the next iteration, we grow the interval to `[3, 1, 2, 4]`, which has a sum of 10 and once again, we satisfy the while loop condition.
+- `arr[0] + arr[5] = -3 + 4 = 1`, which is less than `3`. Advance `left` to `1` (value `-1`).
+- `arr[1] + arr[5] = -1 + 4 = 3`, which matches the target. Return `True`.
 
-We then shrink the interval to `[1, 2, 4]`. This is the shortest interval we've come across that sums up to at least the target sum, so we update the `min_length` to 3.
+For contrast, consider `has_pair_with_sum([-3, -1, 0, 1, 2, 4], 10)`:
 
-We now move the `end_idx` pointer and it hits the end of the list, with interval `[2, 4, 3]`. Then shrink the interval to `[4, 3]`, which sums up to 7, the target sum. This is the shortest interval we've come across that sums up to at least the target sum, so we update the `min_length` to 2. This is the final result that is returned.
+- `-3 + 4 = 1 < 10`, advance `left` to `1`.
+- `-1 + 4 = 3 < 10`, advance `left` to `2`.
+- `0 + 4 = 4 < 10`, advance `left` to `3`.
+- `1 + 4 = 5 < 10`, advance `left` to `4`.
+- `2 + 4 = 6 < 10`, advance `left` to `5`.
+- Now `left == right`, so the loop exits and the function returns `False`.
+
+### Why moving a pointer is safe
+
+When `arr[left] + arr[right] < target` and we advance `left`, we discard every pair that uses the current `arr[left]`. That's safe because the largest available partner for `arr[left]` is `arr[right]` (the array is sorted and nothing to its right has been seen as smaller), and even that partner doesn't reach the target — every other candidate is `≤ arr[right]`, so their sums with `arr[left]` are no larger. By a symmetric argument, decrementing `right` when the sum is too large only discards pairs that were already too large. This is the loop invariant that makes the linear-pass solution correct: at every step, the optimal pair (if one exists) still lies between the two pointers.
 
 ## Takeaways
 
-This optimization can often be applied to improve solutions that involve the use of multiple for loops, as demonstrated in the example above. If you have an approach that utilizes multiple for loops, analyze the actions performed in those for loops to determine if repetitive calculations can be removed through strategic movements of multiple pointers.
+The converging two-pointer pattern thrives whenever the input is sorted — or can be cheaply sorted — and the decision at each step monotonically rules out one direction's worst-case neighbor. Pair-sum on a sorted array, three-sum, container-with-most-water, valid palindrome, reversing a string in place, and "remove from a sorted array" all reduce to this shape.
 
-**Note:** Though this walkthrough demonstrated applying the two pointer approach to an arrays problem, this approach is commonly utilized to solve string problems as well.
+**Note:** When the pointers move in the same direction instead of converging — typically advancing one to grow a window and the other to shrink it — the resulting pattern is the *sliding window* variant. See the [[Two-Pointer]] page for that walkthrough.
