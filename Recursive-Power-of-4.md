@@ -15,7 +15,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - Q: What should be the function's behavior for `n = 0` or negative values?
-  - A: For `n = 0`, return `True` (since \(1 = 4^0\)), and for negative values, return `False` as they cannot be powers of a positive number.
+  - A: For `n = 0`, return `False` (zero is not a power of four; `4^k = 0` has no integer solution). For negative values, return `False` as they cannot be powers of a positive number.
 
 ```
 HAPPY CASE
@@ -25,8 +25,8 @@ Explanation: 16 is a power of four (\(16 = 4^2\)).
 
 EDGE CASE
 Input: 0
-Output: True
-Explanation: 0 can be considered as \(4^0 = 1\) (not zero, correct to \(1 = 4^0\)).
+Output: False
+Explanation: 0 is not a power of four — no integer `k` satisfies \(4^k = 0\). The implementation falls into the `n < 1` guard and returns `False`.
 ```
     
 ## 2: M-atch

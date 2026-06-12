@@ -128,7 +128,7 @@ class Solution:
                 hashmap[nums[i]] = 1
         
         # Loop through hashmap to check if seen is equal to k
-        for num, seen in hashmap.items:
+        for num, seen in hashmap.items():
             # Return number if found
             if seen == k:
                 return num
