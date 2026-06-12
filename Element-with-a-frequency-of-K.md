@@ -146,7 +146,7 @@ Assume `N` represents the number of items in array.
 Approach #1 (sort + walk runs):
 
 * **Time Complexity**: `O(N log N)` because sorting dominates; the run-walk is `O(N)`.
-* **Space Complexity**: `O(1)` extra space if the sort is in-place (Python's `list.sort` uses `O(N)` auxiliary memory; treat as `O(N)` if that matters).
+* **Space Complexity**: `O(N)` auxiliary space — Python's `list.sort` (Timsort) allocates a temporary array up to the input size. A truly in-place sort (e.g., heapsort) would be `O(1)` extra, but the snippet above uses `list.sort`.
 
 Approach #2 (hashmap):
 
