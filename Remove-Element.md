@@ -66,7 +66,7 @@ For Array problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def remove_element(nums, val):
     k = 0
     for i in range(len(nums)):
