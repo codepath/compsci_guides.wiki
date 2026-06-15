@@ -47,7 +47,7 @@ Output: 0
 If you are dealing with Binary Trees some common techniques you can employ to help you solve the problem:
 
 - Think about appropriate Tree Traversal: Pre-Order, In-Order, Post-Order, Level-Order
-    - Since we need to get the height of the tree, we will need to traverse all nodes down the tree, we should recursively return depth of each node upward to parent. a Pre-Order traversal would be appropriate
+    - Since we need to get the height of the tree, we will need to traverse all nodes down the tree, we should recursively return depth of each node upward to parent. a Post-Order traversal would be appropriate (each node's result is computed after both children return)
 - Store nodes within a HashMap to refer to later
     - We don't need to access the nodes or their values after they have been processed, so this technique is not useful for this problem
 - Using Binary Search to find an element

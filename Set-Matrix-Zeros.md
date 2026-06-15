@@ -3,7 +3,7 @@
 * 🔗 **Leetcode Link:** [https://leetcode.com/problems/set-matrix-zeroes/](https://leetcode.com/problems/set-matrix-zeroes/)
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: __ mins
-* 🛠️ **Topics**: Array, String
+* 🛠️ **Topics**: Array, Hash Table, Matrix
 * 🗒️ **Similar Questions**: [Game of Life](https://leetcode.com/problems/game-of-life/), [Number of Laser Beams in a Bank](https://leetcode.com/problems/number-of-laser-beams-in-a-bank/)
     
 ## 1: U-nderstand
@@ -38,15 +38,13 @@ Output: [[0,0,0],[1,0,1],[1,0,1]]
 
 > **Match** 
 
-For this string problem, we can think about the following techniques:
+For this matrix problem, we can think about the following techniques:
 
-- Sort If the given string is given in a proper order, the string can be sorted in a specified arrangement.
+- Storing zero positions in a HashSet (one set for rows, one for columns). A hashset lets us record which rows and columns to clear in a single pass, then clear them in a second pass — uses O(M + N) extra space.
 
-- Two pointer solutions (left and right pointer variables) A two pointer solution would be used if you are searching pairs in a sorted array.
+- Using the matrix itself as auxiliary storage. The first row and first column can serve as O(1)-extra-space "markers" that record which rows/columns contain a zero; two boolean flags track whether the first row and first column themselves originally contained a zero.
 
-- Storing the elements of the array in a HashMap or a Set A hashmap will allow us to store object and retrieve it in constant time, provided we know the key.
-
-- Traversing the array with a sliding window Using a sliding window is iterable and ordered and is normally used for a longest, shortest or optimal sequence that satisfies a given condition.
+- A second copy of the matrix. Reading from the copy while writing zeros into the original avoids the in-place hazard of a zero spreading to mask later zeros, but uses O(M × N) extra space.
 
 
 ## 3: P-lan

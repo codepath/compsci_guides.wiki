@@ -1,10 +1,10 @@
 ## Problem Highlights
 
-* 🔗 **Leetcode Link:** [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/)
-* 💡 **Difficulty:** Medium
-* ⏰ **Time to complete**: 25 mins
-* 🛠️ **Topics**: Array, Stack, Queue
-* 🗒️ **Similar Questions**: [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/), [Build an Array With Stack Operations](https://leetcode.com/problems/build-an-array-with-stack-operations/)
+* 🔗 **Leetcode Link:** [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/)
+* 💡 **Difficulty:** Easy
+* ⏰ **Time to complete**: 20 mins
+* 🛠️ **Topics**: Stack, Queue, Design
+* 🗒️ **Similar Questions**: [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/)
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
@@ -14,30 +14,26 @@
 > - Have fully understood the problem and have no clarifying questions.
 > - Have you verified any Time/Space Constraints for this problem?
 
-- Could someone call pop() on an empty Queue?
-    - “All operations called on your Queue will be valid, so a call to pop() won’t occur if the Queue is empty.”
-- How do we use a stack in Python?
-    - “You could use a standard list in Python since it supports stack like functions like append() and pop().”
-    - 
+- Could `pop()` or `top()` be called on an empty stack?
+    - "You may assume `pop` and `top` are only called when the stack is non-empty."
+- Which queue operations are we allowed to use?
+    - "Only standard queue operations: push to the back, peek/pop from the front, `size`, and `is_empty`. You may use a `deque` (or `Queue`) as the underlying queue."
+- Are we allowed to use more than one queue?
+    - "Yes — the canonical solutions use either one or two queues. Either is acceptable as long as only queue operations are used."
+
 ```markdown
 HAPPY CASE
-q = Queue()
-q.push(5) -> No Return
-q.push(2) -> No Return
-q.peek() -> 5
-q.pop() -> 5
-q.empty() -> False
-q.pop() -> 2
-
-q = Queue()
-q.push(1) -> No Return
-q.pop() -> 1
-q.empty() -> True
-q.empty() -> True
+s = MyStack()
+s.push(1) -> No Return
+s.push(2) -> No Return
+s.top()   -> 2
+s.pop()   -> 2
+s.empty() -> False
+s.pop()   -> 1
 
 EDGE CASE
-q = Queue()
-q.empty() -> True
+s = MyStack()
+s.empty() -> True
 ```   
     
 ## 2: M-atch
@@ -46,38 +42,37 @@ q.empty() -> True
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
 
-This problem does not follow a strict, standard pattern. However, urge students to consider the fundamental differences between Stacks and Queues:
+This problem does not follow a strict, standard pattern. However, students should think about the fundamental differences between Stacks and Queues:
 
 - Order of Data
-  - This is a critical difference that can be used to solve this problem
-- Runtimes of Access/Placement operations
+  - A stack is LIFO (last-in, first-out) while a queue is FIFO (first-in, first-out). Reversing the queue's natural order is what lets us emulate a stack.
+- Cost of Reversing Order
+  - We can reverse order eagerly (on every `push`) so that `pop`/`top` are O(1), or lazily (on `pop`) so that `push` is O(1). LeetCode 225 accepts either trade-off.
 
 ## 3: P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Use 2 Stacks to pass data between to emulate a Queue
+**General Idea:** Use a single queue and make `push` do the work. After enqueuing the new element, rotate every previously-enqueued element to the back of the queue. The newly pushed value is then at the front of the queue, so `pop` and `top` can read the queue's front directly — matching LIFO behavior.
 
 ```markdown
 Constructor
-1) Create 2 Stacks, a main and a side
+1) Create a single queue (e.g. a deque used as a queue)
 
-Push
-1) Push elements onto the main Stack, never the side
+Push(x)
+1) Enqueue x at the back of the queue
+2) For i in [0, queue.size() - 1):
+       dequeue from the front and enqueue at the back
+   (After this loop the queue's front is x.)
 
-Pop/Poll
-0) Return element in side stack if not empty
-1) Pop all elements off of the main Stack onto the side Stack, this reverses
-    element order to that of a Queue
-2) Return element in side stack if not empty
+Pop
+1) Dequeue from the front of the queue and return that value
 
-Peek
-0) Return the first element in the side Stack if not empty
-1) Pop all elements off of the main Stack onto the side Stack, this reverse element order to that of a Queue
-2) Return the first element in the side Stack if not empty
+Top
+1) Return (without removing) the value at the front of the queue
 
 Empty
-1) Return True if main Stack empty and side Stack is empty, else False
+1) Return True if the queue has no elements, else False
 ```
 
 ## 4: I-mplement
@@ -85,88 +80,62 @@ Empty
 > **Implement** the code to solve the algorithm.
 
 ```python
+from collections import deque
 
 class MyStack:
-    
-    def __init__(self):
-        self._stack = []
-    
-    def push(self, x: int) -> None:
-        self._stack.append(x)
-
-    def pop(self) -> int:
-        return self._stack.pop()
-    
-    def peek(self) -> int:
-        return self._stack[-1]
-    
-    def size(self) -> int:
-        return len(self._stack)
-    
-    def empty(self) -> bool:
-        return len(self._stack) == 0
-    
-class MyQueue:
 
     def __init__(self):
-        # Create 2 Stacks, a main and a side
-        self.popstack = MyStack()
-        self.pushstack = MyStack()
+        # A single queue is sufficient when push does the rotation work.
+        self.q = deque()
 
     def push(self, x: int) -> None:
-        # Push elements onto the main Stack, never the side
-        self.pushstack.push(x)
+        # Enqueue x, then rotate every prior element behind it so x is at the front.
+        self.q.append(x)
+        for _ in range(len(self.q) - 1):
+            self.q.append(self.q.popleft())
 
     def pop(self) -> int:
-        
-        # Return element in side stack if not empty
-        if self.popstack.size() > 0:
-            return self.popstack.pop()
-        
-        # Pop all elements off of the main Stack onto the side Stack, this reverses
-        while not self.pushstack.empty():
-            self.popstack.push(self.pushstack.pop())
-        
-        # Return element in side stack if not empty
-        if self.popstack.empty():
-            return None
-        return self.popstack.pop()
-        
+        # Front of the queue is the most recently pushed element.
+        return self.q.popleft()
 
-    def peek(self) -> int:
-        # Return the first element in the side Stack
-        if self.popstack.size() > 0:
-            return self.popstack.peek()
-        
-        # Pop all elements off of the main Stack onto the side Stack, this reverses element order to that of a Queue
-        while not self.pushstack.empty():
-            self.popstack.push(self.pushstack.pop())
-        
-        # Return the first element in the side Stack if not empty
-        if self.popstack.empty():
-            return None
-        return self.popstack.peek()
+    def top(self) -> int:
+        # Peek at the front without removing it.
+        return self.q[0]
 
     def empty(self) -> bool:
-        # Return True if main Stack empty and side Stack is empty, else False
-        return self.popstack.empty() and self.pushstack.empty()
-        
-
+        return not self.q
 ```
 
 ## 5: R-eview
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Trace through your code with an input to check for the expected output
-- Catch possible edge cases and off-by-one errors
+Trace `push(1); push(2); top(); pop()` with the single-queue approach (front shown leftmost):
+
+```markdown
+push(1)
+  append 1                      -> q: [1]
+  rotate 0 elements             -> q: [1]
+push(2)
+  append 2                      -> q: [1, 2]
+  rotate 1 element (1 to back)  -> q: [2, 1]
+top()
+  return q[0]                   -> 2
+pop()
+  popleft                       -> 2, q: [1]
+```
+
+After the trace `q == [1]`, so a subsequent `pop()` correctly returns `1` and `empty()` becomes `True`.
 
 ## 6: E-valuate
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-Assume `N` represents the number of items in the string
+Assume `N` represents the number of elements currently on the stack.
 
-* **Time Complexity**: `O(N)` because we will need to pop all elements to emulate queue's dequeue for pop and peek operations. All other operations are O(1)
+* **Time Complexity**:
+  * `push`: O(N) — the rotation loop touches every prior element once.
+  * `pop`, `top`, `empty`: O(1).
+* **Space Complexity**: O(N) for the underlying queue holding the N elements.
 
-* **Space Complexity**: `O(N)` because we will need to store a queue items into the main and side stacks.
+A two-queue variant can shift the cost so that `push` is O(1) and `pop` is O(N) instead; the trade-off is symmetric. The single-queue approach above is preferred for its simplicity.
