@@ -138,4 +138,4 @@ def vertical_order(root):
 
 ### Space Complexity:
 - **O(N)**, where N is the number of nodes in the tree.
-- This is because the queue and dictionary could hold up to N nodes in the worst case (when the tree is completely unbalanced).
+- This is because the dictionary stores every node (O(N)), and the queue could hold up to N/2 nodes — the bottom level of a complete/balanced binary tree.

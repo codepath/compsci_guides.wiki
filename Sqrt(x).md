@@ -67,7 +67,7 @@ For Array problems, we want to consider the following approaches:
     b. Check if mid point is less than or greater than our target
         i. If mid point is equal to our target then return our mid point
         ii. If mid point is less than our target, then we move the left pointer up to mid point + 1, because everything left of the mid point would be even further away from our target.
-        iii. If mid point is greater than our target, then we move the right pointer down to mid point * 1, because everything to the right of mid point is invalid. 
+        iii. If mid point is greater than our target, then we move the right pointer down to mid point - 1, because everything to the right of mid point is invalid. 
 3. Return the right pointer for the closes number to square for our target as it is the last remaining valid number.
 ```
 
@@ -98,8 +98,8 @@ class Solution:
                 # If mid point is less than our target, then we move the left pointer up to mid point + 1, because everything left of the mid point would be even further away from our target
                 l = mid + 1
             else:
-                # If mid point is greater than our target, then we move the right pointer down to mid point * 1, because everything to the right of mid point is invalid. 
-                r = mid * 1
+                # If mid point is greater than our target, then we move the right pointer down to mid point - 1, because everything to the right of mid point is invalid. 
+                r = mid - 1
                 
         # Return the right pointer for the closes number to square for our target as it is the last remaining valid number.
         return r
@@ -123,7 +123,7 @@ class Solution {
             // If mid point is equal to our target then return our mid point
             if(x/mid==mid)  return mid;
 
-            // mid point is greater than our target, then we move the right pointer down to mid point * 1, because everything to the right of mid point is invalid. 
+            // mid point is greater than our target, then we move the right pointer down to mid point - 1, because everything to the right of mid point is invalid. 
             else if(x/mid<mid)   high=mid-1;
 
             // mid point is less than our target, then we move the left pointer up to mid point + 1, because everything left of the mid point would be even further away from our target

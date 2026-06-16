@@ -95,9 +95,11 @@ def sort_crystals(crystals):
         sorted_list = []
         i = j = 0
         
-        # Merge the two halves while maintaining order
+        # Merge the two halves while maintaining order.
+        # Use `<=` (taking from the left half on ties) to preserve the
+        # algorithm's stability claim above.
         while i < len(left) and j < len(right):
-            if left[i] < right[j]:
+            if left[i] <= right[j]:
                 sorted_list.append(left[i])
                 i += 1
             else:

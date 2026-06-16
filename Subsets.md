@@ -141,4 +141,4 @@ class Solution {
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
 * **Time Complexity**: O(N * 2^N), to generate all subsets and then copy them into output list.
-* **Space Complexity**: O(N). We are using O(N) space to maintain data array, and are modifying data array in-place with backtracking.
+* **Space Complexity**: O(N) auxiliary space, where N is the length of `nums` — the backtracking recursion stack reaches depth N, and the Java implementation reuses a single length-N `permutation` list along the path. (We exclude the output, which is itself O(N · 2^N) to store all 2^N subsets.) The Python implementation in this page adds extra work by slicing `data[:i] + data[i+1:]` and accumulating tuples in `self.res`, so its auxiliary footprint is larger than the in-place Java version.

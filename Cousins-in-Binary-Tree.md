@@ -141,4 +141,4 @@ def is_cousins(root, x, y):
 
 ### Space Complexity:
 - **O(N)**, where N is the number of nodes in the tree.
-- This is because the queue could hold up to N nodes in the worst case (when the tree is completely unbalanced).
+- This is because the queue could hold up to N/2 nodes in the worst case (the bottom level of a complete/balanced binary tree); a fully skewed tree would only require O(1) queue space.
