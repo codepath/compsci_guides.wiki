@@ -21,7 +21,7 @@
 HAPPY CASE
 Input: n = 7
 Output: 6
-Explanation: 7 teams participate. In the first round, 6 matches are played, leaving 4 teams (since one team advances randomly). In the second round, 2 matches are played, leaving 2 teams. In the final round, 1 match is played. In total, 6 + 2 + 1 = 9 matches are played.
+Explanation: 7 teams participate. In the first round, 3 matches are played, leaving 4 teams (one team advances without playing, since 7 is odd). In the second round, 2 matches are played, leaving 2 teams. In the final round, 1 match is played. In total, 3 + 2 + 1 = 6 matches are played.
 
 HAPPY CASE
 Input: n = 8
@@ -86,10 +86,10 @@ def number_of_matches(n):
 
 - Trace through your code with an input to check for the expected output.
 - Example: Trace with n = 7
-    - Round 1: 6 matches, 4 teams
+    - Round 1: 3 matches, 4 teams
     - Round 2: 2 matches, 2 teams
     - Round 3: 1 match, 1 team
-    - Total matches = 6 + 2 + 1 = 9
+    - Total matches = 3 + 2 + 1 = 6
 
 ## 6: E-valuate
 
