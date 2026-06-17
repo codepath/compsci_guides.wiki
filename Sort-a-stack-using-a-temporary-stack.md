@@ -39,12 +39,12 @@ Output: []
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
 
-For brackets problems, we want to consider the following approaches:
+For stack-based sorting problems, we want to consider the following approaches:
 
-- Using a counter: 
-    - We are not counting anything
-- Utilize a Stack: 
-    - Stack is useful here since we are required to use a temporary stack 
+- Sort in place by repeated swaps:
+    - A stack only exposes the top element, so we cannot index into it to perform standard array-style swaps.
+- Utilize an auxiliary Stack:
+    - Using a second stack lets us repeatedly pop from the input, hold elements aside, and insert the current value into its sorted position — analogous to insertion sort on a stack.
 
 ## 3: P-lan
 

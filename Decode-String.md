@@ -92,10 +92,10 @@ def decodeString(self, s: str) -> str:
             
             elif char == ']':
                 prev_level_num, prev_level = stack.pop()
-                cur_level_string = ".join(cur_level)
+                cur_level_string = "".join(cur_level)
                 cur_level = [*prev_level, prev_level_num * cur_level_string] 
             
-        return ".join(cur_level)
+        return "".join(cur_level)
         
 ```
 
