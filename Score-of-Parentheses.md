@@ -87,7 +87,7 @@ For brackets problems, we want to consider the following approaches:
 **Approach #1 Stacks**
 ```python
 class Solution:
-    def scoreOfParentheses(self, S: str) -> int:
+    def scoreOfParentheses(self, s: str) -> int:
         # Create a Stack
         stack = [0]
         # Iterate through the input string from left to right

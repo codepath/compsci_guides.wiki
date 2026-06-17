@@ -4,7 +4,7 @@
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 25 mins
 * 🛠️ **Topics**: Binary Trees, Depth-First-Search
-* 🗒️ **Similar Questions**: [Path Sum II](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/), [Smallest String Starting From Leaf](https://leetcode.com/problems/smallest-string-starting-from-leaf/), [Path Sum](https://leetcode.com/problems/path-sum/) 
+* 🗒️ **Similar Questions**: [Path Sum II](https://leetcode.com/problems/path-sum-ii/), [Smallest String Starting From Leaf](https://leetcode.com/problems/smallest-string-starting-from-leaf/), [Path Sum](https://leetcode.com/problems/path-sum/) 
     
 ## 1: U-nderstand
  

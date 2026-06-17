@@ -25,9 +25,9 @@ Input:
     pokemon = ["Pikachu", "Bulbasaur", "Charmander"]
     types = [0, 0, 1]
 Output: 
-    ['Pikachu', 'Charmander']
+    ['Bulbasaur', 'Charmander']
 Explanation:
-    Ash can choose a subsequence like ["Pikachu", "Charmander"] because their types differ.
+    The longest alternating run the algorithm finds is ["Bulbasaur", "Charmander"] because their types differ.
 
 EDGE CASE
 Input: 
@@ -96,7 +96,7 @@ def team_battle_strategy(pokemon, types):
 
 Example 1:
 - Input: `pokemon = ["Pikachu", "Bulbasaur", "Charmander"], types = [0, 0, 1]`
-- Expected Output: `['Pikachu', 'Charmander']`
+- Expected Output: `['Bulbasaur', 'Charmander']`
 
 Example 2:
 - Input: `pokemon = ["Squirtle", "Pidgey", "Rattata", "Gengar"], types = [1, 0, 1, 1]`
