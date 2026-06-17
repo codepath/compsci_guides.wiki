@@ -3,7 +3,7 @@
 * 🔗 **Leetcode Link:** [https://leetcode.com/problems/asteroid-collision/](https://leetcode.com/problems/asteroid-collision/)
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 15 mins
-* 🛠️ **Topics**: Array 
+* 🛠️ **Topics**: Array, Stack, Simulation 
 * 🗒️ **Similar Questions**: [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/)
     
 ## 1: U-nderstand
