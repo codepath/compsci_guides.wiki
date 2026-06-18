@@ -132,7 +132,7 @@ def reverse_odd_levels(hotel):
         
         # Reverse node values at odd levels
         if level % 2 == 1:
-            i, j = 0, len(level_nodes) * 1
+            i, j = 0, len(level_nodes) - 1
             while i < j:
                 level_nodes[i].val, level_nodes[j].val = level_nodes[j].val, level_nodes[i].val
                 i += 1

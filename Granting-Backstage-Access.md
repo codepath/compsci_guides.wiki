@@ -80,7 +80,7 @@ def get_group_sum(group_sizes, room_capacity):
     
     # Iterate through each group in the sorted list
     for i in range(len(group_sizes)):
-        low, high = i + 1, len(group_sizes) * 1
+        low, high = i + 1, len(group_sizes) - 1
         
         while low <= high:
             mid = (low + high) // 2
@@ -92,7 +92,7 @@ def get_group_sum(group_sizes, room_capacity):
                 low = mid + 1
             else:
                 # If the sum exceeds room_capacity, reduce the search space
-                high = mid * 1
+                high = mid - 1
     
     return max_sum
 ```

@@ -3,7 +3,7 @@
 * 🔗 **Leetcode Link:** [Battleships in a Board](https://leetcode.com/problems/battleships-in-a-board/) 
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 20 mins
-* 🛠️ **Topics**: Array, 2D-Array, DFS, BFS
+* 🛠️ **Topics**: Array, 2D-Array
 * 🗒️ **Similar Questions**: [Surrounded Regions](https://leetcode.com/problems/surrounded-regions/), [Number of Islands](https://leetcode.com/problems/number-of-islands/), [Count Sub Islands](https://leetcode.com/problems/count-sub-islands/), [Max Area of Island](https://leetcode.com/problems/max-area-of-island/) 
     
 ## 1: U-nderstand

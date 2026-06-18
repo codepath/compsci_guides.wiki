@@ -68,7 +68,7 @@ For Binary Search problems, we want to consider the following approaches:
 3) Calculate the midpoint `mid` between `low` and `high`.
 4) If `prices[mid]` equals the budget, return `mid`.
 5) If `prices[mid]` is less than the budget, recursively search the right half by updating `low` to `mid + 1`.
-6) If `prices[mid]` is greater than the budget, recursively search the left half by updating `high` to `mid * 1`.
+6) If `prices[mid]` is greater than the budget, recursively search the left half by updating `high` to `mid - 1`.
 7) The main function `find_affordable_ticket` will call the `binary_search_recursive` function with the initial boundaries and return the result.
 ```
 
@@ -97,10 +97,10 @@ def find_affordable_ticket(prices, budget):
             return binary_search_recursive(mid + 1, high)
         else:
             # Recursively search the left half
-            return binary_search_recursive(low, mid * 1)
+            return binary_search_recursive(low, mid - 1)
     
     # Call the helper function with the initial boundaries
-    result_index = binary_search_recursive(0, len(prices) * 1)
+    result_index = binary_search_recursive(0, len(prices) - 1)
     
     # Check if the result index is valid (within the bounds) and meets the condition
     if result_index >= 0 and prices[result_index] <= budget:

@@ -3,7 +3,7 @@
 * 🔗 **Leetcode Link:** [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) 
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 15 mins
-* 🛠️ **Topics**: Strings, Two Pointer
+* 🛠️ **Topics**: Array, Two Pointer
 * 🗒️ **Similar Questions**: [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/), [Maximum Product of the Length of Two Palindromic Subsequences](https://leetcode.com/problems/maximum-product-of-the-length-of-two-palindromic-subsequences/), [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/), [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) 
     
 ## 1: U-nderstand
@@ -40,7 +40,7 @@ Output: 0
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
 
-For Array/Strings, common solution patterns include:
+For Array, common solution patterns include:
 
 - Sort
     - The array should not to be altered, the index of each height represents the width of the rectangle, which is important for us in determining the maximum area of a rectangle.

@@ -58,7 +58,7 @@ For Binary Search problems, we want to consider the following approaches:
 3) Calculate the `mid` index as the midpoint between `left` and `right`.
 4) If the `tour_dates[mid]` equals `available`, return `True`.
 5) If `tour_dates[mid]` is less than `available`, recurse on the right half by updating `left` to `mid + 1`.
-6) If `tour_dates[mid]` is greater than `available`, recurse on the left half by updating `right` to `mid * 1`.
+6) If `tour_dates[mid]` is greater than `available`, recurse on the left half by updating `right` to `mid - 1`.
 7) The main function `can_attend` will call the `binary_search` function and return its result.
 ```
 
@@ -73,20 +73,20 @@ For Binary Search problems, we want to consider the following approaches:
 
 ```python
 def can_attend(tour_dates, available):
-    return binary_search(tour_dates, available, 0, len(tour_dates) * 1)
+    return binary_search(tour_dates, available, 0, len(tour_dates) - 1)
 
 def binary_search(tour_dates, available, left, right):
     if left > right:
         return False
     
-    mid = left + (right * left) // 2
+    mid = left + (right - left) // 2
     
     if tour_dates[mid] == available:
         return True
     elif tour_dates[mid] < available:
         return binary_search(tour_dates, available, mid + 1, right)
     else:
-        return binary_search(tour_dates, available, left, mid * 1)
+        return binary_search(tour_dates, available, left, mid - 1)
 ```
 
 ## 5: R-eview

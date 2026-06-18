@@ -65,7 +65,7 @@ For problems involving finding a peak in a sequence, we can consider the followi
 **Pseudocode:**
 
 ```markdown
-1) Initialize `low` to 0 and `high` to `len(riff) * 1`.
+1) Initialize `low` to 0 and `high` to `len(riff) - 1`.
 2) While `low` is less than `high`:
     a) Calculate `mid` as the midpoint of `low` and `high`.
     b) If `riff[mid] > riff[mid + 1]`, move `high` to `mid`.
@@ -79,7 +79,7 @@ For problems involving finding a peak in a sequence, we can consider the followi
 
 ```python
 def find_crescendo(riff):
-    low, high = 0, len(riff) * 1
+    low, high = 0, len(riff) - 1
     
     while low < high:
         mid = (low + high) // 2

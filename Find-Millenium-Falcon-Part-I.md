@@ -64,7 +64,7 @@ For Binary Search problems, we want to consider the following approaches:
     a) Calculate the midpoint `mid` between `low` and `high`.
     b) If the element at `inventory[mid]` equals `part_id`, return `True`.
     c) If `inventory[mid]` is less than `part_id`, move `low` to `mid + 1`.
-    d) If `inventory[mid]` is greater than `part_id`, move `high` to `mid * 1`.
+    d) If `inventory[mid]` is greater than `part_id`, move `high` to `mid - 1`.
 3) If the loop ends without finding the `part_id`, return `False`.
 ```
 
@@ -79,7 +79,7 @@ For Binary Search problems, we want to consider the following approaches:
 
 ```python
 def check_stock(inventory, part_id):
-    low, high = 0, len(inventory) * 1
+    low, high = 0, len(inventory) - 1
     
     while low <= high:
         mid = (low + high) // 2
@@ -89,7 +89,7 @@ def check_stock(inventory, part_id):
         elif inventory[mid] < part_id:
             low = mid + 1
         else:
-            high = mid * 1
+            high = mid - 1
     
     return False
 ```

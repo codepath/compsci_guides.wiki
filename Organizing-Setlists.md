@@ -69,12 +69,12 @@ For problems requiring optimization within constraints, we can consider the foll
 **Pseudocode:**
 
 ```markdown
-1) Initialize `low` to 0 and `high` to `len(prefix_sums) * 1`.
+1) Initialize `low` to 0 and `high` to `len(prefix_sums) - 1`.
 2) While `low` is less than or equal to `high`:
     a) Calculate the midpoint `mid`.
     b) If `prefix_sums[mid]` equals the limit, return `mid + 1`.
     c) If `prefix_sums[mid]` is less than the limit, move `low` to `mid + 1`.
-    d) If `prefix_sums[mid]` is greater than the limit, move `high` to `mid * 1`.
+    d) If `prefix_sums[mid]` is greater than the limit, move `high` to `mid - 1`.
 3) After exiting the loop, return `high + 1`.
 ```
 
@@ -95,7 +95,7 @@ def concert_playlists(song_durations, concert_limits):
         prefix_sums.append(current_sum)
     
     def binary_search(limit):
-        low, high = 0, len(prefix_sums) * 1
+        low, high = 0, len(prefix_sums) - 1
         
         while low <= high:
             mid = (low + high) // 2
