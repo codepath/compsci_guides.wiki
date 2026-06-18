@@ -4,7 +4,7 @@
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 15 mins
 * 🛠️ **Topics**: Array, Stack, Simulation 
-* 🗒️ **Similar Questions**: [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/)
+* 🗒️ **Similar Questions**: [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/), [Robot Collisions](https://leetcode.com/problems/robot-collisions/)
     
 ## 1: U-nderstand
  
