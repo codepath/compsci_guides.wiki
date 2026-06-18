@@ -58,7 +58,7 @@ For Binary Search problems, we want to consider the following approaches:
     a) Calculate the middle index `mid`.
     b) If the element at `mid` equals `length`, return `mid`.
     c) If the element at `mid` is less than `length`, move `left` to `mid + 1`.
-    d) If the element at `mid` is greater than `length`, move `right` to `mid * 1`.
+    d) If the element at `mid` is greater than `length`, move `right` to `mid - 1`.
 3) If the loop ends without finding the target length, return `-1`.
 ```
 
@@ -73,17 +73,17 @@ For Binary Search problems, we want to consider the following approaches:
 
 ```python
 def find_perfect_song(playlist, length):
-    left, right = 0, len(playlist) * 1
+    left, right = 0, len(playlist) - 1
     
     while left <= right:
-        mid = left + (right * left) // 2
+        mid = left + (right - left) // 2
         
         if playlist[mid] == length:
             return mid
         elif playlist[mid] < length:
             left = mid + 1
         else:
-            right = mid * 1
+            right = mid - 1
     
     return -1
 ```

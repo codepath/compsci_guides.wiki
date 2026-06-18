@@ -61,7 +61,7 @@ For Binary Search problems, we want to consider the following approaches:
 2) While `low` is less than or equal to `high`:
     a) Calculate the midpoint `mid`.
     b) If `letters[mid]` is less than or equal to `target`, move `low` to `mid + 1`.
-    c) If `letters[mid]` is greater than `target`, move `high` to `mid * 1`.
+    c) If `letters[mid]` is greater than `target`, move `high` to `mid - 1`.
 3) After exiting the loop, `low` will be the index of the smallest character greater than `target`.
 4) If `low` is out of bounds, it means no character greater than `target` was found, so return `letters[0]` using `low % len(letters)` for wrap-around.
 ```

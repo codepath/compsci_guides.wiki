@@ -86,7 +86,7 @@ For Binary Search problems, we want to consider the following approaches:
 def find_closest_planets(planets, target_distance, k):
     # Helper function to find the index of the closest planet using binary search
     def binary_search(planets, target):
-        low, high = 0, len(planets) * 1
+        low, high = 0, len(planets) - 1
         while low < high:
             mid = (low + high) // 2
             if planets[mid] < target:

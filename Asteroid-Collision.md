@@ -4,7 +4,7 @@
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 15 mins
 * 🛠️ **Topics**: Array, Stack, Simulation 
-* 🗒️ **Similar Questions**: [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/)
+* 🗒️ **Similar Questions**: [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/), [Robot Collisions](https://leetcode.com/problems/robot-collisions/)
     
 ## 1: U-nderstand
  
@@ -45,16 +45,15 @@ Explanation: The 2 and -5 collide resulting in -5. The 10 and -5 collide resulti
 
 > **Match** 
 
-For this string problem, we can think about the following techniques:
+For this array problem, we can think about the following techniques:
 
-- Sort If the given string is given in a proper order, the string can be sorted in a specified arrangement.
+- Stack-based simulation. The result depends only on the most recently surviving right-moving asteroid, so a stack lets us pop survivors as collisions resolve in LIFO order.
 
-- Two pointer solutions (left and right pointer variables) A two pointer solution would be used if you are searching pairs in a sorted array.
+- Sort. Sorting destroys the input order, but order is exactly what determines which asteroids collide, so this approach does not apply.
 
-- Storing the elements of the array in a HashMap or a Set A hashmap will allow us to store object and retrieve it in constant time, provided we know the key.
+- Two pointer solutions (left and right pointer variables). Useful when scanning a sorted array for pairs; collisions here are direction-driven, not value-driven, so two pointers do not fit.
 
-- Traversing the array with a sliding window
-Using a sliding window is iterable and ordered and is normally used for a longest, shortest or optimal sequence that satisfies a given condition.
+- Storing elements in a HashMap or a Set. A hashmap lets us retrieve a value by key in constant time, but collision outcomes depend on position and direction, not on key lookup.
 
 ## 3: P-lan
 

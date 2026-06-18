@@ -68,7 +68,7 @@ For Binary Search problems, we want to consider the following approaches:
 3) Calculate the midpoint `mid` between `low` and `high`.
 4) If the element at `inventory[mid]` equals `part_id`, return `True`.
 5) If `inventory[mid]` is less than `part_id`, recurse on the right half by updating `low` to `mid + 1`.
-6) If `inventory[mid]` is greater than `part_id`, recurse on the left half by updating `high` to `mid * 1`.
+6) If `inventory[mid]` is greater than `part_id`, recurse on the left half by updating `high` to `mid - 1`.
 7) The main function `check_stock` will call the `binary_search_recursive` function with the initial boundaries.
 ```
 
@@ -102,7 +102,7 @@ def check_stock(inventory, part_id):
             return binary_search_recursive(low, mid - 1)
     
     # Call the helper function with the initial boundaries
-    return binary_search_recursive(0, len(inventory) * 1)
+    return binary_search_recursive(0, len(inventory) - 1)
 ```
 
 ## 5: R-eview

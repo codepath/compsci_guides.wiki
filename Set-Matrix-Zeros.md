@@ -57,7 +57,7 @@ For this matrix problem, we can think about the following techniques:
 ```markdown
 1) Initialize `firstRow` and `firstCol` to false. These two variables will store the status of the first row and first column.
 2) Now use the first row and first column as your hash which stores the status of that row and column.
-3) Iterate over the matrix and for every `A[i][j] == 0`, set `A[i][0] = 0` and `col[0][j] = 0`.
+3) Iterate over the matrix and for every `A[i][j] == 0`, set `A[i][0] = 0` and `A[0][j] = 0`.
 4) Update the values of the matrix except first row and first column to 0 if `A[i][0] = true` or `A[0][i] = true` for `A[i][j]`.
 5) Update the values of the first row and first column.
 ```

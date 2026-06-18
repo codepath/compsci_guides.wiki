@@ -63,13 +63,13 @@ For Binary Search problems, we want to consider the following approaches:
 **Pseudocode:**
 
 ```markdown
-1) Initialize two pointers, `low` to 0 and `high` to `len(prices) * 1`.
+1) Initialize two pointers, `low` to 0 and `high` to `len(prices) - 1`.
 2) Initialize a variable `result` to -1, which will store the index of the valid ticket price.
 3) While `low` is less than or equal to `high`:
     a) Calculate the midpoint `mid`.
     b) If `prices[mid]` equals the budget, return `mid`.
     c) If `prices[mid]` is less than the budget, update `result` to `mid` (because it's a valid ticket) and move `low` to `mid + 1`.
-    d) If `prices[mid]` is greater than the budget, move `high` to `mid * 1`.
+    d) If `prices[mid]` is greater than the budget, move `high` to `mid - 1`.
 4) After exiting the loop, return `result`.
 ```
 
@@ -83,7 +83,7 @@ For Binary Search problems, we want to consider the following approaches:
 
 ```python
 def find_affordable_ticket(prices, budget):
-    low, high = 0, len(prices) * 1
+    low, high = 0, len(prices) - 1
     result = -1  # Default to -1 if no valid ticket is found
     
     while low <= high:
@@ -95,7 +95,7 @@ def find_affordable_ticket(prices, budget):
             result = mid  # Update result to the current mid since it's valid
             low = mid + 1
         else:
-            high = mid * 1
+            high = mid - 1
     
     return result
 ```
