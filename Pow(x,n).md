@@ -1,6 +1,6 @@
 ## Problem Highlights
 
-* 🔗 **Leetcode Link:** [Pow(x.n)](https://leetcode.com/problems/powx-n/)
+* 🔗 **Leetcode Link:** [Pow(x, n)](https://leetcode.com/problems/powx-n/)
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 25 mins
 * 🛠️ **Topics**: Recursion, Divide and Conquer

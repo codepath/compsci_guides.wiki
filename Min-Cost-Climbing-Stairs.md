@@ -4,7 +4,7 @@
 * 💡 **Problem Difficulty:** Easy
 * ⏰ **Time to complete**: 15 mins
 * 🛠️ **Topics**: Recursion, DP, Bottom-Up
-* 🗒️ **Similar Questions**: [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/), [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/), [Sqrt(x)](https://leetcode.com/problems/sqrtx/), [Super Pow](https://leetcode.com/problems/super-pow/),  [Pow(x.n)](https://leetcode.com/problems/powx-n/)
+* 🗒️ **Similar Questions**: [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/), [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/), [Sqrt(x)](https://leetcode.com/problems/sqrtx/), [Super Pow](https://leetcode.com/problems/super-pow/),  [Pow(x, n)](https://leetcode.com/problems/powx-n/)
     
 ## 1: U-nderstand
  

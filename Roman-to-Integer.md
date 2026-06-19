@@ -103,4 +103,4 @@ Assume `N` represents the number of letters in string.
 
 * **Time Complexity**: `O(1)` because the maximum length of the string can be 15, therefore, the worst case time complexity can be O(15) or O(1).
 
-* **Space Complexity**: `O(1)` because we are using map/dictionary to store the Roman symbols and their corresponding integer values but there are only 7 symbols hence the worst case space complexity can be O{7} which is equivalent to O(1).
+* **Space Complexity**: `O(1)` because we are using map/dictionary to store the Roman symbols and their corresponding integer values but there are only 7 symbols hence the worst case space complexity can be O(7) which is equivalent to O(1).

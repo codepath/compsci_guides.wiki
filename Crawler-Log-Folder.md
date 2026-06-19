@@ -210,5 +210,7 @@ class Solution {
     
 Assume `N` represents the size of array
 
-* **Time Complexity**: O(N) because we will run the algorithm once to process all logged commands
-* **Space Complexity**: O(1) because the recursive call does not need to be stored in memory. Technically this is called Tail recursion, a recursion of a function where it does not consume stack space and hence prevents stack overflow.
+* **Time Complexity**: O(N) because we will run the algorithm once to process all logged commands.
+* **Space Complexity**:
+  * Recursive solution: O(N) for the call stack — Python and Java do not perform tail-call optimization, so each recursive call adds a stack frame even though the recursion is in tail position.
+  * Iterative solution: O(N) in the worst case (no `../` entries) for the stack that accumulates every visited folder name.
