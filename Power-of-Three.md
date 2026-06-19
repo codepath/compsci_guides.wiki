@@ -4,7 +4,7 @@
 * 💡 **Problem Difficulty:** Easy
 * ⏰ **Time to complete**: 15 mins
 * 🛠️ **Topics**: Recursion
-* 🗒️ **Similar Questions**: [Sqrt(x)](https://leetcode.com/problems/sqrtx/), [Super Pow](https://leetcode.com/problems/super-pow/),  [Pow(x.n)](https://leetcode.com/problems/powx-n/), [Power of Two](https://leetcode.com/problems/power-of-two/), [Power of Four](https://leetcode.com/problems/power-of-four/)
+* 🗒️ **Similar Questions**: [Sqrt(x)](https://leetcode.com/problems/sqrtx/), [Super Pow](https://leetcode.com/problems/super-pow/),  [Pow(x, n)](https://leetcode.com/problems/powx-n/), [Power of Two](https://leetcode.com/problems/power-of-two/), [Power of Four](https://leetcode.com/problems/power-of-four/)
     
 ## 1: U-nderstand
  

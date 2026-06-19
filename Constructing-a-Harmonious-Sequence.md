@@ -73,7 +73,7 @@ For constructing sequences with specific constraints, we can consider the follow
    * If `n == 1`, return `[1]`.
    * Generate the odd-indexed subsequence by recursively calling `construct_sequence` with `(n + 1) // 2`.
    * Generate the even-indexed subsequence by recursively calling `construct_sequence` with `n // 2`.
-   * Scale the odd sequence: `[2 * x * 1 for x in odd_sequence]`.
+   * Scale the odd sequence: `[2 * x - 1 for x in odd_sequence]`.
    * Scale the even sequence: `[2 * x for x in even_sequence]`.
    * Combine the two sequences and return the result.
 2) The main function `harmonious_sequence(n)` will return `construct_sequence(n)`.
@@ -94,7 +94,7 @@ def harmonious_sequence(n):
         even_sequence = construct_sequence(n // 2)
         
         # Scale and combine the sequences
-        return [2 * x * 1 for x in odd_sequence] + [2 * x for x in even_sequence]
+        return [2 * x - 1 for x in odd_sequence] + [2 * x for x in even_sequence]
     
     return construct_sequence(n)
 ```
