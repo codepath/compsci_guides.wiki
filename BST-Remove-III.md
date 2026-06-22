@@ -20,8 +20,8 @@
 ```
 HAPPY CASE
 Input: TreeNode(20, TreeNode(10, TreeNode(5), TreeNode(15)), TreeNode(30)), key = 20
-Output: TreeNode structure with TreeNode(15) merging the right subtree.
-Explanation: Node 20 is deleted, and TreeNode 15 becomes the new root, with TreeNode 30 attached to it.
+Output: TreeNode(10, TreeNode(5), TreeNode(15, None, TreeNode(30)))
+Explanation: Node 20 is deleted. TreeNode 10 (the root of the left subtree) becomes the new root, and TreeNode 30 (the original right subtree) is attached as the right child of TreeNode 15, the largest node in the left subtree.
 
 EDGE CASE
 Input: TreeNode(10), key = 10
