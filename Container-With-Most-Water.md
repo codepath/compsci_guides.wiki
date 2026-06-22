@@ -4,7 +4,7 @@
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 15 mins
 * 🛠️ **Topics**: Array, Two Pointer
-* 🗒️ **Similar Questions**: [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/), [Maximum Product of the Length of Two Palindromic Subsequences](https://leetcode.com/problems/maximum-product-of-the-length-of-two-palindromic-subsequences/), [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/), [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) 
+* 🗒️ **Similar Questions**: [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/), [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/), [3Sum](https://leetcode.com/problems/3sum/)
     
 ## 1: U-nderstand
  

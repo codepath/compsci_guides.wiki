@@ -6,7 +6,7 @@
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 25 mins
 * 🛠️ **Topics**: Array, Sliding Window
-* 🗒️ **Similar Questions**: [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/), [Maximum Product of the Length of Two Palindromic Subsequences](https://leetcode.com/problems/maximum-product-of-the-length-of-two-palindromic-subsequences/), [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/)
+* 🗒️ **Similar Questions**: [Insert Interval](https://leetcode.com/problems/insert-interval/), [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/), [Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/)
     
 ## 1: U-nderstand
  

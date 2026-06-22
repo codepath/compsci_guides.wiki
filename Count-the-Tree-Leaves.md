@@ -26,7 +26,7 @@ Output: 3
 Explanation: The function correctly counts the number of leaf nodes.
 
 EDGE CASE
-Input: A binary tree with no leaf nodes (only root)
+Input: A binary tree consisting of only the root node
 Output: 1
 Explanation: The root itself is counted as a leaf node since it has no children.
 ~~~
