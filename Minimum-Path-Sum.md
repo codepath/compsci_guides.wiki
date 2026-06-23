@@ -80,11 +80,9 @@ minMatrix[i][j] is the current value when we are at the corner of the matrix (do
 
 **⚠️ Common Mistakes**
 
-* What are some common pitfalls students might have when implementing this solution?
-
-The Greedy approach will not give us the correct answer. Whenever we are making a local choice, we may tend to choose a path that may cost us way more later.
-
-Therefore, the other alternative left to us is to generate all the possible paths and see which is the path with the minimum path sum. To generate all paths we will use recursion.
+* Reaching for a greedy approach. Picking the smaller of the two next cells at every step does not yield the global minimum — a locally cheap step can force much more expensive cells downstream, so every viable path has to be considered (memoized recursion or bottom-up DP).
+* Forgetting the first-row and first-column base cases in the bottom-up table. Cells on the top edge can only be reached by moving right (`dp[0][j] = dp[0][j-1] + grid[0][j]`), and cells on the left edge can only be reached by moving down (`dp[i][0] = dp[i-1][0] + grid[i][0]`); skipping these initializations leaves stray zeros in the table that corrupt the rest of the computation.
+* Treating the grid as a general 4-directional traversal. Movement is restricted to right and down, so `dp[i][j]` depends only on `dp[i-1][j]` and `dp[i][j-1]` — adding the `i+1`/`j+1` or up/left neighbors changes the problem.
 
 ## 4: I-mplement
 
