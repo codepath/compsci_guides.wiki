@@ -4,7 +4,7 @@
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 25 mins
 * 🛠️ **Topics**: Array, Two Pointer
-* 🗒️ **Similar Questions**: [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/), [Maximum Product of the Length of Two Palindromic Subsequences](https://leetcode.com/problems/maximum-product-of-the-length-of-two-palindromic-subsequences/), [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/), [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/)
+* 🗒️ **Similar Questions**: [Move Zeroes](https://leetcode.com/problems/move-zeroes/), [Wiggle Sort](https://leetcode.com/problems/wiggle-sort/), [Partition List](https://leetcode.com/problems/partition-list/)
     
 ## 1: U-nderstand
  

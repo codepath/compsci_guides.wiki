@@ -4,7 +4,7 @@
 * 💡 **Problem Difficulty:** Easy
 * ⏰ **Time to complete**: 15 mins
 * 🛠️ **Topics**: Array
-* 🗒️ **Similar Questions**: [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/), [Maximum Product of the Length of Two Palindromic Subsequences](https://leetcode.com/problems/maximum-product-of-the-length-of-two-palindromic-subsequences/), [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/)
+* 🗒️ **Similar Questions**: [Add Binary](https://leetcode.com/problems/add-binary/), [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/), [Multiply Strings](https://leetcode.com/problems/multiply-strings/)
     
 ## 1: U-nderstand
  
