@@ -80,5 +80,5 @@ def remove_char(s, char):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(n)` where `n` is the length of the string since each character is processed once.
-* **Space Complexity**: `O(n)` for the recursion stack in the worst case where no characters are removed.
+* **Time Complexity**: `O(n^2)` where `n` is the length of the string. There are `n` recursive calls, and each call computes `s[1:]`, which allocates a new string in `O(n)` time per call (Python string slicing is `O(k)` for a slice of length `k`).
+* **Space Complexity**: `O(n^2)` in the worst case (no characters removed). The recursion reaches depth `n`, and each frame retains a sliced suffix of sizes `n, n-1, ..., 1`, so the total memory held across the stack is `O(n^2)`.

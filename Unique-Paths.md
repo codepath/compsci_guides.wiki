@@ -25,7 +25,7 @@ Run through a set of example cases:
 ```markdown
 HAPPY CASE
 Input:  m = 8, n = 3
-Output: 24
+Output: 36
 
 Input:  m = 6, n = 8
 Output: 792
