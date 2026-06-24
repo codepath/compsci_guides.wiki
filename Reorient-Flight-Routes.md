@@ -45,6 +45,7 @@ Output:
 ```markdown
 0
 Explanation: The only flight already goes to airport 0, so no reorientation is needed.
+```
 ~~~
     
 ## 2: M-atch
