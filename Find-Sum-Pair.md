@@ -17,7 +17,7 @@
 - What should be returned if no such pair of integers exist?
     - An empty list `[]`.
 
-```
+```markdown
 HAPPY CASE
 Input: numbers = [3, 4, 7, 1, 2, 9, 8]
 Output: [3, 8, 4, 7]
@@ -53,7 +53,7 @@ For Pair Sum problems, we want to consider the following approaches:
 
 **General Idea:** Use a hash map to store the sum of pairs of numbers and their corresponding indices. If the same sum is found again, return the pairs of numbers. 
 
-```
+```markdown
 1) Initialize a hash map `map` to store sums and their corresponding pairs of numbers.
 2) Iterate through each element `i` of the list `numbers`:
     a) Iterate through each element `j` from `i+1` to the end of the list:
@@ -72,7 +72,7 @@ For Pair Sum problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def find_sum_pair(numbers):
     length = len(numbers)
     map = {}

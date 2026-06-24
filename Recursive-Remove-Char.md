@@ -45,15 +45,14 @@ This problem is a straightforward application of recursive string manipulation:
 
 ```markdown
 1) If the string is empty, return an empty string.
-2) If the first character of the string is the character to remove, skip it and recursively process the rest of the string.
-3) Otherwise, include the first character and recursively process the rest of the string.
-4) Combine the results of the recursive calls to build the final string.
+2) If the first character of the string is the character to remove, return the result of recursively processing the rest of the string (the first character is dropped).
+3) Otherwise, prepend the first character to the result of recursively processing the rest of the string.
 ```
 
 **⚠️ Common Mistakes**
 
 - Failing to handle the base case where the string is empty, which could result in infinite recursion.
-- Incorrectly combining the results, leading to characters not being removed correctly.
+- Forgetting to prepend the first character in step 3, which silently drops characters that should be kept.
 
 ## 4: I-mplement
 
@@ -80,5 +79,5 @@ def remove_char(s, char):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(n)` where `n` is the length of the string since each character is processed once.
-* **Space Complexity**: `O(n)` for the recursion stack in the worst case where no characters are removed.
+* **Time Complexity**: `O(n^2)` where `n` is the length of the string. There are `n` recursive calls, and each call computes `s[1:]`, which allocates a new string in `O(n)` time per call (Python string slicing is `O(k)` for a slice of length `k`).
+* **Space Complexity**: `O(n^2)` in the worst case (no characters removed). The recursion reaches depth `n`, and each frame retains a sliced suffix of sizes `n, n-1, ..., 1`, so the total memory held across the stack is `O(n^2)`.

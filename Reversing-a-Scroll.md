@@ -84,11 +84,11 @@ def reverse_scroll(scroll):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Trace through the `reverse_scroll` function with the input `"cigam"`. The function should return `"magic"` after recursively reversing each letter.
-- Test the function with edge cases like an empty string `"`. The function should return `"`, correctly handling the base case.
+- Test the function with edge cases like an empty string `""`. The function should return `""`, correctly handling the base case.
 
 ## 6: E-valuate
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(N)` where `N` is the length of the string. The function processes each character exactly once.
-* **Space Complexity**: `O(N)` due to the recursion stack. The depth of recursion is proportional to the length of the string.
+* **Time Complexity**: `O(N^2)` where `N` is the length of the string. There are `N` recursive calls, and each evaluates `scroll[1:]`, which allocates a new string in `O(N)` time per call (Python string slicing is `O(k)` for a slice of length `k`). The trailing `+ scroll[0]` concatenation is also `O(k)` and contributes another `O(N^2)` term.
+* **Space Complexity**: `O(N^2)` in the worst case. The recursion reaches depth `N`, and each frame retains a sliced suffix of sizes `N, N-1, ..., 1`, so the total memory held across the stack is `O(N^2)`.

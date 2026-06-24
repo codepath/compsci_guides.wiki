@@ -11,7 +11,7 @@
 **General Idea:** First, find the shortest string in the list.  Then check each character of that string, and if something does not match the other strings, return everything before that.
 
 ```markdown
-1) If the strings list is empty, return none
+1) If the strings list is empty, return an empty string `""`
 2) Find the smallest of the strings by comparing their lengths
 3) Loop through the index and value of each char in smallest
   a) Loop through each other string

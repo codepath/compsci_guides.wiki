@@ -50,12 +50,14 @@ Output: [[],[10]]
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Loop over the length of combination, rather than the candidate numbers, and generate all combinations for a given length with the help of backtracking technique.
+**General Idea:** Backtrack from each index in turn. At every call, record the current subset as a result, then extend it by each remaining element and recurse on the elements that come after.
 
 ```markdown
-1) when the nums equals zero, it means there is zero elements to work, append them in the result and return.
-2) choose not to include nums[0] in the subsets and explore all the subsets of nums[1:]
-3) choose to include nums[0] in the subsets and explore all the subsets of nums[1:]
+1) Add a copy of the current subset to the result list.
+2) For each index i from `start` to the end of `nums`:
+   a) Add nums[i] to the current subset.
+   b) Recursively explore subsets continuing from index i + 1.
+   c) Remove nums[i] from the current subset (backtrack).
 ```
 
 **⚠️ Common Mistakes**

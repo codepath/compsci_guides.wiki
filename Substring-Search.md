@@ -89,5 +89,5 @@ def count_substring(s, sub):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: The worst-case complexity is `O(n*m)` where `n` is the length of the string `s` and `m` is the length of the substring `sub`, especially when no matches are found early in the string.
-* **Space Complexity**: `O(n)` due to the recursion stack that could potentially grow with the size of the input string in the worst case.
+* **Time Complexity**: `O(n^2 + n*m)` where `n` is the length of `s` and `m` is the length of `sub`. Up to `n` recursive calls each do an `O(m)` prefix comparison plus an `O(n)` slice (`s[1:]` or `s[sub_len:]`) — each Python string slice allocates a new string proportional to its length.
+* **Space Complexity**: `O(n^2)`. The recursion can reach depth `O(n)`, and each frame retains the sliced string passed in by its caller (sizes `n`, `n-1`, ..., `1`), so the total memory held across the stack is `O(n^2)`.
