@@ -26,15 +26,15 @@ Run through a set of example cases:
 
 ```markdown
 HAPPY CASE
-Input: [","]
-Output: [[","]]
+Input: strs = ["eat","tea","tan","ate","nat","bat"]
+Output: [["bat"],["nat","tan"],["ate","eat","tea"]]
 
 EDGE CASE
-Input: strs = ["a"]
-Output: ["a"]
+Input: strs = [""]
+Output: [[""]]
 
-Input: strs = ["]
-Output: []
+Input: strs = ["a"]
+Output: [["a"]]
 ```   
     
 ## 2: M-atch
@@ -56,7 +56,7 @@ Using a sliding window is iterable and ordered and is normally used for a longes
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** We can transform each string \text{s}s into a character count, count, consisting of 26 non-negative integers representing the number of a's, b's, c's, etc. We use these counts as the basis for our hash map.
+**General Idea:** Group strings that share an anagram-invariant key. The Python solution below uses the sorted-character string as the key; the Java solution uses a 26-element character count as the key. In either case, strings whose keys match are anagrams of each other.
 
 ```markdown
 1. Create a HashMap with values as List of strings where we will add the list of strings that are group of anagrams.
@@ -132,6 +132,8 @@ class Solution {
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
     
-* **Time Complexity**: O(NK), where N is the length of strs, and K is the maximum length of a string in strs.
-* **Space Complexity**: O(NK), the total information content stored in ans
+N is the length of `strs`, and K is the maximum length of a string in `strs`.
+
+* **Time Complexity**: O(NK log K) for the Python solution because sorting each string takes O(K log K); O(NK) for the Java solution because building the 26-bucket character count takes O(K) per string.
+* **Space Complexity**: O(NK) for the total information stored in the hash map and the result list.
 

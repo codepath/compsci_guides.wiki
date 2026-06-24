@@ -1,6 +1,6 @@
 ## Problem Highlights
 
-* 🔗 **Leetcode Link:** [Clone Graph](https://leetcode.com/problems/maximal-network-rank)
+* 🔗 **Leetcode Link:** [Clone Graph](https://leetcode.com/problems/clone-graph/)
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 20 mins
 * 🛠️ **Topics**: Graph,Breadth-First Search, Depth-First Search
