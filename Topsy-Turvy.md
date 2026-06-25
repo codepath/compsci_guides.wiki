@@ -34,9 +34,9 @@ Explanation:
 
 Input: 
 hotel = TreeNode(1, TreeNode(2), TreeNode(3))
-Output: [2, None, 1, 3]
+Output: [2, 3, 1]
 Explanation: 
-* The tree is flipped, and the original root 1 becomes the right child, while the left child 2 becomes the new root.
+* The tree is flipped: the original left child 2 becomes the new root, the original right child 3 becomes the new left child, and the original root 1 becomes the new right child.
 
 EDGE CASE
 Input: hotel = None

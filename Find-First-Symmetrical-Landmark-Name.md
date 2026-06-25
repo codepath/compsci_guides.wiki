@@ -7,7 +7,7 @@
 - Q: What is the input to the problem?
   - A: The input is an array of strings `landmarks`, where each string represents the name of a landmark.
 - Q: What is the output?
-  - A: The output is the first landmark name in the array that is symmetrical (i.e., reads the same forward and backward). If no such name exists, return an empty string `"`.
+  - A: The output is the first landmark name in the array that is symmetrical (i.e., reads the same forward and backward). If no such name exists, return an empty string `""`.
 - Q: How is a landmark name determined to be symmetrical?
   - A: A landmark name is considered symmetrical if it reads the same forward and backward, which means it is a palindrome.
 
@@ -27,7 +27,7 @@
 2. Iterate through the `landmarks` array:
    1. For each landmark, use `is_palindrome` to check if it is a palindrome.
    2. If a palindrome is found, return that landmark.
-3. If no palindrome is found after iterating through all landmarks, return an empty string `"`.
+3. If no palindrome is found after iterating through all landmarks, return an empty string `""`.
 ```
 
 **⚠️ Common Mistakes**

@@ -36,8 +36,8 @@ Explanation: The total volume is 30, which cannot be split into four equal parts
 
 EDGE CASE
 Input: [7, 3, 2], 2
-Output: True
-Explanation: The total volume is 12, which can be split into two equal parts of 6.
+Output: False
+Explanation: The total volume is 12, but no subset of these batches sums to 6, so the coffee cannot be split equally even though 12 is divisible by 2.
 ~~~
     
 ## 2: M-atch

@@ -58,7 +58,7 @@ def find_most_frequent_word(text, illegibles):
     word_counts = Counter(words)
     
     # Find the word with the maximum frequency
-    most_frequent_word = word_counts.most_common(1)[0][0] if word_counts else "
+    most_frequent_word = word_counts.most_common(1)[0][0] if word_counts else ""
     
     return most_frequent_word
 ```

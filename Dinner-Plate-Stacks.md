@@ -133,7 +133,7 @@ class DinnerPlates:
         # otherwise, return -1 because we can't pop any plate
         return -1       
 ```
-```java
+```cpp
 class DinnerPlates {
     int cap;
     vector<stack<int>> stks;

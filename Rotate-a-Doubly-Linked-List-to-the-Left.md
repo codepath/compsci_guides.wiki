@@ -20,8 +20,8 @@
 ```markdown
 HAPPY CASE
 Input: 1 <-> 2 <-> 3 <-> 4 <-> 5, k = 2
-Output: 4 <-> 5 <-> 1 <-> 2 <-> 3
-Explanation: The list is rotated left by 2 places, changing the head.
+Output: 3 <-> 4 <-> 5 <-> 1 <-> 2
+Explanation: The list is rotated left by 2 places, moving the first 2 nodes to the end so node 3 becomes the new head.
 
 EDGE CASE
 Input: 1 <-> 2 <-> 3 <-> 4 <-> 5, k = 5

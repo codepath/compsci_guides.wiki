@@ -76,22 +76,19 @@ Backtracking can also be used to make sure that the path is simple and can be do
 
 ```python
 class Solution:
-    def __init__(self):
-        self.res = dict()
-
     def uniquePaths(self, m, n):
-        # Check for out of bound matrix cell
-        if m <= 0 or n <= 0:
-            return 0
-        # There is only one path to reach origin cell of matrix
-        if m == 1 and n == 1:
-            return 1
-        
-        # p(m, n) = Number of unique paths to reach cell (m, n) 
-        # p(m, n) = p(m-1, n) + p(m, n-1)   Only two ways to move right and down.
-        if (m, n) not in self.res:
-            self.res[(m, n)] = self.uniquePaths(m-1, n) + self.uniquePaths(m, n-1)
-        return self.res[(m, n)]
+        # Initialize an m x n grid; the first row and first column
+        # only have one path to reach each cell, so start every cell at 1.
+        dp = [[1] * n for _ in range(m)]
+
+        # For every other cell, the number of paths is the sum of the
+        # paths from the cell above and the cell to the left.
+        for i in range(1, m):
+            for j in range(1, n):
+                dp[i][j] = dp[i-1][j] + dp[i][j-1]
+
+        # The bottom-right corner holds the total number of unique paths.
+        return dp[m-1][n-1]
 ```
 ```java
 class Solution {
