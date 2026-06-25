@@ -262,6 +262,6 @@
         - On each iteration, we iterate over the list twice, which takes O(V) time
     - Therefore, the total time is O(V^2) + O(E)
 
-* **Space Complexity:** OV + E)
+* **Space Complexity:** O(V + E)
     - Since we can have at most V*(V-1) prereqs, E < V^2, so total time is O(V^2)
     - Space is also O(V + E) = O(V^2) due to the space needed for adjacency list

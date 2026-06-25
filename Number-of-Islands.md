@@ -154,7 +154,7 @@ def numIslands(self, grid: List[List[str]]) -> int:
 	ans = 0 # answer
 	for i, row in enumerate(grid): # get rows from grid
 		for j, element in enumerate(row): # go through the row
-			if element == "1": # if we hid land
+			if element == "1": # if we hit land
 				destroyIsland(i,j) # destroy this island
 				ans += 1 # we found an island
 	return ans

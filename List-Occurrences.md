@@ -8,7 +8,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Loop through a list of numbers, and if a number matches the target, add it's index to a results list.
+**General Idea:** Loop through a list of numbers, and if a number matches the target, add its index to a results list.
 
 ```markdown
 1) Create an empty list to hold the results

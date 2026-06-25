@@ -76,51 +76,42 @@ Backtracking can also be used to make sure that the path is simple and can be do
 
 ```python
 class Solution:
-    def __init__(self):
-        self.res = dict()
-
     def uniquePaths(self, m, n):
-        # Check for out of bound matrix cell
-        if m <= 0 or n <= 0:
-            return 0
-        # There is only one path to reach origin cell of matrix
-        if m == 1 and n == 1:
-            return 1
-        
-        # p(m, n) = Number of unique paths to reach cell (m, n) 
-        # p(m, n) = p(m-1, n) + p(m, n-1)   Only two ways to move right and down.
-        if (m, n) not in self.res:
-            self.res[(m, n)] = self.uniquePaths(m-1, n) + self.uniquePaths(m, n-1)
-        return self.res[(m, n)]
+        # Initialize an m x n grid; the first row and first column
+        # only have one path to reach each cell, so start every cell at 1.
+        dp = [[1] * n for _ in range(m)]
+
+        # For every other cell, the number of paths is the sum of the
+        # paths from the cell above and the cell to the left.
+        for i in range(1, m):
+            for j in range(1, n):
+                dp[i][j] = dp[i-1][j] + dp[i][j-1]
+
+        # The bottom-right corner holds the total number of unique paths.
+        return dp[m-1][n-1]
 ```
 ```java
 class Solution {
     public int uniquePaths(int m, int n) {
-        // grid MxN where each position is a number of paths we need to reach this position
-        int[][] dp = new int[m+1][n+1];
-        
-        // traverse through all of cells in the grids
-        for(int i = 0; i <= m; i++) {
-            for(int j = 0; j <= n; j++) {
-                // set default value
-                dp[i][j] = 0;
-                
-                // if there is a border and we cannot get cell at the top
-                if(i-1 > 0) {
-                   dp[i][j] += dp[i-1][j];
-                }
-                // if there is a border and we cannot get cell at the left
-                if(j-1 > 0) {
-                   dp[i][j] += dp[i][j-1];
-                }
-                // number of paths should be at least zero
-                if(dp[i][j] == 0) {
-                    dp[i][j] = 1;
-                }
+        // Initialize an m x n grid; the first row and first column
+        // only have one path to reach each cell, so start every cell at 1.
+        int[][] dp = new int[m][n];
+        for (int i = 0; i < m; i++) {
+            for (int j = 0; j < n; j++) {
+                dp[i][j] = 1;
             }
         }
-        
-        return dp[m][n];
+
+        // For every other cell, the number of paths is the sum of the
+        // paths from the cell above and the cell to the left.
+        for (int i = 1; i < m; i++) {
+            for (int j = 1; j < n; j++) {
+                dp[i][j] = dp[i-1][j] + dp[i][j-1];
+            }
+        }
+
+        // The bottom-right corner holds the total number of unique paths.
+        return dp[m-1][n-1];
     }
 }
 ```
