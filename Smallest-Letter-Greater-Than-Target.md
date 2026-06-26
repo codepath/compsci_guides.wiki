@@ -15,8 +15,10 @@
 > * Have fully understood the problem and have no clarifying questions.
 > * Have you verified any Time/Space Constraints for this problem?
 
+* Is the `letters` array sorted?
+  * Yes. `letters` is sorted in non-decreasing order; this is what makes binary search applicable.
 * What should be returned if no character in `letters` is greater than `target`?
-  * Return the first character in `letters`.
+  * Return the first character in `letters` (wrap-around).
 * Are all the characters in `letters` unique?
   * The problem does not specify, so assume there could be duplicates.
 * What is the size of the `letters` array?
@@ -24,16 +26,16 @@
 
 ```markdown
 HAPPY CASE
-Input: letters = ['c', 'h', 'e', 'w', 'b', 'a', 'c', 'c', 'a'], target = 'a'
+Input: letters = ['a', 'a', 'b', 'c', 'c', 'c', 'e', 'h', 'w'], target = 'a'
 Output: 'b'
 Explanation: The smallest character lexicographically greater than 'a' in letters is 'b'.
 
-Input: letters = ['c', 'h', 'e', 'w', 'b', 'a', 'c', 'c', 'a'], target = 'd'
+Input: letters = ['a', 'a', 'b', 'c', 'c', 'c', 'e', 'h', 'w'], target = 'd'
 Output: 'e'
 Explanation: The smallest character lexicographically greater than 'd' in letters is 'e'.
 
 EDGE CASE
-Input: letters = ['c', 'h', 'e', 'w', 'b', 'a', 'c', 'c', 'a'], target = 'y'
+Input: letters = ['a', 'a', 'b', 'c', 'c', 'c', 'e', 'h', 'w'], target = 'y'
 Output: 'a'
 Explanation: There is no character lexicographically greater than 'y' in letters, so return letters[0].
 ```
@@ -57,7 +59,7 @@ For Binary Search problems, we want to consider the following approaches:
 **Pseudocode:**
 
 ```markdown
-1) Initialize `low` to 0 and `high` to `len(letters)`.
+1) Initialize `low` to 0 and `high` to `len(letters) - 1`.
 2) While `low` is less than or equal to `high`:
     a) Calculate the midpoint `mid`.
     b) If `letters[mid]` is less than or equal to `target`, move `low` to `mid + 1`.
@@ -76,16 +78,16 @@ For Binary Search problems, we want to consider the following approaches:
 
 ```python
 def next_greatest_letter(letters, target):
-    low, high = 0, len(letters)
-    
+    low, high = 0, len(letters) - 1
+
     while low <= high:
         mid = (low + high) // 2
         if letters[mid] <= target:
             low = mid + 1
         else:
             high = mid - 1
-            
-    # If low is out of bounds, it means we didn't find a larger element, so wrap around
+
+    # If low is past the last index, no character greater than target was found; wrap around to letters[0].
     return letters[low % len(letters)]
 ```
 
@@ -93,7 +95,7 @@ def next_greatest_letter(letters, target):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-* Trace through your code with the input `['c', 'h', 'e', 'w', 'b', 'a', 'c', 'c', 'a']` and `target = 'd'`:
+* Trace through your code with the input `['a', 'a', 'b', 'c', 'c', 'c', 'e', 'h', 'w']` and `target = 'd'`:
   * The binary search should correctly identify that 'e' is the smallest character greater than 'd' and return it.
 
 ## 6: E-valuate
