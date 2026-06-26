@@ -15,10 +15,10 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - What if the Stack is empty?
-    - Then the Stack already sorted, return the Stack
+    - Then the Stack is already sorted, return the Stack
 
-- What type of the number inside the Stack?
-    - It only contains integer
+- What type are the numbers inside the Stack?
+    - It only contains integers
    
 ```markdown
 HAPPY CASE
