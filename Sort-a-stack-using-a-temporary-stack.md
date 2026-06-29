@@ -4,7 +4,7 @@
 * 💡 **Difficulty:** Medium
 * ⏰ **Time to complete**: 25 mins
 * 🛠️ **Topics**: Array, Stack
-* 🗒️ **Similar Questions**: [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/), [Check if a Parentheses String Can Be Valid](https://leetcode.com/problems/check-if-a-parentheses-string-can-be-valid/)
+* 🗒️ **Similar Questions**: [Min Stack](https://leetcode.com/problems/min-stack/), [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/), [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/)
 ## 1: U-nderstand
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
@@ -66,7 +66,9 @@ For stack-based sorting problems, we want to consider the following approaches:
 
 **⚠️ Common Mistakes**
 
-* Look out to pop and push element to the right Stack
+* Reversing the inner-loop direction — when the temporary stack's top is greater than `temp`, pop from the **temporary** stack and push back onto the **input** stack, not the other way around. Moving elements in the wrong direction prevents the loop from terminating.
+* Forgetting to check that the temporary stack is non-empty before peeking at its top — accessing `tempStack[-1]` (Python) or `tempStack.peek()` (Java) on an empty stack raises an `IndexError` / throws `EmptyStackException` on the very first iteration.
+* Reversing the comparison (`<` instead of `>`) — the inner loop must move elements **greater than** `temp` out of the way so `temp` lands above only smaller values; flipping the comparison produces a stack sorted in descending order with the largest element on top.
 ## 4: I-mplement
 
 > **Implement** the code to solve the algorithm.

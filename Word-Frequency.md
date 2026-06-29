@@ -69,7 +69,9 @@ For Strings/Arrays, some things we should consider are:
 
 **⚠️ Common Mistakes**
 
-* Look out to pop and push element to the right Stack
+* Counting substring matches instead of whole-word matches — using `word in s` (Python) or `s.contains(word)` (Java) instead of an equality check inflates the count when one entry contains the target as a substring (e.g., the word `house` would also match `household`).
+* Lowercasing only one side of the equality check — both the array entry `s` and the search `word` must be normalized so case-insensitive comparison treats `"Puppy"` and `"puppy"` as equal.
+* Returning `0` for `null` or empty inputs — the problem treats invalid input as the sentinel `-1`, which is distinct from a legitimate count of zero matches.
 
 ## 4: I-mplement
 
