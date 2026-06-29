@@ -56,3 +56,10 @@ def manage_screen_time_sessions(actions):
 
     return len(stack) == 0
 ```
+
+## 6: E-valuate
+
+> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
+
+* **Time Complexity**: `O(n)` where `n` is the number of actions, because each action is processed exactly once with `O(1)` stack operations.
+* **Space Complexity**: `O(n)` because in the worst case (all OPEN actions with no CLOSE) the stack holds `n` entries.

@@ -51,3 +51,10 @@ def most_varied_app(app_usage):
 
     return varied_app
 ```
+
+## 6: E-valuate
+
+> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
+
+* **Time Complexity**: `O(n * d)` where `n` is the number of apps and `d` is the number of days of usage data per app, because we call `max()` and `min()` on each app's usage list, each of which scans `d` elements.
+* **Space Complexity**: `O(1)` because only a constant number of variables are maintained beyond the input.

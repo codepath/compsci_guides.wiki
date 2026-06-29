@@ -59,3 +59,17 @@ def find_trending_materials(brands):
 
     return trending_materials
 ```
+
+## 6: E-valuate
+
+> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
+
+Definitions:
+- `n` is the number of brands
+- `m` is the total number of materials
+- `p` is the number of distinct materials (upper bound: `m`)
+
+This solution builds on Eco-Friendly Materials (counting all materials), then makes one additional pass over the `p` distinct materials to filter for trending ones.
+
+* **Time Complexity**: `O(m + n + p)`, which simplifies to `O(m + n)` since `p ≤ m`.
+* **Space Complexity**: `O(p)` for the count dictionary and result list, or `O(m)` if `p` is unknown.

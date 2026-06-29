@@ -72,3 +72,10 @@ def find_best_break_pair(break_times, target):
 
     return best_pair
 ```
+
+## 6: E-valuate
+
+> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
+
+* **Time Complexity**: `O(n log n)` where `n` is the number of break durations, dominated by the sort step. The two-pointer traversal after sorting is `O(n)`.
+* **Space Complexity**: `O(1)` because the sort is performed in place and only a constant number of extra variables are used.

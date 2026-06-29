@@ -49,3 +49,10 @@ def track_screen_time(logs):
 
     return screen_time
 ```
+
+## 6: E-valuate
+
+> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
+
+* **Time Complexity**: `O(n)` where `n` is the number of log entries, because we make a single pass through the list to build the dictionary.
+* **Space Complexity**: `O(k)` where `k` is the number of unique apps, because the output dictionary stores one entry per unique app.

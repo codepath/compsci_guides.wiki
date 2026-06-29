@@ -44,3 +44,16 @@ def filter_sustainable_brands(brands, criterion):
             sustainable_brands.append(brand["name"])
     return sustainable_brands
 ```
+
+## 6: E-valuate
+
+> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
+
+Definitions:
+- `n` is the number of brands
+- `m` is the total number of criteria
+
+Using Python's `in` operator to check if a criterion is in a list requires linear time relative to the list size. The total time will be `O(m)`, where `m` is the total number of criteria.
+
+* **Time Complexity**: `O(m)` where `m` is the total number of criteria across all brands. It is also correct to say `O(n * m)` where `m` is the maximum or average number of criteria per brand.
+* **Space Complexity**: `O(n)` for the output list, which holds at most `n` brand names.

@@ -54,3 +54,10 @@ def organize_fabric_rolls(fabric_rolls):
     else:
         return pairs
 ```
+
+## 6: E-valuate
+
+> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
+
+* **Time Complexity**: `O(n^2)` where `n` is the number of fabric rolls. The sort step is `O(n log n)`, but each `pop(0)` call on a Python list is `O(n)` and is called `n` times in the while loop, making the loop `O(n^2)` overall.
+* **Space Complexity**: `O(n)` because the output pairs list holds up to `n/2` pairs.

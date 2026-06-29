@@ -53,3 +53,10 @@ def process_supplies(supplies):
 
     return processed_supplies
 ```
+
+## 6: E-valuate
+
+> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
+
+* **Time Complexity**: `O(n log n)` where `n` is the number of supplies, dominated by the sort step. Enqueuing and dequeuing all items is `O(n)`.
+* **Space Complexity**: `O(n)` because the deque and the output list each hold up to `n` elements.

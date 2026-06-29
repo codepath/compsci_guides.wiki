@@ -69,3 +69,10 @@ def find_longest_repeating_pattern(app_logs):
 
     return max_pattern, max_repeats
 ```
+
+## 6: E-valuate
+
+> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
+
+* **Time Complexity**: `O(n^3)` where `n` is the number of log entries. The two outer loops enumerate all `O(n^2)` candidate patterns, and for each pattern the inner loop checks repetitions in `O(n)` time.
+* **Space Complexity**: `O(n)` because the longest pattern found can be up to `n` elements long.

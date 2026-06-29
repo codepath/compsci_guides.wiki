@@ -54,3 +54,10 @@ def organize_fabrics(fabrics):
 
     return organized_fabrics
 ```
+
+## 6: E-valuate
+
+> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
+
+* **Time Complexity**: `O(n log n)` where `n` is the number of fabrics, dominated by the sort step. Pushing and popping all items from the stack is `O(n)`.
+* **Space Complexity**: `O(n)` because the stack holds all `n` fabric names before they are popped into the output list.

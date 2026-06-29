@@ -48,3 +48,10 @@ def most_used_app(screen_time):
 
     return most_used
 ```
+
+## 6: E-valuate
+
+> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
+
+* **Time Complexity**: `O(n)` where `n` is the number of apps in the dictionary, because we make a single pass to find the maximum.
+* **Space Complexity**: `O(1)` because only a constant number of variables (`max_time`, `most_used`) are used regardless of input size.

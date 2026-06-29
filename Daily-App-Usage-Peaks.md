@@ -51,3 +51,10 @@ def peak_usage_hours(screen_time):
 
     return start_hour, max_sum
 ```
+
+## 6: E-valuate
+
+> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
+
+* **Time Complexity**: `O(n)` where `n` is the number of hours in the screen time list, because we perform a single pass with a fixed-size (3-element) sliding window.
+* **Space Complexity**: `O(1)` because only a constant number of variables are used regardless of input size.

@@ -51,3 +51,15 @@ def count_material_usage(brands):
 
     return material_count
 ```
+
+## 6: E-valuate
+
+> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
+
+Definitions:
+- `n` is the number of brands
+- `m` is the total number of materials
+- `p` is the number of distinct materials (upper bound: `m`)
+
+* **Time Complexity**: `O(n + m)` — `O(n)` for iterating over brands, plus `O(m)` for all the `in` operations across all materials.
+* **Space Complexity**: `O(p)` where `p` is the number of distinct materials, since the dictionary stores one entry per unique material. This is `O(m)` if `p` is unknown.
