@@ -56,7 +56,7 @@ Output: [1,2,3,4]
 For 2D-Array, common solution patterns include:
 
 - Perform a BFS/DFS Search through the 2D Array
-    - DFS: The problem statement asks us to return all elements of the matrix in spiral order, which means we will start from the top left corner and move towards right, then down, then left, and then up. This problem is a stimulation problem, so we need to follow the spiral order, and keep track of the boundaries of the matrix. DFS will do this for us.
+    - DFS: The problem statement asks us to return all elements of the matrix in spiral order, which means we will start from the top left corner and move towards right, then down, then left, and then up. This problem is a simulation problem, so we need to follow the spiral order, and keep track of the boundaries of the matrix. DFS will do this for us.
 
 - Hash the 2D Array in some way to help with the Strings
     - We are not working with strings

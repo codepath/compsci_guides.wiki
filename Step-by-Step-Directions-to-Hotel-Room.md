@@ -186,4 +186,3 @@ print(get_directions(hotel1, 3, 6))  # Output: "UURL"
 
 - **Space Complexity**: `O(H)` where `H` is the height of the tree.
   - **Explanation**: The space complexity is due to the recursion stack and the path lists, which can grow up to the height of the tree.
-~~~

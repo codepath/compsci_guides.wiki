@@ -66,7 +66,7 @@ For trees, some things we should consider are:
   - If we can find the depth of every leaf, we can find the min depth
   - We should find a way to keep track of the depth of each node we visit while traversing
   - For each node, we need to determine if it's the root of a subtree containing at least one 1
-To fulfill that condition, either it's value needs to be 1, or either it's left or right subtree needs to contain a 1
+To fulfill that condition, either its value needs to be 1, or either its left or right subtree needs to contain a 1
 - Using binary search to find an element
   - The tree is not ordered in any way, and we should probably visit all leaves, so searching for a specific node won't work
 - Storing nodes within a HashMap to refer to later

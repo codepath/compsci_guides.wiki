@@ -11,7 +11,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Calculate the appropriate tip based on the bill and quality of service.
+**General Idea:** Compare the two players' choices to determine the winner, handling a tie up front and then checking each of player 2's possible moves against player 1's.
 
 ```markdown
 1) Create a new function with parameters for player1 and player2
