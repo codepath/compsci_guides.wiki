@@ -57,7 +57,7 @@ For graph problems, we want to consider the following approaches:
 
 ```markdown
 1. We first convert the list to a graph
-2. Then we use DFS to visit every note
+2. Then we use DFS to visit every node
 3. We keep calculating the notifying time for each employee
 4. we update the maximum time at each step
 ```

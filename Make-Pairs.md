@@ -13,7 +13,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** In order to be able to make pairs, every element in the list most occur an even number of times.  Use a frequency map to check for that!
+**General Idea:** In order to be able to make pairs, every element in the list must occur an even number of times.  Use a frequency map to check for that!
 
 ```markdown
 1) Create an empty dict for the frequency map

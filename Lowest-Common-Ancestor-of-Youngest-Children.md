@@ -119,8 +119,7 @@ For problems involving finding the lowest common ancestor (LCA) of nodes in a bi
 
 ```python
 class TreeNode:
-    def __init__(self, key, value, left=None, right=None):
-        self.key = key
+    def __init__(self, value, left=None, right=None):
         self.val = value
         self.left = left
         self.right = right

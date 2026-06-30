@@ -37,7 +37,7 @@ EDGE CASE
 Input: "Piglet"
 Expected Output: Sorry! I don't know Piglet's catchphrase!
 
-Input: " (empty string)
+Input: "" (empty string)
 Expected Output: Sorry! I don't know 's catchphrase!
 ```
     
