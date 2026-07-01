@@ -125,4 +125,4 @@ Example 1:
 Assume `n` is the number of outposts.
 
 * **Time Complexity**: `O(n^2 log n)` due to calculating the distance between all pairs and pushing them into the priority queue.
-* **Space Complexity**: `O(n)` for storing visited nodes and the priority queue.
+* **Space Complexity**: `O(n^2)` because this is a lazy Prim's implementation on the implicit complete graph — every unvisited neighbor is pushed to the heap each time a node is visited, so up to `O(n^2)` `(cost, index)` entries can accumulate in the priority queue before duplicates are lazily discarded on pop.

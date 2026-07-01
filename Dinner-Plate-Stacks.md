@@ -20,10 +20,10 @@ Be sure that you clarify the input and output parameters of the problem:
 - What data structure can we use to keep track of the first stack? 
   - Use a heap to keep track of the first stack that is available. The cost of pop of an element from the heap can be charged to the pop()/popAtStack() operation that pushed the element into the heap. 
 - What are the time and space constraints?
-  - 1 <= capacity <= 2 * 104
-  - 1 <= val <= 2 * 104
-  - 0 <= index <= 105
-  - At most 2 * 105 calls will be made to push, pop, and popAtStack.
+  - 1 <= capacity <= 2 * 10^4
+  - 1 <= val <= 2 * 10^4
+  - 0 <= index <= 10^5
+  - At most 2 * 10^5 calls will be made to push, pop, and popAtStack.
 
 Run through a set of example cases:
 

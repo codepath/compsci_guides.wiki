@@ -29,9 +29,9 @@ Input: n = 5, edges = [[0,1],[0,2],[0,3],[1,4]]
 Output: True
 Explanation: All nodes are connected, and there are no cycles.
 
-Input: n = 5, edges = [[0,1],[1,2],[2,3],[1,3],[1,4]]
+Input: n = 5, edges = [[0,1],[0,2],[1,2],[3,4]]
 Output: False
-Explanation: A cycle is present, so it is not a valid tree.
+Explanation: A cycle is present among nodes 0, 1, and 2, so it is not a valid tree.
 ~~~
 
 ~~~
@@ -124,8 +124,8 @@ def valid_tree(n, edges):
   - DFS traversal: Visits all nodes, no cycles detected.
   - **Output:** True
 
-- **Input:** n = 5, edges = [[0,1],[1,2],[2,3],[1,3],[1,4]]
-  - DFS traversal: Detects a cycle between nodes 1 and 3.
+- **Input:** n = 5, edges = [[0,1],[0,2],[1,2],[3,4]]
+  - DFS traversal: Detects a cycle among nodes 0, 1, and 2.
   - **Output:** False
 
 - **Input:** n = 1, edges = []
