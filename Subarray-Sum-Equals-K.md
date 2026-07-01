@@ -53,9 +53,8 @@ For Array problems involving subarrays and sums, we want to consider the followi
 2) Initialize `current_sum` to 0 and `count` to 0.
 3) Iterate through each element `num` in the array `nums`:
     a) Add `num` to `current_sum`.
-    b) If `current_sum` is equal to `k`, increment `count`.
-    c) If `current_sum - k` exists in `cumulative_sum`, add its frequency to `count`.
-    d) Update `cumulative_sum` with `current_sum`.
+    b) If `current_sum - k` exists in `cumulative_sum`, add its frequency to `count`. (The initial `{0: 1}` entry means this also handles the case where `current_sum` itself equals `k`.)
+    c) Update `cumulative_sum` with `current_sum`.
 4) Return `count`.
 ```
 
@@ -77,9 +76,7 @@ def subarray_sum(nums, k):
     for num in nums:
         current_sum += num
         
-        if current_sum == k:
-            count += 1
-        
+        # The initial {0: 1} entry handles the case where current_sum itself equals k.
         if current_sum - k in cumulative_sum:
             count += cumulative_sum[current_sum - k]
         

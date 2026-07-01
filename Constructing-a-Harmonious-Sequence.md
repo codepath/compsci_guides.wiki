@@ -29,8 +29,8 @@ Output: [1, 3, 2, 4]
 Explanation: The sequence [1, 3, 2, 4] is a harmonious sequence because it is a permutation of [1, 2, 3, 4] and satisfies the harmonious condition.
 
 Input: n = 5
-Output: [1, 3, 5, 2, 4]
-Explanation: The sequence [1, 3, 5, 2, 4] is a harmonious sequence because it is a permutation of [1, 2, 3, 4, 5] and satisfies the harmonious condition.
+Output: [1, 5, 3, 2, 4]
+Explanation: The sequence [1, 5, 3, 2, 4] is a harmonious sequence because it is a permutation of [1, 2, 3, 4, 5] and satisfies the harmonious condition — no element is the exact midpoint (arithmetic mean) of any two other elements around it.
 
 EDGE CASE
 Input: n = 1

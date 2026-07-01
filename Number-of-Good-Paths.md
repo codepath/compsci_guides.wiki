@@ -21,8 +21,8 @@
 Constraints:
 
 n == vals.length
-1 <= n <= 3 * 104
-0 <= vals[i] <= 105
+1 <= n <= 3 * 10^4
+0 <= vals[i] <= 10^5
 edges.length == n - 1
 edges[i].length == 2
 0 <= ai, bi < n
