@@ -5,7 +5,7 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - What if there are only repeated characters?
-  - In this case, the longest substring would end up being 0.
+  - In this case, the longest substring without repeating characters would have length 1 (a single occurrence of the repeating character). Only an empty input returns 0.
 
 ## P-lan
 

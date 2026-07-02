@@ -14,46 +14,48 @@
 > - Have fully understood the problem and have no clarifying questions.
 > - Have you verified any Time/Space Constraints for this problem?
 
-- Question: What happens if the value is exactly equal to a node's value that isn't a leaf?
-    - Answer: If the node is not a leaf, it should still return False because the function specifically checks for leaf nodes.
+- Question: What if the given value is greater than or equal to every node in the tree?
+    - Answer: Return False. The function returns True only when some node's value is strictly greater than `value`.
+- Question: Do we need to visit every node in the tree?
+    - Answer: No. In a BST, all values in a node's left subtree are less than the node's value, so if the current node isn't already greater than `value` we only need to keep searching the right subtree.
 
 ```
 HAPPY CASE
-Input: TreeNode(10, TreeNode(5, TreeNode(3), TreeNode(8)), TreeNode(15, TreeNode(12), TreeNode(20))), value = 20
+Input: TreeNode(10, TreeNode(5, TreeNode(3), TreeNode(8)), TreeNode(15, TreeNode(12), TreeNode(20))), value = 8
 Output: True
-Explanation: The node with value 20 is a leaf and it exists in the tree, thus fulfilling the condition.
+Explanation: The root value 10 is strictly greater than 8, so the tree contains at least one node whose value is greater than `value`.
 
 EDGE CASE
-Input: TreeNode(10), value = 10
+Input: TreeNode(10, TreeNode(5, TreeNode(3), TreeNode(8)), TreeNode(15, TreeNode(12), TreeNode(20))), value = 25
 Output: False
-Explanation: The node with value 10 is not a leaf because it's also the root with no children.
+Explanation: The largest value in the tree is 20, which is not greater than 25, so no such node exists.
 ```
 
 ## 2: M-atch
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
 
-This problem is a targeted search problem within a binary search tree (BST), making use of BST properties to efficiently determine if a given value not only exists in the tree but also checks if it's a leaf.
+This is an existence check within a binary search tree (BST). We can exploit the BST invariant — all values in a node's left subtree are less than the node's value — to prune the search: once we know the current node is not greater than `value`, no node in its left subtree can be greater either, so we only ever descend to the right.
 
 ## 3: P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Use binary search tree properties to navigate to the node and verify if it is a leaf.
+**General Idea:** Walk down the tree, checking whether each visited node's value is greater than `value`. Prune with the BST invariant so at most one path from the root is traversed.
 
 ```
 1) Start at the root.
-2) Use the BST property to navigate: 
-  a) if the value is less than the current node's, go left
-  b) if more, go right.
-3) If you find the node and it has no children, return True.
-4) If the node isn't found or isn't a leaf, return False.
+2) If the current node is None, return False.
+3) If the current node's value is greater than `value`, return True.
+4) Otherwise, every value in the left subtree is <= current node's value <= `value`,
+   so recurse only into the right subtree.
 ```
 
 **⚠️ Common Mistakes**
 
-- Misunderstanding the definition of a leaf (a node with no children).
-- Not leveraging BST properties, which can lead to inefficient search.
+- Using `>=` instead of `>`: the function asks for a value strictly greater than `value`.
+- Recursing into both subtrees, which throws away the BST optimization and turns an `O(h)` search into `O(n)`.
+- Forgetting the base case for a `None` node, causing an `AttributeError` when the search falls off a branch.
 
 ## 4: I-mplement
 
