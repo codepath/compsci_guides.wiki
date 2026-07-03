@@ -56,9 +56,9 @@ We start by populating the dynamic programming table with these initial values a
 
 **⚠️ Common Mistakes**
 
-* What are some common pitfalls students might have when implementing this solution?
-
-The recursive approach may run into trouble when the recursion stack grows too large. It may also run into trouble because, for each recursive call, the compiler must do additional work to maintain the call stack (function variables, etc.) which results in unwanted overhead.
+* Trying a greedy strategy such as "rob every other house" — it fails on inputs like `[2,1,1,2]`, where greedy takes `2+1=3` but the optimal is `2+2=4`.
+* Off-by-one errors in the recurrence: mixing up `maxRobbedAmount[i+1]` (skip the current house) and `maxRobbedAmount[i+2] + nums[i]` (rob the current house), or writing `maxRobbedAmount[i-1]` when iterating bottom-up from the end.
+* Forgetting to guard the empty-array case — without the `if not nums: return 0` check, `nums[N - 1]` reads `nums[-1]` and either throws `IndexError` or silently uses the wrong value.
 
 ## 4: I-mplement
 

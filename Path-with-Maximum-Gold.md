@@ -55,7 +55,7 @@ Output: 90
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Amount of gold is positive, so we cover maximum cells of maximum values under given constraints. In every move, we move one step toward right side. So we always end up in last column. If we are at the last column, then we are unable to move right. We can perform a simple DFS starting with each cell with gold and find the maximum possible gold considering each step as a new start.
+**General Idea:** Amount of gold is positive, so we want to cover cells of maximum total value under the given constraints. From any cell we can move to any of its 4 neighbours (up, down, left, right); a step is invalid if it leaves the grid, lands on a cell with value 0, or revisits a cell already on the current path. We perform a DFS starting from each cell that contains gold and take the maximum total across all starting cells.
 
 ```markdown
 1) for each cell in the grid, start DFS. DFS state is current index and it should return starting at current index, the maximum gold it could get.
@@ -66,8 +66,9 @@ Output: 90
 
 **⚠️ Common Mistakes**
 
-* What are some common pitfalls students might have when implementing this solution?
-
+* Forgetting to unmark the current cell on the way out of the recursion. The mark is only meant to prevent revisiting a cell on the *same* path — leaving it marked will corrupt subsequent DFS launches from other starting cells.
+* Sharing one `visited` set (or one mutated grid) across DFS calls from different starting cells. Each starting cell needs its own path state so we don't leak the previous walk's marks.
+* Skipping the "cell value is 0" early-return, which causes the DFS to wander through empty cells and blows the branching-factor analysis.
 
 ## 4: I-mplement
 
@@ -161,5 +162,5 @@ class Solution {
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: O(M * N), as we touched every single element a single time
-* **Space Complexity**: O(M * N), since we used extra space from our visited array and recursion depth
+* **Time Complexity**: O(M * N * 3^k), where M×N is the grid size and k is the maximum path length (at most 25 per the problem constraints). We start a DFS from each cell; after the first step there are only 3 valid directions to explore (the cell we just came from is marked visited), giving the 3^k branching factor.
+* **Space Complexity**: O(M * N), dominated by the worst-case recursion depth (equivalently O(k), since k ≤ M·N). The Python version keeps a `visited` set of the same order; the Java version mutates the grid in place and restores it on backtrack.
