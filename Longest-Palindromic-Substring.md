@@ -73,9 +73,9 @@ Output: ""
 
 **⚠️ Common Mistakes**
 
-* What are some common pitfalls students might have when implementing this solution?
-
-It is easy to get confused between the terms substring and subsequence. Be sure to Verify that you understand the definition of this problem.
+* Confusing substring (a contiguous slice) with subsequence (characters kept in order but not necessarily adjacent). The recurrence `P[i][j] = P[i+1][j-1] and s[i] == s[j]` only holds because the interior is a contiguous slice.
+* Filling the DP table in the wrong order. `P[i][j]` depends on `P[i+1][j-1]`, so cells must be computed either by increasing substring length or by iterating the outer index from bottom-right to top-left — the Java version's `for (left = length - 1; left >= 0; left--)` outer loop is what makes `table[left + 1][right - 1]` already valid when it's read.
+* Forgetting the small-length base cases. Length-1 substrings are always palindromes (`P[i][i] = True`), and length-2 substrings are palindromes iff the two characters match. The Java version folds both into a single `right - left < 3` short-circuit; skip that guard and `table[left + 1][right - 1]` reads an uninitialized cell.
 
 ## 4: I-mplement
 
@@ -169,5 +169,5 @@ public String longestPalindrome(String s) {
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: O(n^2), The idea is to start from the center of the palindrom and move the center. For each center position, search for the palindrome take O(n) so the total complexity is n^2
-* **Space Complexity**: O(n^2) space to store the table.
+* **Time Complexity**: O(n^2). The DP table has n × n cells and each cell takes O(1) work — a character comparison plus one lookup into the previously-computed subproblem.
+* **Space Complexity**: O(n^2) for the DP table.

@@ -60,11 +60,9 @@ Output: [1000000,1,0,0]
 
 **⚠️ Common Mistakes**
 
-* What are some common pitfalls students might have when implementing this solution?
-
-* The naive way to do this would require sorting A, then iterating through it until we find the ideal number, then removing that number from A and moving it to the answer array at a time complexity of O(n^2).
-* If you employ binary search here instead of a straight iteration, which would drop the overall time complexity to O(n * log n), matching the sort time complexity. The issue that remains, however, is that getting rid of elements of A can be time-consuming.
-* To keep elements sorted and to avoid comparing duplicate elements in B, consider using a map or a set to store a list of indices. You can "pop" the duplicated elements.
+* Sorting both arrays but losing the original positions of `nums2`. The answer has to be returned in the *original* order of `nums2`, so if you sort `nums2` you must track each element's original index (via a `(value, index)` pair, as the Java implementation does) and place assignments back at that index.
+* Advancing the `nums2` pointer even when the current `nums1` card cannot beat it. In the greedy scheme, the pointer for the smallest unmatched `nums2` value should only advance when we actually make a winning assignment — otherwise the "wasted" `nums1` card should be set aside for a later slot rather than counted as an attempt against the current opponent.
+* Discarding "useless" cards instead of placing them in the answer. When a `nums1` card cannot beat any remaining `nums2` value, it still has to appear in the output — the greedy strategy pairs it with the *largest* remaining `nums2` value so the stronger cards stay available for opponents they can actually beat.
 
 ## 4: I-mplement
 
