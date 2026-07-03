@@ -97,7 +97,7 @@ class Solution {
         // sort strings according to custom comparator.
         Arrays.sort(asStrs, new LargerNumberComparator());
 
-        // ff, after being sorted, the largest number is `0`, the entire number
+        // if, after being sorted, the largest number is `0`, the entire number
         // is zero.
         if (asStrs[0].equals("0")) {
             return "0";

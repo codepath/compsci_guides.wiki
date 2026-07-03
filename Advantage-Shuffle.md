@@ -24,7 +24,7 @@ Run through a set of example cases:
 
 ```markdown
 HAPPY CASE
-Input: nums1 = [[2,7,11,18], nums2 = [1,11,4,11]]
+Input: nums1 = [2,7,11,18], nums2 = [1,11,4,11]
 Output: [2,18,7,11]
 
 Input: nums1 = [1,1,1,1], nums2 = [0,0,0,0]

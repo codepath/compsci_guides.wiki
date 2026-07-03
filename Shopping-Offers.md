@@ -114,7 +114,7 @@ class Solution(object):
         n = len(price)
         # Create an array to store number of n items purchased till now. Use the last index to store the cost for purchasing current set of items
         current_items = [0 for _ in range(n + 1)]
-        self.ans = sys.maxint
+        self.ans = sys.maxsize
         recursion(price, special, needs, current_items, n)
         return self.ans   
         
@@ -180,4 +180,4 @@ class Solution {
 
 * **Time Complexity**: O(s⋅n⋅m^n), where s is the length of special, n is the length of price and needs, and m is the number of unique values price[i] and needs[i] can take on.
 
-* **Space Complexity**: O(m^n), where mmm is the number of unique values price[i] and needs[i] can take on, and nnn is the length of price and needs.
+* **Space Complexity**: O(m^n), where m is the number of unique values price[i] and needs[i] can take on, and n is the length of price and needs.
