@@ -94,26 +94,24 @@ class Solution:
 class Solution {
     public boolean wordPattern(String pattern, String s) {
         // O(n) time | O(n) space
-        HashMap<Character, String> myMap = new HashMap<>();
         String[] words = s.split(" ");
-        
-        // pattern = " a b c" && s = "mice cat dog chicken" then return false directly
-        if(pattern.length() != words.length) return false;
+        if (pattern.length() != words.length) return false;
 
-        // update myMap in for-loop
-        for(int i = 0; i < words.length; i++) {
+        // Two maps: char -> word and word -> char. Symmetric lookups keep each
+        // iteration O(1) (HashMap.containsValue would be O(n), making the whole
+        // scan O(n^2)).
+        HashMap<Character, String> charToWord = new HashMap<>();
+        HashMap<String, Character> wordToChar = new HashMap<>();
+
+        for (int i = 0; i < words.length; i++) {
             char ch = pattern.charAt(i);
-             
-            if(!myMap.containsKey(ch)) {
-                // we need to check the case that, we don't have such a key in map but value already exists
-                // for example, pattern = "abab" && s = "dog dog dog dog"
-                if(myMap.containsValue(words[i])) return false;
-                
-                myMap.put(ch, words[i]);
-            }
-            else
-                if(!myMap.get(ch).equals(words[i]))
-                    return false;
+            String word = words[i];
+
+            if (charToWord.containsKey(ch) && !charToWord.get(ch).equals(word)) return false;
+            if (wordToChar.containsKey(word) && wordToChar.get(word) != ch) return false;
+
+            charToWord.put(ch, word);
+            wordToChar.put(word, ch);
         }
         return true;
     }
