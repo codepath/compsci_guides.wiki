@@ -16,9 +16,9 @@
 ## I-mplement
 
 ```python
-	def print_indices(lst):
-		for index in range(len(lst)):
-			print(index)
+def print_indices(lst):
+    for index in range(len(lst)):
+        print(index)
 ```
 
 - Q: *What if I used a counter variable?* 

@@ -73,7 +73,7 @@ For Tree problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def sum_of_subtrees(root):
     if not root:
         return 0

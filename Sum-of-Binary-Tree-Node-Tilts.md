@@ -130,4 +130,4 @@ def find_tilt(root):
 
 ### Space Complexity:
 - **O(N)**, where N is the number of nodes in the tree.
-- This is because the recursion stack could hold up to N nodes in the worst case (when the tree is completely unbalanced)."
+- This is because the recursion stack could hold up to N nodes in the worst case (when the tree is completely unbalanced).
