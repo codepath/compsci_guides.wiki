@@ -57,7 +57,7 @@ This problem is a tree search challenge where the goal is to find if any node co
 > **Implement** the code to solve the algorithm.
 
 ```python
-def contains_greater(root, value):
+def contains_greater(node, value):
     """
     Checks if any node in the binary tree rooted at `node` contains a value greater than `value`.
     """
