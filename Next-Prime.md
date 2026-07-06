@@ -86,31 +86,29 @@ With this optimization, the is_prime(n) function will be O(√n).
 > **Implement** the code to solve the algorithm.
 
 ```python
-class Solution:
-    def next_prime(n):
-        if n <= 1:
-            return 2
+import math
 
-        n += 1
-        # Iterate from N+1 to INF
-        while True:
-            # If the current number is prime, return this number
-            if is_prime(n):
-                return n
-            # Else, continue to increment and re-evaluate the next number
-            n += 1
-            # Repeat until we find the next largest prime number, since it is guaranteed to exist
-
-    # Helper method
-    def is_prime(n):
-        if n < 2:
-            return False
-        if n < 4:
-            return True
-        for i in range(4, int(math.sqrt(n))):
-            if n % i == 0:
-                return False
+def is_prime(n):
+    if n < 2:
+        return False
+    if n < 4:
         return True
+    # Check divisibility from 2 up to and including floor(sqrt(n)).
+    for i in range(2, math.isqrt(n) + 1):
+        if n % i == 0:
+            return False
+    return True
+
+def next_prime(n):
+    if n < 2:
+        return 2
+
+    n += 1
+    # Iterate from N+1 upward, returning the first prime we hit.
+    while True:
+        if is_prime(n):
+            return n
+        n += 1
 ```
     
 ## 5: R-eview
