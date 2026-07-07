@@ -26,7 +26,7 @@ Input: matrix = [[3,7,8],[9,11,13],[15,16,17]]
 Output: [15]
 Explanation: 15 is the only lucky number since it is the minimum in its row and the maximum in its column.
 
-nput: matrix = [[1,10,4,2],[9,3,8,7],[15,16,17,12]]
+Input: matrix = [[1,10,4,2],[9,3,8,7],[15,16,17,12]]
 Output: [12]
 Explanation: 12 is the only lucky number since it is the minimum in its row and the maximum in its column.
 
@@ -145,4 +145,4 @@ Assume `N` represents the number of rows in 2D-array.
 Assume `M` represents the number of columns in 2D-array.
 
 * **Time Complexity**: `O(N * M)` we need to view each item in the 2D-Array to get the minimum number in row and maximum number in column. 
-* **Space Complexity**: `O(N * M)`, because we need space to hold the results. Results may contain all items in 2D-Array. 
+* **Space Complexity**: `O(N + M)`, because the row-minimum set stores at most one value per row (up to `N`) and the column-maximum set stores at most one per column (up to `M`); the result contains at most `min(N, M)` lucky numbers, which is dominated by `N + M`. 

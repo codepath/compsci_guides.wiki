@@ -115,7 +115,7 @@ class Solution {
     
     public String traverse(TreeNode root) {
         if (root == null) {
-            return ";
+            return "";
         }
         String left = traverse(root.left);
         String right = traverse(root.right);

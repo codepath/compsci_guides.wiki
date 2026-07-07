@@ -128,9 +128,9 @@ public class Solution extends GuessGame {
             mid= start+(end- start)/2;
             // If mid point number is equal to picked number, then return the picked number
             if( guess(mid)==0) return mid;
-            // If mid point number is greater than the picked, then we need to check the smaller half for the picked number. Set the right pointer to mid pointer - 1
+            // If mid point number is less than the picked (guess returns 1), then we need to check the larger half for the picked number. Set the left pointer to mid pointer + 1
             else if( guess(mid)==1) start=mid+1;
-            // If mid point number is less than the picked, then we need to check the larger half for the picked number. Set the left pointer to mid pointer + 1
+            // If mid point number is greater than the picked (guess returns -1), then we need to check the smaller half for the picked number. Set the right pointer to mid pointer - 1
             else end=mid-1; 
         }
         return -1;

@@ -61,7 +61,7 @@ For Graph Problems, common solution patterns include:
 
 **Approach #1:**
 
-**General Idea:** A valid start graph suggest that the center is connected to every edge, therefore we can get the center by seeing the comment element in the first 2 pairs. 
+**General Idea:** A valid star graph suggests that the center is connected to every edge, therefore we can get the center by finding the common element in the first 2 pairs. 
 
 ```markdown
 Create 2 sets and return the common element between the two sets.
@@ -69,7 +69,7 @@ Create 2 sets and return the common element between the two sets.
 
 **Approach #2:**
 
-**General Idea:** A valid start graph suggest that the center is connected to every edge, therefore we can get the center by seeing the comment element in the first 2 pairs. 
+**General Idea:** A valid star graph suggests that the center is connected to every edge, therefore we can get the center by finding the common element in the first 2 pairs. 
 
 ```markdown
 If the first element in the edge pair is in the second pair, then this is the common element and therefore the center node. Else it is the second element. 

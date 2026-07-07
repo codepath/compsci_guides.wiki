@@ -71,9 +71,9 @@ For **Binary Search Tree (BST)** problems, we want to consider the following app
 
 ~~~python
 class TreeNode:
-    def __init__(self, val, key=None, left=None, right=None):
+    def __init__(self, key, val, left=None, right=None):
+        self.key = key    # Plant's rarity (BST ordering key)
         self.val = val    # Plant's name
-        self.key = key if key is not None else val  # Default key to val if key is not provided
         self.left = left
         self.right = right
 

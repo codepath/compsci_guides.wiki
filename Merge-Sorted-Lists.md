@@ -47,12 +47,12 @@ def merge_sorted_lists(lst1, lst2):
             l2_index += 1
             
     while l1_index < len(lst1):
-	    result.append(lst1[l1_index])
-	    l1_index += 1
-	  
-	  while l2_index < len(lst2):
-	    result.append(lst2[l2_index])
-	    l2_index += 1
-	    
+        result.append(lst1[l1_index])
+        l1_index += 1
+
+    while l2_index < len(lst2):
+        result.append(lst2[l2_index])
+        l2_index += 1
+
     return result
 ```

@@ -57,7 +57,7 @@ For Linked Lists problems, we want to consider the following approaches:
 
 ```markdown
 1) Create a dummy head. This will be our reference to our return list.
-2) Create a prev pointer to point to next node that has not duplicates
+2) Create a prev pointer to point to next node that has no duplicates
 3) Create curr pointer to check if curr node has no duplicate
 4) Traverse the lists while prev and curr is not None
     a) Check curr to see if it has duplicates
@@ -79,7 +79,7 @@ class Solution:
     def deleteDuplicates(self, head: Optional[ListNode]) -> Optional[ListNode]:
         # Create a dummy head. This will be our reference to our return list.
         dummy = ListNode(val=0, next=head)
-        # Create a prev pointer to point to next node that has not duplicates
+        # Create a prev pointer to point to next node that has no duplicates
         prev = dummy
         # Create curr pointer to check if curr node has no duplicate
         curr = prev.next
@@ -109,7 +109,7 @@ class Solution:
 class Solution {
     public ListNode deleteDuplicates(ListNode head) {
         // Create a dummy head. This will be our reference to our return list.
-        // Create a prev pointer to point to next node that has not duplicates
+        // Create a prev pointer to point to next node that has no duplicates
         // Create curr pointer to check if curr node has no duplicate
         ListNode dummy = new ListNode(0), curr = head, prev = dummy;
         prev.next = curr;
