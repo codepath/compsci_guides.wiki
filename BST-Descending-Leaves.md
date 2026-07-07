@@ -33,13 +33,13 @@ Explanation: The single node is both a root and a leaf.
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
 
-This is a leaf collection problem that involves tree traversal and sorting. The strategy aligns with post-order traversal to ensure all leaves are accessed before sorting.
+This is a leaf collection problem that involves BST traversal. A reverse in-order traversal (right subtree, node, left subtree) of a BST visits nodes in descending order, so we can collect leaves in place without a separate sort step.
 
 ## 3: P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Traverse the tree to collect leaf nodes, then sort the collected values in descending order.
+**General Idea:** Traverse the BST in reverse in-order (right subtree, node, left subtree). Because this order visits BST nodes in descending value order, appending only the leaves as they are visited yields the leaves in descending order without an explicit sort.
 
 ```
 1) Define a helper function to traverse the tree and collect leaf values.

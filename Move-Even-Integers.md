@@ -16,7 +16,7 @@
 **General Idea:** Use a two-pointer approach to separate even and odd numbers in the list.
 
 ```markdown
-1) 1) Initialize two pointers: `left` at the start and `right` at the end of the list.
+1) Initialize two pointers: `left` at the start and `right` at the end of the list.
 2) While `left` is less than `right`:
   a) If the number at `left` is even, move `left` pointer one step to the right.
   b) If the number at `right` is odd, move `right` pointer one step to the left.
