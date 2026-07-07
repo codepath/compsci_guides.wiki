@@ -75,7 +75,7 @@ minMatrix[i][j] is the current value plus the minimum found from the down cell (
 
 minMatrix[i][j] is the current value plus the minimum found from the right cell (this is the case when you are along the bottom of the grid).
 
-minMatrix[i][j] is the current value when we are at the corner of the matrix (down and left aren't defined).
+minMatrix[i][j] is the current value when we are at the corner of the matrix (down and right aren't defined).
 ```
 
 **⚠️ Common Mistakes**

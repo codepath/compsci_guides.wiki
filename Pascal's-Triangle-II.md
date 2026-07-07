@@ -19,7 +19,7 @@ Be sure that you clarify the input and output parameters of the problem:
 
 - What is the max row of the pascal triangle do we generate?
     - 33
-- What are the minimum row-index?
+- What is the minimum row-index?
     - The minimum row-index is 0 and it's the row with 1.
 - What is the time and space complexity for this problem?
     - `O(n^2)` time and `O(n)` space will do. 

@@ -160,4 +160,3 @@ print(count_cookie_paths(cookies2, 14))  # Output: 1
 - **Space Complexity**: 
     - **Balanced Tree**: `O(log N)` where `N` is the number of nodes, since the recursion stack depth corresponds to the tree height.
     - **Unbalanced Tree**: `O(N)` in the worst case (e.g., a skewed tree), where the tree height is equal to the number of nodes.
-~~~

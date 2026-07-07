@@ -62,14 +62,19 @@ def tree_max(root):
     If the tree is empty, return None.
     """
     if root is None:
-        return float('-inf')  # Treat empty root as minimum possible value
+        return None
+    return _tree_max_helper(root)
 
-    # Recursively find the max in the left and right subtree
-    left_max = tree_max(root.left)
-    right_max = tree_max(root.right)
 
-    # Return the maximum value found
-    return max(root.val, left_max, right_max)
+def _tree_max_helper(node):
+    # Inner helper: uses -inf as a sentinel so the recursive comparison stays numeric.
+    if node is None:
+        return float('-inf')
+
+    left_max = _tree_max_helper(node.left)
+    right_max = _tree_max_helper(node.right)
+
+    return max(node.val, left_max, right_max)
 ```
     
 ## 5: R-eview
