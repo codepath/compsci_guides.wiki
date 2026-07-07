@@ -47,7 +47,7 @@ In the case of the batman() function, there aren’t any traditional edge cases 
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def batman():
     print("I am vengeance. I am the night. I am Batman!")
 ```

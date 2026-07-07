@@ -57,10 +57,10 @@ This problem is a fundamental tree traversal challenge where the goal is to find
 
 ```python
 def tree_max(root):
-    "
-    Returns the node with the greatest value in the binary tree rooted at `root`.
+    """
+    Returns the greatest value in the binary tree rooted at `root`.
     If the tree is empty, return None.
-    "
+    """
     if root is None:
         return float('-inf')  # Treat empty root as minimum possible value
 
