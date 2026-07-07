@@ -19,7 +19,7 @@
 - Q: What happens if the list of tasks is empty?
   - A: The function should only print the header "Pooh's To Dos:" and nothing else.
 
-- The function `print_todo_list()` should take a list of strings `tasks` and print each task on a new line, prefixed with its position in the list.
+- The function `print_todo_list(tasks)` should take a list of strings `tasks` and print each task on a new line, prefixed with its position in the list.
 
 ```
 HAPPY CASE
