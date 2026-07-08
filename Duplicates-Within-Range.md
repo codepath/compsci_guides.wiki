@@ -5,7 +5,7 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - How does the function behave when k is zero?
-  - The function should return False unless there are repeated elements consecutively in the list.
+  - The function always returns False when k is 0. Two occurrences of the same element must sit at distinct indices, so their distance is at least 1, which never satisfies `i - prev_index <= 0`.
 - What if the list is empty?
   - The function should return False as there are no elements to form duplicates.
 

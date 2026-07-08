@@ -9,9 +9,9 @@ Let's take a look at the problem of [Finding the Longest Palindromic Substring](
 >Example:
 ```
 Input: "babad"
-Output: "bab"
+Output: "aba"
 ```
-Note: "aba" is also a valid answer.
+Note: "bab" is also a valid answer — LeetCode's own example accepts either 3-character palindrome. The implementation below happens to return `"aba"`.
 
 See [leetcode version](https://leetcode.com/problems/longest-palindromic-substring/).
 

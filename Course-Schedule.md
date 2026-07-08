@@ -50,7 +50,7 @@
     For graph problems, some things we want to consider are:
     
 - DFS: We can use DFS to solve this problem. Utilize an adjacency list with key as course and value of list of prerequisites needed before taking this course. If node `v` has not been visited, then mark it as `0`. If node `v` is being visited, then mark it as `1`. If we find a vertex marked as `1` in DFS, then there is a ring. If node `v` has been visited, then mark it as `+1`. If a vertex was marked as `1`, then no ring contains `v` or its successors.
-- BFS: We cannot use BFS to traverse the graph because we may visit exit nodes in the first traversal.
+- BFS: We can use BFS via Kahn's algorithm — start from all courses with in-degree 0, and repeatedly remove a completed course while decrementing the in-degree of its dependents. If every course gets processed this way, there is no cycle.
 - Adjacency List: We can use an adjacency list to store the graph, especially when the graph is sparse.
 - Adjacency Matrix: We can use an adjacency matrix to store the graph, but a sparse graph will cause an unneeded worst-case runtime.
 - Topological Sort: We can use topological sort when a directed graph is used and returns an array of the nodes where each node appears before all the nodes it points to. In order to have a topological sorting, the graph must not contain any cycles.
@@ -263,5 +263,5 @@
     - Therefore, the total time is O(V^2) + O(E)
 
 * **Space Complexity:** O(V + E)
-    - Since we can have at most V*(V-1) prereqs, E < V^2, so total time is O(V^2)
+    - Since we can have at most V*(V-1) prereqs, E < V^2, so total space is O(V^2)
     - Space is also O(V + E) = O(V^2) due to the space needed for adjacency list

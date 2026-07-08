@@ -72,9 +72,11 @@ sum += answer + 1
 
 **⚠️ Common Mistakes**
 
-* What are some common pitfalls students might have when implementing this solution?
+* Treating each rabbit as if it lived in its own color group instead of noticing that up to `x + 1` rabbits that all answer `x` can share one color.
+* Naively adding `count[x] * (x + 1)` for every distinct answer `x`. When more rabbits answer `x` than fit in one group, they must be split across multiple groups — the count needs to be rounded up to the next multiple of `x + 1`, which is what `-count[x] % (x + 1) + count[x]` computes.
+* Overlooking that rabbits answering `0` say they are alone in their color, so each of them contributes exactly one rabbit rather than being pooled together.
 
-To minimize the total number of rabbits, we can divide these y rabbits into groups, each group having a size of (x+1) and the rabbits within the same group having the same color. If y%(x+1)>0, then the last y%(x+1) rabbits have the same color as some other rabbits that don't share their information in this poll. These last y%(x+1) and those rabbits that don't participate should add up to (x+1) (Otherwise, the claim that x other rabbits have the same color is a false claim).
+To minimize the total number of rabbits, we can divide the `y` rabbits who answered `x` into groups of size `x + 1`, all sharing a color. If `y % (x + 1) > 0`, then the last `y % (x + 1)` rabbits must share a color with additional rabbits that did not answer the poll; those pad the group up to `x + 1` (otherwise, the claim that `x` other rabbits share the color would be false).
 
 ## 4: I-mplement
 
