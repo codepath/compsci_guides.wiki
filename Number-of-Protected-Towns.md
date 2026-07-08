@@ -37,8 +37,8 @@ Input: kingdom = [
     [0,1,0,1,0],
     [0,1,1,1,0]
 ]
-Output: 2
-Explanation: There are two protected towns in this grid.
+Output: 1
+Explanation: The only protected town is the single `0` at row 1, column 2 — every other `0` in the grid touches the border and is therefore unprotected.
 ~~~
     
 ## 2: M-atch

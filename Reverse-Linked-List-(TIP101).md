@@ -49,7 +49,7 @@ For Linked List problems, we want to consider the following approaches:
 
 **General Idea:** Iterate through the linked list and reverse the pointers at each node. Use three pointers to track the previous, current, and next nodes.
 
-```mardkown
+```markdown
 1. Initialize previous to None (this will be the new head of the reversed list).
 2. Initialize current to head (start with the head of the original list).
 3. While current is not None:

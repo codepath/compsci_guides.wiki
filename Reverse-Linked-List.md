@@ -18,7 +18,7 @@
 - Can the input list be empty?
     - Yes. The linked list can be empty.
 - What are the time and space constraints for this problem?
-    - We are looking for a O(`N`) time and O(`1) space solution. `N` being the number of items in the array.
+    - We are looking for an `O(N)` time and `O(1)` space solution. `N` being the number of nodes in the linked list.
 
 ```markdown
 HAPPY CASE
