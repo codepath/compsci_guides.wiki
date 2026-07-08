@@ -69,7 +69,7 @@ Expected Output: [[2]]
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def add_matrices(matrix1, matrix2):
     # Get the dimensions of the matrices
     rows = len(matrix1)

@@ -28,13 +28,13 @@
 ```python
 def blackjack(score):
 	if score < 17:
-	    print("Hit Me!")
+	    print("Hit me!")
 	elif score < 21:
 	    print("Nice hand!")
-	elif score >= 21:
-	    print("Bust!")
-	else:
+	elif score == 21:
 	    print("Blackjack!")
+	else:
+	    print("Bust!")
 	    
 	    
 blackjack(21) # Output: "Blackjack!"

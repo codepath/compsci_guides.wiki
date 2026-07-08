@@ -42,7 +42,7 @@ def declutter(souvenirs, threshold):
     decluttered_souvenirs = []
     for souvenir in souvenirs:
         if souvenir_count[souvenir] < threshold:
-            decluttered_souvenirs.append[souvenir]
+            decluttered_souvenirs.append(souvenir)
     
     return decluttered_souvenirs
 ```

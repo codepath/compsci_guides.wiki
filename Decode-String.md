@@ -157,4 +157,4 @@ class Solution {
 Assume `N` represents the length of output
 
 * **Time Complexity**: `O(N)` since we basically traverse the string and do constant operation on each character
-* **Space Complexity**: `O(N)` for the worst case, as the recursion stack can be at most O(n). Think about what the maximum number of pairs of parenthesis could be in a string of size n.
+* **Space Complexity**: `O(N)` for the worst case, as the explicit stack can hold up to O(n) items. Think about what the maximum number of pairs of parenthesis could be in a string of size n.

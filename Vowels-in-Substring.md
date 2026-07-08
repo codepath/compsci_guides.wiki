@@ -4,8 +4,8 @@
 
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
-- What happens if k is greater than the length of the string `s`?
-  - If k is greater than the length of `s`, the function should return the count of vowels in `s` since no sub-string of length k can be formed.
+- What are the constraints on `k` relative to `s`?
+  - The problem guarantees `1 <= k <= len(s)`, so at least one substring of length `k` is always available. The implementation below relies on this — passing `k > len(s)` would index past the end of `s` and raise an `IndexError` on the initial window loop.
 - How does the function handle strings with no vowels?
   - If there are no vowels in the string, the function should return 0, indicating no vowels were found in any substring.
 
