@@ -102,6 +102,6 @@ Example trace for `flights1`:
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(N + E)` where `N` is the number of destinations (nodes) and `E` is the number of flights (edges). We visit each edge twice, once for each direction.
+* **Time Complexity**: `O(N + E · D)` where `N` is the number of destinations (nodes), `E` is the number of flights (edges), and `D` is the maximum out-degree of any destination. The `i not in flights[j]` check is a linear scan over the list `flights[j]` (Python's `in` on a list is `O(len(list))`), so each of the `E` edges we visit can trigger up to `D` extra comparisons. Converting each adjacency list into a `set` first would drop the membership test to `O(1)` and bring the overall time back down to `O(N + E)` at the cost of extra space.
 * **Space Complexity**: `O(N + E)` because we store the adjacency list for the graph, which holds up to `N` destinations and `E` flights.
 

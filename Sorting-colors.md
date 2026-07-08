@@ -17,7 +17,7 @@ Example:
 The problem is asking us to sort a list of integers, so we could potentially use an algorithm like merge sort or quick sort. 
 
 **Time and space complexity**
-With a sorting algorithm such as merge sort, the time complexity is O(N log N) in the worst case. The space complexity is O(1) since we sort in place.
+With a sorting algorithm such as merge sort, the time complexity is O(N log N) in the worst case. The auxiliary space complexity is O(N) for standard merge sort (which uses a temporary buffer during the merge step); a standard recursive quicksort uses O(log N) stack space on average and O(N) in the worst case.
 
 ## Approach #2: Counting sort
 **Approach**
