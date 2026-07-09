@@ -66,7 +66,7 @@ For Array problems, we want to consider the following approaches:
 **⚠️ Common Mistakes**
 
 * Sorting requires a O(NlogN) runtime, while a Hash requires a O(N) runtime. If we want to speed up our algorithm we should use a hash.
-* Hash requires a O(N) space, while a Sorting requires a O(1) runtime. If we want to save space we should use sorting.
+* Hash requires O(N) auxiliary space, while an in-place sort (e.g., heapsort) can run in O(1) auxiliary space. If we want to save space we should sort in place.
 
 ## 4: I-mplement
 

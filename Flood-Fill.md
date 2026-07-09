@@ -46,7 +46,7 @@
 For 2D-Array, common solution patterns include:
 
 - Perform a BFS/DFS Search through the 2D Array
-    - BFS or DFS would work on this problem. Carrying out DFS is simple on this array by balancing edges cases wherein row and col point to out of index values. After handling those values, we call recursive function again on matrix with the corresponding values of row and col (i.e. [row-1][col], [row+1][col], [row][col-1], [row][col+1]). Now for the algorithm to not recompute on previously computed values, we can use the same check for value of color.
+    - BFS or DFS would work on this problem. Carrying out DFS is simple on this array by balancing edge cases wherein row and col point to out of index values. After handling those values, we call recursive function again on matrix with the corresponding values of row and col (i.e. [row-1][col], [row+1][col], [row][col-1], [row][col+1]). Now for the algorithm to not recompute on previously computed values, we can use the same check for value of color.
 - Hash the 2D Array in some way to help with the Strings
     - We are not working with strings
 - Create/Utilize a Trie

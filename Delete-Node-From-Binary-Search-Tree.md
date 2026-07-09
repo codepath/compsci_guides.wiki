@@ -7,7 +7,7 @@ When we approach a problem with prototypes or pseudocodes, we are able to maximi
 
 It's also a great way to iterate through different solutions in an efficient way. Often times our first instinct for the solution may not work out. If we're working with pseudocode, it's easier for us to brainstorm different approaches before spending too much time writing code. 
 
-Pseucoding also allows us to break up the problem into smaller subproblems. If we are able to come up with a few helper methods, our solution now becomes a lot easier to implement and iterate on. It also makes it easier for the interviewer to understand our approach.
+Pseudocoding also allows us to break up the problem into smaller subproblems. If we are able to come up with a few helper methods, our solution now becomes a lot easier to implement and iterate on. It also makes it easier for the interviewer to understand our approach.
 
 ## Problem : Delete a given node from a BST
 For our pseudocoding practice, we will look at how to delete a given node from a Binary Search Tree (BST) while still maintaining the qualities of a BST
@@ -51,7 +51,7 @@ in which case we return the original tree)
 if current node is less than the value we're looking for -> 
 recursively call function on right side
 
-if current node is great than the value -> 
+if current node is greater than the value -> 
 recursively call function on left side
 
 otherwise, we've found the node we want to delete
@@ -64,28 +64,29 @@ otherwise, we've found the node we want to delete
       -> return the current node
 ```
 
-that was a lot of words, which doesn't help us a lot of terms of efficiency, so let's translate those words into some pseudocode
+that was a lot of words, which doesn't help us a lot in terms of efficiency, so let's translate those words into some pseudocode
 
 ```
 Node deleteNode(Node root, int valueToDelete) {
-  if root = null
-    return node 
-  if root.value < valueToDelete
-    deleteNode(root.right, valueToDelete)
-  if root.value > valueToDelete
-    deleteNode(root.left, valueToDelete)
-  else 
+  if (root == null)
+    return root
+  if (root.value < valueToDelete)
+    root.right = deleteNode(root.right, valueToDelete)
+  else if (root.value > valueToDelete)
+    root.left = deleteNode(root.left, valueToDelete)
+  else {
     if (isLeafNode(root))
       return null
 
-    if (root.right == null) 
+    if (root.right == null)
       return root.left
     if (root.left == null)
       return root.right
 
-    else 
-      minValue = findMinInRightSubtree(root)
-      root.value = minValue
-      removeDuplicateNode(root)
-      return root
+    minValue = findMinInRightSubtree(root)
+    root.value = minValue
+    root.right = removeDuplicateNode(root.right)
+  }
+  return root
+}
 ```
