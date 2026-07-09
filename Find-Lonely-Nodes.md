@@ -30,7 +30,7 @@ HAPPY CASE
     4
 
 Input: root
-Output: [(4, None, None)]
+Output: [4]
 Explanation: Node 4 is the only lonely node as it is the only child of its parent node 2.
 ```
 ```

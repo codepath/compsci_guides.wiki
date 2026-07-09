@@ -71,7 +71,7 @@ The smallest prime number is 2, so any input less than 2 should return 2
 
 ⚠️ **Common Mistakes**
 
-* Watch out for edges cases such as:
+* Watch out for edge cases such as:
 
 - Negative Case, Example: `next_prime(-10) --> 2`
 - Zero Case, Example: `next_prime(0) --> 2`
