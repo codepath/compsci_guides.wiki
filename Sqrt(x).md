@@ -68,7 +68,7 @@ For Array problems, we want to consider the following approaches:
         i. If mid point is equal to our target then return our mid point
         ii. If mid point is less than our target, then we move the left pointer up to mid point + 1, because everything left of the mid point would be even further away from our target.
         iii. If mid point is greater than our target, then we move the right pointer down to mid point - 1, because everything to the right of mid point is invalid. 
-3. Return the right pointer for the closest number to square for our target as it is the last remaining valid number.
+3. Return the right pointer, which is the largest integer whose square does not exceed our target (the floor of the square root).
 ```
 
 ### ⚠️ Common Mistakes
@@ -101,7 +101,7 @@ class Solution:
                 # If mid point is greater than our target, then we move the right pointer down to mid point - 1, because everything to the right of mid point is invalid. 
                 r = mid - 1
                 
-        # Return the right pointer for the closest number to square for our target as it is the last remaining valid number.
+        # Return the right pointer, which is the largest integer whose square does not exceed our target (the floor of the square root).
         return r
 ```
 
@@ -129,7 +129,7 @@ class Solution {
             // mid point is less than our target, then we move the left pointer up to mid point + 1, because everything left of the mid point would be even further away from our target
             else {low = mid+1; ans = mid;}
         }
-        // Return the right pointer for the closest number to square for our target as it is the last remaining valid number.
+        // Return `ans`, which is the largest integer whose square does not exceed our target (the floor of the square root).
         return ans;
     }
 }
