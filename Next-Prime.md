@@ -76,8 +76,8 @@ The smallest prime number is 2, so any input less than 2 should return 2
 - Negative Case, Example: `next_prime(-10) --> 2`
 - Zero Case, Example: `next_prime(0) --> 2`
 - What is the time complexity of your plan? Is it O(n)? There is actually an even optimal solution with a time complexity of O(√n)!
-- What the largest factor of any number? Think of a few examples and write out the factors of those numbers.
-    - Given a number n, the largest factor of n is √n. This should imply, the loop to find if a number is prime should stop at √n.
+- How small can the smallest non-trivial factor of a composite number be? Think of a few examples and write out the factors of those numbers.
+    - Given a composite number n, at least one of its non-trivial factors is at most √n (because divisors come in pairs `d` and `n/d` and one of each pair is ≤ √n). This means the loop to find if a number is prime only needs to test candidates up to √n.
 With this optimization, the is_prime(n) function will be O(√n).
 
 

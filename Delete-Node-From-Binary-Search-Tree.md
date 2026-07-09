@@ -68,24 +68,25 @@ that was a lot of words, which doesn't help us a lot in terms of efficiency, so 
 
 ```
 Node deleteNode(Node root, int valueToDelete) {
-  if root = null
-    return node 
-  if root.value < valueToDelete
-    deleteNode(root.right, valueToDelete)
-  if root.value > valueToDelete
-    deleteNode(root.left, valueToDelete)
-  else 
+  if (root == null)
+    return root
+  if (root.value < valueToDelete)
+    root.right = deleteNode(root.right, valueToDelete)
+  else if (root.value > valueToDelete)
+    root.left = deleteNode(root.left, valueToDelete)
+  else {
     if (isLeafNode(root))
       return null
 
-    if (root.right == null) 
+    if (root.right == null)
       return root.left
     if (root.left == null)
       return root.right
 
-    else 
-      minValue = findMinInRightSubtree(root)
-      root.value = minValue
-      removeDuplicateNode(root)
-      return root
+    minValue = findMinInRightSubtree(root)
+    root.value = minValue
+    root.right = removeDuplicateNode(root.right)
+  }
+  return root
+}
 ```
