@@ -62,9 +62,9 @@ For graph problems, we want to consider the following approaches:
 
 **⚠️ Common Mistakes**
 
-* What are some common pitfalls students might have when implementing this solution?
-
-You can think of the node "representing" the connected component as sometimes further (a certain number of edges) away. A common mistake is not seeing that the parent is closer. To ensure best runtime, the smaller connected component is merged into the larger one.
+* Forgetting to sort `logs` by timestamp before iterating. The algorithm returns the *first* timestamp at which every person is connected, so the loop must see events in chronological order.
+* Decrementing `group_cnt` on every `union` call instead of only on successful merges. `union` between two nodes already in the same component does not reduce the number of groups; the code only decrements when `uf.union(...)` returns truthy for exactly this reason.
+* Waiting until the loop ends to check whether everyone is connected. The `if group_cnt == 1: return timestamp` check must run inside the loop — returning after the loop would report the *last* timestamp rather than the earliest connecting one.
 
 ## 4: I-mplement
 
