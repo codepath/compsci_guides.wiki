@@ -160,6 +160,10 @@ def lca(root, p, q):
     return left if left else right
 
 def lca_youngest_children(root):
+    # Handle the empty-tree edge case
+    if not root:
+        return None
+
     # Step 1: Find the deepest leaves
     deepest_leaves = find_deepest_leaves(root)
     

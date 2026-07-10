@@ -77,7 +77,8 @@ For Linked List problems, we want to consider the following approaches:
 
 **⚠️ Common Mistakes**
 
-* Multiple passes will slow down code and make code more complex.
+* Forgetting to disconnect the two halves before reversing. If `prev.next` is not set to `None` after finding the midpoint, the reversed second half can still point back into the first half — depending on the exact reverse and compare implementation this can produce incorrect comparisons or pointer cycles on either odd- or even-length lists.
+* Assuming the recursive Approach #1 uses `O(1)` extra space. The recursion depth is `N`, so the call stack itself is `O(N)`.
 
 ## 4: I-mplement
 

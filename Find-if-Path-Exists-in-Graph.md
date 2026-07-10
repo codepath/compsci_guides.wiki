@@ -55,7 +55,7 @@ Output: true
 
 For Graph Problems, common solution patterns include:
 
-- DFS/BFS: We could use either BFS or DFS. DFS is fewer lines of code, but BFS makes use of the adjacency dictionary data structure.
+- DFS/BFS: We could use either BFS or DFS. Both traverse the same adjacency dictionary; DFS is often fewer lines because it can lean on the recursion stack, while BFS uses an explicit queue.
 - Adjacency List: We already have an adjacency list, let's make it a adjacency dictionary.
 - Adjacency Matrix: We can use an adjacency matrix to store the graph, but this will make the problem more complicated.
 - Topological Sort: In order to have a topological sorting, the graph must not contain any cycles. We cannot apply this sort to this problem because we can have cycles in our graph.
