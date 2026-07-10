@@ -64,12 +64,13 @@ To handle the boundary cases, we add an extra row and an extra column to the dp 
 
 **⚠️ Common Mistakes**
 
-* What are some common pitfalls students might have when implementing this solution?
+`dp[i][j]` stores the minimum starting health needed to enter cell `(i, j)` and reach the princess alive — not an accumulated path cost. Recurrence: `dp[i][j] = max(1, min(dp[i+1][j], dp[i][j+1]) - dungeon[i][j])`. Common ways to get this wrong:
 
-
-At [i,j], you can take a step right or down. Let us call the cost from these points to the destination as right and down. Remember cost is the least cumulative health. Between the two, you will pick a path which is larger of right or down since that path would require minimal initial health. For example, say right was -6 and down was -7, then we will choose right since that minimizes the health needed.
-Now what about the health of the new augmented path which should include grid[i.j]. With addition of this coordinate, the new cumulative cost is: max(right, down) + grid[i,j]
-However, grid[i,j] might be negative or less than max(right, down) + grid[i,j]. Therefore this will then define the total cost of this path. We thus have recurrence: cost[i,j] = min(max(right, down) + grid[i, j], grid[i,j])
+* **Filling the table top-left → bottom-right.** The minimum starting health at `(i, j)` depends on the minimum health required at `(i+1, j)` and `(i, j+1)`, so the table must be filled bottom-right → top-left. A forward pass has no way to know how much future damage the knight still has to absorb.
+* **Using `max` instead of `min` when combining the two neighbors.** Between the down and right options you want the path that demands the *least* future health, which is `min(dp[i+1][j], dp[i][j+1])`. Using `max` picks the more punishing path and inflates the answer.
+* **Adding `dungeon[i][j]` instead of subtracting it.** A positive `dungeon[i][j]` is a magic orb that heals the knight, so it *reduces* the health needed on entry; a negative value is a demon that raises the requirement. That sign convention is what makes `- dungeon[i][j]` correct.
+* **Dropping the `max(..., 1)` floor.** Without it, a large magic orb can drive the requirement to zero or below, but the knight must stay at ≥1 HP at every cell — including the entry cell. The `max(..., 1)` clamps that invariant.
+* **Mis-seeding the sentinel row and column.** Only the two cells one step past the princess (`dp[m-1][n]` and `dp[m][n-1]`) should be initialized to `1`; every other boundary cell must be `∞` so the `min` never chooses a non-existent path.
 
 ## 4: I-mplement
 
