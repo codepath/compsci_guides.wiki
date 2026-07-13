@@ -34,7 +34,7 @@
 
 ```python
 def sort_array_by_parity(nums):
-	  n = len(nums)
+    n = len(nums)
     evenPointer, oddPointer = 0, 1  # Starting indices for even and odd
     
     while evenPointer < n and oddPointer < n:

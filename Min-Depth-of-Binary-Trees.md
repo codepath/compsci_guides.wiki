@@ -107,46 +107,10 @@ Approach #1: DFS
 #Approach 1: DFS
 
 def minDepth(self, root):
-    "
+    """
     :type root: TreeNode
     :rtype: int
-    "
-    # a tree with no nodes has min depth 0
-    if root == None:
-        return 0
-
-    # create a queue, and initialize it with the root node that has depth 1
-    queue = deque()
-    queue.append((root, 1))
-
-    # BFS traversal
-    while len(queue) > 0:
-        curr = queue.popleft()
-        currNode, currLevel = curr[0], curr[1]
-
-        # BFS traversals go level-by-level, so the first leaf found will be at the highest level of any leaf, and thus will have the min depth of any leaves
-            # therefore, we can return its level right away
-        if currNode.left == None and currNode.right == None:
-            return currLevel
-
-        # if the node is not a leaf, continue visiting its children, which are at level = currLevel + 1
-        if currNode.left != None:
-            queue.append((currNode.left, currLevel + 1))
-        if currNode.right != None:
-            queue.append((currNode.right, currLevel + 1))
-    return -1
-```
-
-**Approach #2: BFS**
-
-```python
-#Approach 2: BFS
-
-def minDepth(self, root):
-    "
-    :type root: TreeNode
-    :rtype: int
-    "
+    """
     # this helper function will find the depth of all leaf nodes in the tree
         # if the current node is not a leaf, it will continue traversal, incrementing the current depth we are at
     def minDepthHelper(node, cur_depth) -> int:
@@ -173,6 +137,42 @@ def minDepth(self, root):
     
     # start traversal at the root, which has depth = 1
     return minDepthHelper(root, 1)
+```
+
+**Approach #2: BFS**
+
+```python
+#Approach 2: BFS
+
+def minDepth(self, root):
+    """
+    :type root: TreeNode
+    :rtype: int
+    """
+    # a tree with no nodes has min depth 0
+    if root == None:
+        return 0
+
+    # create a queue, and initialize it with the root node that has depth 1
+    queue = deque()
+    queue.append((root, 1))
+
+    # BFS traversal
+    while len(queue) > 0:
+        curr = queue.popleft()
+        currNode, currLevel = curr[0], curr[1]
+
+        # BFS traversals go level-by-level, so the first leaf found will be at the highest level of any leaf, and thus will have the min depth of any leaves
+            # therefore, we can return its level right away
+        if currNode.left == None and currNode.right == None:
+            return currLevel
+
+        # if the node is not a leaf, continue visiting its children, which are at level = currLevel + 1
+        if currNode.left != None:
+            queue.append((currNode.left, currLevel + 1))
+        if currNode.right != None:
+            queue.append((currNode.right, currLevel + 1))
+    return -1
 ```
     
 ## 5: R-eview
