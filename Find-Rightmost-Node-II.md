@@ -59,10 +59,10 @@ This problem involves a straightforward iterative traversal to locate the rightm
 
 ```python
 def right_most(root):
-    "
+    """
     Return the value of the rightmost node in the binary tree rooted at `root`.
     If the tree is empty, return None.
-    "
+    """
     if root is None:
         return None
     # Traverse down to the rightmost child

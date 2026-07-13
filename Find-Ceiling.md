@@ -72,7 +72,7 @@ def find_ceiling(lst, x):
         if lst[mid] < x:
             low = mid + 1  # Search right if the mid value is less than x
         else:
-            result = mid  # Update result to current mid (potential ceiling)
+            result = lst[mid]  # Update result to current mid value (potential ceiling)
             high = mid - 1  # Continue to search left to find a smaller ceiling
     
     return result
