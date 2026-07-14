@@ -90,9 +90,9 @@ from collections import deque
 class MovingAverage:
 
     def __init__(self, size):
-        "
+        """
         Initialize your data structure here.
-        " 
+        """ 
         # Create a variable for sum
         self.total = 0
         
