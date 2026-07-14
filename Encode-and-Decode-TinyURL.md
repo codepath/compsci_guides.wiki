@@ -92,7 +92,7 @@ class Codec:
         """Decodes a shortened URL to its original URL.
         """
         
-        # paring the url id after 'http://tinyurl.com/'
+        # parsing the url id after 'http://tinyurl.com/'
         url_id = int(shortUrl[19:])
         
         # lookup original url by url_id in dictionary
