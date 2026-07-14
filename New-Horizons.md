@@ -50,9 +50,9 @@ print(villager.catchphrase)
 print(villager.furniture) 
 
 Output: 
-"
-"
-"
+""
+""
+""
 []
 
 Explanation: 

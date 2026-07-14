@@ -80,7 +80,7 @@ def is_profitable(excursion_counts):
     left, right = 0, n - 1
     
     while left <= right:
-        mid = left + (right + left) // 2
+        mid = left + (right - left) // 2
         x = n - mid
         
         if excursion_counts[mid] >= x:

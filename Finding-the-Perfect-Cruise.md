@@ -76,7 +76,7 @@ def find_cruise_length(cruise_lengths, vacation_length):
     right = len(cruise_lengths) - 1
     
     while left <= right:
-        mid = left + (right + left) // 2
+        mid = left + (right - left) // 2
         
         if cruise_lengths[mid] == vacation_length:
             return True

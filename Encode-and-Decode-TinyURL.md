@@ -72,8 +72,8 @@ class Codec:
         self.url_table = dict()
     
     def encode(self, longUrl: str) -> str:
-        "Encodes a URL to a shortened URL.
-        "
+        """Encodes a URL to a shortened URL.
+        """
 
         # generate url id by native hash() function
         url_id = hash(longUrl)
@@ -89,8 +89,8 @@ class Codec:
         
 
     def decode(self, shortUrl: str) -> str:
-        "Decodes a shortened URL to its original URL.
-        "
+        """Decodes a shortened URL to its original URL.
+        """
         
         # paring the url id after 'http://tinyurl.com/'
         url_id = int(shortUrl[19:])
@@ -143,7 +143,7 @@ public class Codec {
     private String readUrl(long index) {
         if (db.containsKey(index))
             return db.get(index);
-        return ";
+        return "";
     }
 
     private long insertUrl(String longUrl) {
