@@ -100,5 +100,5 @@ def insert_stars_iterative(s):
   * Recursive approach: `O(n^2)` where `n` is the length of the string. The function makes `n` recursive calls, and each call evaluates `s[1:]`, which copies the remaining characters (an `O(k)` operation on a string of length `k`); summed over the `n` calls, the slicing work is quadratic.
   * Iterative approach: `O(n)` where `n` is the length of the string, as each character is appended once.
 * **Space Complexity**:
-  * Recursive approach: `O(n^2)` because each recursion frame holds its own string slice (of sizes `n`, `n-1`, `n-2`, ..., `1`) in addition to the `O(n)` call stack.
+  * Recursive approach: `O(n^2)` because each recursion frame holds its own string slice (of sizes `n-1`, `n-2`, ..., `1`) in addition to the `O(n)` call stack.
   * Iterative approach: `O(n)` for the result string.
