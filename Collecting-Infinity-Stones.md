@@ -93,5 +93,5 @@ def collect_infinity_stones(stones):
 
 Assume `N` represents the number of stones in the list.
 
-* **Time Complexity**: `O(N)` where `N` is the number of stones in the list. This is because the function makes one recursive call per stone in the list, summing them up in linear time.
-* **Space Complexity**: `O(N)` due to the recursion stack. Each recursive call adds a new frame to the stack, leading to linear space usage proportional to the number of stones.
+* **Time Complexity**: `O(N^2)` where `N` is the number of stones in the list. The function makes `N` recursive calls, and each call evaluates `stones[1:]`, which copies the remaining elements (an `O(k)` operation on a list of length `k`); summed over the `N` calls, the slicing work is quadratic.
+* **Space Complexity**: `O(N^2)` because each recursion frame holds its own slice (of sizes `N-1`, `N-2`, ..., `1`) in addition to the `O(N)` call stack.
