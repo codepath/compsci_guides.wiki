@@ -117,7 +117,7 @@ def count_suits_recursive(suits):
 
 * **Time Complexity**: 
   * Iterative Solution: `O(N)` where `N` is the number of suits in the list.
-  * Recursive Solution: `O(N)` where `N` is the number of suits in the list.
+  * Recursive Solution: `O(N^2)` where `N` is the number of suits in the list. The function makes `N` recursive calls, and each call evaluates `suits[1:]`, which copies the remaining elements (an `O(k)` operation on a list of length `k`); summed over the `N` calls, the slicing work is quadratic.
 * **Space Complexity**: 
   * Iterative Solution: `O(1)` as only a counter variable is used.
-  * Recursive Solution: `O(N)` due to the recursion stack space.
+  * Recursive Solution: `O(N^2)` because each recursion frame holds its own slice (of sizes `N`, `N-1`, `N-2`, ..., `1`) in addition to the `O(N)` call stack.

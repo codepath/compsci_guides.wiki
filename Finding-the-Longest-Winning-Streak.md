@@ -103,5 +103,5 @@ def longest_streak(challenges, current_length=0, max_length=0):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(N)` where `N` is the length of the string. The function processes each character exactly once.
-* **Space Complexity**: `O(N)` due to the recursion stack. The depth of recursion is proportional to the length of the string.
+* **Time Complexity**: `O(N^2)` where `N` is the length of the string. The function makes `N` recursive calls, and each call evaluates `challenges[1:]`, which copies the remaining characters (an `O(k)` operation on a string of length `k`); summed over the `N` calls, the slicing work is quadratic.
+* **Space Complexity**: `O(N^2)` because each recursion frame holds its own string slice (of sizes `N`, `N-1`, `N-2`, ..., `1`) in addition to the `O(N)` call stack.

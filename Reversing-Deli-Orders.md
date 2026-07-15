@@ -92,8 +92,8 @@ def reverse_orders(orders):
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
 ### Time Complexity:
-- **Time Complexity:** `O(N)` where `N` is the number of words in the string. The function processes each word exactly once.
-- **Space Complexity:** `O(N)` due to the recursion stack and the space needed to store the reversed string. The depth of recursion is proportional to the number of words.
+- **Time Complexity:** `O(N^2)` where `N` is the number of words in the string. The function makes `N` recursive calls, and each call evaluates `words[1:]`, which copies the remaining elements (an `O(k)` operation on a list of length `k`); summed over the `N` calls, the slicing work is quadratic.
+- **Space Complexity:** `O(N^2)` because each recursion frame holds its own slice (of sizes `N`, `N-1`, `N-2`, ..., `1`) in addition to the `O(N)` call stack.
 
 ### Discussion:
 - The recursive approach effectively handles the task of reversing the order of words in the string. It is straightforward and aligns well with the recursive nature of the problem.
