@@ -43,7 +43,7 @@ This problem is a fundamental tree traversal challenge where the goal is to find
 
 ```
 1) If the input tree is empty (`node` is None), return None.
-2) Otherwise, recurse with a helper that returns `+inf` for a null child so missing subtrees do not influence the minimum.
+2) Otherwise, recurse with a helper that returns `float('inf')` for a null child so missing subtrees do not influence the minimum.
 3) At each non-null node, return the minimum of the current node’s value and the recursive minimums of the left and right subtrees.
 ```
 
@@ -64,7 +64,7 @@ def tree_min(node):
     if node is None:
         return None
 
-    # Helper uses +inf as a sentinel so missing children do not affect the min
+    # Helper uses float('inf') as a sentinel so missing children do not affect the min
     def _min(n):
         if n is None:
             return float('inf')
