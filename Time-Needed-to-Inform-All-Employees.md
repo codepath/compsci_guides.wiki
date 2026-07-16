@@ -134,5 +134,5 @@ public int dfs(int headId, int time, Map<Integer,List<Integer>> graph, int[] inf
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
     
-* **Time Complexity**: O(n) since we traverse backward on each employee at most once
+* **Time Complexity**: O(n) since we DFS from the head down through each employee at most once
 * **Space Complexity**: O(n) since we store the time it takes to inform each employee

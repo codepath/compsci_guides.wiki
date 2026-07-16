@@ -42,9 +42,9 @@ This problem is a fundamental tree traversal challenge where the goal is to find
 **General Idea:** Traverse the tree using a recursive depth-first search to find the lowest value.
 
 ```
-1) If the current node is None, return a very large number (to ensure it's not considered as the minimum).
-2) Recursively find the minimum value in both the left and right subtrees.
-3) Return the minimum of the current node’s value and the minimum values from both subtrees.
+1) If the input tree is empty (`node` is None), return None.
+2) Otherwise, recurse with a helper that returns `float('inf')` for a null child so missing subtrees do not influence the minimum.
+3) At each non-null node, return the minimum of the current node’s value and the recursive minimums of the left and right subtrees.
 ```
 
 **⚠️ Common Mistakes**
@@ -58,19 +58,19 @@ This problem is a fundamental tree traversal challenge where the goal is to find
 ```python
 def tree_min(node):
     """
-    Returns the node with the least value in the binary tree rooted at `node`.
+    Returns the least value in the binary tree rooted at `node`.
     If the tree is empty, return None.
     """
-
     if node is None:
-        return float('inf')  # Treat empty node as maximum possible value
+        return None
 
-    # Recursively find the min in the left and right subtree
-    left_min = tree_min(node.left)
-    right_min = tree_min(node.right)
+    # Helper uses float('inf') as a sentinel so missing children do not affect the min
+    def _min(n):
+        if n is None:
+            return float('inf')
+        return min(n.val, _min(n.left), _min(n.right))
 
-    # Return the minimum value found
-    return min(node.val, left_min, right_min)
+    return _min(node)
 ```
    
 ## 5: R-eview

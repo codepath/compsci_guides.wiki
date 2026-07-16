@@ -39,7 +39,7 @@ def ll_insert(head, val, i):
     # Traverse to find the insertion point
     current = head
     count = 1  # Start count at 1 since we've already handled `i == 0`
-    while current:
+    while current.next:
         # Insert at index `i` by adjusting the `next` pointers
         if count == i:
             new_node = Node(val, current.next)
@@ -48,9 +48,8 @@ def ll_insert(head, val, i):
         current = current.next
         count += 1
 
-    # If `i` was beyond the end, append to the last
-    if count < i:
-        current.next = Node(val)
+    # If `i` is at or beyond the end, append after the last node
+    current.next = Node(val)
 
     return head
 ```
