@@ -129,3 +129,4 @@ class Solution {
 
 * **Time Complexity**: O(N) since we have a loop from N−2...0
 * **Space Complexity**: O(N) which is used by the table
+* **Future potential work**: The recurrence only reads the two most recent DP values (`maxRobbedAmount[i + 1]` and `maxRobbedAmount[i + 2]`), so the table can be replaced with two rolling variables — reducing auxiliary space from O(N) to O(1) while keeping O(N) time.

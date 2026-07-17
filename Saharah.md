@@ -75,7 +75,7 @@ tom_nook = Node("Tom Nook")
 tommy = Node("Tommy")
 timmy = Node("Timmy")
 tom_nook.next = timmy
-timmy.next = Tommy
+timmy.next = tommy
 
 
 # Disconnect tom_nook from the rest of the list
@@ -84,9 +84,11 @@ tom_nook.next = None
 # Create Saharah
 saharah = Node("Saharah")
 tommy.next = saharah
+```
 
-5: R-eview
-Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
+## 5: R-eview
+
+> **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 Initial list: tom_nook -> timmy -> tommy
 
@@ -94,10 +96,12 @@ After disconnecting tom_nook: timmy -> tommy
 
 After adding saharah: timmy -> tommy -> saharah
 
-6: E-valuate
-Evaluate the performance of your algorithm and state any strong/weak or future potential work.
+## 6: E-valuate
+
+> **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
 Assume N represents the number of nodes in the linked list.
 
-Time Complexity: O(N) because we need to traverse the list to find the nodes to modify.
-Space Complexity: O(1) because we are only using a fixed amount of additional space.
+* **Time Complexity**: O(N) because we need to traverse the list to find the nodes to modify.
+* **Space Complexity**: O(1) because we are only using a fixed amount of additional space.
+
