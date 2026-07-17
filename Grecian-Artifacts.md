@@ -39,3 +39,4 @@ def find_common_artifacts(artifacts1, artifacts2):
     
     # Convert the result back to a list
     return list(common_artifacts)
+```
