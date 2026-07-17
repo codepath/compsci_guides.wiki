@@ -69,6 +69,7 @@ For Binary Search problems, we want to consider the following approaches:
     c) If `transmissions[mid]` is less than `target_code`, move `low` to `mid + 1`.
     d) If `transmissions[mid]` equals `target_code`, update `first_pos` to `mid`.
 4) Return `first_pos`.
+```
 
 ### Finding the Last Occurrence
 
@@ -154,4 +155,4 @@ def find_frequency_positions(transmissions, target_code):
 Assume `N` represents the length of the `transmissions` array.
 
 * **Time Complexity**: `O(log N)` for each of the binary searches, so the total time complexity is `O(log N)`.
-* **Space Complexity**: `O(1)` because we are using a constant amount of extra space."
+* **Space Complexity**: `O(1)` because we are using a constant amount of extra space.
