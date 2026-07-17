@@ -20,8 +20,8 @@
 ```
 HAPPY CASE
 Input: 1727647
-Output: 2
-Explanation: The digit 7 appears twice in the number 1727647.
+Output: 3
+Explanation: The digit 7 appears three times in the number 1727647.
 
 EDGE CASE
 Input: 0
@@ -70,7 +70,7 @@ def count_sevens(n):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Trace through your code with an input of 1727647 to ensure it correctly counts two occurrences of the digit 7.
+- Trace through your code with an input of 1727647 to ensure it correctly counts three occurrences of the digit 7.
 - Validate the base case with input 0 to confirm that it returns 0.
 
 ## 6: E-valuate

@@ -123,4 +123,4 @@ def find_affordable_ticket(prices, budget):
 Assume `N` represents the length of the `prices` array.
 
 * **Time Complexity**: `O(log N)` because we are performing binary search.
-* **Space Complexity**: `O(log N)` due to the recursive call stack in the worst case."
+* **Space Complexity**: `O(log N)` due to the recursive call stack in the worst case.

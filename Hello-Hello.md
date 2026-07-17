@@ -17,6 +17,7 @@
 - Q: What output is expected when `n = 0`?
   - A: The function should print nothing, indicating no recursive or iterative calls.
 
+```
 HAPPY CASE
 Input: 5
 Output: "Hello" printed 5 times

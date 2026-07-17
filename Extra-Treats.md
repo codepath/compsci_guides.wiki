@@ -67,4 +67,3 @@ def predictAdoption_victory(votes):
 print(predictAdoption_victory("CD"))    # Output: "Cat Lovers"
 print(predictAdoption_victory("CDD"))   # Output: "Dog Lovers"
 ~~~
-```

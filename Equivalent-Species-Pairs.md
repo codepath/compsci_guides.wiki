@@ -24,7 +24,7 @@
 4) Return the total number of equivalent pairs.
 ```
 
-**Hint:** For a species pair that appears `n` times, the number of equivalent pairs that can be formed is given by the formula the formula : `c * (c - 1) // 2`
+**Hint:** For a species pair that appears `c` times, the number of equivalent pairs that can be formed is given by the formula: `c * (c - 1) // 2`
 
 ### ⚠️ Common Mistakes
 
