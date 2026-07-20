@@ -329,4 +329,4 @@ class Solution {
 Assume `N` represents the number of nodes in the linked list 1. `M` represents the number of nodes in the linked list 2. 
 
 * **Time Complexity**: `O(max(N, M))` because we make one recursive call per node of the longer list.
-* **Space Complexity**: `O(1)` not counting the memory stack, because the maximum number of recursive calls we need to store in the memory stack is `O(max(N, M))`.
+* **Space Complexity**: `O(1)` auxiliary space excluding the recursion call stack, whose depth reaches `O(max(N, M))`.
