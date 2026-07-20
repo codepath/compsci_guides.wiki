@@ -27,8 +27,8 @@ Explanation: "Shrinking Solution" is the middle potion in the list.
 
 HAPPY CASE
 Input: potions2 = Node("Elixir of Life", Node("Sleeping Draught", Node("Babbling Beverage", Node("Aging Potion"))))
-Output: "Sleeping Draught"
-Explanation: "Sleeping Draught" is the second middle potion in the list with an even number of nodes.
+Output: "Babbling Beverage"
+Explanation: "Babbling Beverage" is the second middle potion in the list with an even number of nodes.
 
 EDGE CASE
 Input: potions = None

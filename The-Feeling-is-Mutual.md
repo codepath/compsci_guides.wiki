@@ -42,7 +42,7 @@ celebrities = [
                 [1, 1, 0, 1],
                 [0, 0, 0, 0]]
 Output: False
-Explanation: Celebrity 0 likes celebrity 2, but celebrity 2 does not like celebrity 0 back.
+Explanation: Celebrity 2 likes celebrity 1, but celebrity 1 does not like celebrity 2 back.
 ~~~
     
 ## 2: M-atch

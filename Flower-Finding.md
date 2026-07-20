@@ -95,8 +95,7 @@ def find_flower(inventory, name):
 - Example 1:
     - Input: `garden = TreeNode("Rose", TreeNode("Lilac", TreeNode("Daisy"), TreeNode("Lily")), TreeNode("Tulip", None, TreeNode("Violet")))`, `name = "Lilac"`
     - Execution: 
-        - Start at "Rose", "Lilac" < "Rose", move to the left child "Lily".
-        - "Lilac" < "Lily", move to the right child "Lilac".
+        - Start at "Rose", "Lilac" < "Rose", move to the left child "Lilac".
         - Found "Lilac", return `True`.
     - Output: `True`
 ~~~
