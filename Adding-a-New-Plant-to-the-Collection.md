@@ -25,8 +25,8 @@
 
 ~~~
 HAPPY CASE
-Input: ["FiddleLeafFig", "Monstera", "SnakePlant"], "Aloe"
-Output: The updated BST with "Aloe" as the left child of "Monstera".
+Input: ["Monstera", "FiddleLeafFig", "SnakePlant"], "Aloe"
+Output: The updated BST with "Aloe" as the left child of "FiddleLeafFig".
 Explanation: The tree is updated to include "Aloe" while maintaining the BST properties.
 
 EDGE CASE
@@ -94,11 +94,11 @@ def add_plant(collection, name):
 
 ~~~
 - Example 1:
-    - Input: `collection = TreeNode("FiddleLeafFig", TreeNode("Monstera"), TreeNode("SnakePlant"))`, `name = "Aloe"`
+    - Input: `collection = TreeNode("Monstera", TreeNode("FiddleLeafFig"), TreeNode("SnakePlant"))`, `name = "Aloe"`
     - Execution: 
-        - Start at "FiddleLeafFig", "Aloe" < "FiddleLeafFig", move to the left child "Monstera".
-        - "Aloe" < "Monstera", left child is `None`, insert "Aloe" as the left child.
-    - Output: The tree now has "Aloe" as the left child of "Monstera".
+        - Start at "Monstera", "Aloe" < "Monstera", move to the left child "FiddleLeafFig".
+        - "Aloe" < "FiddleLeafFig", left child is `None`, insert "Aloe" as the left child.
+    - Output: The tree now has "Aloe" as the left child of "FiddleLeafFig".
 ~~~
 
 ~~~
