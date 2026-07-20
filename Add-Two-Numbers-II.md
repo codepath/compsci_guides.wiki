@@ -24,7 +24,7 @@
 - Can I reverse the input list and solve like Add Two Numbers?
     - Yes, reversing works — the iterative solution below does exactly that. The problem's follow-up asks whether you can solve it without reversing the inputs, which the recursive solution below handles.
 - What is the runtime and space complexity?
-    - The runtime is constant O(n) and space is O(1) not counting memory stack.
+    - The runtime is `O(n)` and space is `O(1)` not counting memory stack.
 
 ```markdown
 HAPPY CASE
@@ -328,5 +328,5 @@ class Solution {
 
 Assume `N` represents the number of nodes in the linked list 1. `M` represents the number of nodes in the linked list 2. 
 
-* **Time Complexity**: `O(N or M)` because we need to make N or M recursive calls to add the all digits. Constant Time. 
-* **Space Complexity**: `O(1)` not counting the memory stack, because the maximum number of recursive calls we need to store in the memory stack is based on `O(N or M)`
+* **Time Complexity**: `O(max(N, M))` because we make one recursive call per node of the longer list.
+* **Space Complexity**: `O(1)` auxiliary space excluding the recursion call stack, whose depth reaches `O(max(N, M))`.
