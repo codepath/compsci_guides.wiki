@@ -160,8 +160,8 @@ print(combine_loot(root3, root4))  # ['Fork', 'Fork', 'Necklace', 'Necklace']
 
 ### Time Complexity:
 
-- **Time Complexity**: `O(N + M)` where `N` and `M` are the number of nodes in `root1` and `root2`, respectively.
-  - **Explanation**: Each node in both trees is visited once during the inorder traversal, and the merging process also takes linear time.
+- **Time Complexity**: `O(N log N + M log M)` on balanced trees, `O(N^2 + M^2)` worst case, where `N` and `M` are the number of nodes in `root1` and `root2`.
+  - **Explanation**: Each node is visited once, but the recursive `inorder_traversal(root.left) + [root.val] + inorder_traversal(root.right)` allocates a new list and copies the sub-results at every frame — Python's `+` on sequences copies elements. Summed across a balanced tree that is `O(N log N)`; on a skewed tree the top call alone copies about `N` elements and recursion adds another `N-1, N-2, ...`, giving `O(N^2)`. Appending into a shared accumulator (or using the iterative-with-stack version) restores linear time. The subsequent merge is `O(N + M)` and does not dominate.
 
 ### Space Complexity:
 
