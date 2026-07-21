@@ -82,5 +82,5 @@ def left_path(root):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(h)` where h is the height of the tree, typically `O(log n)` in a balanced tree but could be `O(n)` in a skewed tree.
+* **Time Complexity**: `O(h^2)` where `h` is the height of the tree. The recursion descends the leftmost path in `h` steps, but each frame's `[root.val] + left_path(root.left)` allocates a new list and copies the sub-path returned from below (Python's `+` on sequences copies elements), so the summed work is `1 + 2 + ... + h = O(h^2)`. To keep the traversal linear, append into a shared list (or use the iterative version) instead of concatenating.
 * **Space Complexity**: `O(h)` due to the recursion stack, with the worst-case space usage being `O(n)` in a highly skewed tree.
