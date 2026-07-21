@@ -93,5 +93,5 @@ def right_vine(root):
 
 Assume `H` represents the height of the binary tree.
 
-* **Time Complexity**: `O(H)` because the algorithm traverses down the height of the tree.
+* **Time Complexity**: `O(H^2)` where `H` is the height of the tree. The recursion visits each node on the rightmost path once, but each frame's `[root.val] + right_vine(root.right)` allocates a new list and copies the sub-path returned from below (Python's `+` on sequences copies elements), so the summed work is `1 + 2 + ... + H = O(H^2)`. Appending into a shared list (or using the iterative version) restores linear time.
 * **Space Complexity**: `O(H)` because the recursion stack will use space proportional to the height of the tree.
