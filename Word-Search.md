@@ -23,7 +23,7 @@
     - 1 row and 1 column
 - What is the shortest word?
     - 1 character long
-- Is it possible that the word is longer than then number of possible squares in 2D-Array?
+- Is it possible that the word is longer than the number of possible squares in 2D-Array?
     - Yes
 
 ```markdown
@@ -71,7 +71,7 @@ For 2D-Array, common solution patterns include:
     c. Mark the current position as valid and visited by replacing it with a space character
     d. Check if the rest of the word exists in any of the adjacent positions
     e. Backtrack: Restore the original character at the current position
-    e. Return the result of the search
+    f. Return the result of the search
     
 2. Implement main function(board, string):
     a. Check each starting point for the full string using DFS, return true if found
@@ -199,7 +199,7 @@ class Solution {
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
 Assume `N` represents the number of rows in 2D-array.
-Assume`M` represents the number of columns in 2D-array.
+Assume `M` represents the number of columns in 2D-array.
 Assume `L` represents the number of characters in the word.
 
 * **Time Complexity**: O(N * M * 3 ^ L) we need to start at each character in the 2D-Array. Then we need to perform a dfs on 3 possible paths for the word. And we need to do this at each character.

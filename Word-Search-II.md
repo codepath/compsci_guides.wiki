@@ -223,7 +223,7 @@ class Solution:
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
 Assume `N` represents the number of rows in 2D-array.
-Assume`M` represents the number of columns in 2D-array.
+Assume `M` represents the number of columns in 2D-array.
 Assume `W` represents the number of words in array.
 Assume `L` represents the number of characters in the word.
 
