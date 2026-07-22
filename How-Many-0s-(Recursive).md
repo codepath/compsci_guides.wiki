@@ -83,7 +83,7 @@ def count_zeros(lst):
     if not lst:
         return 0
     n = len(lst)
-    # If thelist has elements, find the first '1'
+    # If the list has elements, find the first '1'
     first_one_index = find_first_one(lst, 0, n - 1)
     return first_one_index  # The index itself represents the number of '0's since it's zero-indexed
 ```
