@@ -77,4 +77,4 @@ def list_product(lst):
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
 * **Time Complexity**: `O(n^2)` because each recursive call evaluates `lst[1:]`, which copies the remaining elements (an O(k) operation on a list of length k); summed over the n calls, the slicing work is quadratic.
-* **Space Complexity**: `O(n^2)` because each recursion frame holds its own slice (of sizes n-1, n-2, ..., 1) in addition to the O(n) call stack.
+* **Space Complexity**: `O(n^2)` because the slices allocated by successive `lst[1:]` calls (of sizes n-1, n-2, ..., 1) remain alive on the call stack, in addition to the O(n) call stack itself.
