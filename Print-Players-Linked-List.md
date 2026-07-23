@@ -27,7 +27,7 @@ Explanation: The values of the nodes are concatenated with the `"->"` separator.
 
 EDGE CASE
 Input: An empty linked list.
-Output: `"`
+Output: `""`
 Explanation: There are no values to concatenate, so the result is an empty string.
 ~~~
     

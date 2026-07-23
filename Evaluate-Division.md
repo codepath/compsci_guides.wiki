@@ -16,10 +16,10 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - How many equations can we have?
-   - We can have up to 20 questions.
+   - We can have up to 20 equations.
 
-- Can there be no questions?
-   - No, there must be a minimum of one question.
+- Can there be no equations?
+   - No, there must be a minimum of one equation.
 
 - How long can variable names be?
    - There can be up to 5 characters in a variable name.

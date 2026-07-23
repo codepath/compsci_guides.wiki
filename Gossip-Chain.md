@@ -39,8 +39,8 @@ start = "Amber Gill"
 
 Output:
 {
-    "Amber Gill": (1, 12),
-    "Greg O'Shea": (2, 11),
+    "Amber Gill": (1, 10),
+    "Greg O'Shea": (2, 9),
     "Molly-Mae Hague": (3, 8),
     "Tommy Fury": (4, 7),
     "Ovie Soko": (5, 6),
