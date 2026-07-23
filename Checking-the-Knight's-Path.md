@@ -100,4 +100,4 @@ def is_increasing_path(path):
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
 * **Time Complexity**: `O(N^2)` where `N` is the number of elements in the list. In the worst case (a strictly increasing input), the function makes `N` recursive calls, and each call evaluates `path[1:]`, which copies the remaining elements (an `O(k)` operation on a list of length `k`); summed over the `N` calls, the slicing work is quadratic.
-* **Space Complexity**: `O(N^2)` in the worst case because each recursion frame holds its own slice (of sizes `N-1`, `N-2`, ..., `1`) in addition to the `O(N)` call stack.
+* **Space Complexity**: `O(N^2)` in the worst case because the slices allocated by successive `path[1:]` calls (of sizes `N-1`, `N-2`, ..., `1`) remain alive on the call stack, in addition to the `O(N)` call stack itself.

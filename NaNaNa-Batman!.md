@@ -60,7 +60,8 @@ def nanana_batman(x):
         na_string += "na"
     
     # Concatenate " batman!" to the repeated "na" string
-    result = na_string + " batman!"
+    # (no leading space when x is 0, so the output is just "batman!")
+    result = (na_string + " batman!") if na_string else "batman!"
     
     # Print the result
     print(result)

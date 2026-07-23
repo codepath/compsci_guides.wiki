@@ -95,4 +95,4 @@ def count_deposits(resources):
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
 * **Time Complexity**: `O(N^2)` where `N` is the length of the string. The function makes `N` recursive calls, and each call evaluates `resources[1:]`, which copies the remaining characters (an `O(k)` operation on a string of length `k`); summed over the `N` calls, the slicing work is quadratic.
-* **Space Complexity**: `O(N^2)` because each recursion frame holds its own string slice (of sizes `N-1`, `N-2`, ..., `1`) in addition to the `O(N)` call stack.
+* **Space Complexity**: `O(N^2)` because the string slices allocated by successive `resources[1:]` calls (of sizes `N-1`, `N-2`, ..., `1`) remain alive on the call stack, in addition to the `O(N)` call stack itself.

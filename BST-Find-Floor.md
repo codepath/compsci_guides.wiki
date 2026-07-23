@@ -18,7 +18,7 @@
     - Assume all values in the tree are unique.
 
 HAPPY CASE
-Input: root = TreeNode(10), value = 7
+Input: root = TreeNode(10, TreeNode(5), None), value = 7
 Output: 5
 Explanation: The largest value less than or equal to 7 in the tree rooted at 10 is 5.
 

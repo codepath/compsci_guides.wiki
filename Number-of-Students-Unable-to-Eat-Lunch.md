@@ -56,7 +56,7 @@ For Array problems, we want to consider the following approaches:
 - Sort. 
     - The runtime will already be nlogn with the first sort, this is over our runtime expectations.
 - Two pointer solutions (left and right pointer variables). 
-    - We appoarch this array from both sides, but we can't because stacks and queues.
+    - We approach this array from both sides, but we can't because stacks and queues.
 - Storing the elements of the array in a HashMap or a Set. 
     - A HashMap or Set just complicates our code.
 - Traversing the array with a sliding window. Similar to the two pointer solution. 

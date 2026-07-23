@@ -77,4 +77,4 @@ def string_length(s):
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
 * **Time Complexity**: `O(n^2)` where `n` is the length of the string. The function makes `n` recursive calls, and each call evaluates `s[1:]`, which copies the remaining characters (an `O(k)` operation on a string of length `k`); summed over the `n` calls, the slicing work is quadratic.
-* **Space Complexity**: `O(n^2)` because each recursion frame holds its own string slice (of sizes `n-1`, `n-2`, ..., `1`) in addition to the `O(n)` call stack.
+* **Space Complexity**: `O(n^2)` because the string slices allocated by successive `s[1:]` calls (of sizes `n-1`, `n-2`, ..., `1`) remain alive on the call stack, in addition to the `O(n)` call stack itself.

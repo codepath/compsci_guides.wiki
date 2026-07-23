@@ -58,12 +58,12 @@ For 2D-Array, common solution patterns include:
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Knowing that a ship can only be horizontal or vertical, we can count the head of ships. A head of ship is where the left side and the up side is ocean or boarder
+**General Idea:** Knowing that a ship can only be horizontal or vertical, we can count the head of ships. A head of ship is where the left side and the up side is ocean or border
 
 ```markdown
 1) Initialize a variable to keep track of the number of battleships
 2) Iterate over the board
-3) If a 'X' is seen and if the left side and the up side is ocean or at the boarder, then it's the head of a ship and add one to the count.
+3) If a 'X' is seen and if the left side and the up side is ocean or at the border, then it's the head of a ship and add one to the count.
 4) Return number of battleships
 
 ```
@@ -84,7 +84,7 @@ class Solution:
         # Iterate over the board
         for i, row in enumerate(board):
             for j, cell in enumerate(row):
-                # If a 'X' is seen and if the left side and the up side is ocean or at the boarder, then it's the head of a ship and add one to the count.
+                # If a 'X' is seen and if the left side and the up side is ocean or at the border, then it's the head of a ship and add one to the count.
                 if cell == "X":
                     if (i == 0 or board[i - 1][j] == ".") and\
                        (j == 0 or board[i][j - 1] == "."):
@@ -111,7 +111,7 @@ class Solution {
         // Iterate over the board
         for (int i = 0; i < rows; i++) {
             for (int j = 0; j < cols; j++) {
-                // If a 'X' is seen and if the left side and the up side is ocean or at the boarder, then it's the head of a ship and add one to the count.
+                // If a 'X' is seen and if the left side and the up side is ocean or at the border, then it's the head of a ship and add one to the count.
                 if (board[i][j] == 'X'
                         && (j == 0 || board[i][j - 1] == '.')
                         && (i == 0 || board[i - 1][j] == '.')) {

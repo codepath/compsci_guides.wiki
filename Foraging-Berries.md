@@ -15,7 +15,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - What does the threshold represent?
-    - The threshold is the minimum number of berries required on a branch to consider it for harvesting.
+    - The threshold is a strict lower bound — only branches with more berries than the threshold are harvested.
 - How should the function behave if there are no branches exceeding the threshold?
     - The function should return 0 if no branches exceed the threshold.
 
@@ -57,7 +57,7 @@ For Tree Summation problems, we want to consider the following approaches:
 **⚠️ Common Mistakes**
 
 - Not accounting for cases where no nodes exceed the threshold.
-- Forgetting to include nodes that meet or exceed the threshold in the sum.
+- Off-by-one on the comparison: the threshold is strict (`>`), so a node whose value equals the threshold is excluded.
 
 ## 4: I-mplement
 
