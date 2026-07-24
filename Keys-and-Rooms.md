@@ -47,7 +47,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
     
-**General Idea:** Use a stack to store previous operator/operand combinations and compute the answer as we go.
+**General Idea:** Model the rooms and keys as a directed graph and perform DFS from room 0 using a stack and a `visited`/`seen` array. Push room 0, then repeatedly pop a room and push every key it contains that has not been seen. After the traversal, the answer is `True` iff every room was marked seen.
     
 1. create a hashmap to hold graph that it will be a map of Integer: [], because we will insert room: [list of keys]
 2. build the map from the given list of lists

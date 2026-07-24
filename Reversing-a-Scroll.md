@@ -91,4 +91,4 @@ def reverse_scroll(scroll):
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
 * **Time Complexity**: `O(N^2)` where `N` is the length of the string. There are `N` recursive calls, and each evaluates `scroll[1:]`, which allocates a new string in `O(N)` time per call (Python string slicing is `O(k)` for a slice of length `k`). The trailing `+ scroll[0]` concatenation is also `O(k)` and contributes another `O(N^2)` term.
-* **Space Complexity**: `O(N^2)` in the worst case. The recursion reaches depth `N`, and each frame retains a sliced suffix of sizes `N, N-1, ..., 1`, so the total memory held across the stack is `O(N^2)`.
+* **Space Complexity**: `O(N^2)` in the worst case. The slices allocated by successive `scroll[1:]` calls (of sizes `N-1, N-2, ..., 1`) remain alive on the call stack, in addition to the `O(N)` call stack itself.

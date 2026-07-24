@@ -89,4 +89,4 @@ Trace through your code with the following input:
 > Evaluate the performance of your algorithm and state any strong/weak or future potential work.
 
 - Time Complexity: O(N) where N is the number of players ahead of my_player.
-- Space Complexity: O(1) as we only use a few variables to store state during the traversal."
+- Space Complexity: O(1) as we only use a few variables to store state during the traversal.
