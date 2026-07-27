@@ -62,8 +62,6 @@ Output: [[],[10]]
 
 **⚠️ Common Mistakes**
 
-* What are some common pitfalls students might have when implementing this solution?
-
 This problem is different than the rest of the usual backtracking practice problems in the sense that in this problem, we dont have a separate base case that tells us when to stop with the recursion. We keep looping until we run out of indexes. This will then mark the end of our recursion.
 
 ## 4: I-mplement

@@ -77,8 +77,6 @@ Compute Largest Rectangle Algorithm
 
 **⚠️ Common Mistakes**
 
-* What are some common pitfalls students might have when implementing this solution?
-
 * Solving this problem by considering each and every possible rectangle and considering the maximal out of the rectangles which only consists of 1 in them is a brute force way.  Instead of forming every rectangle, then checking validity of rectangle, we can optimize the brute-force by only considering valid rectangles.
 
 ## 4: I-mplement
