@@ -135,4 +135,4 @@ def is_symmetric(root):
 Assume `N` represents the number of nodes in the binary tree.
 
 * **Time Complexity:** `O(N)` because the algorithm needs to visit each node in the tree.
-* **Space Complexity:** `O(H)` where `H` is the height of the tree, due to the recursive call stack."
+* **Space Complexity:** `O(H)` where `H` is the height of the tree, due to the recursive call stack.

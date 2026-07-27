@@ -54,8 +54,6 @@ Output: "9534330"
 
 **⚠️ Common Mistakes**
 
-* What are some common pitfalls students might have when implementing this solution?
-
 - If you are struggling to implement, try using a comparator. For example, a, b are the two strings obtained from the array passed into the sort() in java.
 
 (a+b).compareTo(b+a) returns the smallest possible order.

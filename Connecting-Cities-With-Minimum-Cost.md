@@ -69,8 +69,6 @@ If the graph consists of lots of edges, i.e. for dense graphs, then Prim’s Alg
 
 **⚠️ Common Mistakes**
 
-* What are some common pitfalls students might have when implementing this solution?
-
 Because of how Dijkstra's algorithm works, when we reach this node the first time, we will reach there with the lowest cost.  However, we may reach this node again with a highest cost, but more discount tickets, which can lead to a more optimal solution at the end.  If we ever come back to this node with the same or fewer discounts, the solution is not optimal.
 
 ## 4: I-mplement

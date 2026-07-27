@@ -78,5 +78,5 @@ def is_nested(s):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(n)` because each recursive call processes two fewer characters until the string is empty or invalid.
-* **Space Complexity**: `O(n)` due to the recursion stack depth, potentially extending to the length of the string in deeply nested cases.
+* **Time Complexity**: `O(n^2)` because each recursive call builds a new slice `s[1:-1]`, and Python's slicing is `O(k)` for a slice of length `k`. Total work is `n + (n - 2) + (n - 4) + ... = O(n^2)`.
+* **Space Complexity**: `O(n^2)` because the slices allocated by successive `s[1:-1]` calls remain alive on the recursion stack, and their combined lengths sum to `O(n^2)`.

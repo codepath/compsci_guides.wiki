@@ -72,7 +72,7 @@ def print_results(race_results):
         print(f"{place}. {racer.character}")
 ```
 
-# 5: R-eview
+## 5: R-eview
 
 > Review the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
@@ -85,4 +85,4 @@ def print_results(race_results):
 > Evaluate the performance of your algorithm and state any strong/weak or future potential work.
 
 - Time Complexity: O(N) where N is the number of players in the race_results list.
-- Space Complexity: O(1) since the function uses a constant amount of extra space regardless of input size."
+- Space Complexity: O(1) since the function uses a constant amount of extra space regardless of input size.
