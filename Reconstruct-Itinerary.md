@@ -40,8 +40,8 @@ Output: ["JFK","ATL","JFK","SFO","ATL","SFO"]
 
 For graphs, some of the top things we want to consider are:
         
-- BFS: We cannot use BFS to traverse the graph because we may visit exit nodes in the first traversal.
-- DFS: We can use DFS to traverse the graph until we find a valid itinerary, ensuring we choose the lexicographically least itinerary.
+- BFS: This problem requires an Eulerian path — an itinerary that uses every ticket exactly once. Hierholzer's algorithm constructs such a path by depth-first traversal with post-order backtracking so that sub-tours can be merged into the final path; BFS does not naturally reconstruct an Eulerian path.
+- DFS: We can use DFS with post-order backtracking (Hierholzer's algorithm), popping edges as we traverse and appending each vertex to the result only after all its outgoing edges are consumed, then reversing to obtain the itinerary. Sorting each airport's outgoing edges guarantees the lexicographically smallest itinerary is returned.
 - Adjacency List: We can use an adjacency list to store the graph, especially when the graph is sparse.
 - Adjacency Matrix: We can use an adjacency matrix to store the graph, but a sparse graph will cause an unneeded worst-case runtime.
 - Topological Sort: We can use topological sort when a directed graph is used and returns an array of the nodes where each node appears before all the nodes it points to. In order to have a topological sorting, the graph must not contain any cycles.
@@ -68,7 +68,7 @@ For graphs, some of the top things we want to consider are:
 
 ⚠️ **Common Mistakes**
 
-* When setting up the queue, consider having two tickets with same depatures. Don't fall into the trap of creating priority queue for all departure as it can be duplicated.
+* When setting up the queue, consider having two tickets with same departures. Don't fall into the trap of creating priority queue for all departure as it can be duplicated.
 
 ## 4: I-mplement
 
