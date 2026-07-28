@@ -112,7 +112,7 @@ def find_shortest_path(flights, source, destination):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Input: 
+- Input (happy case):
 ```python
 flights = {
     'LAX': ['SFO'],
@@ -121,13 +121,23 @@ flights = {
     'ORD': ['ERW', 'SFO', 'MIA'],
     'MIA': ['ORD']
 }
-
-print(find_shortest_path(flights, 'LAX', 'MIA'))  # Expected output: ['LAX', 'SFO', 'ORD', 'MIA']
-print(find_shortest_path(flights, 'LAX', 'MIA'))  # Should return an empty list if no path is found
+print(find_shortest_path(flights, 'LAX', 'MIA'))
 ```
-- Output: 
+- Output:
 ```python
 ['LAX', 'SFO', 'ORD', 'MIA']
+```
+- Input (edge case, no path exists):
+```python
+flights = {
+    'LAX': ['SFO'],
+    'SFO': ['LAX'],
+    'MIA': []
+}
+print(find_shortest_path(flights, 'LAX', 'MIA'))
+```
+- Output:
+```python
 []
 ```
 

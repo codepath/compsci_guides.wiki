@@ -126,7 +126,7 @@ def calculate_cost(flights, start, dest):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Input: 
+- Input (happy case):
 ```python
 flights = {
     'LAX': [('SFO', 50)],
@@ -136,15 +136,25 @@ flights = {
     'MIA': [('ORD', 400)]
 }
 
-print(calculate_cost(flights, 'LAX', 'MIA'))  # Expected output: 550 or 960
-print(calculate_cost(flights, 'LAX', 'MIA'))  # Another valid path should return 960
-print(calculate_cost(flights, 'LAX', 'MIA'))  # Should return -1 when no path is found
+print(calculate_cost(flights, 'LAX', 'MIA'))
 ```
-- Output: 
+- Output:
 ```python
-550  # LAX -> SFO -> ORD -> MIA
-960  # LAX -> SFO -> ERW -> ORD -> MIA
--1   # No path found
+550  # LAX -> SFO -> ORD -> MIA (cost 50 + 100 + 400)
+```
+- The DFS is deterministic: on the same input it always returns the first path it finds, so repeated calls produce the same value. Multiple valid paths (e.g. `LAX -> SFO -> ERW -> ORD -> MIA` at cost 960) exist, but the problem accepts any valid answer.
+- Input (edge case, no path exists):
+```python
+flights = {
+    'LAX': [('SFO', 50)],
+    'SFO': [('LAX', 50)],
+    'MIA': []
+}
+print(calculate_cost(flights, 'LAX', 'MIA'))
+```
+- Output:
+```python
+-1
 ```
 
 ## 6: E-valuate
