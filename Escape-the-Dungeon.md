@@ -29,7 +29,7 @@ Input: dungeon = [
     [0, 0, 0, 0, 0]
 ], position = (0, 4), exit = (4, 4)
 Output: True
-Explanation: You can escape by rolling left to (0,1), down to (4,1), and right to (4,4).
+Explanation: One valid sequence rolls left from (0,4) to (0,3) (blocked by the wall at (0,2)), down to (1,3) (blocked by (2,3)), left to (1,0), down to (2,0) (blocked by (3,0)), right to (2,2) (blocked by (2,3)), down to (4,2), then right to (4,4).
 
 EDGE CASE
 Input: dungeon = [
