@@ -3,7 +3,7 @@
 * 🔗 **Leetcode Link:** [Add One Row to Tree](https://leetcode.com/problems/add-one-row-to-tree/)
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 30 mins
-* 🛠️ **Topics**: Binary Trees, Depth First Search, Breath First Search
+* 🛠️ **Topics**: Binary Trees, Depth First Search, Breadth First Search
 * 🗒️ **Similar Questions**: [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/), [Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree/)
 
 ## 1: U-nderstand
@@ -75,7 +75,7 @@ If you are dealing with Binary Trees some common techniques you can employ to he
 2. Handle edgecase depth is 1: 
 3. Handle edgecase depth is 2: Add new node and attach root.left or root.right 
 4. Continue to reduce depth and recursively call
-4. Return the root
+5. Return the root
 ```
 
 ***Approach #2 BFS:***

@@ -88,7 +88,9 @@ def sequential_digits(low, high):
             next_digit += 1
             num = num * 10 + next_digit
     
-    # The numbers are generated in order, so no need to sort explicitly
+    # Iterating by starting digit produces numbers grouped by leading digit
+    # (e.g., 1234 then 12345 before 2345), so sort before returning.
+    result.sort()
     return result
 ```
  
