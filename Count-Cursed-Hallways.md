@@ -167,4 +167,3 @@ print(count_cursed_hallways(hotel, 8))  # Output: 3
 
 - **Space Complexity**: `O(N)` where `N` is the number of nodes in the tree.
   - **Explanation**: The space complexity is due to the recursion stack and the `current_path` list, which can grow up to `N` in the worst case for a skewed tree.
-~~~

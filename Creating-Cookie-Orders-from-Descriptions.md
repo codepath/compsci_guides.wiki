@@ -188,4 +188,3 @@ print_tree(build_cookie_tree(descriptions2))
 
 - **Space Complexity**: `O(N)` where `N` is the number of nodes in the tree.
   - **Explanation**: We store up to `N` nodes in the `nodes` dictionary and `N` children in the `child_set`.
-~~~

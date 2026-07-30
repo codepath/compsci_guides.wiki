@@ -22,8 +22,8 @@
 ~~~
 HAPPY CASE
 Input: Binary tree with nodes [45, 12, 10, 20, 1, 15]
-Output: 106
-Explanation: The sum of all nodes is 45 + 12 + 10 + 20 + 1 + 15 = 106.
+Output: 103
+Explanation: The sum of all nodes is 45 + 12 + 10 + 20 + 1 + 15 = 103.
 
 EDGE CASE
 Input: Binary tree with only one node [50]
@@ -88,7 +88,7 @@ def sum_inventory(root):
 
 - Test with the examples given:
     - Input 1: Binary tree with nodes [45, 12, 10, 20, 1, 15]
-    - Expected Output: 106
+    - Expected Output: 103
     - Input 2: Binary tree with only one node [50]
     - Expected Output: 50
     - Verify that the outputs match the expected results.

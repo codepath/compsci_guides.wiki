@@ -157,4 +157,3 @@ print(can_rearrange_orders(order1, order2))  # True
 
 - **Space Complexity**: `O(H1 + H2)` where `H1` and `H2` are the heights of the two trees.
   - **Explanation**: The recursion stack space depends on the height of the trees.
-~~~

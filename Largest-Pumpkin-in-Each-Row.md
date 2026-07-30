@@ -163,4 +163,3 @@ print(largest_pumpkins(pumpkin_patch))  # [1, 3, 9]
 
 - **Space Complexity**: `O(W)` where `W` is the maximum width of the tree.
   - **Explanation**: The queue may hold up to `W` nodes at the widest level of the tree.
-~~~
