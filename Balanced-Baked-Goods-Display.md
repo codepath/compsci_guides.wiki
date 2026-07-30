@@ -157,4 +157,3 @@ print(is_balanced(display2))  # False
 
 - **Space Complexity**: `O(H)` where `H` is the height of the tree.
   - **Explanation**: The recursion stack will use space proportional to the height of the tree. In a balanced tree, `H` is `O(log N)`, but in the worst case (skewed tree), it could be `O(N)`.
-~~~

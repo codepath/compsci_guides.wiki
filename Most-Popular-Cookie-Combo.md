@@ -176,4 +176,3 @@ print(most_popular_cookie_combo(cookies2))  # Output: [2]
       - **Explanation**: The hash map stores the frequency of each subtree sum, and in the worst case, there could be `N` unique sums.
     - **Unbalanced Tree**: `O(N)` where `N` is the number of nodes in the tree.
       - **Explanation**: The recursion stack may go as deep as the height of the tree, which could be `N` in the worst case (e.g., a skewed tree).
-~~~

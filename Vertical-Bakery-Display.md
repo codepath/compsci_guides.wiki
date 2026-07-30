@@ -176,4 +176,3 @@ print(vertical_inventory_display(inventory2))  # [['Muffin'], ['Croissant', 'Pie
       - **Explanation**: We store all nodes in the dictionary and the BFS queue.
     - **Unbalanced Tree**: `O(N)` where `N` is the number of nodes in the tree.
       - **Explanation**: Even in the worst case, all nodes are stored in the dictionary and the BFS queue.
-~~~

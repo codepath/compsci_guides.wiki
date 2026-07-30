@@ -168,4 +168,3 @@ for subtree in subtree_lst:
 
 - **Space Complexity**: `O(N)` where `N` is the number of nodes in the tree.
   - **Explanation**: The hash map stores identifiers for each unique subtree, and in the worst case, all nodes have unique subtrees.
-~~~

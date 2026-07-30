@@ -157,4 +157,3 @@ def is_complete(root):
 
 - **Space Complexity**: `O(N)` where `N` is the number of nodes in the tree.
     - **Explanation**: The BFS queue holds at most one level's worth of nodes, i.e. `O(W)` where `W` is the maximum width of the tree. The worst case is a complete/balanced binary tree, whose bottom level holds up to `N/2` nodes — so the queue alone is `O(N)`. A fully skewed tree is actually the best case for BFS space (`O(1)` at a time), since each level contains a single node.
-~~~

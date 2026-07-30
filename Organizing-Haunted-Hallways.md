@@ -148,4 +148,3 @@ print_tree(array_to_bst(rooms))
 
 - **Space Complexity**: `O(N)` for the recursion stack space in the worst case of an unbalanced tree.
   - **Explanation**: In a balanced tree, the depth of recursion will be `O(log N)`, but in the worst case of an unbalanced tree, it could be `O(N)`.
-~~~
