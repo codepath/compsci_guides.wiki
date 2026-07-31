@@ -116,7 +116,7 @@ class Solution:
                 heapq.heappush(heap, -result)
 
         # If there is still one stone, then return it. Otherwise return 0.
-        return neg(heap[0]) if len(heap) > 0 else 0
+        return -heap[0] if len(heap) > 0 else 0
 ```
     
 ## 5: R-eview
@@ -132,5 +132,5 @@ class Solution:
 
 Assume `N` represents the number of items in the array.
 
-* **Time Complexity**: `O(nlogk)` because we need to access each stone and each access requires logk, so `O(nlogk)`
+* **Time Complexity**: `O(N log N)` because each smash round pops two stones and pushes back at most one, so the heap shrinks by at least one stone per round — at most `N - 1` rounds, each costing `O(log N)` for the heap operations.
 * **Space Complexity**: `O(n)` because we need to produce a heap. 
