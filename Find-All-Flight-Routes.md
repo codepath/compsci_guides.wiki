@@ -21,7 +21,7 @@
 - Q: How should the paths be returned?
     - A: The function should return all possible flight paths in any order.
 
-```
+~~~
 HAPPY CASE
 Input: 
 ```python
@@ -46,7 +46,7 @@ Output:
 [[0, 4], [0, 3, 4], [0, 1, 3, 4], [0, 1, 2, 3, 4], [0, 1, 4]]
 Explanation: 
 There are five possible flight paths from airport 0 to airport 4.
-```
+~~~
     
 ## 2: M-atch
 

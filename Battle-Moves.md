@@ -30,8 +30,8 @@ Input: battle = [
     ['X', 'X', 'X', 'X', 'O'],
     ['O', 'O', 'O', 'X', 'O']
 ], row = 3, column = 2, past_moves = []
-Output: [(3, 1), (3, 3), (2, 2)]
-Explanation: The valid adjacent cells (3, 1), (3, 3), and (2, 2) all belong to your territory.
+Output: [(2, 2), (3, 3), (3, 1)]
+Explanation: The valid adjacent cells (2, 2), (3, 3), and (3, 1) all belong to your territory.
 
 EDGE CASE
 Input: battle = [
@@ -123,7 +123,7 @@ Example 1:
     ['X', 'X', 'X', 'X', 'O'],
     ['O', 'O', 'O', 'X', 'O']
 ], row = 3, column = 2, past_moves = []
-- Expected Output: [(3, 1), (3, 3), (2, 2)]
+- Expected Output: [(2, 2), (3, 3), (3, 1)]
 - Watchlist:
     - Ensure that `past_moves_set` is correctly used to filter out previous moves.
     - Verify that only valid adjacent cells are being included in the result.
@@ -132,7 +132,7 @@ Example 1:
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-Assume `m` is the number of rows and `n` is the number of columns in the grid.
+Assume `P` is the number of moves in `past_moves`.
 
-* **Time Complexity**: `O(1)` because we are only checking four adjacent cells.
-* **Space Complexity**: `O(1)` as no additional space is required except for the result list.
+* **Time Complexity**: `O(P)` because building `past_moves_set` costs `O(P)`; after that, only the four adjacent cells are checked, which is `O(1)`.
+* **Space Complexity**: `O(P)` for `past_moves_set`; the result list holds at most four moves.

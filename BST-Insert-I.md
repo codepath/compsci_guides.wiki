@@ -66,9 +66,9 @@ def insert(root, key, value):
     if root is None:
         return TreeNode(key, value)
 
-    if key < root.val:
+    if key < root.key:
         root.left = insert(root.left, key, value)
-    elif key > root.val:
+    elif key > root.key:
         root.right = insert(root.right, key, value)
     else:
         # Key exists, update the node's value
