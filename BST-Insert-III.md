@@ -25,7 +25,7 @@ Explanation: The value 25 is inserted correctly according to BST rules, fitting 
 
 EDGE CASE
 Input: TreeNode(20, TreeNode(10), TreeNode(30)), value = 20
-Output: TreeNode structure with new TreeNode(20) inserted to the left of the existing TreeNode(20).
+Output: TreeNode structure with new TreeNode(20) inserted into the left subtree of the existing TreeNode(20), as the right child of TreeNode(10).
 Explanation: As 20 is a duplicate, it's added to the left subtree of the existing 20 to maintain consistency.
 ```
 

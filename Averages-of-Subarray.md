@@ -7,7 +7,7 @@
 - What happens if k is equal to the length of the list?
   - If k is equal to the list length, the function should return just one element which is the average of the entire list.
 - How does the function handle the case where k is greater than the list length?
-  - This should ideally not occur given the constraint 1 ≤ k ≤ len(nums), but if it were to happen, the function would return an empty list as no such window could be formed.
+  - This should ideally not occur given the constraint 1 ≤ k ≤ len(arr), but if it were to happen, the function would return an empty list as no such window could be formed.
 
 ## P-lan
 

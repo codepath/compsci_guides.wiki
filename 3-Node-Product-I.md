@@ -41,7 +41,7 @@ This problem is a typical validation problem within the tree structure that chec
 
 **⚠️ Common Mistakes**
 
-- Incorrect handling of cases where the tree has missing children, which would lead to incorrect calculations or exceptions.
+- Calling this solution on a tree with missing children — it assumes both children exist, and accessing a missing child raises an `AttributeError`. See [[3 Node Product II]] for the variant that handles missing children.
 
 ## 4: I-mplement
 
@@ -49,14 +49,14 @@ This problem is a typical validation problem within the tree structure that chec
 
 ```python
 def check_tree(root):
-	return root.val == root.left.val * root.right.val
+    return root.val == root.left.val * root.right.val
 ```
 
 ## 5: R-eview
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Test with various configurations of the tree to ensure correctness, especially where children nodes might be missing.
+- Test with various root and children values to ensure correctness. Note that this solution assumes both children exist; see [[3 Node Product II]] for handling missing children.
 
 ## 6: E-valuate
 

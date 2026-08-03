@@ -16,7 +16,7 @@
 ```markdown
 1) At first, our present student count is zero
 2) Loop through the values in the attendance dict
-  a) If the value is "present", add to present count
+  a) If the value is "Present", add to present count
 3) Find the total number of students
 4) Divide the present count by the total student count 
 5) Return the result as a percentage (multiplied by 100)
