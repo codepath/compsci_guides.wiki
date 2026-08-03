@@ -19,7 +19,7 @@
 - Q: Should the function handle negative numbers in the `race_times` list?
   - A: Yes, the function should work with any integer values in the `race_times` list, including negative numbers.
 
-- The function `count_less_than()` should take a list of integers `race_time`s and an integer `threshold` and return the count of elements in `race_times` that are strictly less than `threshold`.
+- The function `count_less_than()` should take a list of integers `race_times` and an integer `threshold` and return the count of elements in `race_times` that are strictly less than `threshold`.
 
 ```
 HAPPY CASE

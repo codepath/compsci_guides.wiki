@@ -25,8 +25,6 @@
 - Q: How should the function handle cases where all numbers within the range `[lower, upper]` are missing?
   - A: If all numbers are missing, the function should return a single range that covers `[lower, upper]`.
 
-## P-lan
-
 - The function `find_missing_clues()` should take an array clues, and two integers lower and upper, and return a list of ranges that cover all the missing numbers in the range [lower, upper] that are not in clues.
 
 ```
@@ -64,7 +62,7 @@ Explanation: No missing ranges as there are no numbers missing between -1 and -1
 **⚠️ Common Mistakes**
 
 - Not sorting the clues array.
-Incorrectly handling the edge cases where lower or upper are within the clues array.
+- Incorrectly handling the edge cases where lower or upper are within the clues array.
 
 ## I-mplement
 
@@ -73,6 +71,11 @@ Incorrectly handling the edge cases where lower or upper are within the clues ar
 ```python
 def find_missing_clues(clues, lower, upper):
     missing_ranges = []
+
+    # If there are no clues, the entire range is missing
+    if not clues:
+        return [[lower, upper]]
+
     clues.sort()
     
     # Check the gap between lower and the first clue

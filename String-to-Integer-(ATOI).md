@@ -28,8 +28,8 @@
 - Could the input string represent numbers larger/smaller than a computer can represent with a standard integer data type?
     - For this problem, let’s assume the input numbers will be able to be represented in a computer.
 
-- Could the input string represent have characters other than numbers?
-    - We stop building the integer once we see a non-numeric character .
+- Could the input string have characters other than numbers?
+    - We stop building the integer once we see a non-numeric character.
    
 ```markdown
 HAPPY CASE
@@ -134,8 +134,8 @@ class Solution:
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-Assume N represents the number of character in the string.
+Assume N represents the number of characters in the string.
 
 
 * **Time Complexity**: O(n), traversing may be done on every character in string. 
-* **Space Complexity**: O(n), we will be building a integer with the length of the string.
+* **Space Complexity**: O(n), we will be building an integer with the length of the string.

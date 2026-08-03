@@ -23,7 +23,7 @@
   
 ~~~
 HAPPY CASE
-Input: playlist = SongNode("SOS", "ABBA", SongNode("Dreams", "Fleetwood Mac", SongNode("Lovely Day", "Bill Withers")))
+Input: playlist = SongNode("SOS", "ABBA", SongNode("Dreams", "Fleetwood Mac", SongNode("Lovely Day", "Bill Withers"))), song = "Dreams"
 Output: ("SOS", "ABBA") -> ("Lovely Day", "Bill Withers")
 Explanation: "Dreams" is correctly removed from the list.
 
@@ -82,7 +82,7 @@ class SongNode:
 def print_linked_list(node):
     current = node
     while current:
-        print((current.song, current.artist), end=" -> " if current.next else ")
+        print((current.song, current.artist), end=" -> " if current.next else "")
         current = current.next
     print()
 
