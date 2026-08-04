@@ -33,7 +33,7 @@ Input:
 Output: 
     []
 Explanation:
-    An empty list of lists results in an empty flattened list.
+    A list containing only an empty sublist results in an empty flattened list.
 
 ## 2: M-atch
 

@@ -24,7 +24,7 @@ Output: True
 Explanation: The node with value 20 is a leaf node (no children) in the tree.
 
 EDGE CASE
-Input: TreeNode(10, TreeNode(5), None), value = 5
+Input: TreeNode(10, TreeNode(5, TreeNode(3)), None), value = 5
 Output: False
 Explanation: Node 5 is not a leaf because it has a left child.
 ```

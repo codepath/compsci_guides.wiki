@@ -58,7 +58,7 @@ def remove_by_value(head, val):
     previous = head
 
     while current: # FIXED: Changed from current.next to current
-        print(f"Next: {current.next}") # Should show that we don't iterate over last node in list
+        print(f"Next: {current.next}") # With the fix, this runs for every node, including the last (where it prints None)
         if current.value == val:
             previous.next = current.next
             return head
@@ -76,7 +76,7 @@ print_list(new_head)  # Expected: 1 -> 2 -> 4
 head = Node(1, Node(2, Node(3, Node(4))))
 new_head = remove_by_value(head, 4)
 print_list(new_head)  # Expected: 1 -> 2 -> 3 
-# Actual will be: 1 -> 2 -> 3 -> 4
+# Before the fix, the buggy version (while current.next) produced: 1 -> 2 -> 3 -> 4
 ```
 
 ## 5: R-eview
