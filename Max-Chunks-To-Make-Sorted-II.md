@@ -140,5 +140,5 @@ class Solution {
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
     
-* **Time Complexity**: O(n), where is the length of the array
-* **Space Complexity**: O(n) to account for the use array
+* **Time Complexity**: Python solution — O(n), where n is the length of the array. Java solution — O(n^2) worst case, because the inner `for` loop rescans to the end of the array for each starting index (e.g., on an already-sorted array).
+* **Space Complexity**: Python solution — O(n) to account for the `left_max` and `right_min` auxiliary arrays. Java solution — O(1), since it only uses a few scalar variables.

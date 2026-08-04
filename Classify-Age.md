@@ -13,7 +13,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Return "adult" if the provided number is over 18, and "child" otherwise.
+**General Idea:** Return "adult" if the provided number is 18 or over, and "child" otherwise.
 
 ```markdown
 1) Set up the function:

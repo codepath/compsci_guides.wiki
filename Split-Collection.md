@@ -37,7 +37,7 @@ Input:
     collection = TreeNode("MoneyTree", TreeNode("Hoya", TreeNode("Aloe"), TreeNode("Ivy")), TreeNode("Pilea", TreeNode("Orchid"), TreeNode("ZZPlant")))
     target = "ZZPlant"
 Output: 
-    Left Subtree: TreeNode("MoneyTree", TreeNode("Hoya", TreeNode("Aloe"), TreeNode("Ivy")), TreeNode("Pilea", TreeNode("Orchid"), None))
+    Left Subtree: TreeNode("MoneyTree", TreeNode("Hoya", TreeNode("Aloe"), TreeNode("Ivy")), TreeNode("Pilea", TreeNode("Orchid"), TreeNode("ZZPlant")))
     Right Subtree: None
 Explanation: 
     The target "ZZPlant" is the largest value in the tree, so all nodes belong to the left subtree.
@@ -115,7 +115,7 @@ def split_collection(collection, target):
         - Start at root "MoneyTree".
         - "MoneyTree" > "Hoya", split the left subtree "Hoya".
         - "Hoya" <= "Hoya", split the right subtree "Ivy".
-        - Attach "Ivy" to the right of "MoneyTree".
+        - Attach "Ivy" to the left of "MoneyTree".
     - Output: 
         Left Subtree: "Hoya -> Aloe"
         Right Subtree: "MoneyTree -> Ivy, Pilea -> Orchid, ZZPlant"
@@ -132,7 +132,7 @@ def split_collection(collection, target):
         - "Pilea" <= "ZZPlant", split the right subtree "ZZPlant".
         - Attach the resulting left subtree to "Pilea".
     - Output: 
-        Left Subtree: "MoneyTree -> Hoya -> Aloe, Ivy, Pilea -> Orchid"
+        Left Subtree: "MoneyTree -> Hoya -> Aloe, Ivy, Pilea -> Orchid, ZZPlant"
         Right Subtree: None
 ~~~
 

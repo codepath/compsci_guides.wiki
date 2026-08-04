@@ -15,14 +15,14 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Use a queue to reverse the characters of each word while preserving the spaces and word order.
+**General Idea:** Use a deque as a stack to reverse the characters of each word while preserving the spaces and word order.
 
 ```markdown
-1. Initialize an empty deque (double-ended queue) to hold the characters of each word.
+1. Initialize an empty deque (used as a stack) to hold the characters of each word.
 2. Initialize an empty list to build the final result.
 3. Iterate through each character in the post:
-   1. If the character is not a space, enqueue it to the deque.
-   2. If the character is a space, dequeue all characters from the deque (which reverses the word) and append them to the result list. Then append the space to the result list.
+   1. If the character is not a space, push it onto the deque.
+   2. If the character is a space, pop all characters off the deque in LIFO order (which reverses the word) and append them to the result list. Then append the space to the result list.
 4. After the loop, handle any remaining characters in the deque (i.e., the last word).
 5. Join all elements in the result list to form the final string and return it.
 ```
@@ -39,20 +39,20 @@
 from collections import deque
 
 def edit_post(post):
-    queue = deque()
+    stack = deque()
     result = []
     
     for char in post:
         if char != ' ':
-            queue.append(char)  # Enqueue character
+            stack.append(char)  # Push character onto the stack
         else:
-            while queue:
-                result.append(queue.pop())  # Dequeue to reverse the word
+            while stack:
+                result.append(stack.pop())  # Pop in LIFO order to reverse the word
             result.append(' ')  # Add the space back after the word is reversed
     
     # Handle the last word (if the string doesn't end with a space)
-    while queue:
-        result.append(queue.pop())
+    while stack:
+        result.append(stack.pop())
     
     return ''.join(result)
 ~~~
