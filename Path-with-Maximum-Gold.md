@@ -58,10 +58,11 @@ Output: 90
 **General Idea:** Amount of gold is positive, so we want to cover cells of maximum total value under the given constraints. From any cell we can move to any of its 4 neighbours (up, down, left, right); a step is invalid if it leaves the grid, lands on a cell with value 0, or revisits a cell already on the current path. We perform a DFS starting from each cell that contains gold and take the maximum total across all starting cells.
 
 ```markdown
-1) for each cell in the grid, start DFS. DFS state is current index and it should return starting at current index, the maximum gold it could get.
-2) if current index is illegal, return 0. Otherwise, return grid[i][j] + for each direction
-3) do DFS, get the maximum among 4 directions, and return.
-4) before return, backtracking grid[i][j] to its original value.
+1) For each cell in the grid that contains gold, start a DFS from that cell.
+2) In the DFS, if the current cell is outside the grid, contains no gold, or is already on the current path, stop exploring this branch.
+3) Otherwise, mark the current cell as part of the current path, recurse into each of the 4 neighboring cells, and keep the best total that includes the current cell's gold.
+4) Before returning, unmark the current cell so paths from other starting cells can visit it.
+5) The answer is the maximum total found across all starting cells.
 ```
 
 **⚠️ Common Mistakes**

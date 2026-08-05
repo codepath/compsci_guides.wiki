@@ -63,7 +63,7 @@ For **Cycle Detection in a Directed Graph**, we want to consider the following a
 
 ~~~
 1) Build an adjacency list to represent the graph from `flight_prerequisites`.
-2) Initialize two arrays:
+2) Initialize two sets:
    - `visited`: To track whether a course has been visited.
    - `recursion_stack`: To track the current recursion stack during DFS, helping detect cycles.
 3) Define a recursive DFS function:
@@ -87,38 +87,40 @@ For **Cycle Detection in a Directed Graph**, we want to consider the following a
 
 ```python
 def can_complete_flight_training(num_courses, flight_prerequisites):
-    # Build adjacency list
-    graph = {i: [] for i in range(num_courses)}
+    # Build adjacency list keyed by course name. Courses that never appear
+    # in a prerequisite pair have no dependencies, so they cannot form a cycle.
+    graph = {}
     for course, prerequisite in flight_prerequisites:
-        graph[prerequisite].append(course)
+        graph.setdefault(course, [])
+        graph.setdefault(prerequisite, []).append(course)
     
-    # Track visited courses and current DFS stack
-    visited = [False] * num_courses
-    recursion_stack = [False] * num_courses
+    # Track fully processed courses and the current DFS path
+    visited = set()
+    recursion_stack = set()
     
     # DFS helper function
     def dfs(course):
-        if recursion_stack[course]:  # Cycle detected
+        if course in recursion_stack:  # Cycle detected
             return False
-        if visited[course]:  # Already visited this node in a previous DFS
+        if course in visited:  # Already processed in a previous DFS
             return True
         
-        # Mark the node as visited and part of the current recursion stack
-        visited[course] = True
-        recursion_stack[course] = True
+        # Mark the course as visited and part of the current recursion stack
+        visited.add(course)
+        recursion_stack.add(course)
         
-        # Perform DFS on all neighbors (prerequisite courses)
+        # Perform DFS on all neighbors (courses that depend on this one)
         for neighbor in graph[course]:
             if not dfs(neighbor):
                 return False
         
         # Remove the course from the recursion stack after processing
-        recursion_stack[course] = False
+        recursion_stack.remove(course)
         return True
     
-    # Run DFS for each course
-    for course in range(num_courses):
-        if not visited[course]:
+    # Run DFS for each course that appears in a prerequisite pair
+    for course in graph:
+        if course not in visited:
             if not dfs(course):
                 return False
     
@@ -148,4 +150,4 @@ False
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
 * **Time Complexity**: `O(V + E)`, where `V` is the number of courses (vertices) and `E` is the number of prerequisite pairs (edges). Each course and prerequisite is visited once in the DFS traversal.
-* **Space Complexity**: `O(V + E)` for storing the graph, visited array, and recursion stack.
+* **Space Complexity**: `O(V + E)` for storing the graph, visited set, and recursion stack.
