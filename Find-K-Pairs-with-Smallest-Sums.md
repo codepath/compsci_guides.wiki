@@ -44,10 +44,8 @@ Output: [[1,3],[2,3]]
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
 
 - Heaps: In the heap data structure, we assign key-value or weight to every node of the tree. Now, the root node key value is compared with the children’s nodes and then the tree is arranged accordingly into two categories i.e., max-heap and min-heap. Heap data structure is basically used as a heapsort algorithm to sort the elements in an array or a list. 
-- Multiple passes: To find the length, or save other information about the contents. If we were able to take multiple passes of the linked list, would that help solve the problem? Multiple passes would not help this problem since we aren’t collecting unique items or need any pre-processing.
-- Two pointers: ‘Race car’ strategy with one regular pointer, and one fast pointer. If we used two pointers to iterate through the list at different speeds, would that help us solve this problem?
-A slow and fast pointer may not help the problem.
-- Dummy node: Helpful for preventing errors when returning ‘head’ if merging lists, deleting from lists. Would using a dummy head as a starting point help simplify our code and handle edge cases? Since we have to manipulate the order of the list, including the head of the list, a dummy head would help maintain a pointer to beginning of the list.
+- Brute force: We could build every pair from the two lists and sort all of them by sum. Would that help solve the problem? It produces the right answer, but it materializes all n1 * n2 pairs; a heap of size k lets us keep only the k best candidates seen so far.
+- Sorted input: Both lists are given in ascending order. Would that help us solve this problem? Yes — once a pair's sum is no smaller than the largest sum in a full heap, every later pair in that row is at least as large, so we can stop early instead of examining every combination.
 
 ## 3: P-lan
 
@@ -72,33 +70,37 @@ A slow and fast pointer may not help the problem.
 > **Implement** the code to solve the algorithm.
 
 ```python
-def kSmallestPairs(self, nums1: List[int], nums2: List[int], k: int) -> List[List[int]]:
-    heap = []
-    nums1.sort()
-    nums2.sort()
-    
-    for n1 in nums1:
-        # if this condition occurs, that means whatever number will be larger than any element
-        # on the heap
-        if len(heap) >= k and n1 + nums2[0] > -heap[0][0]:
-            break
-        for n2 in nums2:
-            sm = n1 + n2
-            if len(heap) < k:
-                heapq.heappush(heap, (-sm, (n1, n2)))
-            elif sm < -heap[0][0]:
+import heapq
+from typing import List
+
+class Solution:
+    def kSmallestPairs(self, nums1: List[int], nums2: List[int], k: int) -> List[List[int]]:
+        heap = []
+        nums1.sort()
+        nums2.sort()
+
+        for n1 in nums1:
+            # once the heap is full and this row's smallest sum can't beat the
+            # largest sum in the heap, no later row can either
+            if len(heap) >= k and n1 + nums2[0] > -heap[0][0]:
+                break
+            for n2 in nums2:
+                sm = n1 + n2
+                if len(heap) < k:
+                    heapq.heappush(heap, (-sm, (n1, n2)))
+                elif sm < -heap[0][0]:
                     heapq.heappop(heap)
                     heapq.heappush(heap, (-sm, (n1, n2)))
-            else:
-                # greater than the current
-                # jth loop so no need to check it
-                break
-    
-    ls = []
-    for ele in heap:
-        ls.append(ele[1])
-        
-    return ls      
+                else:
+                    # sums only grow as n2 increases, so the rest of this row
+                    # can't beat the heap's largest sum
+                    break
+
+        ls = []
+        for ele in heap:
+            ls.append(list(ele[1]))
+
+        return ls
 ```
 ```java
 class Solution {
@@ -142,5 +144,7 @@ class Solution {
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
     
-* **Time Complexity**: O(n*logn) assuming k<=n
-* **Space Complexity**: O(n) as we are using extra space
+Let n1 and n2 be the lengths of `nums1` and `nums2`.
+
+* **Time Complexity**: Python: O(n1 * n2 * log k) in the worst case — the nested loops can examine every pair, each with an O(log k) heap operation, though the early `break`s prune much of this in practice. Java: O(k * log(min(k, n1))), since its heap never holds more than min(k, n1) entries and we pop/push at most k times.
+* **Space Complexity**: O(k) for the Python max-heap and O(min(k, n1)) for the Java min-heap, plus the O(k) output list

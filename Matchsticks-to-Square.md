@@ -78,31 +78,27 @@ def makesquare(self, nums):
     :rtype: bool
     """
     target, rem = divmod(sum(nums), 4)
-    if rem:
+    if rem or len(nums) < 4 or max(nums) > target:
         return False
-    
-    def getSides(i, target):
-        # return all the possible ways we can make a side
-        if target == 0:
-            return [[]]
-        if i == len(nums) or target < 0:
-            return []
-        else:
-            include = [[i] + c for c in getSides(i + 1, target - nums[i])]
-            return include + getSides(i + 1, target)
-        
-    groups = getSides(0, target)
-    if len(groups) < 4:
+
+    nums.sort(reverse=True) # place longest sticks first so dead ends fail fast
+    sides = [0] * 4
+
+    def backtrack(i):
+        # try to place matchstick i into one of the four sides
+        if i == len(nums):
+            return True
+        for s in range(4):
+            if sides[s] + nums[i] <= target:
+                sides[s] += nums[i]
+                if backtrack(i + 1):
+                    return True
+                sides[s] -= nums[i]
+            if sides[s] == 0: # empty sides are interchangeable, so trying more is redundant
+                break
         return False
-    else:
-        usage = {i:0 for i in range(len(nums))}
-        for g in groups:
-            for i in g:
-                usage[i] += 1
-        for index in usage:
-            if usage[index] == 0 or usage[index] + 3 > len(groups):
-                return False
-    return True
+
+    return backtrack(0)
 ```
 
 ```java
@@ -170,5 +166,5 @@ public class Solution {
 
 Let N be the length of the matchsticks array.
 
-* **Time Complexity**: O(2^N) where N is the length of the matchsticks array, for the attempted combinations of elements
+* **Time Complexity**: O(4^N) where N is the length of the matchsticks array — each matchstick can be tried in each of the four sides (in Java, `isSubsetSum` makes four recursive calls per element), though pruning cuts this down substantially in practice
 * **Space Complexity**: O(N) for the recursion stack

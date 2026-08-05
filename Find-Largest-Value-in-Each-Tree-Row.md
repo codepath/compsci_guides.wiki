@@ -101,27 +101,24 @@ class Solution {
         if (root == null) {
             return result;
         }
-        search(root, 0, result);
-        return result;
-    }
-
-    public static void search(TreeNode root, int depth, List<Integer> result) {
-        if (root == null) {
-            return;
-        }
-        if (depth >= result.size()) { // if this row of the tree has not been visited yet
-            result.add(root.val); // add the value
-        } else { // if this row has been visited already
-            int cur = result.get(depth); // get the previous max value of the row
-            int big = Math.max(cur, root.val); // compare
-            if (cur != big) { // if the node we are visiting now has the max value
-                result.remove(depth); // remove the previous
-                result.add(depth, big); // add the max
+        Queue<TreeNode> queue = new LinkedList<>();
+        queue.offer(root);
+        while (!queue.isEmpty()) {
+            int size = queue.size(); // fixed size iteration for this row
+            int curMax = Integer.MIN_VALUE; // running max value for this row
+            for (int i = 0; i < size; i++) {
+                TreeNode node = queue.poll();
+                curMax = Math.max(curMax, node.val);
+                if (node.left != null) {
+                    queue.offer(node.left);
+                }
+                if (node.right != null) {
+                    queue.offer(node.right);
+                }
             }
-            
+            result.add(curMax); // append this row's max to the output
         }
-        search(root.left, depth+1, result); // search left and right (the order does not matter)
-        search(root.right, depth+1, result);
+        return result;
     }
 }
 ```
