@@ -98,7 +98,7 @@ class Solution:
 
         ls = []
         for ele in heap:
-            ls.append(ele[1])
+            ls.append(list(ele[1]))
 
         return ls
 ```
