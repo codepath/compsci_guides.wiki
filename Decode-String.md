@@ -65,7 +65,9 @@ If you have solved similar problem such as [Evaluate Polish Notation](https://le
 
 ⚠️ **Common Mistakes**
 
-* Firstly, to avoid errors, we return nothing if s is empty. Otherwise, we first figure out how many characters in the beginning of the string are letters and store it in start. If we hit the end of the string, then we just return start since it's all letters.
+* Treating `k` as a single digit. `k` can have multiple digits (e.g. `10[a]`), so the count must be accumulated as `num = num * 10 + int(char)` while consecutive digits are read.
+* Forgetting to reset the accumulated number and the current string buffer after pushing them onto the stack at an opening bracket `[`, which corrupts the state of the enclosing level.
+* Combining the popped state in the wrong order at a closing bracket `]`: the previously saved string comes first, followed by `k` copies of the just-decoded segment (`previous + k * current`).
 
 
 ## 4: I-mplement
