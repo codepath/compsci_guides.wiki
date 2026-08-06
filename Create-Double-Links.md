@@ -91,9 +91,10 @@ Example:
 ```python
 print(head.value, "<->", head.next.value)
 print(tail.prev.value, "<->", tail.value)
-
+```
 
 Expected Output:
+```
 Isabelle <-> K.K. Slider
 Isabelle <-> K.K. Slider
 ```

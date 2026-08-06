@@ -150,4 +150,4 @@ Assume `V` represents the number of vertices.
 Assume `E` represents the number of edges
 
 * **Time Complexity**: O(E + V^2) The worst case runtime is O(V^2). This will happen when all nodes have the same amount of edges.
-* **Space Complexity**: O(E) accounting for the use of a hash table to store the neighbors of each city
+* **Space Complexity**: O(V + E) accounting for the use of a hash table with one neighbor set per city (V sets), holding two entries per edge overall

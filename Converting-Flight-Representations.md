@@ -28,7 +28,7 @@ Output: {
             'Cape Town': ['Addis Ababa', 'Cairo'],
             'Addis Ababa': ['Cape Town', 'Lagos'],
             'Lagos': ['Cairo', 'Addis Ababa'],
-            'Cairo': ['Cape Town', 'Nairobi'],
+            'Cairo': ['Lagos', 'Nairobi', 'Cape Town'],
             'Nairobi': ['Cairo']
         }
 Explanation: The list of flights is converted into an adjacency dictionary, representing the bidirectional connections.
@@ -100,7 +100,7 @@ def get_adj_dict(flights):
       'Cape Town': ['Addis Ababa', 'Cairo'],
       'Addis Ababa': ['Cape Town', 'Lagos'],
       'Lagos': ['Cairo', 'Addis Ababa'],
-      'Cairo': ['Cape Town', 'Nairobi'],
+      'Cairo': ['Lagos', 'Nairobi', 'Cape Town'],
       'Nairobi': ['Cairo']
   }
   ```

@@ -26,7 +26,7 @@
 - Will the kth item be within the bounds of n nodes?
     - Yes, kth item is always inbound.
 - What is the time and space constraints for this problem?
-    - `O(k)` time and `O(1)` space complexity without the recursive stack.
+    - `O(H + k)` time, where `H` is the height of the tree, and `O(1)` space complexity without the recursive stack.
 
 ```markdown
 HAPPY CASE
@@ -179,9 +179,9 @@ class Solution {
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-Assume `N` represents the number of nodes in binary search tree and `K` represents the kth node we want to find.
+Assume `N` represents the number of nodes in binary search tree, `H` represents its height, and `K` represents the kth node we want to find.
     
-* **Time Complexity**: O(K)
-    *  We only need visit each node along the path of the binary search tree until we reach the kth node. 
+* **Time Complexity**: O(H + K)
+    *  Before the first (smallest) node can be processed, the traversal must first descend to the leftmost node, which costs O(H) — up to O(N) in a skewed tree. After that, we visit nodes in sorted order until we reach the kth node.
 * **Space Complexity**: O(1) 
     * O(1) when we do not account for recursive stack, but O(N) for space if we account for a recursion stack on a tree with a linked list type structure.

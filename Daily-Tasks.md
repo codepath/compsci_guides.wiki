@@ -94,9 +94,9 @@ task_2.next = task_3
 
 # Linked List: shake tree -> dig fossils -> catch bugs
 print_linked_list(add_task(task_1, "check turnip prices"))
-
-Expected Output: check turnip prices -> shake tree -> dig fossils -> catch bugs
 ```
+
+Expected Output: `check turnip prices -> shake tree -> dig fossils -> catch bugs`
 
 ## 6: E-valuate
 
