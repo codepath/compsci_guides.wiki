@@ -124,30 +124,30 @@ All lowercase alphabet letters.
 ```
     
 ```python
-    LETTERS = set('abcdefghijklmnopqrstuvwxyz')
+LETTERS = set('abcdefghijklmnopqrstuvwxyz')
    
-    def word_ladder(start, end, words):
-        # create a set of all words in wordList
-        words = set(words)
-       
-        # create a set of visited nodes
-        visited = set()
-        queue = [(start, 1)] # queue for BFS, which stores the word and distance
+def word_ladder(start, end, words):
+    # create a set of all words in wordList
+    words = set(words)
+   
+    # create a set of visited nodes
+    visited = set()
+    queue = [(start, 1)] # queue for BFS, which stores the word and distance
+
+    while len(queue) > 0:
+        word, length = queue.pop(0)
+        if word == end:
+            return length
+        for i, char in enumerate(word):
+            for letter in LETTERS:
+                if char != letter:
+                    candidate = word[:i] + letter + word[i + 1:]
+                    if candidate in words and candidate not in visited:
+                        queue.append([candidate, length + 1])
+                        visited.add(candidate)
     
-        while len(queue) > 0:
-            word, length = queue.pop(0)
-            if word == end:
-                return length
-            for i, char in enumerate(word):
-                for letter in LETTERS:
-                    if char != letter:
-                        candidate = word[:i] + letter + word[i + 1:]
-                        if candidate in words and candidate not in visited:
-                            queue.append([candidate, length + 1])
-                            visited.add(candidate)
-        
-        # if endWord was not found, return 0
-        return 0
+    # if endWord was not found, return 0
+    return 0
 ```
     
 ## 5: R-eview
@@ -164,4 +164,4 @@ All lowercase alphabet letters.
 
 Time Complexity: O(M^2 * N), where M is the length of words and N is the total number of words in the input word list
 <br>
-Space Complexity: O(M^2 * N) to store all MM transformations for each of the NN words in the set or dictionary
+Space Complexity: O(M^2 * N) to store all M transformations (each of length M) for each of the N words in the set or dictionary

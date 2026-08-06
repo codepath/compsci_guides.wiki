@@ -65,7 +65,7 @@ This is a problem involving arithmetic operations directly on linked lists, typi
 ```python
 def add_two_numbers(head_a, head_b):
     # Temp head to simplify handling the result list
-    temp_head = Node()
+    temp_head = Node(0)
     current = temp_head
     carry = 0
     

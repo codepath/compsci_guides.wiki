@@ -144,5 +144,5 @@ print(find_path(venue_map, 2))  # Expected output: [0, 2]
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(V + E)`, where `V` is the number of rooms (vertices) and `E` is the number of connections (edges). Each room and its connections are explored once.
+* **Time Complexity**: Exponential in the worst case. Because a room is removed from `path` when we backtrack, the same room can be re-explored along many different partial paths (and each `neighbor not in path` check itself costs `O(V)`), so on dense graphs this simple-path search can visit an enormous number of path combinations. If we only need *some* path (as here), keeping a separate `visited` set that is never un-marked reduces the traversal to `O(V + E)`.
 * **Space Complexity**: `O(V)` for storing the current path and recursion stack.

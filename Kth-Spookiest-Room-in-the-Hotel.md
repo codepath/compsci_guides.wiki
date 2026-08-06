@@ -25,14 +25,14 @@
 ```markdown
 HAPPY CASE
 Input: 
-hotel1 = build_tree([(3, "Lobby"), (1, 101), (4, 102), None, (2, 201)])
+hotel1 = build_tree([(3, "Lobby"), (1, 101), (4, 102), None, (2, 201)]), k = 1
 Output: 101
 Explanation: The room with key 1 (spookiest) is room 101.
 
 Input: 
-hotel2 = build_tree([(5, 'Lobby'), (3, 101), (6, 102), (2, 201), (4, 202), None, None, (1, 301)])
+hotel2 = build_tree([(5, 'Lobby'), (3, 101), (6, 102), (2, 201), (4, 202), None, None, (1, 301)]), k = 3
 Output: 101
-Explanation: The room with key 3 is room 101.
+Explanation: The room with key 3 (third spookiest) is room 101.
 
 EDGE CASE
 Input: root = None, k = 1

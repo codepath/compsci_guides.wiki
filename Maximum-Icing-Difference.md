@@ -33,19 +33,19 @@ root = TreeNode(8,
                          TreeNode(14, TreeNode(13), None)))
 
 Output: 
-91
+7
 Explanation: 
 * The maximum icing difference is between the root cupcake (8) and a descendant with
-  sweetness level 1, yielding a difference of |8 * 1| = 7.
+  sweetness level 1, yielding a difference of |8 - 1| = 7.
 
 Input: 
 root = TreeNode(5, TreeNode(3), TreeNode(7))
 
 Output: 
-35
+2
 Explanation: 
 * The maximum icing difference is between nodes 7 and 5 or between 5 and 3. 
-  |7 * 5| = 35 and |5 * 3| = 15, so 35 is the largest.
+  |7 - 5| = 2 and |5 - 3| = 2, so 2 is the largest.
 
 EDGE CASE
 Input: root = None
@@ -96,7 +96,7 @@ For problems involving finding the maximum difference in a binary tree, we can c
 1) If `root` is `None`, return 0.
 
 2) Define a recursive function `helper(node, min_val, max_val)`:
-    a) If `node` is `None`, return `max_val * min_val`.
+    a) If `node` is `None`, return `max_val - min_val`.
     b) Update `min_val` and `max_val` with `node.val`.
     c) Recur for the left and right subtrees and collect the maximum difference.
     d) Return the maximum difference found between the left and right subtrees.
@@ -120,7 +120,7 @@ class TreeNode:
 def max_icing_difference(root):
     def helper(node, min_val, max_val):
         if not node:
-            return max_val * min_val
+            return max_val - min_val
         
         # Update the min and max along the current path
         min_val = min(min_val, node.val)
@@ -145,7 +145,7 @@ def max_icing_difference(root):
 
 * Trace through your code with the input `root = TreeNode(8, TreeNode(3, TreeNode(1), TreeNode(6, TreeNode(4), TreeNode(7))), TreeNode(10, None, TreeNode(14, TreeNode(13), None)))`:
   * The DFS should correctly update `min_val` and `max_val` along each path.
-  * The final maximum icing difference should be calculated and returned as 13.
+  * The final maximum icing difference should be calculated and returned as 7.
 
 ## 6: E-valuate
 

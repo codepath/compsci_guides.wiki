@@ -35,7 +35,7 @@ def keys_v_values(dictionary):
       key_sum += key
     
     # Calculate the sum of all values
-    for val in dictionary.values()
+    for val in dictionary.values():
       value_sum += val
     
     # Determine which sum is greater or if they are equal

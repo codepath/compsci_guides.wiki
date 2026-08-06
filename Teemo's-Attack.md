@@ -4,8 +4,8 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
-- If Teemo attack while Ashe is still poisoned, does the attack second towards the duration?
-  - No.  Only count seconds when Ashe is in poison state and not being attacked.
+- If Teemo attacks while Ashe is still poisoned, does the poison stack?
+  - No.  A new attack resets the poison timer, so each second Ashe spends poisoned is only counted once.
 
 ## P-lan
 
@@ -36,7 +36,7 @@ def find_poisoned_duration(time_series, duration):
     total_duration = 0
     for i in range(len(time_series)-1):
         # Calculate the actual poisoning time between two attacks
-        actual_duration = min(time_series[i+1] - time_series[i] - 1, duration)
+        actual_duration = min(time_series[i+1] - time_series[i], duration)
 
         total_duration += actual_duration
     # Add the duration of the last attack

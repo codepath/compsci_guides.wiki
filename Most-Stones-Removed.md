@@ -50,18 +50,19 @@
     
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** We can first create an empty disjoint set, add each stone in a loop, and at each iteration compute the number of sets. At the end, # of stones - # of sets.
+**General Idea:** Treat stones as nodes of a graph, with an edge between two stones that share a row or a column. Within a connected component we can always remove stones one at a time until a single stone remains, so each component of size `k` contributes `k - 1` removals. Count the connected components with DFS and return # of stones - # of components.
     
-1) Create a disjoint set. 
-2) For each stone
-      a) Add the coordinate x, ~y (i.e. -(y+1)) to the set
-      b) Update number of sets
-3) Return number of stones - number of sets
+1) Build the graph: connect stones that share a row or a column (the Python version keys a map by row/column value; the Java version compares each pair of stones)
+2) For each stone not yet visited
+      a) Run DFS from it, marking every reachable stone as visited
+      b) Increment the component count
+3) Return number of stones - number of components
    
     
 ⚠️ **Common Mistakes**
     
-* Some people may want to sort the array first, but there are faster solutions if we avoid sorting. We can reduce runtime complexity from O(N*log(N)) to O(N+M) if we avoid sorting either of the arrays. Though, we can sort for O(1) space complexity.
+* Trying to simulate the removals directly (searching for the best stone to remove at each step) is far more complicated than recognizing that every connected component of size `k` always allows exactly `k - 1` removals.
+* Building the graph by comparing every pair of stones is O(N^2); grouping stones by row and column value in a hash map avoids the pairwise comparison.
 
 
 ## 4: I-mplement
@@ -69,6 +70,8 @@
 > **Implement** the code to solve the algorithm.
     
 ```python
+import collections
+
 class Solution(object):
     def removeStones(self, stones):
         stones = list(map(tuple, stones))

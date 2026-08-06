@@ -3,7 +3,7 @@
 * 🔗 **Leetcode Link:** [https://leetcode.com/problems/integer-replacement/](https://leetcode.com/problems/integer-replacement/)
 * 💡 **Difficulty:** Medium
 * ⏰ **Time to complete**: __ mins
-* 🛠️ **Topics**: Recursion, Memoization
+* 🛠️ **Topics**: Greedy, Bit Manipulation
 * 🗒️ **Similar Questions**: TBD
     
 ## 1: U-nderstand
@@ -50,11 +50,13 @@ Output: 2
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
 
 
-The strategy is to avoid repeatedly solving sub-problems. That is a clue to use memoization. Memoization is a way to potentially make functions that use recursion run faster. A recursive function might end up performing the same calculation with the same input multiple times. Memoizing allows us to store input alongside the result of the calculation. Therefore, rather than having to do the same work again using the same input, it can simply return the value stored in the cache.
+At each step there is at most one real choice to make: an even number must be halved, and an odd number can only become `n - 1` or `n + 1`. That is a clue to use a greedy strategy — if we can prove which of the two options is always at least as good, we never need to explore both branches. The insight from the U-nderstand section gives us that proof: for an odd `n`, exactly one of `(n - 1) / 2` and `(n + 1) / 2` is even, and steering toward the even result lets us divide by 2 again immediately. The one exception is `n = 3`, where subtracting reaches 1 in two steps while adding would take three. Checking whether a number is even and picking the right neighbor are both cheap bit operations (`n & 1`, or `(n + 1) % 4 == 0` in the Java version), so the whole solution is a simple greedy loop with bit manipulation — no recursion or memoization table is needed.
 
 **⚠️ Common Mistakes**
 
-* Without memoization, we cannot create a cache where we store inputs with their calculated results. Whenever we have an input that we’ve already seen, we can simply retrieve the result rather than redoing any of our work. By creating a cache, we’re using additional space, so you have to decide whether that’s worth the improved speed. If you have a very large range of inputs where it’s fairly unlikely that you’ll need to repeat the same calculations, memoization may not be an efficient solution.
+* Trying both `n - 1` and `n + 1` on every odd number with plain recursion re-solves the same subproblems exponentially many times; if you do take the brute-force recursive route, it needs memoization to stay fast. The greedy rule above avoids the branching entirely.
+* Forgetting the `n = 3` exception: `(3 + 1) / 2 = 2` is even, so the "steer toward even" rule alone would choose `n + 1` and take 3 steps, but `3 -> 2 -> 1` only takes 2.
+* In languages with fixed-width integers, `n + 1` overflows when `n` is the maximum 32-bit integer (the Java solution special-cases `Integer.MAX_VALUE` for exactly this reason).
 
 
 ## 3: P-lan

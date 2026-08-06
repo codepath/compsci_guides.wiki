@@ -78,6 +78,8 @@ For Array problems, we want to consider the following approaches:
 > **Implement** the code to solve the algorithm.
 
 ```python
+from math import ceil
+
 class Solution:
     def minEatingSpeed(self, piles: List[int], h: int) -> int:
         # Get the minimum number of bananas needed per hour / lower bound of binary search
