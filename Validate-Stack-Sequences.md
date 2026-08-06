@@ -98,7 +98,7 @@ class Solution(object):
 public boolean validateStackSequences(int[] pushed, int[] popped) {
         int n = pushed.length;
         int i = 0;
-        Stack myStack = new Stack<>();
+        Stack<Integer> myStack = new Stack<>();
 
         // push each int num in pushed arr
         for (int x : pushed) {

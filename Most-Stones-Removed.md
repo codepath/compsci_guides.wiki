@@ -54,7 +54,7 @@
     
 1) Create a disjoint set. 
 2) For each stone
-      a) Add the coordinate x, ~y (i.e. -(y-1)) to the set
+      a) Add the coordinate x, ~y (i.e. -(y+1)) to the set
       b) Update number of sets
 3) Return number of stones - number of sets
    

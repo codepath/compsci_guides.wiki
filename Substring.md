@@ -23,8 +23,8 @@ Write a function that takes in two strings and returns true if the second string
   - Can elements of the string be both characters and numbers?
 - Can the second string be larger than the first?
 - What are the Time & Space considerations?
-  - Best Case Time Complexity: O(n * m)
-  - Best Case Space Complexity: O(1)
+  - Worst Case Time Complexity: O(n * m)
+  - Space Complexity: O(1)
 
 
 Run through a set of example cases:
@@ -38,7 +38,7 @@ Input: cat, meow
 Output: false
 
 EDGE CASE
-Input: "CATDOG", "
+Input: "CATDOG", ""
 Output: True
 ```   
     
@@ -85,8 +85,12 @@ For Strings, common solution patterns include:
 def substring(large_str, potential_substr):
     substr_len = len(potential_substr)
 
-    # iterate through larger str for its length minus substr length
-    for i in range(len(large_str) - substr_len):
+    # edge check: the empty string is a substring of every string
+    if substr_len == 0:
+        return True
+
+    # iterate through every start index where the substring could still fit
+    for i in range(len(large_str) - substr_len + 1):
         # iterate through potential substr  
         for j in range(substr_len):
             # if chars match in both string

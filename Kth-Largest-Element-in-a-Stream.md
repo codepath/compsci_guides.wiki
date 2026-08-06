@@ -47,15 +47,17 @@ Explanation
 KthLargest kthLargest = new KthLargest(3, [4, 5, 8, 2]);
 kthLargest.add(10);   // return 5
 kthLargest.add(15);   // return 8
-kthLargest.add(10);  // return 10
 kthLargest.add(10);   // return 10
-kthLargest.add(10);   // return 10
+kthLargest.add(30);   // return 10
+kthLargest.add(4);    // return 10
 
-EDGE CASE (Multiple Spaces)
+EDGE CASE (k = 1)
 Input
 KthLargest kthLargest = new KthLargest(1, [4, 5, 8, 2]);
 Output
 [null,10,15,15,15,15]
+
+Explanation
 kthLargest.add(10);   // return 10
 kthLargest.add(15);   // return 15
 kthLargest.add(10);  // return 15
@@ -108,6 +110,7 @@ class KthLargest:
 
     def __init__(self, k: int, nums: List[int]):
         # Create heap
+        self.k = k
         self.heap = nums
         heapq.heapify(self.heap)
 
@@ -120,7 +123,8 @@ class KthLargest:
         heapq.heappush(self.heap, val)
 
         # Remove k + 1 largest val from heap
-        heapq.heappop(self.heap)
+        if len(self.heap) > self.k:
+            heapq.heappop(self.heap)
 
         # Return kth largest val in heap
         return self.heap[0]
@@ -180,6 +184,6 @@ Assume `N` represents the number of items in array and `K` represents the number
 * **Time Complexity**: O(logK), each time we add an item to the heap, it may take O(logK) time. 
     *  Side note the init function take O(NlogN).
         *  O(N) to create the heap 
-        *  O(N-K*logN-K) to remove N-K items from the heap. 
+        *  O((N-K) * logN) to remove N-K items from the heap. 
         *  If N and K are equal, then the init function take O(N) time. However, if K is 1, then the init function takes O(NlogN).  
 * **Space Complexity**: O(K), we need to store `K` items in the heap

@@ -22,7 +22,7 @@
   - Intuitively, to uniquely determine the result of any state, we need to know: the unchosen numbers and the remaining desiredTotal to reach. Both are related as we can always get the remaining desiredTotal by deducting the sum of chosen numbers from original desiredTotal. 
 
 - How many allowed values sets are possible? 
-  - The length of the allowed value set can range 1 to maxChoosableInteger(N). So the answer is (N,1) + (N,2) + ..(N,N) where (N,K) means choose K from N. This is equal to 2^N.
+  - The length of the allowed value set can range 1 to maxChoosableInteger(N). So the answer is (N,1) + (N,2) + ..(N,N) where (N,K) means choose K from N. This is equal to 2^N - 1.
 
 
 ```markdown
@@ -79,9 +79,8 @@ Else, you loop through the usable numbers, each time pick one number, and see wh
 ```python
 class Solution(object):
     def canIWin(self, maxChoosableInteger, desiredTotal):
-        from math import *
         usable = [x for x in range(1,maxChoosableInteger +1)]
-        if (1+ maxChoosableInteger) * maxChoosableInteger <= desiredTotal:
+        if (1 + maxChoosableInteger) * maxChoosableInteger // 2 < desiredTotal:
             return False
         else:
             return self.hint(maxChoosableInteger,desiredTotal,usable,{},0)
@@ -97,8 +96,6 @@ class Solution(object):
                 cache[state] = False
                 if max(usable) + already >= desiredTotal:
                     cache[state] = True
-                elif len(usable) >1 and max(usable) + already >= desiredTotal:
-                    cache[state] = False
                 else:
                     for x in usable:
                         newstate = [y for y in usable if y!= x]
@@ -122,6 +119,6 @@ class Solution(object):
 
 Given n is maxChoosableInteger,
 
-* **Time Complexity**: O(2^n), for any given state of choices, the remainder must be the same since there is a relationship between the two variable of `remainder = summed_choices - sum(choices)`, all of which are constant.
+* **Time Complexity**: O(n^2 * 2^n) — there are at most 2^n distinct usable-number states to memoize (for any given set of usable numbers, the remaining total is fixed, since `remainder = desiredTotal - sum(chosen numbers)`, so the usable set alone determines the state). Each state loops over up to n usable numbers, and each iteration copies an O(n) list.
 
-* **Space Complexity**: O(n)
+* **Space Complexity**: O(n * 2^n) for the memoization cache — up to 2^n keys, each a tuple of up to n numbers — plus O(n) recursion depth.
