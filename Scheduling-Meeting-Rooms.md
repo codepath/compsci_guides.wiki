@@ -61,18 +61,21 @@ Pseudocode:
 ```
 int numberOfMeetingRoomsNeeded(List listOfIntervals)
     listOfIntervals.sortByStartTime()
-    foreach (interval : listOfIntervals)
-        if interval.startTime < meetingWithEarliestEndTime
-            numberOfMeetingRoomsUsed++
+    numberOfMeetingRoomsUsed = 1
+    record the first interval's endTime as an ongoing meeting
+    foreach (interval : rest of listOfIntervals)
+        if interval.startTime < earliest endTime among ongoing meetings
+            numberOfMeetingRoomsUsed++            // no room is free yet, open a new one
         else
-            update meetingWithEarliestEndTime
+            remove the earliest-ending meeting    // that meeting is over, reuse its room
+        record interval.endTime as an ongoing meeting
     return numberOfMeetingRoomsUsed
 ```
 
 Now that we have the pseudocode, there are a couple of things to think about as we translate it to actual code.
 1. How should we implement `sortByStartTime()` ? One way is we can create a new function that takes in a list of intervals and returns a new list of the same intervals sorted. This would take up extra space creating the new list, so it would be preferable to sort the list in place. A common way in Java to sort objects in place is by implementing your own Comparator function.
 
-2. How do we execute 'update meeting with earliest end time' ? One way to do this could be to keep an array of all the end times of ongoing meetings. This could get complicated to manage and keep sorted. But since the two factors we care about are (1) being able to get the earliest end time and (2) be able to insert a new end time and ensure that we can still always be able to do (1)  , it sounds like this is the perfect use case for using a MinHeap.
+2. How do we track the ongoing meetings and always find the 'earliest endTime among ongoing meetings' ? One way to do this could be to keep an array of all the end times of ongoing meetings. This could get complicated to manage and keep sorted. But since the two factors we care about are (1) being able to get the earliest end time and (2) be able to insert a new end time and ensure that we can still always be able to do (1)  , it sounds like this is the perfect use case for using a MinHeap.
 
 ```
 public int minMeetingRooms(Interval[] intervals) {

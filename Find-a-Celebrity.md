@@ -54,16 +54,11 @@ Output: -1
 
 ```markdown
 1) Create a stack and push elements 0 --> N-1 onto the stack
-2) Create two variables left and right
-3) Pop the first two elements into left and right respectively
-4) While the stack has individuals on it:
-    a) If left knows right, left cannot be a celebrity
-        i) Pop the next element into left
-        ii) Refer to right as a potential celebrity
-    b) If left does not know right, right cannot be a celebrity
-        i) Pop the next element into right
-        ii) Refer to left as a potential celebrity
-5) The potential celebrity reference is the most valid individual
+2) While the stack has more than one individual on it:
+    a) Pop two individuals, a and b
+    b) If a knows b, a cannot be a celebrity: push b back onto the stack
+    c) If a does not know b, b cannot be a celebrity: push a back onto the stack
+3) The last individual on the stack is the only potential celebrity
 4) Loop through all individuals and verify:
     a) Potential celebrity does not know anyone
     b) Everyone except the potential celebrity knows the potential celebrity
@@ -81,28 +76,33 @@ Output: -1
 
 ```python
 def findCelebrity(n: int) -> int:
-        # base case
-	if n < 2:
-		return -1
-	stack = []
-        # put all people to the stack
-	for i in range(n):
-		stack.append(i)
-	left = stack.pop()
-	right = stack.pop()
-	potential_celebrity = left if not knows(left, right) else right
-	while len(stack) > 0:
-		if knows(left, right):
-			potential_celebrity = right
-			left = stack.pop()
-		else:
-			potential_celebrity = left
-			right = stack.pop()
-        # double check the potential celebrity
-	for i in range(n):
-		if i != potential_celebrity and (not knows(i, potential_celebrity) or knows(potential_celebrity, i)):
-			return -1
-	return potential_celebrity
+    # base case
+    if n <= 0:
+        return -1
+
+    # put all people to the stack
+    stack = []
+    for i in range(n):
+        stack.append(i)
+
+    # eliminate down to a single potential celebrity
+    while len(stack) > 1:
+        a = stack.pop()
+        b = stack.pop()
+        if knows(a, b):
+            # a knows b, so a is not the celebrity, but b may be
+            stack.append(b)
+        else:
+            # a doesn't know b, so b is not the celebrity, but a may be
+            stack.append(a)
+
+    potential_celebrity = stack.pop()
+
+    # double check the potential celebrity
+    for i in range(n):
+        if i != potential_celebrity and (not knows(i, potential_celebrity) or knows(potential_celebrity, i)):
+            return -1
+    return potential_celebrity
 ```
 ```java
 public class Solution extends Relation {
@@ -153,6 +153,6 @@ public class Solution extends Relation {
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
     
-* **Time Complexity**: O(n), where n is the number of API calls. For each of the n people, we need to check whether or not they are a celebrity. Checking whether or not somebody is a celebrity requires making 2 API calls for each of the n - 1 other people.
+* **Time Complexity**: O(n), where n is the number of people at the party. The elimination phase makes one knows(a, b) call per comparison, or n - 1 calls total, and verifying the one remaining candidate makes at most 2 more calls for each of the n - 1 other people — still O(n) API calls overall.
 
 * **Space Complexity**: O(n), for the stack used. 

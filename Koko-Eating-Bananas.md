@@ -61,17 +61,17 @@ For Array problems, we want to consider the following approaches:
 ```markdown
 1. Get the minimum number of bananas needed per hour / lower bound of binary search
 2. Get the maximum number of bananas needed per hour / higher bound of binary search
-3. While left pointer is less than or equal to right pointer we have not exhausted the possible numbers
+3. While left pointer is strictly less than the right pointer we have not exhausted the possible numbers
     a. Get the mid point of the two pointers and test if this number of bananas per hour will finish all piles within time limit
     b. Check if the number of banana is enough to eat per hour and finish all the piles of banana.
-        i. If we can finish the piles of banana, then lets try to reduce the number of banana per hour, move right pointer to mid point. The answer must be midpoint and above.
-        ii. If we cannot finish the piles of banana, then lets try to increase the number of bananas per hour, move left pointer to mid point. The answer cannot be left of midpoint.
+        i. If we can finish the piles of banana, then lets try to reduce the number of banana per hour, move right pointer to mid point. The answer must be the midpoint or below.
+        ii. If we cannot finish the piles of banana, then lets try to increase the number of bananas per hour, move left pointer past the mid point. The answer must be above the midpoint.
 4. Return the minimum number of bananas per hour.
 ```
 
 **⚠️ Common Mistakes**
 
-* We want to ask for space/time complexity. Yes this is an easy problem if we had O(n^2) time. But the interviewer wants to solve this problem in O(n * logn) time.
+* We want to ask for space/time complexity. Yes this is an easy problem if we had O(m * n) time to check every possible speed against every pile. But the interviewer wants to solve this problem in O(m * logn) time.
 
 ## 4: I-mplement
 
@@ -86,7 +86,7 @@ class Solution:
         # Get the maximum number of bananas needed per hour / higher bound of binary search
         right = max(piles) 
 
-        # While left pointer is less than or equal to right pointer we have not exhausted the possible numbers
+        # While left pointer is strictly less than the right pointer we have not exhausted the possible numbers
         while left < right:
             # Get the mid point of the two pointers and test if this number of bananas per hour will finish all piles within time limit
             mid = (left + right) // 2 
@@ -98,10 +98,10 @@ class Solution:
                 if total_time > h:
                     break
 
-            # If we can finish the piles of banana, then lets try to reduce the number of banana per hour, move right pointer to mid point. The answer must be midpoint and above.
+            # If we can finish the piles of banana, then lets try to reduce the number of banana per hour, move right pointer to mid point. The answer must be the midpoint or below.
             if total_time <= h:
                 right = mid 
-            # If we cannot finish the piles of banana, then lets try to increase the number of bananas per hour, move left pointer to mid point. The answer cannot be left of midpoint.
+            # If we cannot finish the piles of banana, then lets try to increase the number of bananas per hour, move left pointer past the mid point. The answer must be above the midpoint.
             else:
                 left = mid + 1
 
@@ -116,17 +116,17 @@ class Solution {
         // Get higher bound of binary search
         int right = 1000000000;
         
-        // While left pointer is less than or equal to right pointer we have not exhausted the possible numbers
+        // While left pointer is strictly less than the right pointer we have not exhausted the possible numbers
         while(left < right){
             // Get the mid point of the two pointers and test if this number of bananas per hour will finish all piles within time limit
             int mid = left + (right - left) / 2;
             
             // Check if the number of banana is enough to eat per hour and finish all the piles of banana.
 
-            // If we can finish the piles of banana, then lets try to reduce the number of banana per hour, move right pointer to mid point. The answer must be midpoint and above.
+            // If we can finish the piles of banana, then lets try to reduce the number of banana per hour, move right pointer to mid point. The answer must be the midpoint or below.
             if(canEatInTime(piles, mid, h)) right = mid;
 
-            // If we cannot finish the piles of banana, then lets try to increase the number of bananas per hour, move left pointer to mid point. The answer cannot be left of midpoint.
+            // If we cannot finish the piles of banana, then lets try to increase the number of bananas per hour, move left pointer past the mid point. The answer must be above the midpoint.
             else left = mid + 1;
         }
 

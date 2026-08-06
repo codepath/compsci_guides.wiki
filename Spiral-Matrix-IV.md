@@ -20,7 +20,7 @@ Be sure that you clarify the input and output parameters of the problem:
 - What does it mean to traverse spirally?
   - You can traverse spirally to get the required matrix: top-left to right, top-right to bottom, bottom-right to left, and bottom-left to top
 - What do we store in the matrix?
-  - We have to store the liked list's element in the matrix. 
+  - We have to store the linked list's elements in the matrix. 
 
 Run through a set of example cases:
 
@@ -34,6 +34,7 @@ Output: [[0,1,2,-1]]
 
 EDGE CASE
 Input: m = 1, n = 1, head = [0]
+Output: [[0]]
 ```   
     
 ## 2: M-atch
@@ -204,5 +205,7 @@ class Solution {
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
     
-* **Time Complexity**: O(n), where n is the length of the linked list
-* **Space Complexity**: O(1)
+Assume `M` and `N` represent the dimensions of the matrix, and `L` represents the length of the linked list (`L <= M * N`).
+
+* **Time Complexity**: O(M * N) — the answer matrix is initialized with -1 in every cell, and the spiral fill then visits each cell at most once.
+* **Space Complexity**: O(M * N) auxiliary for the Python solution (the `visited` set plus one recursion frame per filled cell); the iterative Java solution uses O(1) extra space beyond the output matrix.
