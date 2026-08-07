@@ -18,7 +18,7 @@
 - Can I expect to receive an empty Array as input?
   - No, there may be at least one item in the array
 - What is the time and space constraints for this problem?
-    - `O(nlogn)` time complexity and `O(n)` space complexity
+    - `O(n^2)` worst-case time complexity for this approach (`O(n)` is possible with a hashmap index) and `O(n)` space complexity
    
 ```markdown
 HAPPY CASE
@@ -56,7 +56,7 @@ If you are dealing with Binary Trees some common techniques you can employ to he
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Pre-Order traverse is process-left-right and In-Order traverse is left-process-right representing a binary search tree. Let's progress and build the tree using the pre-order traversal and ensure the location of the node whether left child or right child by splitting the in-order traverse in half at that value.
+**General Idea:** Pre-Order traverse is process-left-right and In-Order traverse is left-process-right. Let's progress and build the tree using the pre-order traversal and ensure the location of the node whether left child or right child by splitting the in-order traverse in half at that value.
 
 ```markdown
 1. Recursively build Node if Node is in this half of the inorder array
@@ -155,5 +155,5 @@ public class Solution {
 
 Assume `N` represents the number of nodes in Tree
     
-* **Time Complexity**: `O(NlogN)` because we need to visit each node in array.  Getting value indexed in inorder would take `O(NlogN)` because we are splitting the inorder array in half with each search, but we still need to make `N` searches. A way to improve this to `O(N)` would be to create a hashmap with the value as key and index as value.  
+* **Time Complexity**: `O(N^2)` in the worst case. We make `N` recursive calls, and each call locates the root value with a linear search of the inorder array (`inorder.index`) and copies subarrays when slicing. For a balanced tree the searches and slices shrink quickly enough that the work is closer to `O(NlogN)`, but a skewed tree degrades to `O(N^2)`. A way to improve this to `O(N)` would be to create a hashmap with the value as key and index as value.  
 * **Space Complexity**: `O(N)` because we need to create a resulting tree with the values from array. 

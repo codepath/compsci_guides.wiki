@@ -64,12 +64,12 @@ For Linked List problems, we want to consider the following approaches:
 3) Return dummy.next
 ```
 
-**General Idea:** Use recursion to point each node at the following node if they are equal to value.
+**General Idea:** Use recursion to clean the rest of the list first, then skip the current node if its value is equal to the target value.
 
 ```markdown
 1) Set basecase where head is None
 2) Set head.next to the recursive function of the next node to ensure the next node does not equal value
-3) Establish logic for each head node, such that if it's value is equal to value, set this head node to be the next node
+3) Establish logic for each head node, such that if its value is equal to value, set this head node to be the next node
 4) Return the head node
 ```
 
@@ -186,4 +186,4 @@ Assume `N` represents the number of nodes in the linked list.
 
 **Recursion**
 * **Time Complexity**: `O(N)` because we need to recursively traverse all nodes in the linked list to reach the basecase None.
-* **Space Complexity**: `O(1)` because we only need a couple pointers for memory, but if we count the recursive stack it will be `O(N)`
+* **Space Complexity**: `O(N)` because the recursive call stack holds one frame per node; beyond the stack, we only need a couple pointers of auxiliary memory.

@@ -60,12 +60,12 @@ def make_same_length(ll1, ll2):
 common = Node('c1')
 short = common.insert('a2').insert('a1')
 long = common.insert('b3').insert('b2').insert('b1')
-make_same_length(short, long)
+print(make_same_length(short, long))
 ```
 
 ### Output:
 ```python
-"(a1 --> a2 --> c1 --> None, b2 --> b3 --> c1 --> None)"
+(a1 --> a2 --> c1 --> None, b2 --> b3 --> c1 --> None)
 ```
 
 ### Aside: Recursion vs. Iteration
@@ -83,7 +83,7 @@ def get_len_iter(ll):
         ll = ll.next
     return l
 
-get_len_recur(long), get_len_iter(long)
+print((get_len_recur(long), get_len_iter(long)))
 ```
 
 #### Output:

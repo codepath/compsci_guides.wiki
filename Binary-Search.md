@@ -24,7 +24,7 @@ There are two canonical ways of implementing binary search: recursive and iterat
 
 ### Recursive Binary Search
 
-The recursive solution utilizes a helper function to keep track of pointers to the section of the list we are currently examining. The search either completes when we find the key, or the two pointers meet.
+The recursive solution utilizes a helper function to keep track of pointers to the section of the list we are currently examining. The search either completes when we find the key, or the two pointers cross.
 
 ```python
 def binary_search(nums, key):
@@ -45,7 +45,7 @@ def binary_search_helper(nums, key, start_idx, end_idx):
 
 ### Iterative Binary Search
 
-The iterative solution manually keeps track of the section of the list we are examining, using the two-pointer technique. The search either completes when we find the key, or the two pointers meet.
+The iterative solution manually keeps track of the section of the list we are examining, using the two-pointer technique. The search either completes when we find the key, or the two pointers cross.
 
 ```python
 def binary_search(nums, key):

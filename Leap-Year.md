@@ -22,11 +22,11 @@ Given the function declaration, it tells us that we need to write a function tha
 - What constitutes a leap year mathematically?
 - Is the example output as expected?
 
-Edge Cases: What happens is the domain of our answer (ie. what about year = 0?)
+Edge Cases: What happens at the edges of the domain of our input (i.e. what about year = 0?)
     
 ## 2: M-atch
 
-**Match** what this problem looks like a function that expects a true or false return or a print statement.
+**Match** what this problem looks like: a function that expects a true or false return or a print statement.
 
 (1) To determine if a year is a leap year, we will use the **modulus operator** to determine if the year is divisible by 4, 100, and 400.
 
@@ -55,7 +55,7 @@ def is_leap_year(year: int):
     else:
       print(f"{year} is not a leap year.")
   else:
-        print(f"{year} is not a leap year.")
+    print(f"{year} is not a leap year.")
 
 ```
 ## 5: R-eview

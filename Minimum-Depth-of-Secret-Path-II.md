@@ -26,7 +26,7 @@
 HAPPY CASE
 Input: 
 hotel = Room("Lobby", 
-            Room(102, Room(201), Room (202)), 
+            Room(102, Room(201), Room(202)), 
             Room(101, Room(203), Room(204)))
 Output: ['Lobby', 101, 102, 201, 202, 203, 204]
 Explanation: The rooms on level 1 are reversed from 102, 101 to 101, 102.
@@ -104,7 +104,7 @@ If you used a DFS approach, check out [[Minimum Depth of Secret Path]].
 ```python
 from collections import deque
 
-class TreeNode:
+class Room:
     def __init__(self, value, left=None, right=None):
         self.val = value
         self.left = left
@@ -147,7 +147,7 @@ def reverse_odd_levels(hotel):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-* Trace through your code with the input `hotel = Room("Lobby", Room(102, Room(201), Room (202)), Room(101, Room(203), Room(204)))`:
+* Trace through your code with the input `hotel = Room("Lobby", Room(102, Room(201), Room(202)), Room(101, Room(203), Room(204)))`:
   * The BFS should correctly reverse the values at level 1, resulting in the updated tree `['Lobby', 101, 102, 201, 202, 203, 204]`.
 
 ## 6: E-valuate
