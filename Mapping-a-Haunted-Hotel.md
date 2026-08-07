@@ -93,7 +93,7 @@ For problems involving traversing a binary tree in level order, we can consider 
 ```python
 from collections import deque
 
-class TreeNode:
+class Room:
     def __init__(self, value, left=None, right=None):
         self.val = value
         self.left = left

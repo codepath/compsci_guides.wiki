@@ -3,7 +3,7 @@
 * 🔗 **Leetcode Link:** [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) 
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 25 mins
-* 🛠️ **Topics**: Binary Trees, Binary Search Tree, 
+* 🛠️ **Topics**: Binary Trees, Binary Search Tree
 * 🗒️ **Similar Questions**: [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/), [Closest Nodes Queries in a Binary Search Tree](https://leetcode.com/problems/closest-nodes-queries-in-a-binary-search-tree/), [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) 
     
 ## 1: U-nderstand
@@ -53,11 +53,11 @@ Output: true
 If you are dealing with Binary Trees some common techniques you can employ to help you solve the problem:
 
 - Think about appropriate Tree Traversal: Pre-Order, In-Order, Post-Order, Level-Order
-    - Since we need to identify a valid binary search tree, sorted order can help. An in-order traversal will help us retrieve the nodes in sorted order and thereby verify that the Binary Search Tree is indeed valid. 
+    - Since we need to identify a valid binary search tree, sorted order can help. An in-order traversal of a valid BST retrieves the nodes in sorted order, so checking that each visited value is greater than the previously visited value is one way to validate the tree. The solution below instead uses a pre-order traversal that passes down the valid minimum/maximum range for each node. 
 - Store nodes within a HashMap to refer to later
     - We don't need to access the nodes or their values after they have been processed, so this technique is not useful for this problem
 - Using Binary Search to find an element
-    - We cannot use binary search for this problem because this does not help us identity the sorted order of the item in question.
+    - We cannot use binary search for this problem because this does not help us identify the sorted order of the item in question.
 - Applying a level-order traversal with a queue
     - A level-order traversal is not helpful here. The level-order traversal does not help us with the sorted order.
 
@@ -65,14 +65,14 @@ If you are dealing with Binary Trees some common techniques you can employ to he
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Recursive pre-order traversal to help valid each node. A valid node is between the maximum value and minimum value determined by parent nodes.
+**General Idea:** Recursive pre-order traversal to help validate each node. A valid node is between the maximum value and minimum value determined by parent nodes.
 
 ```markdown
 1) Create a helper function that processes tree via pre-order traversal while retaining the maximum value and minimum value of node as determined by parent nodes.
     a) Base Case: Check if the root is None. If it is, return true. We made it to the leaf of a tree and every node along the path is valid.
     b) Check if the node is within minimum and maximum range. If it is not, return false. 
-    b) Call helper on left child, when going left, update the maximum value of child node is less than parent node
-    c) Call helper on right child, when going right, update the minimum value of child node is greater than parent node
+    c) Call helper on left child, when going left, update the maximum value of child node is less than parent node
+    d) Call helper on right child, when going right, update the minimum value of child node is greater than parent node
 2) Call helper function on root and set minimum value of node to be negative infinite and maximum value of node to be positive infinite
 ```
 
@@ -81,7 +81,7 @@ If you are dealing with Binary Trees some common techniques you can employ to he
     - Read the problem description carefully and clarify with your interviewer if you see this (or a different tree problem) in an interview
 - Choosing the incorrect traversal type
     - Try to walk through the problem by hand and see the order in which you are processing the nodes. This will clue you into the type of traversal necessary
-    - Suppose you chose to perform in-order traversal left - check - right. You have information about left side but not the right side.
+    - Suppose you chose to perform in-order traversal left - check - right. This only works if you compare each visited node against the previously visited value; comparing a node against its immediate children alone is not enough.
     - Suppose you chose to perform post-order traversal left - right - check. You have no information about left side nor the right side.
 - Not recognizing the need for a helper function
     - To help increase the number of parameters.

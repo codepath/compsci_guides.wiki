@@ -3,7 +3,7 @@
 * 🔗 **Leetcode Link:** [Find Subsequence of Length K With the Largest Sum](https://leetcode.com/problems/find-subsequence-of-length-k-with-the-largest-sum/)
 * 💡 **Difficulty:** Easy
 * ⏰ **Time to complete**: 15 mins
-* 🛠️ **Topics**: Sorted Range, Binary Search 
+* 🛠️ **Topics**: Arrays, Sorting, Heap 
 * 🗒️ **Similar Questions**: [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/), [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/), [Two Sum](https://github.com/codepath/compsci_guides/wiki/Two-Sum), [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/)
     
 ## 1: U-nderstand
@@ -51,9 +51,9 @@ For Array problems, we want to consider the following approaches:
 - Sort. 
     - Sorting will be helpful here. We want to get the largest items and select those index.
 - Two pointer solutions (left and right pointer variables). 
-    - A two pointer will not help here. Considering the number of variations in subsequences O(n^n) runtime.
+    - A two pointer will not help here. There are O(2^n) possible subsequences (each element is either kept or dropped), so enumerating them is infeasible.
 - Storing the elements of the array in a HashMap or a Set. 
-    - A HashMap is necessary for us to select the largest items and select those indexes. 
+    - Keeping value-index pairs (or a set of chosen indices, as in the Java solution below) helps us select the largest items while preserving their original order. 
 - Traversing the array with a sliding window. Similar to the two pointer solution. 
     - A sliding window doesn't really help us here.
 

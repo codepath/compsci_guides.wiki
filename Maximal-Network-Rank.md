@@ -4,8 +4,7 @@
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 30 mins
 * 🛠️ **Topics**: Graph, Adjacency List
-* 🗒️ **Similar Questions**: [Cheapest Flights Within K Stops
-](https://leetcode.com/problems/cheapest-flights-within-k-stops/)
+* 🗒️ **Similar Questions**: [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/)
 
     
 ## 1: U-nderstand
@@ -45,8 +44,7 @@ Output: 0
 For Graph Problems, common solution patterns include:
 
 - Adjacency List: An adjacency list is efficient in terms of storage because we only need to store the values for the edges. For a sparse graph with millions of vertices and edges, this can mean a lot of saved space. It also helps to find all the vertices adjacent to a vertex easily. We can apply an adjacency list to count the number of edges for a pair of nodes and return the maximum of the counts.
-- BFS/DFS: Not necessary. DFS is not a complete algorithm for infinitely deep graphs (it does not guarantee to reach the goal if there is any). Even if your graph is very deep but you have the prior knowledge that your goal is a shallow one, using DFS is not a very good idea.
-BFS needs to keep all the current nodes in the memory.
+- BFS/DFS: Not necessary. The network rank of a pair of cities is computed from the two cities' direct connection counts (minus one when the pair is directly connected), so we never need to explore paths through the graph — no traversal is required.
 - Union Find: Are there find and union operations here? Can you perform a find operation where you can determine which subset a particular element is in? This can be used for determining if two elements are in the same subset. Can you perform a union operation where you join two subsets into a single subset? Can you check if the two subsets belong to same set? If no, then we cannot perform union. 
 - Adjacency Matrix: We can use an adjacency matrix to store the graph, but a sparse graph will cause an unneeded worst-case runtime.
 - Topological Sort: We can use topological sort when a directed graph is used and returns an array of the nodes where each node appears before all the nodes it points to. In order to have a topological sorting, the graph must not contain any cycles.
@@ -62,7 +60,7 @@ BFS needs to keep all the current nodes in the memory.
 1. Use a hashtable of size n which stores sets for each city. Members of the sets are cities which are directly connected to the city the set corresponds to.
 2. Then, examine all unique pairs (city_1, city_2)
 3. Sum up the edges of both cities.
-4. If there is an edge between both cities, the sum needs to be reduces by 1 since the edge is counted 2x.
+4. If there is an edge between both cities, the sum needs to be reduced by 1 since the edge is counted 2x.
 5. Then, store the highest sum of edges and return it.
 ```
 

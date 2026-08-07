@@ -42,13 +42,13 @@ Output: []
 If you are dealing with Binary Trees some common techniques you can employ to help you solve the problem:
 
 - Think about appropriate Tree Traversal: Pre-Order, In-Order, Post-Order, Level-Order
-    - Since are traversing a binary tree. We should think about the order, and the order given is Pre-Order.
+    - Since we are traversing a binary tree. We should think about the order, and the order given is Pre-Order.
 - Store nodes within a HashMap to refer to later
     - We don't need to access the nodes or their values after they have been processed, so this technique is not useful for this problem
 - Using Binary Search to find an element
     - We are not looking to find an element in this problem so this technique is not useful for this problem
 - Applying a level-order traversal with a queue
-    - Since are traversing tree with the idea of returning Pre-Order values. Level Order Tree Traversal does not apply very well here.
+    - Since we are traversing tree with the idea of returning Pre-Order values. Level Order Tree Traversal does not apply very well here.
 
 ## 3: P-lan
 

@@ -18,7 +18,7 @@
 Be sure that you clarify the input and output parameters of the problem:
 
 - How do we verify if string is a palindrome of another string?
-    - We compare str[i] and str[j], and iterate i++, j- -, we can verify it is palindrome because could not find str[i] != str[j].
+    - We compare str[i] and str[j] while iterating i++ and j--; the string is a palindrome if we never find str[i] != str[j].
 - Can a string become a palindrome?
     - If str is not a palindrome, but if delete a character in string, it can become palindrome.
 
@@ -30,7 +30,7 @@ Input: "aba"
 Output: True
 
 Input: s = "abc"
-Output: false
+Output: False
 
 EDGE CASE 
 Input: "abca"
@@ -54,14 +54,14 @@ Explanation: You could delete the character 'c'.
 **General Idea:**  We try to check the comparison of head & tail elements of the string, if they are identical characters, check the next pair, otherwise we recursively try the next two possibilities, skip one character from the left or skip one character from the right
 
 ```markdown
-1. Write a recursive function to handle two pointer solution while maintaining the count
-2. Set the basecase if the number of available skips is below 1, return false
-3. Now move the start pointer to right so it points to a alphanumeric character. Similarly move end pointer to left so it also points to a alphanumeric character.
-4. Now check if both the characters are same or not (ignoring cases):
-- If it is not equal then we know string is not a valid palindrome, hence return two possibilities skip one character on the left or skip one or skip one character on the right. (be sure to reduce the number of available skips by 1)
-- Else continue to next iteration and repeat the same process of moving both pointers to point to next alphanumeric character till start<end.
+1. Write a recursive function to handle two pointer solution while maintaining the count of skips used
+2. Set the basecase: if the number of skips used exceeds 1, return false
+3. Loop while the start pointer is to the left of the end pointer.
+4. Now check if both the characters are same or not:
+- If it is not equal then we know string is not a valid palindrome as-is, hence return two possibilities: skip one character on the left or skip one character on the right. (be sure to increase the number of skips used by 1)
+- Else continue to next iteration and repeat the same process of moving both pointers inward till start<end.
 5. After loop finishes, the string is said to be palindrome, hence return true.
-6. Call start and end and point them with the two ends of the input string with the number of available skips to be 1.
+6. Call the recursive function with the pointers at the two ends of the input string and the number of skips used starting at 0.
 ```
 
 ⚠️ **Common Mistakes**
@@ -78,31 +78,30 @@ Explanation: You could delete the character 'c'.
 class Solution(object):
     def validPalindrome(self, s):
 
-        # Write a recursive function to handle two pointer solution while maintaining the count
+        # Write a recursive function to handle two pointer solution while maintaining the count of skips used
         def isPalindrome(left, right, count):
-            # Set the basecase if the number of available skips is below 1, return false
+            # Set the basecase: if the number of skips used exceeds 1, return false
             if count > 1:
                 return False
             
-            # Now move the start pointer to right so it points to a alphanumeric character. 
-	    # Similarly move end pointer to left so it also points to a alphanumeric character
+            # Loop while the start pointer is to the left of the end pointer
             while left < right:
 
-                # Now check if both the characters are same or not (ignoring cases):
-                # If it is not equal then we know string is not a valid palindrome, hence return two possibilities 
-                # skip one character on the left or skip one or skip one character on the right. 
-		# (be sure to reduce the number of available skips by 1)
+                # Now check if both the characters are same or not:
+                # If it is not equal then we know string is not a valid palindrome as-is, hence return two possibilities: 
+                # skip one character on the left or skip one character on the right. 
+		# (be sure to increase the number of skips used by 1)
                 if s[left] != s[right]:
                     return isPalindrome(left+1, right, count+1) or isPalindrome(left, right-1, count+1)
                 
-               # Else continue to next iteration and repeat the same process of moving both pointers to point to next alphanumeric character till start<end.
+               # Else continue to next iteration and repeat the same process of moving both pointers inward till start<end.
                 left += 1
                 right -= 1
             
 	    # After loop finishes, the string is said to be palindrome, hence return true.
             return True
 
-        # Call start and end and point them with the two ends of the input string with the number of available skips to be 1.                       
+        # Call the recursive function with the pointers at the two ends of the input string and the number of skips used starting at 0.                       
         return isPalindrome(0, len(s)-1, 0)
 ```
 ```java
@@ -118,16 +117,15 @@ class Solution {
         // if the start and end cross, return true
             if(start >= end) return true;
 
-            // Now move the start pointer to right so it points to a alphanumeric character. 
-            //  Similarly move end pointer to left so it also points to a alphanumeric character
+            // If the characters at start and end match, move both pointers inward
             if(str.charAt(start) == str.charAt(end))
                 return isPalindrome(str, start+1, end-1, chance);
             
-            // if the number of available skips is below 1, return false
+            // if there are no available skips left, return false
             if(chance == 0) return false;
             
-            // If it is not equal then we know string is not a valid palindrome, hence return two possibilities 
-            // skip one character on the left or skip one or skip one character on the right. 
+            // If it is not equal then we know string is not a valid palindrome as-is, hence return two possibilities: 
+            // skip one character on the left or skip one character on the right. 
             // (be sure to reduce the number of available skips by 1)
             return isPalindrome(str, start+1, end, chance-1)  || isPalindrome(str, start, end - 1,chance-1);
     }
@@ -148,4 +146,4 @@ class Solution {
 * **Time Complexity**: O(N) because we will run the algorithm at most twice due to a single skip. (N being the number of characters in the string) 
     - However, if we had more number of skips like 4, then we will have O(N * 2^M) M being the number of skips available, because each time we skip we will have to double the number of possible strings to check. 
     - Here, we have O(N * 2^1), which is O(N*2), which is basically O(N).
-* **Space Complexity**: O(1) because we use two pointers.
+* **Space Complexity**: O(1) for the Python version because it iterates with two pointers and its recursion depth is bounded by a constant (at most one skip on each side). The Java version recurses once per matched pair of characters, so its call stack is O(N).
