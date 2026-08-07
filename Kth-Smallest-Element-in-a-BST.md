@@ -145,17 +145,17 @@ class Solution {
         return ans;
         
     }
-    // Create a helper function that processes in-order traversal while reducing k to help identify kth node
+    // Create a helper function that processes in-order traversal while counting nodes to help identify kth node
     public void inorder(TreeNode root, int k) {
-        //  Base Case: Check if the tree is empty or k is less than 0. If it is, return. We have completed search.
-        if(root == null || k < 0) {
+        //  Base Case: Check if the tree is empty or the kth node was already found (i has reached k). If it is, return. We have completed search.
+        if(root == null || i >= k) {
             return;
         }
         
         // Call helper on left child
         inorder(root.left, k);
 
-        // Reduce k and check if k is 0, if so set kth node and return
+        // Count this node and check if it is the kth, if so set kth node and return
         i++;
         if(k==i){
             ans = root.val; 
@@ -183,5 +183,6 @@ Assume `N` represents the number of nodes in binary search tree, `H` represents 
     
 * **Time Complexity**: O(H + K)
     *  Before the first (smallest) node can be processed, the traversal must first descend to the leftmost node, which costs O(H) — up to O(N) in a skewed tree. After that, we visit nodes in sorted order until we reach the kth node.
+    *  This bound relies on stopping the traversal once the kth node has been found: the Python base case prunes when `k` has been decremented below 0, and the Java base case prunes when the counter `i` has reached `k`. Without that check, the traversal would continue through all remaining nodes and cost O(N) even after the answer is set.
 * **Space Complexity**: O(1) 
     * O(1) when we do not account for recursive stack, but O(N) for space if we account for a recursion stack on a tree with a linked list type structure.
