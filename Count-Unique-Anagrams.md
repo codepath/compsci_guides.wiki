@@ -43,7 +43,7 @@ Input:
 Output: 
     3
 Explanation:
-    Each word forms its own group: "a" (unique), "b" (unique), "c" (unique).
+    The duplicate "a" belongs to the same group as the first "a", leaving 3 unique groups: "a", "b", "c".
 
 ## 2: M-atch
 

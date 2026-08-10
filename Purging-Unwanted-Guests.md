@@ -101,7 +101,7 @@ For problems involving repeatedly removing leaf nodes from a binary tree, we can
 > **Implement** the code to solve the algorithm.
 
 ```python
-class TreeNode:
+class Room:
     def __init__(self, value, left=None, right=None):
         self.val = value
         self.left = left

@@ -42,8 +42,8 @@ alice.add_item("nintendo switch")
 print(alice.furniture)
 
 Output: 
-[]
 Invalid item
+[]
 
 Explanation: 
 The `item_name` is invalid, so it is not added to the `furniture` attribute of `alice`, and an error message is printed.

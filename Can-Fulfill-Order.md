@@ -116,4 +116,4 @@ def can_fulfill_order(inventory, order_size):
 Assume `N` represents the number of nodes in the tree.
 
 * **Time Complexity**: `O(N)` because each node in the tree must be visited once.
-* **Space Complexity**: `O(N)` due to the recursive call stack in the worst case, assuming a balanced tree.
+* **Space Complexity**: `O(N)` due to the recursive call stack in the worst case of a skewed tree; for a balanced tree the call stack only reaches `O(log N)` depth.

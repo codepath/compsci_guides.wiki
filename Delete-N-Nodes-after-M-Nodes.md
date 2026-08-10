@@ -20,7 +20,7 @@
 ```
 HAPPY CASE
 Input: head = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], m = 2, n = 3
-Output: [1, 2, 6, 7, 10]
+Output: [1, 2, 6, 7]
 Explanation: Keep the first 2 nodes, remove the next 3 nodes, and repeat.
 
 HAPPY CASE
@@ -117,8 +117,8 @@ def delete_nodes(head, m, n):
     - current = 1, skip 2 nodes -> 2
     - delete 3 nodes -> 6
     - current = 6, skip 2 nodes -> 7
-    - delete 3 nodes -> 10
-    - Return head
+    - delete 3 nodes (8, 9, 10) -> temp = None, so current.next = None
+    - Return head, giving [1, 2, 6, 7]
 
 ## 6: E-valuate
 
