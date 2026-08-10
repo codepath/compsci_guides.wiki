@@ -123,7 +123,7 @@ class Solution:
 ```java
 class Solution {
     public int orangesRotting(int[][] grid) {
-        Queue<Pair<Integer, Integer>> queue = new ArrayDeque();
+        Queue<Map.Entry<Integer, Integer>> queue = new ArrayDeque<>();
 
         // Step 1). build the initial set of rotten oranges
         int freshOranges = 0;
@@ -132,19 +132,19 @@ class Solution {
         for (int r = 0; r < ROWS; ++r)
             for (int c = 0; c < COLS; ++c)
                 if (grid[r][c] == 2)
-                    queue.offer(new Pair(r, c));
+                    queue.offer(new AbstractMap.SimpleEntry<>(r, c));
                 else if (grid[r][c] == 1)
                     freshOranges++;
 
         // Mark the round / level, _i.e_ the ticker of timestamp
-        queue.offer(new Pair(-1, -1));
+        queue.offer(new AbstractMap.SimpleEntry<>(-1, -1));
 
         // Step 2). start the rotting process via BFS
         int minutesElapsed = -1;
         int[][] directions = { {-1, 0}, {0, 1}, {1, 0}, {0, -1}};
 
         while (!queue.isEmpty()) {
-            Pair<Integer, Integer> p = queue.poll();
+            Map.Entry<Integer, Integer> p = queue.poll();
             int row = p.getKey();
             int col = p.getValue();
             if (row == -1) {
@@ -152,7 +152,7 @@ class Solution {
                 minutesElapsed++;
                 // to avoid the endless loop
                 if (!queue.isEmpty())
-                    queue.offer(new Pair(-1, -1));
+                    queue.offer(new AbstractMap.SimpleEntry<>(-1, -1));
             } else {
                 // this is a rotten orange
                 // then it would contaminate its neighbors
@@ -166,7 +166,7 @@ class Solution {
                             grid[neighborRow][neighborCol] = 2;
                             freshOranges--;
                             // this orange would then contaminate other oranges
-                            queue.offer(new Pair(neighborRow, neighborCol));
+                            queue.offer(new AbstractMap.SimpleEntry<>(neighborRow, neighborCol));
                         }
                     }
                 }

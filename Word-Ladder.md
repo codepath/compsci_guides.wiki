@@ -79,7 +79,7 @@ All lowercase alphabet letters.
 
 ⚠️ **Common Mistakes**
 
-* Some people may attempt to find adjacent pairs of words by computing finding the number of different letters between each word, whose runtime is O(M^2). Instead, the difference can be computed via iteration over the possible letters to allow a O(M*26) runtime.
+* Some people may attempt to find adjacent pairs of words by computing the number of different letters between each word, whose runtime is O(M^2). Instead, the difference can be computed via iteration over the possible letters to allow a O(M*26) runtime.
 
 ## 4: I-mplement
 
@@ -90,32 +90,32 @@ All lowercase alphabet letters.
     
     public int ladderLength(String beginWord, String endWord, List<String> wordList) {
       // create a set of all words in wordList
-      HashSet<String> wordsSet = new HashSet(wordList);
+      HashSet<String> wordsSet = new HashSet<>(wordList);
       HashSet<String> visited = new HashSet<>();
-      Queue<Pair<String, Integer>> queue = new LinkedList();
+      Queue<Map.Entry<String, Integer>> queue = new LinkedList<>();
 
       // start BFS from beginWord, setting currentWord
-      queue.offer(new Pair<>(beginWord, 1));
+      queue.offer(new AbstractMap.SimpleEntry<>(beginWord, 1));
       while (!queue.isEmpty()) {
-        Pair<String, Integer> pair = queue.poll();
+        Map.Entry<String, Integer> pair = queue.poll();
         String word = pair.getKey();
         int length = pair.getValue();
         if (word.equals(endWord)) {
           return length;
-      }
+        }
 
-      // for each index of current word and each letter not equal to current word at index
-      for (int i = 0; i < word.length(); i++) {
+        // for each index of current word and each letter not equal to current word at index
+        for (int i = 0; i < word.length(); i++) {
           for (int j = 0; j < letters.length; j++) {
-             if (word.charAt(i) != letters[j]) {
-                String candidate = word.substring(0,i) + letters[j] + word.substring(i+1);
-                if (wordsSet.contains(candidate) && !visited.contains(candidate)) {
-                   queue.offer(new Pair<>(candidate, length + 1));
-                   visited.add(candidate);
-                }
-             }
+            if (word.charAt(i) != letters[j]) {
+              String candidate = word.substring(0,i) + letters[j] + word.substring(i+1);
+              if (wordsSet.contains(candidate) && !visited.contains(candidate)) {
+                queue.offer(new AbstractMap.SimpleEntry<>(candidate, length + 1));
+                visited.add(candidate);
+              }
+            }
           }
-       }
+        }
       }
 
       // if endWord was not found, return 0

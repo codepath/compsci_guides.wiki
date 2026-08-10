@@ -23,7 +23,7 @@
   - A: The function should return `0` if no good pairs are found.
 
 - Q: Can the arrays be empty or have elements that are zero?
-  - A: The problem assumes the arrays are non-empty and contain positive integers, as stick lengths cannot be zero.
+  - A: The problem assumes the arrays contain positive integers, as stick lengths cannot be zero. Either pile may be empty, in which case there are no good pairs and the function returns 0.
 
 - The function `good_pairs()` should take two integer arrays `pile1` and `pile2`, and a positive integer `k`, returning the number of good pairs. A pair `(i, j)` is good if `pile1[i]` is divisible by `pile2[j] * k`.
 

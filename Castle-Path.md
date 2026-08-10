@@ -33,7 +33,7 @@ Input: kingdom = [
     ['O', 'O', 'X', 'X', 'O'],
     ['X', 'O', 'X', 'X', 'X']
 ], town = (0, 0), castle = (3, 4)
-Output: [(0, 0), (1, 0), (1, 1), (1, 2), (1, 3), (2, 3), (3, 3), (3, 4)]
+Output: [(0, 0), (1, 0), (1, 1), (1, 2), (2, 2), (3, 2), (3, 3), (3, 4)]
 Explanation: This is one valid path from the starting town to the castle.
 
 EDGE CASE
@@ -65,13 +65,14 @@ For **Grid Traversal** problems, we want to consider the following approaches:
 
 ~~~
 1) Define a helper function `get_neighbors` to return valid adjacent safe towns.
-2) Initialize a BFS queue with the starting position and path so far.
-3) Use a set to keep track of visited towns.
-4) Perform BFS:
+2) If the starting town is not safe (marked `O`), return `None`.
+3) Initialize a BFS queue with the starting position and path so far.
+4) Use a set to keep track of visited towns.
+5) Perform BFS:
     a) For each position, check its valid neighbors.
     b) If a neighbor is the castle, return the path.
     c) If not, add the neighbor to the queue and mark it as visited.
-5) If BFS completes without finding the castle, return `None`.
+6) If BFS completes without finding the castle, return `None`.
 ~~~
 
 **⚠️ Common Mistakes**
@@ -109,6 +110,10 @@ def get_neighbors(position, kingdom, visited):
 
 # Main function to find the path to the castle
 def path_to_castle(kingdom, town, castle):
+    # The starting town must itself be safe
+    if kingdom[town[0]][town[1]] != 'X':
+        return None
+    
     if town == castle:
         return [town]
     
@@ -143,7 +148,7 @@ Example 1:
     ['O', 'O', 'X', 'X', 'O'],
     ['X', 'O', 'X', 'X', 'X']
 ], town = (0, 0), castle = (3, 4)
-- Expected Output: [(0, 0), (1, 0), (1, 1), (1, 2), (1, 3), (2, 3), (3, 3), (3, 4)]
+- Expected Output: [(0, 0), (1, 0), (1, 1), (1, 2), (2, 2), (3, 2), (3, 3), (3, 4)]
 - Watchlist:
     - Ensure that all valid neighbors are correctly identified.
     - Check that the path is constructed correctly during BFS.
