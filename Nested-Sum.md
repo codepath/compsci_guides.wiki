@@ -1,4 +1,4 @@
-*[[JCSU Unit 2 Problem Set 1]] (Click for link to problem statements)*
+*[[DSA for TIP Unit 2 Problem Set 1]] (Click for link to problem statements)*
 
 ## Problem Highlights
 
@@ -33,7 +33,7 @@ Input:
 Output: 
     0
 Explanation:
-    An empty list of lists results in a sum of 0.
+    A list containing only an empty sublist results in a sum of 0.
 
 ## 2: M-atch
 

@@ -1,4 +1,4 @@
-*[[JCSU Unit 2 Problem Set 1]] (Click for link to problem statements)*
+*[[DSA for TIP Unit 2 Problem Set 1]] (Click for link to problem statements)*
 
 ## Problem Highlights
 
@@ -101,7 +101,7 @@ Example 2:
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-Assume n is the total number of outer keys, and m is the average number of keys in each nested dictionary.
+Assume n is the total number of outer keys.
 
-* **Time Complexity**: O(n * m) because we iterate through the outer dictionary and check each nested dictionary.
+* **Time Complexity**: O(n) on average because we iterate through the outer dictionary once, and each nested membership check (`key in inner_dict`) is an average-case O(1) hash lookup.
 * **Space Complexity**: O(1) because no additional data structures are created.

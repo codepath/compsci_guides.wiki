@@ -1,4 +1,4 @@
-*[[JCSU Unit 10 Problem Set 1]] (Click for link to problem statements)*
+*[[DSA for TIP Unit 10 Problem Set 1]] (Click for link to problem statements)*
 
 ## Problem Highlights
 
@@ -141,4 +141,4 @@ Example 3:
 Assume n is the length of `memory_stream1` and m is the length of `memory_stream2`.
 
 * **Time Complexity**: O(n + m) because we traverse both lists fully once.
-* **Space Complexity**: O(1) additional space because we rearrange the nodes in-place without creating new ones.
+* **Space Complexity**: O(1) additional space because we rearrange the existing nodes in-place, allocating only a single dummy node.

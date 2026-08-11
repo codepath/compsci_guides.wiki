@@ -1,4 +1,4 @@
-*[[JCSU Unit 9 Problem Set 2]] (Click for link to problem statements)*
+*[[DSA for TIP Unit 9 Problem Set 2]] (Click for link to problem statements)*
 
 ## Problem Highlights
 
@@ -17,7 +17,7 @@
 - What is the goal of the problem?
     - Traverse a linked list and return a string of its values separated by `"followed by"`.
 - Are there constraints on input?
-    - The input is a valid linked list with at least one node.
+    - The linked list may be empty (`head = None`), in which case the result is an empty string.
 
 HAPPY CASE
 Input:

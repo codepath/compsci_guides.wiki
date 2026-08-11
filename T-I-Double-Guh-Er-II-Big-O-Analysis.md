@@ -1,4 +1,4 @@
-*[[JCSU Unit 4 Problem Set 1]] (Click for link to problem statements)*
+*[[DSA for TIP Unit 4 Problem Set 1]] (Click for link to problem statements)*
 
 ## Problem Highlights
 
@@ -27,8 +27,8 @@
 
 ### Key Observations:
 1. **Iterative Substring Removal**:
-   - Each iteration involves scanning the string and removing matching substrings.
-   - Multiple iterations may be required, leading to potential quadratic complexity in the worst case.
+   - Each `replace()` call scans the string once and removes every occurrence of its pattern (`str.replace` replaces all occurrences by default).
+   - One pass is made per pattern, and the number of patterns (4) is a fixed constant.
 
 2. **Regex-Based Replacement (`re.sub`)**:
    - Processes the entire string in a single pass using a compiled regex pattern.
@@ -56,9 +56,9 @@
 
 ### 1. Time Complexity of `tiggerfy()`
 - **Iterative Removal**:
-  - Each iteration scans the string to find substrings to remove, which takes \(O(m)\), where \(m\) is the current string length.
-  - If \(k\) substrings are removed over multiple iterations, the total complexity becomes \(O(m \cdot k)\).
-  - In the worst-case scenario, where the string repeatedly matches the substrings (e.g., `"tttttt"` or `"gggggg"`), the process can approach \(O(m^2)\).
+  - Each `replace()` call scans the string and builds the result in a single pass, which takes \(O(m)\), where \(m\) is the current string length.
+  - With \(k\) patterns to remove, the total complexity is \(O(k \cdot m)\); here \(k = 4\) is a fixed constant, so the overall time complexity is \(O(m)\).
+  - Even a string made entirely of removable characters (e.g., `"tttttt"`) is cleared in the single `replace('t', '')` pass, since `replace()` removes all occurrences at once.
 
 - **Regex Replacement (`re.sub`)**:
   - Replacing all substrings in one pass using `re.sub()` involves \(O(m)\), as the regex engine processes the string sequentially.
@@ -80,7 +80,7 @@
 #### Using Regex-Based Replacement:
 - **Advantages**:
   - Processes the input string in one pass.
-  - Time complexity improves to \(O(m)\) compared to \(O(m^2)\) in the worst-case iterative approach.
+  - Time complexity stays \(O(m)\), matching the four-`replace()` version; the gain is a constant factor (one pass instead of four), not an asymptotic improvement.
   - Cleaner and more maintainable code for multiple substring replacements.
 
 - **Disadvantages**:
@@ -94,12 +94,12 @@
 > **Review** the scenarios and validate with examples.
 
 1. Input: `word = "tiggeriggerrr"`
-   - Iterative Approach:
+   - Iterative Approach (each step removes every occurrence of its pattern):
      - Remove `"t"` → `"iggeriggerrr"`.
-     - Remove `"i"` → `"ggeriggerrr"`.
-     - Remove `"gg"` → `"eriggerrr"`.
-     - Remove `"er"` → `"iggerrr"`.
-     - \(O(m^2)\) if this repeats excessively.
+     - Remove `"i"` → `"ggerggerrr"`.
+     - Remove `"gg"` → `"ererrr"`.
+     - Remove `"er"` → `"rr"`.
+     - Four \(O(m)\) passes: \(O(m)\) overall.
    - Regex Approach:
      - Single pass removes all substrings: \(O(m)\).
 
@@ -114,7 +114,7 @@
 
 ### Summary of Complexity:
 1. **Iterative Approach**:
-   - **Time Complexity**: Worst-case \(O(m^2)\) due to repeated substring removals.
+   - **Time Complexity**: \(O(m)\) — one full-string pass per pattern, with a constant number of patterns.
    - **Space Complexity**: \(O(m)\) for creating new strings.
 
 2. **Regex-Based Replacement**:
@@ -124,7 +124,7 @@
 ### Trade-offs:
 1. **Iterative Approach**:
    - Simpler for small strings or few substrings.
-   - May become inefficient for long strings with repetitive substrings.
+   - Makes one full pass per pattern, so the constant factor grows with the number of patterns.
 
 2. **Regex Replacement**:
    - More efficient for large strings or complex replacement patterns.
