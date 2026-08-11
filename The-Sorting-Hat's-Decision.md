@@ -1,4 +1,4 @@
-*[[JCSU Unit 10 Problem Set 1]] (Click for link to problem statements)*
+*[[DSA for TIP Unit 10 Problem Set 1]] (Click for link to problem statements)*
 
 ## Problem Highlights
 
@@ -148,4 +148,4 @@ Example 3:
 Assume n is the number of nodes in the linked list.
 
 * **Time Complexity**: O(n) because we traverse the list once to partition it.
-* **Space Complexity**: O(1) additional space because the rearrangement is done in-place using existing nodes.
+* **Space Complexity**: O(1) additional space because the rearrangement is done in-place, allocating only the two dummy head nodes.

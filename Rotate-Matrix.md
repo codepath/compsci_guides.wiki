@@ -1,4 +1,4 @@
-*[[JCSU Unit 5 Problem Set 1]] (Click for link to problem statements)*
+*[[DSA for TIP Unit 5 Problem Set 1]] (Click for link to problem statements)*
 
 ## Problem Highlights
 

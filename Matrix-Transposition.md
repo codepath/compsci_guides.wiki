@@ -1,4 +1,4 @@
-*[[JCSU Unit 5 Problem Set 2]] (Click for link to problem statements)*
+*[[DSA for TIP Unit 5 Problem Set 2]] (Click for link to problem statements)*
 
 ## Problem Highlights
 
@@ -68,10 +68,9 @@ Transpose the matrix by converting rows into columns. Use `zip(*matrix)` to grou
 
 ### Steps:
 
-1. Check if the input `matrix` is empty. If so, return an empty list.
-2. Use `zip(*matrix)` to group elements from each row into columns.
-3. Convert the resulting tuples into lists using a list comprehension.
-4. Return the new transposed matrix.
+1. Use `zip(*matrix)` to group elements from each row into columns. (An empty matrix needs no special check: `zip()` with no rows produces no columns, so the result is an empty list.)
+2. Convert the resulting tuples into lists using a list comprehension.
+3. Return the new transposed matrix.
 
 ## 4: I-mplement
 

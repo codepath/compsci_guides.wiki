@@ -1,4 +1,4 @@
-*[[JCSU Unit 1 Problem Set 2]] (Click for link to problem statements)*
+*[[DSA for TIP Unit 1 Problem Set 2]] (Click for link to problem statements)*
 
 ## Problem Highlights
 
@@ -15,7 +15,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - What is the goal of the problem?
-    - The goal is to reorder a list of `2n` elements where the first half contains `xi` elements and the second half contains `yi` elements, such that the result alternates as `[y1, x1, y2, x2, ..., yn, xn]`.
+    - The goal is to reorder a list of `2n` elements arranged as consecutive pairs `[x1, y1, x2, y2, ..., xn, yn]` by swapping the elements of each pair, producing `[y1, x1, y2, x2, ..., yn, xn]`.
 - What are the constraints on input?
     - The input will always contain an even number of elements.
 
@@ -41,23 +41,22 @@ Explanation:
 
 For **array reordering problems**, we want to consider the following approaches:
 
-- **Iterative Traversal:** Use two pointers or indices to traverse both halves of the array and construct the result by appending elements alternately.
+- **Iterative Traversal:** Step through the list two elements at a time and construct the result by appending each pair in reversed order.
 
 ## 3: P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
 **General Idea:**  
-Split the array into two halves. Iterate through both halves simultaneously, appending elements from the second half followed by the first half into a new list.
+Walk the list two elements at a time. For each consecutive pair, append the second element followed by the first element into a new list.
 
 ### Steps:
 
-1. Determine the midpoint `n` of the list, which is `len(pairs) // 2`.
-2. Initialize an empty list `result`.
-3. Iterate through indices `i` from 0 to `n - 1`:
-    - Append the `i-th` element from the second half of `pairs` to `result`.
-    - Append the `i-th` element from the first half of `pairs` to `result`.
-4. Return the `result`.
+1. Initialize an empty list `result`.
+2. Iterate through indices `i` starting at 0 and stepping by 2:
+    - Append the element at index `i + 1` (the second element of the pair) to `result`.
+    - Append the element at index `i` (the first element of the pair) to `result`.
+3. Return the `result`.
 
 ## 4: I-mplement
 
@@ -65,11 +64,10 @@ Split the array into two halves. Iterate through both halves simultaneously, app
 
 ```python
 def reverse_pairs(pairs):
-    n = len(pairs) // 2  # Determine the number of pairs (half the list length)
     result = []
-    for i in range(n):
-        result.append(pairs[n + i])  # Add the 'yi' element from the second half
-        result.append(pairs[i])     # Add the corresponding 'xi' element from the first half
+    for i in range(0, len(pairs) - 1, 2):  # Step through the list one pair (two elements) at a time
+        result.append(pairs[i + 1])  # Add the second element of the pair
+        result.append(pairs[i])      # Add the first element of the pair
     return result  # Return the reordered list with reversed pairs
 ```
 
@@ -91,7 +89,7 @@ Example 2:
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-Assume n is half the size of the input list.
+Assume n is the number of pairs in the input list (half its length).
 
-* **Time Complexity**: O(n) because we traverse half the elements of the list.
+* **Time Complexity**: O(n) because we visit each pair exactly once.
 * **Space Complexity**: O(n) because we construct a new result list.

@@ -1,10 +1,10 @@
-*[[JCSU Unit 8 Problem Set 1]] (Click for link to problem statements)*
+*[[DSA for TIP Unit 8 Problem Set 1]] (Click for link to problem statements)*
 
 ## Problem Highlights
 
 * 💡 **Difficulty:** Medium
 * ⏰ **Time to complete**: 20-30 mins
-* 🛠️ **Topics**: Sorting, Merging, Divide-and-Conquer
+* 🛠️ **Topics**: Sorting, Merging, Two-Pointer
 
 ## 1: U-nderstand
 
@@ -15,7 +15,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - What is the goal of the problem?
-    - Merge two sorted lists into a single sorted list using the divide-and-conquer approach.
+    - Merge two sorted lists into a single sorted list using the two-pointer approach.
 - Are there constraints on input?
     - Both input lists are already sorted.
 
@@ -52,7 +52,7 @@ Explanation:
 
 For **sorted list merging problems**, we want to consider the following approaches:
 
-- **Divide-and-Conquer:** Use two pointers to merge the two sorted lists efficiently.
+- **Two-Pointer Merge:** Use two pointers to merge the two sorted lists efficiently.
 - **Built-in Sorting (Alternative):** Concatenate the lists and use Python's `sorted()` function (not optimal for already sorted input).
 
 ## 3: P-lan
