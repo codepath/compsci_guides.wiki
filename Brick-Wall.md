@@ -155,5 +155,5 @@ public int leastBricks(List<List<Integer>> wall) {
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(R*W)`, where `R` is the number of rows in brick wall and `W` is the width of each row.
-* **Space Complexity**: `O(W)`, required to maintain hashmap.
+* **Time Complexity**: `O(B)`, where `B` is the total number of bricks in the wall — the loops visit each brick (except the last in each row) exactly once and do constant-time hashmap work per brick.
+* **Space Complexity**: `O(B)`, required to maintain the hashmap, which stores at most one entry per distinct brick edge position.
