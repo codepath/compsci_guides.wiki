@@ -5,7 +5,7 @@
 #### Problem Set Version 2 (Solutions Only)
 
 1. [[Player Class]]
-2. [[Get Player]]
+2. [[Get Player (TIP102)]]
 3. [[Update Kart]]
 4. [[Add Special Item]]
 5. [[Bowser and Yoshi]]
