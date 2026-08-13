@@ -91,10 +91,10 @@ Expected Output:
 
 ```markdown
 1. Initialize an empty list `local_maxes` to store the result.
-2. Iterate through the matrix from row `1` to `n-2` (inclusive).
+2. Iterate through the matrix with `i` from row `1` to `n-2` (inclusive).
     a. For each row, initialize an empty list `row` to store the maximums of the current row.
-    b. Iterate through the matrix from column `1` to `n-2` (inclusive).
-        i. Find the maximum value in the `3 x 3` sub-matrix centered at `(i+1, j+1)`.
+    b. Iterate through the matrix with `j` from column `1` to `n-2` (inclusive).
+        i. Find the maximum value in the `3 x 3` sub-matrix centered at `(i, j)`.
         ii. Append the maximum value to `row`.
     c. Append `row` to `local_maxes`.
 3. Return `local_maxes`.

@@ -52,13 +52,13 @@ For **Linked List** problems involving **Cycle Detection and Length Calculation*
 **General Idea:** We will traverse the linked list starting from the head and count the nodes until we return to the head, which indicates that we've completed the loop.
 
 ~~~
-1) Initialize a variable `length` to 1 to count the nodes.
-2) Initialize a pointer `current` to the head of the list.
-3) Traverse the list:
+1) If the list is empty, return 0.
+2) Initialize a variable `length` to 1 to count the nodes.
+3) Initialize a pointer `current` to the head of the list.
+4) While the node after `current` is not the head:
     a) Move the `current` pointer to the next node.
     b) Increment `length` by 1.
-    c) If `current` points back to the head, stop the traversal.
-4) Return the value of `length`.
+5) Return the value of `length`.
 ~~~
 
 **⚠️ Common Mistakes**
