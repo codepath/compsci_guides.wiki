@@ -4,22 +4,22 @@
 
 #### Problem Set Version 1 (Solutions Only)
 
-1. [[Count Unique Characters in a Script]]
-2. [[Find Most Frequent Keywords]]
-3. [[Track Scene Transitions]]
-4. [[Organize Scene Data by Date]]
-5. [[Filter Scenes by Keyword]]
-6. [[Manage Character Arcs]]
-7. [[Identify Repeated Themes]]
-8. [[Analyze Storyline Continuity]]
+1. [[Ivy Cutting]]
+2. [[Ivy Cutting II]]
+3. [[Pruning Plans]]
+4. [[Sum Inventory]]
+5. [[Calculating Yield II]]
+6. [[Plant Classifications]]
+7. [[Count Old Growth Trees]]
+8. [[Twinning Trees]]
 
 #### Problem Set Version 2 (Solutions Only)
 
-1. [[Track Daily Food Waste]]
-2. [[Find Most Wasted Food Item]]
-3. [[Sort Waste Records by Date]]
-4. [[Calculate Weekly Waste Totals]]
-5. [[Filter Records by Waste Threshold]]
-6. [[Track Waste Reduction Trends]]
-7. [[Manage Food Waste]]
-8. [[Manage Expiration Dates]]
+1. [[Escaping the Sea Caves]]
+2. [[Escaping the Sea Caves II]]
+3. [[Count the Food Chain]]
+4. [[Documenting Reefs]]
+5. [[Poseidon's Decision II]]
+6. [[Uniform Coral]]
+7. [[Biggest Pearl]]
+8. [[Coral Reef Symmetry]]

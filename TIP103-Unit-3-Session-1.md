@@ -1,22 +1,21 @@
 *Part of [[TIP103 Unit 3]]*
 
-### [🔗 Problem Statements](https://courses.codepath.org/courses/tip103/unit3#!session_one)
+### [🔗 Problem Statements](https://courses.codepath.org/courses/tip103/unit/3#!session_one)
 
 #### Problem Set Version 1 (Solutions Only)
 
-1. [[Arrange Guest Arrival Order]]
-2. [[Reveal Attendee List in Order]]
-3. [[Arrange Event Attendees by Priority]]
-4. [[Rearrange Guests by Attendance and Absence]]
-5. [[Minimum Changes to Make Schedule Balanced]]
-6. [[Marking the Event Timeline]]
-
+1. [[Counting the Layers of a Sandwich]]
+2. [[Reversing Deli Orders]]
+3. [[Sharing the Coffee]]
+4. [[Super Sandwich]]
+5. [[Super Sandwich II]]
+6. [[Ternary Expression]]
 
 #### Problem Set Version 2 (Solutions Only)
 
-1. [[Extra Treats]]
-2. [[Pair Up Animals for Shelter]]
-3. [[Rearrange Animals and Slogans]]
-4. [[Append Animals to Include Preference]]
-5. [[Group Animals by Habitat]]
-6. [[Validate Animal Sheltering Sequence]]
+1. [[Mapping Atlantis' Hidden Chambers]]
+2. [[Finding the Longest Sequence of Trident Gems]]
+3. [[Last Building Standing]]
+4. [[Merging Missions]]
+5. [[Merging Missions II]]
+6. [[Decoding Ancient Atlantean Scrolls]]

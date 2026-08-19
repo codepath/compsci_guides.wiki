@@ -4,18 +4,16 @@
 
 #### Problem Set Version 1 (Solutions Only)
 
-1. [[Croquembouche II]]
-2. [[Icing Cupcakes in Zigzag Order]]
-3. [[Larger Order Tree]]
-4. [[Find Next Order to Fulfill Today]]
-5. [[Insert Row of Cupcakes to Display]]
-6. [[Maximum Icing Difference]]
+1. [[Non-overlapping Intervals]]
+2. [[Gas Station]]
+3. [[Assign Cookies]]
+4. [[Jump Game II]]
+5. [[Partition Labels]]
 
 #### Problem Set Version 2 (Solutions Only)
 
-1. [[Mapping a Haunted Hotel II]]
-2. [[Reverse Odd Levels of the Hotel]]
-3. [[Purging Unwanted Guests]]
-4. [[Kth Spookiest Room in the Hotel]]
-5. [[Lowest Common Ancestor of Youngest Children]]
-6. [[Topsy Turvy]]
+1. [[Task Scheduler]]
+2. [[Hand of Straights]]
+3. [[Minimum Cost to Connect Points]]
+4. [[Maximum Subarray]]
+5. [[Merge Triplets to Form Target Triplet]]

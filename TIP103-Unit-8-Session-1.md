@@ -1,24 +1,21 @@
 *Part of [[TIP103 Unit 8]]*
+
 ### [🔗 Problem Statements](https://courses.codepath.org/courses/tip103/unit/8#!session_one)
 
 #### Problem Set Version 1 (Solutions Only)
 
-1. [[Ivy Cutting]]
-2. [[Ivy Cutting II]]
-3. [[Pruning Plans]]
-4. [[Sum Inventory]]
-5. [[Calculating Yield II]]
-6. [[Plant Classifications]]
-7. [[Count Old Growth Trees]]
-8. [[Twinning Trees]]
+1. [[Spirit World Wisdom Pyramid]]
+2. [[Aang and Zuko’s Elemental Duel]]
+3. [[Iroh’s Tea Brewing]]
+4. [[Toph and Katara's Training Synchronization]]
+5. [[Aang’s Airbending Journey]]
+6. [[Katara’s Waterbending Mastery]]
 
 #### Problem Set Version 2 (Solutions Only)
 
-1. [[Escaping the Sea Caves]]
-2. [[Escaping the Sea Caves II]]
-3. [[Count the Food Chain]]
-4. [[Documenting Reefs]]
-5. [[Poseidon's Decision II]]
-6. [[Uniform Coral]]
-7. [[Biggest Pearl]]
-8. [[Coral Reef Symmetry]]
+1. [[Counting Pikachu's Thunderbolt Charges]]
+2. [[Charizard's Battle Power Calculation]]
+3. [[Team Rocket's Secret Pokémon Code]]
+4. [[Mewtwo's Genetic Fusion]]
+5. [[Gary's Pokédollar Trading Strategy II]]
+6. [[Pikachu's Journey]]

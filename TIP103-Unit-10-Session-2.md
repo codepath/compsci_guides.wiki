@@ -4,18 +4,18 @@
 
 #### Problem Set Version 1 (Solutions Only)
 
-1. [[Get Flight Cost]]
-2. [[Expanding Flight Offerings]]
-3. [[Get Flight Itinerary]]
-4. [[Pilot Training]]
-5. [[Reorient Flight Routes]]
-6. [[Find All Flight Routes]]
+1. [[Copy List with Random Pointer]]
+2. [[Longest Palindromic Substring]]
+3. [[Graph Valid Tree]]
+4. [[Kth Smallest Element in a BST]]
+5. [[Longest Consecutive Sequence]]
+6. [[Reverse Nodes in K-Group]]
 
 #### Problem Set Version 2 (Solutions Only)
 
-1. [[Bacon Number]]
-2. [[Press Junket Navigation]]
-3. [[Celebrity Rivalry Loops]]
-4. [[Celebrity Feuds]]
-5. [[Maximizing Star Power Under Budget]]
-6. [[Hollywood Talent Summit]]
+1. [[Populating Next Right Pointers in Each Node]]
+2. [[Merge Intervals (TIP103)]]
+3. [[Minimum Path Sum]]
+4. [[4Sum]]
+5. [[Find Closest Node to Two Other Nodes]]
+6. [[Word Ladder]]

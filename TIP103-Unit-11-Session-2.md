@@ -4,18 +4,16 @@
 
 #### Problem Set Version 1 (Solutions Only)
 
-1. [[Crafting Survival Gear]]
-2. [[Spread the Zombie Cure]]
-3. [[Number of Survival Camps]]
-4. [[Find Eventual Safe Locations]]
-5. [[Maximizing Zombie Avoidance]]
-6. [[Rebuilding the Safe Zones]]
+1. [[Longest Streak of Distinct Keys]]
+2. [[Shared Manager]]
+3. [[Prerequisite Check]]
+4. [[Budgets That Hit the Target]]
+5. [[Crossing the Stepping Stones]]
 
 #### Problem Set Version 2 (Solutions Only)
 
-1. [[Schedule Banquet Tasks]]
-2. [[Connecting Roads for Winter]]
-3. [[Number of Towns]]
-4. [[Find the Royal Lineage]]
-5. [[Minimum Effort Path to the Castle]]
-6. [[Reinforce the Kingdom's Strongholds]]
+1. [[Consolidating Calendar Blocks]]
+2. [[Nearest Delivery Drops]]
+3. [[Weaving the Playlist]]
+4. [[Longest Climbing Streak]]
+5. [[Seating Arrangements]]

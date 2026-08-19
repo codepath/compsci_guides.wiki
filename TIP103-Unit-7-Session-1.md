@@ -4,18 +4,16 @@
 
 #### Problem Set Version 1 (Solutions Only)
 
-1. [[Counting the Layers of a Sandwich]]
-2. [[Reversing Deli Orders]]
-3. [[Sharing the Coffee]]
-4. [[Super Sandwich]]
-5. [[Super Sandwich II]]
-6. [[Ternary Expression]]
+1. [[Number of Provinces]]
+2. [[Redundant Connection]]
+3. [[Graph Valid Tree]]
+4. [[Number of Connected Components]]
+5. [[Accounts Merge]]
 
 #### Problem Set Version 2 (Solutions Only)
 
-1. [[Mapping Atlantis' Hidden Chambers]]
-2. [[Finding the Longest Sequence of Trident Gems]]
-3. [[Last Building Standing]]
-4. [[Merging Missions]]
-5. [[Merging Missions II]]
-6. [[Decoding Ancient Atlantean Scrolls]]
+1. [[Most Stones Removed with Same Row or Column]]
+2. [[Satisfiability of Equality Equations]]
+3. [[Longest Consecutive Sequence]]
+4. [[Smallest String With Swaps]]
+5. [[Redundant Connection II]]

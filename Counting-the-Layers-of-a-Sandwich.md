@@ -1,4 +1,4 @@
-*[[TIP103 Unit 7 Session 1]] (Click for link to problem statements)*
+*[[TIP103 Unit 3 Session 1]] (Click for link to problem statements)*
 
 ## Problem 1: Counting the Layers of a Sandwich
 

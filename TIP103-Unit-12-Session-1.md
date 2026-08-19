@@ -4,18 +4,16 @@
 
 #### Problem Set Version 1 (Solutions Only)
 
-1. [[Spirit World Wisdom Pyramid]]
-2. [[Aang and Zuko’s Elemental Duel]]
-3. [[Iroh’s Tea Brewing]]
-4. [[Toph and Katara's Training Synchronization]]
-5. [[Aang’s Airbending Journey]]
-6. [[Katara’s Waterbending Mastery]]
+1. [[After the Storm]]
+2. [[Merging the Sorted Logs]]
+3. [[Word Morph]]
+4. [[Autocorrect Distance]]
+5. [[Peaceful Chessboard]]
 
 #### Problem Set Version 2 (Solutions Only)
 
-1. [[Counting Pikachu's Thunderbolt Charges]]
-2. [[Charizard's Battle Power Calculation]]
-3. [[Team Rocket's Secret Pokémon Code]]
-4. [[Mewtwo's Genetic Fusion]]
-5. [[Gary's Pokédollar Trading Strategy II]]
-6. [[Pikachu's Journey]]
+1. [[Smallest Covering Snippet]]
+2. [[Most Valuable Trail]]
+3. [[Decoding the Alien Script]]
+4. [[The Longest Mirror]]
+5. [[Handing Out Bonuses]]

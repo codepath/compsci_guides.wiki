@@ -1,4 +1,4 @@
-*[[TIP103 Unit 7 Session 1]] (Click for link to problem statements)*
+*[[TIP103 Unit 3 Session 1]] (Click for link to problem statements)*
 
 
 ## Problem 2: Finding the Longest Sequence of Trident Gems

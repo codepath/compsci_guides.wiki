@@ -4,22 +4,18 @@
 
 #### Problem Set Version 1 (Solutions Only)
 
-1. [[There and Back]]
-2. [[Find Center of Airport]]
-3. [[Finding All Reachable Destinations]]
-4. [[Finding All Reachable Destinations II]]
-5. [[Find Itinerary]]
-6. [[Finding Itinerary II]]
-7. [[Number of Flights]]
-8. [[Number of Airline Regions]]
+1. [[Croquembouche II]]
+2. [[Icing Cupcakes in Zigzag Order]]
+3. [[Larger Order Tree]]
+4. [[Find Next Order to Fulfill Today]]
+5. [[Insert Row of Cupcakes to Display]]
+6. [[Maximum Icing Difference]]
 
 #### Problem Set Version 2 (Solutions Only)
 
-1. [[The Feeling is Mutual]]
-2. [[Network Lookup]]
-3. [[Secret Celebrity]]
-4. [[Casting Call Search]]
-5. [[Casting Call Search II]]
-6. [[Copying Seating Arrangements]]
-7. [[Gossip Chain]]
-8. [[Network Strength]]
+1. [[Mapping a Haunted Hotel II]]
+2. [[Reverse Odd Levels of the Hotel]]
+3. [[Purging Unwanted Guests]]
+4. [[Kth Spookiest Room in the Hotel]]
+5. [[Lowest Common Ancestor of Youngest Children]]
+6. [[Topsy Turvy]]

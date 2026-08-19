@@ -1,6 +1,6 @@
 *Part of [[TIP103 Unit 3]]*
 
-### [🔗 Problem Statements](https://courses.codepath.org/courses/tip103/unit3#!session_two)
+### [🔗 Problem Statements](https://courses.codepath.org/courses/tip103/unit/3#!session_two)
 
 #### Problem Set Version 1 (Solutions Only)
 
@@ -11,7 +11,6 @@
 5. [[Designing a Balanced Room]]
 6. [[Time to Complete Each Dream Design]]
 7. [[Next Greater Element]]
-
 
 #### Problem Set Version 2 (Solutions Only)
 

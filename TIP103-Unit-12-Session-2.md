@@ -4,18 +4,16 @@
 
 #### Problem Set Version 1 (Solutions Only)
 
-1. [[Copy List with Random Pointer]]
-2. [[Longest Palindromic Substring]]
-3. [[Graph Valid Tree]]
-4. [[Kth Smallest Element in a BST]]
-5. [[Longest Consecutive Sequence]]
-6. [[Reverse Nodes in K-Group]]
+1. [[The Merged Median]]
+2. [[Running Median]]
+3. [[Budget Layovers]]
+4. [[The Balloon Game]]
+5. [[Hidden Words in the Grid]]
 
 #### Problem Set Version 2 (Solutions Only)
 
-1. [[Populating Next Right Pointers in Each Node]]
-2. [[Merge Intervals]]
-3. [[Minimum Path Sum]]
-4. [[4Sum]]
-5. [[Find Closest Node to Two Other Nodes]]
-6. [[Word Ladder]]
+1. [[The Missing Ticket Number]]
+2. [[Peak of Every Window]]
+3. [[Save and Restore the Tree]]
+4. [[Replanning the Trip]]
+5. [[Pattern Match]]

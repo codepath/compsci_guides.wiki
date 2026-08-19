@@ -4,16 +4,16 @@
 
 #### Problem Set Version 1 (Solutions Only)
 
-1. [[Escape to the Safe Haven]]
-2. [[List All Escape Routes]]
-3. [[Zombie Spread]]
-4. [[Zombie Infested City Regions]]
-5. [[Escape the Infected Zone]]
+1. [[Shelf Inventory Snapshot]]
+2. [[Sorting the Mail Room]]
+3. [[Reading the Org Chart]]
+4. [[Counting Landmasses]]
+5. [[Exact Change]]
 
 #### Problem Set Version 2 (Solutions Only)
 
-1. [[Castle Path]]
-2. [[Walls and Gates]]
-3. [[Surrounded Regions]]
-4. [[Maximum Number of Troops Captured]]
-5. [[Reinforce the Kingdom Walls]]
+1. [[The Widest Reservoir]]
+2. [[Leaderboard Runner-Up]]
+3. [[Adding Two Meter Readings]]
+4. [[Every Possible Topping Combo]]
+5. [[The Cautious Burglar]]
