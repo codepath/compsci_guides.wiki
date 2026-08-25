@@ -20,12 +20,14 @@
 ```markdown
 1. Initialize an empty stack and a counter `skyscrapers` to 0.
 2. Iterate through each floor in the `floors` array:
-   1. If the stack is empty or the top of the stack is greater than or equal to the current floor:
+   1. If the stack is empty:
        - Start a new skyscraper (increment `skyscrapers` by 1).
        - Push the current floor onto the stack.
-   2. If the top of the stack is less than the current floor:
+   2. If the top of the stack is greater than or equal to the current floor:
+       - Add the floor to the current skyscraper (push it onto the stack) without incrementing `skyscrapers`.
+   3. If the top of the stack is less than the current floor:
        - Pop floors from the stack until the stack is empty or the top is greater than or equal to the current floor.
-       - Push the current floor onto the stack.
+       - Push the current floor onto the stack and start a new skyscraper (increment `skyscrapers` by 1).
 3. Return the count of `skyscrapers`.
 ```
 

@@ -44,7 +44,7 @@ Explanation: An empty list has no sequences, so the length is 0.
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
 
-For **Finding the Longest Increasing Subsequence**, we want to consider the following approaches:
+For **Finding the Longest Consecutive Increasing Sequence**, we want to consider the following approaches:
 
 - **Recursive Sequence Checking**: Recursively compare each element in the list with the next one to find the longest increasing sequence.
 

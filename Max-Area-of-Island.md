@@ -56,7 +56,7 @@ Output: 1
 For 2D-Array, common solution patterns include:
 
 - Perform a BFS/DFS Search through the 2D Array
-    - A search through the 2D Array (either BFS or DFS) can help us find and measure the area of each islands. Which of these two traversals will better help us locate islands?
+    - A search through the 2D Array (either BFS or DFS) can help us find and measure the area of each island. Which of these two traversals will better help us locate islands?
 - Hash the 2D Array in some way to help with the Strings
     - Hashing would not directly help us find islands. However, we could hash where certain 1's are in the 2D Array to jumpstart searches (BFS/DFS) faster.
 - Create/Utilize a Trie
@@ -73,7 +73,7 @@ For 2D-Array, common solution patterns include:
 ```markdown
 main function:
 0) Write the helper dfs function
-1) Initialize a variable to keep track of the largest islands
+1) Initialize a variable to keep track of the largest island
 2) Iterate over the grid
 3) If a '1' is seen: "explore" the island from this '1' using dfs and check size against previously recorded max area
 4) Return the largest island size
@@ -107,7 +107,7 @@ class Solution:
             # Recursively check 4 neighbors from the current cell for more island cells (1's) and tack on 1 to account for this square
             return helper(i+1, j) + helper(i-1, j) + helper(i, j+1) + helper(i, j-1) + 1
 
-        # Initialize a variable to keep track of the largest islands
+        # Initialize a variable to keep track of the largest island
         maxArea = 0 
 
         # Iterate over the grid
@@ -123,7 +123,7 @@ class Solution:
 ```java
 class Solution {
     public int maxAreaOfIsland(int[][] grid) {
-        // Initialize a variable to keep track of the largest islands
+        // Initialize a variable to keep track of the largest island
         int max_area = 0;
         // Iterate over the grid
         for(int i = 0; i < grid.length; i++)
