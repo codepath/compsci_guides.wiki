@@ -50,7 +50,7 @@ Expected Output: [0, 0, 0, 0]
 1. Initialize an empty list `result`.
 2. For each index `i` in `nums`, do the following:
    - Initialize a counter `count` to 0.
-   - For each index `j` in `nums`, check if `j` is not equal to `i` and if `nums[j]` is smaller than `nums[i]`.
+   - For each index `j` in `nums`, check if `nums[j]` is smaller than `nums[i]`. (The strict `<` comparison means the element never counts itself, so no explicit `j != i` check is needed.)
    - If true, increment `count`.
    - Append `count` to `result`.
 3. Return `result`
@@ -58,7 +58,7 @@ Expected Output: [0, 0, 0, 0]
 
 **⚠️ Common Mistakes**
 
-- Forgetting to exclude the current element when counting.
+- Using `<=` instead of `<` when comparing, which would incorrectly count the element itself and any duplicates equal to it.
 - Off-by-one errors when accessing list indices.
 
 ## I-mplement

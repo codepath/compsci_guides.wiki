@@ -114,8 +114,8 @@ def print_linked_list(head):
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
 ### Time Complexity:
-- **Time Complexity:** `O(N + M)` where `N` and `M` are the lengths of the two linked lists. The function processes each node exactly once.
-- **Space Complexity:** `O(N + M)` due to the recursion stack. The depth of recursion is proportional to the total number of nodes in both lists.
+- **Time Complexity:** `O(min(N, M))` where `N` and `M` are the lengths of the two linked lists. Each call advances both lists by one node, and the recursion stops as soon as either list is exhausted — the remainder of the longer list is attached in constant time without being visited.
+- **Space Complexity:** `O(min(N, M))` due to the recursion stack. The depth of recursion is proportional to the length of the shorter list.
 
 ### Discussion:
 - This recursive approach effectively merges the two linked lists by alternating their nodes, maintaining the original order within each list.
