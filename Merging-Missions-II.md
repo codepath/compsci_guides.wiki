@@ -8,7 +8,7 @@ Below is an iterative solution to the `merge_missions()` function from the previ
 
 ```python
 def merge_missions_iterative(mission1, mission2):
-    temp = Node()  # Temporary node to simplify the merging process
+    temp = Node(0)  # Temporary node to simplify the merging process
     tail = temp
 
     while mission1 and mission2:
@@ -38,7 +38,7 @@ def merge_missions(mission1, mission2):
     if not mission2:
         return mission1
 
-    if mission1.val < mission2.val:
+    if mission1.value < mission2.value:
         mission1.next = merge_missions(mission1.next, mission2)
         return mission1
     else:

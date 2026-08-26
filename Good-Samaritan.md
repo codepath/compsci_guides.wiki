@@ -25,8 +25,6 @@
 - Q: Are the input arrays guaranteed to have the same length?
   - A: The problem does not specify that the arrays must have the same length, but typically `capacity` will have enough boxes to hold all the meals, even if they are distributed.
 
-## P-lan
-
 - The function `minimum_boxes()` should take in two lists, meals and capacity, and return the minimum number of boxes needed to hold all the meals using the least number of boxes possible.
 
 ```
