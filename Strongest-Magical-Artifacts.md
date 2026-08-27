@@ -19,7 +19,7 @@
 
 ```markdown
 1. Sort the `artifacts` array to determine the median.
-2. Calculate the median as the middle element of the sorted array.
+2. Calculate the median as the element at index `(n - 1) // 2` of the sorted array (the lower middle element when the length is even).
 3. Initialize two pointers: `left` at the start of the array and `right` at the end of the array.
 4. Initialize an empty list `strongest` to store the `k` strongest artifacts.
 5. While the list `strongest` contains fewer than `k` artifacts:

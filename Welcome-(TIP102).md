@@ -42,7 +42,6 @@ Basic Function Definition and String Manipulation.
 **General Idea:** Define a function that prints a specific greeting message.
 
 ```
-Copy code
 1. Define the function `welcome()`.
 2. Use the `print()` function to display the string "Welcome to The Hundred Acre Wood!".
 ```
