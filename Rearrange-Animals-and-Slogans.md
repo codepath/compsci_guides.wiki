@@ -5,7 +5,7 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Q: What is the input to the problem?
-  - A: The input is a string `s` consisting of lowercase English letters and parentheses.
+  - A: The input is a string `s` consisting of characters (letters and other symbols) and parentheses.
 - Q: What is the output?
   - A: The output is the string `s` with the contents inside each pair of matching parentheses reversed, starting from the innermost pair, with all parentheses removed.
 - Q: How should the parentheses be handled?
@@ -54,7 +54,7 @@ def rearrange_animal_names(s):
     return ''.join(stack)
 ```
 
-```markdown
+```python
 print(rearrange_animal_names("(dribtacgod)"))  # Output: "dogcatbird"
 print(rearrange_animal_names("(!(love(stac))I)"))  # Output: "Ilovecats!"
 print(rearrange_animal_names("adopt(yadot(a(tep)))!"))  # Output: "adoptapettoday!"

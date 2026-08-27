@@ -21,8 +21,7 @@
 
 - Q: What are the dimensions of the transposed matrix?
   - A: If the original matrix has dimensions `m x n`, the transposed matrix will have dimensions `n x m`.
-markdown
-Copy code
+
 ## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
@@ -36,7 +35,6 @@ Copy code
 4) Iterate over each element in the original matrix:
    - Place each element `matrix[i][j]` into `transposed_matrix[j][i]`.
 5) Return the `transposed_matrix` after filling it with the appropriate values.
-markdown
 ```
 
 **⚠️ Common Mistakes**
@@ -44,7 +42,6 @@ markdown
 - Not correctly handling cases where the input matrix is empty or has no columns.
 - Confusing the dimensions when initializing the transposed matrix.
 - Incorrectly swapping indices while filling the transposed matrix.
-markdown
 
 
 ## I-mplement

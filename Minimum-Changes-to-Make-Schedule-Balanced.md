@@ -50,7 +50,7 @@ def min_changes_to_make_balanced(schedule):
             if stack:
                 stack.pop()  # Pop the stack if there's an unmatched '('
             else:
-                close_needed += 1  # No matching '(', so we need an extra ')'
+                close_needed += 1  # Unmatched ')', so an extra '(' must be inserted
     
     # The remaining items in the stack are unmatched '(' that need a ')'
     return len(stack) + close_needed

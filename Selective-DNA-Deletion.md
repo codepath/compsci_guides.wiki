@@ -18,7 +18,7 @@
 ```
 HAPPY CASE
 Input: dna_strand = Node(1, Node(2, Node(3, Node(4, Node(5, Node(6, Node(7, Node(8, Node(9, Node(10)))))))))), m = 2, n = 3
-Output: 1 -> 2 -> 6 -> 7 -> 11
+Output: 1 -> 2 -> 6 -> 7
 Explanation: After retaining 2 nodes and deleting 3, the modified linked list is obtained.
 
 EDGE CASE

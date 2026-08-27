@@ -37,11 +37,10 @@ Output:
 EDGE CASE
 Input: 
     - stack = Stack()
+Output: 
     - Pop: None
     - Peek: None
     - Is Empty: True
-Output: 
-    - None
 Explanation: 
     - The stack is empty, so `pop` and `peek` return `None`, and `is_empty` returns `True`.
 ```

@@ -9,7 +9,7 @@
 - Q: What is the output?
   - A: The output is an integer representing the maximum possible area that can be achieved by selecting two segments.
 - Q: How is the area calculated?
-  - A: The area is defined as the minimum width of the two selected segments multiplied by the distance between them (i.e., the number of segments between the two selected segments, inclusive).
+  - A: The area is defined as the minimum width of the two selected segments multiplied by the distance between them (i.e., the difference between their indices).
 
 ## P-lan
 
@@ -24,7 +24,7 @@
    1. Calculate the width between the `left` and `right` pointers.
    2. Calculate the area as the minimum of the segment widths at `left` and `right` multiplied by the width.
    3. Update `max_area` if the calculated area is larger than the current `max_area`.
-   4. If the segment at `left` is less than or equal to the segment at `right`, move `left` pointer one step to the right.
+   4. If the segment at `left` is less than the segment at `right`, move `left` pointer one step to the right.
    5. Otherwise, move the `right` pointer one step to the left.
 4. Return `max_area` as the maximum possible area.
 ```

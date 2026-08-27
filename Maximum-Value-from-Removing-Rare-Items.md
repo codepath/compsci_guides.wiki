@@ -41,7 +41,7 @@ def maximum_value(items, x, y):
     def remove_and_score(s, first, second, score):
         stack = []
         points = 0
-        s.upper()
+        s = s.upper()
 
         for char in s:
             if stack and stack[-1] == first and char == second:

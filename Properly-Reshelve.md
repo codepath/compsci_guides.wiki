@@ -117,5 +117,5 @@ def swap_books(shelf, k):
 
 Assume `N` represents the length of the linked list.
 
-- **Time Complexity**: `O(N)` because we traverse the entire linked list twice.
+- **Time Complexity**: `O(N)` because we traverse the list once to find its length, then make two more partial traversals to reach the `kth` nodes from the beginning and from the end.
 - **Space Complexity**: `O(1)` because the algorithm uses a constant amount of extra space for pointers.
