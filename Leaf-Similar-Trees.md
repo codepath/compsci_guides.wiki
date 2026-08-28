@@ -68,7 +68,7 @@ For Tree problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def leaf_similar(root1, root2):
     def get_leaves(node):
         if not node:

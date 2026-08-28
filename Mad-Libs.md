@@ -47,7 +47,7 @@ In the case of the madlib() function, there aren’t any traditional edge cases 
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def madlib(verb):
     print(f"I have one power. I never {verb}. - Batman")
 ```

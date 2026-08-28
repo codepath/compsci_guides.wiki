@@ -82,7 +82,7 @@ For Stack problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def is_valid(s):
     stack = []
     bracket_map = {')': '(', '}': '{', ']': '['}

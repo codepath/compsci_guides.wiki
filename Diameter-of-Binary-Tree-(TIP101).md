@@ -70,7 +70,7 @@ For Tree problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def dfs(node, max_diameter):
     if not node:
         return 0

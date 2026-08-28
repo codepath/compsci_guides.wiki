@@ -38,7 +38,7 @@ from collections import deque
 
 def process_performance_requests(requests):
     # Step 1: Sort the requests by priority in descending order
-    queue = deque(sorted(requests, reverse=True))
+    queue = deque(sorted(requests, key=lambda request: request[0], reverse=True))
     
     # Step 2: Initialize the result list
     result = []

@@ -9,7 +9,7 @@
 - Q: What is the output?
   - A: The output is a list of performance IDs that remain scheduled on the stage after all changes have been applied.
 - Q: What actions can be performed?
-  - A: The actions include `"Schedule X"`, which schedules a performance, `"Cancel"`, which cancels the most recent unscheduled performance, and `"Reschedule"`, which reschedules the most recently canceled performance.
+  - A: The actions include `"Schedule X"`, which schedules a performance, `"Cancel"`, which cancels the most recently scheduled performance, and `"Reschedule"`, which reschedules the most recently canceled performance.
 
 ## P-lan
 

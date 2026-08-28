@@ -32,7 +32,7 @@
 ## I-mplement
 
 ```python
-def is_subsequence_corrected(s, t):
+def is_subsequence(s, t):
     s_index, t_index = 0, 0
     while s_index < len(s) and t_index < len(t):
         if s[s_index] == t[t_index]:

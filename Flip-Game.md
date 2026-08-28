@@ -65,7 +65,7 @@ For String problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def generate_possible_next_moves(current_state):
     result = []
     for i in range(len(current_state) - 1):
