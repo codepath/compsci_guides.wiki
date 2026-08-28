@@ -67,7 +67,7 @@ For Array problems involving subarrays and sums, we want to consider the followi
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def subarray_sum(nums, k):
     cumulative_sum = {0: 1}
     current_sum = 0

@@ -53,7 +53,7 @@ Output: Christopher Nolan did not release a Batman movie in 1998.
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def trilogy(year):
     if year == 2005:
         print("Batman Begins")

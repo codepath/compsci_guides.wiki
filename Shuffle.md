@@ -61,7 +61,7 @@ Expected Output: []
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def shuffle(cards):
     n = len(cards) // 2
     shuffled = []

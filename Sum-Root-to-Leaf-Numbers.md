@@ -74,7 +74,7 @@ For Tree problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 class TreeNode(object):
     def __init__(self, val=0, left=None, right=None):
         self.val = val

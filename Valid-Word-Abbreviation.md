@@ -77,7 +77,7 @@ For String problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def valid_word_abbreviation(word, abbr):
     word_ptr = 0
     abbr_ptr = 0

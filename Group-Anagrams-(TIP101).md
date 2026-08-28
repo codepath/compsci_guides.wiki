@@ -75,7 +75,7 @@ For Hash Table problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def group_anagrams(strs):
     anagrams_dict = {}
 

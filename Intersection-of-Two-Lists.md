@@ -69,7 +69,7 @@ For Array and Set problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def intersection(nums1, nums2):
     # Convert both lists to sets to remove duplicates and allow for set operations
     set1 = set(nums1)

@@ -75,7 +75,7 @@ For Linked List problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def shuffle_merge(head_a, head_b):
     if not head_a:
         return head_b

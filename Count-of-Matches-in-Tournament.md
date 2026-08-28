@@ -66,7 +66,7 @@ For Tournament problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def number_of_matches(n):
     total_matches = 0
     while n > 1:

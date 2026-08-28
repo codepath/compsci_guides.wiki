@@ -48,7 +48,7 @@ Output: None
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def get_last(items):
     if items:  # Check if the list is not empty
         return items[-1]  # Return the last item using negative indexing

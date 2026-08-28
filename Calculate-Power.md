@@ -14,10 +14,10 @@
 **General Idea:** Create a function that takes parameters `base` and `exponent` and uses repeated multiplication to calculate the exponent.
 
 ```markdown
-1) Create a variable to store the total exponent
-2) By default, set the total exponent to be the same as `base`
-2) Loop `exponent` times, and each time multiply the total by the base
-3) Return the total variable
+1) Create a variable to store the running total
+2) By default, set the total to be the same as `base`
+3) Loop `exponent - 1` times, and each time multiply the total by the base
+4) Return the total variable
 ```
 
 ## I-mplement

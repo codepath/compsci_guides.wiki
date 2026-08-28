@@ -68,7 +68,7 @@ For String problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-```
+```python
 def custom_sort_string(order, s):
     # Count the occurrences of each character in s
     count = {}

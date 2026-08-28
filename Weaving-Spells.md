@@ -58,7 +58,7 @@ Recursive Approach:
 ~~~
 1) Base case: If either `spell_a` or `spell_b` is `None`, return the non-empty list.
 2) Weave the current node from `spell_a` with the current node from `spell_b`.
-3) Recurse with the next node of `spell_a` and the next node of `spell_b`.
+3) Recurse with `spell_b` and the next node of `spell_a` (the two lists swap roles on each call), and assign the result to `spell_a.next`.
 4) Return the head of the new list, starting with the node from `spell_a`.
 ~~~
 
