@@ -42,9 +42,9 @@ Expected Output: -1
 1. If `n` is 1, return 1 since the only person must be Superman.
 2. Initialize two arrays `trust_counts` and `trusted_by_counts` of size `n + 1` with all elements set to 0.
 3. Iterate through the `trust` array:
-   a. For each pair `[a, b]` in `trust`, increment `trusted_by_counts[a]` and `trust_counts[b]`.
+   a. For each pair `[a, b]` in `trust`, increment `trust_counts[a]` (the number of people `a` trusts) and `trusted_by_counts[b]` (the number of people who trust `b`).
 4. Iterate through each person from 1 to `n`:
-   a. If `trust_counts[i] == n - 1` and `trusted_by_counts[i] == 0`, return `i`.
+   a. If `trusted_by_counts[i] == n - 1` and `trust_counts[i] == 0`, return `i`.
 5. If no such person is found, return `-1`
 ```
 
@@ -66,11 +66,11 @@ def expose_superman(trust, n):
     trusted_by_counts = [0] * (n + 1)
     
     for a, b in trust:
-        trusted_by_counts[a] += 1
-        trust_counts[b] += 1
+        trust_counts[a] += 1
+        trusted_by_counts[b] += 1
     
     for i in range(1, n + 1):
-        if trust_counts[i] == n - 1 and trusted_by_counts[i] == 0:
+        if trusted_by_counts[i] == n - 1 and trust_counts[i] == 0:
             return i
     
     return -1

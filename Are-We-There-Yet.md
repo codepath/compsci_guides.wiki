@@ -90,5 +90,5 @@ def cycle_length(head):
 
 Assume `N` represents the total number of nodes in the linked list and `M` the length of the cycle.
 
-* **Time Complexity**: `O(N)` because in the worst case, we traverse the list twice before finding the cycle.
+* **Time Complexity**: `O(N)` because in the worst case, we traverse the list twice before finding the cycle, plus one `O(M)` walk around the cycle to measure its length; since `M <= N`, the total remains `O(N)`.
 * **Space Complexity**: `O(1)` because no additional storage is needed beyond the two pointers used for detection.

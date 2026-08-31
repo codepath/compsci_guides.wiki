@@ -23,7 +23,7 @@
    2. Iterate through each character in the draft:
       1. If the character is `#`, pop the top character from the stack (if the stack is not empty).
       2. Otherwise, push the character onto the stack.
-   3. Return the stack as the final processed string.
+   3. Join the stack's characters into a string and return it as the final processed string.
 2. In the main function `post_compare`, call `build_final_string` on both `draft1` and `draft2`.
 3. Compare the resulting processed strings:
    1. If they are equal, return `True`.
@@ -47,13 +47,13 @@ def build_final_string(draft):
                 stack.pop()  # Simulate backspace
         else:
             stack.append(char)  # Add the character to the stack
-    return stack
+    return ''.join(stack)
 
 def post_compare(draft1, draft2):
     # Build the final strings after considering backspaces
     final_draft1 = build_final_string(draft1)
     final_draft2 = build_final_string(draft2)
     
-    # Compare the resulting stacks
+    # Compare the resulting strings
     return final_draft1 == final_draft2
 ~~~

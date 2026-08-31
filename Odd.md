@@ -29,7 +29,7 @@ EDGE CASE
 Input: [-1, -2, -3, -4]
 Expected Output: [-1, -3]
 
-Input: [2, 4, 6, 8]
+Input: []
 Expected Output: []
 ```
    

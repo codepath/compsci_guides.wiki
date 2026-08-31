@@ -10,7 +10,7 @@
   - A: The output is an integer representing the total power score of the magical item chain.
 - Q: What are the rules for calculating the score?
   - A: 
-    - score("()") = 1`
+    - `score("()") = 1`
     - `score(AB) = score(A) + score(B)`.
     - `score((A)) = 2 × score(A)`
 
