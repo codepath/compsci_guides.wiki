@@ -58,6 +58,8 @@ This is a simple tree value comparison problem where the solution involves check
 
 ```python
 def check_tree(root):
+    if not root or not root.left or not root.right:
+        return False
     return root.val == root.left.val + root.right.val
 ```
 

@@ -29,7 +29,7 @@
 - Q: Are there any constraints on the input?
   - A: The input `n` is assumed to be a positive integer.
 
--The function `hulk_smash()` should take an integer `n` and return a 1-indexed string array `answer` where:
+- The function `hulk_smash()` should take an integer `n` and return a 1-indexed string array `answer` where:
 
 `answer[i] == "HulkSmash"` if `i` is divisible by 3 and 5.
 `answer[i] == "Hulk"` if `i` is divisible by 3.

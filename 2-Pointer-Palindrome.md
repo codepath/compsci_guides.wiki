@@ -23,7 +23,7 @@
 
 **⚠️ Common Mistakes**
 
-- Not handling strings of different lengths properly.
+- Forgetting to move both pointers after each comparison, which causes an infinite loop.
 - Incorrectly initializing the pointers.
 
 ## I-mplement

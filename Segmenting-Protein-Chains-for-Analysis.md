@@ -119,5 +119,5 @@ def split_protein_chain(protein, k):
 
 Assume `N` represents the number of nodes in the linked list and `k` represents the number of segments.
 
-- **Time Complexity**: `O(N)` because each node is visited exactly once.
+- **Time Complexity**: `O(N + k)` because each node is visited exactly once and the segment loop always runs `k` times, even after the list is exhausted (as in the edge case where `k` exceeds the list length).
 - **Space Complexity**: `O(k)` because we store `k` segments in the output list.

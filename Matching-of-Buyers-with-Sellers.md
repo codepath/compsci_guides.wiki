@@ -23,14 +23,14 @@
 3. Initialize two pointers `buyer_ptr` and `seller_ptr` to 0 and a counter `matches` to 0.
 4. Iterate through both lists:
    1. If the current buyer's gold is greater than or equal to the current seller's price, increment `matches`, and move both pointers to the next buyer and seller.
-   2. If the current buyer's gold is less than the current seller's price, move the `seller_ptr` to the next seller.
+   2. If the current buyer's gold is less than the current seller's price, move the `buyer_ptr` to the next buyer — since sellers are sorted in ascending order, a buyer who cannot afford the cheapest remaining seller cannot afford any later seller either.
 5. Continue this process until one of the lists is fully traversed.
 6. Return the value of `matches` as the result.
 ```
 
 **⚠️ Common Mistakes**
 
-- Failing to correctly handle the case where a buyer cannot afford the current seller's price, which requires skipping to the next seller.
+- Advancing the seller pointer when a buyer cannot afford the current seller's price — with both lists sorted in ascending order, that buyer cannot afford any later (more expensive) seller either, so it is the buyer pointer that must advance.
 - Incorrectly updating the pointers, leading to potential infinite loops or incorrect counting of matches.
 
 ## I-mplement
@@ -49,7 +49,7 @@ def match_buyers_and_sellers(buyers, sellers):
             buyer_ptr += 1
             seller_ptr += 1
         else:
-            seller_ptr += 1
+            buyer_ptr += 1
 
     return matches
 

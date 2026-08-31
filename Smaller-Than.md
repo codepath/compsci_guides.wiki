@@ -25,7 +25,7 @@
 - Q: What if the list is empty?
   - A: If the list is empty, the function should return an empty list.
 
--The function `smaller_than_current()` should take a list of integers, nums, and return a list where each element represents the count of numbers in nums that are smaller than the corresponding element, excluding itself.
+- The function `smaller_than_current()` should take a list of integers, nums, and return a list where each element represents the count of numbers in nums that are smaller than the corresponding element, excluding itself.
 
 ```
 HAPPY CASE

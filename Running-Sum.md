@@ -19,7 +19,7 @@
 - Q: What should be returned by the function?
   - A: The function does not return anything; it modifies the input list in place.
 
-- The function `running_sum()` should take a list of integers `superhero_stats` and modify it in place to return the running sum. The modified list should reflect the cumulative sum such that `superhero_stats[i] = sum(superhero_stats[0]...superhero_stats[i])`.
+- The function `running_sum()` should take a list of integers `superhero_stats` and modify it in place so that it holds the running sum, without returning anything. The modified list should reflect the cumulative sum such that `superhero_stats[i] = sum(superhero_stats[0]...superhero_stats[i])`.
 
 ```
 HAPPY CASE
@@ -45,14 +45,13 @@ Expected Output: []
 
 ```markdown
 1. Define the function `running_sum(superhero_stats)`.
-2. If the list is empty, return immediately.
-3. Iterate through the list starting from index 1.
-4. Update the current element by adding the previous element to it.
+2. Iterate through the list starting from index 1. (An empty or single-element list is handled naturally, since the loop body never runs.)
+3. Update the current element by adding the previous element to it.
 ```
 
 **⚠️ Common Mistakes**
 
-- Forgetting to handle the case of an empty list.
+- Adding unnecessary special-case code for an empty list — the loop starting at index 1 already handles it.
 - Modifying the list incorrectly or creating a new list instead of modifying in place.
 
 ## I-mplement

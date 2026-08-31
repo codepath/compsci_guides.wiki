@@ -39,9 +39,9 @@ Expected Output: "eeyore"
 ```markdown
 1. Define the function `merge_alternately(word1, word2)`.
 2. Initialize two pointers `i` and `j` to 0 and an empty list `result` to store the merged characters.
-3. Use a while loop to iterate until the end of either string:
-   a. Append the character from `word1` at index `i` to `result` if `i` is less than the length of `word1`.
-   b. Append the character from `word2` at index `j` to `result` if `j` is less than the length of `word2`.
+3. Use a while loop that runs while `i` is less than the length of `word1` **and** `j` is less than the length of `word2`:
+   a. Append the character from `word1` at index `i` to `result`.
+   b. Append the character from `word2` at index `j` to `result`.
    c. Increment both `i` and `j`.
 4. After the loop, append any remaining characters from `word1` or `word2` to `result`.
 5. Join `result` into a string and return it.
