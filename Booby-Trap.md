@@ -17,7 +17,7 @@
   - A: No, the string must contain at least two letters since the task requires removing exactly one letter.
 
 - Q: What if all letters already have the same frequency?
-  - A: If all letters have the same frequency, removing one letter should make the frequencies still equal, so the function should return `True`.
+  - A: Removing one letter lowers a single letter's count, so the frequencies stay equal only in two special cases: every letter appears exactly once (remove any one of them), or the string contains only one distinct letter. Return `True` in those cases and `False` otherwise — for example, "aabb" becomes "aab" after a removal, which is not balanced.
 
 - Q: How do we handle cases with different frequencies?
   - A: We need to check if removing one letter can equalize the frequencies of the remaining letters.
