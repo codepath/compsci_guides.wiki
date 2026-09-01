@@ -22,7 +22,7 @@
 1) Create a new function by writing a function signature
 2) Create a variable to store the current mood emoji
 3) Print "Today's mood:" followed by the value of the variable
-3) Call the created function
+4) Call the created function
 ```
 
 **⚠️ Common Mistakes**

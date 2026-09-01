@@ -62,7 +62,7 @@ For Tree Construction problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-~~~
+~~~python
 root = TreeNode("Poseidon")
 root.left = TreeNode("Atlantis")
 root.right = TreeNode("Oceania")

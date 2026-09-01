@@ -68,7 +68,7 @@ For Array to Linked List conversion problems, we want to consider the following 
 
 > **Implement** the code to solve the algorithm.
 
-~~~
+~~~python
 class Player:
     def __init__(self, character, kart):
         self.character = character
