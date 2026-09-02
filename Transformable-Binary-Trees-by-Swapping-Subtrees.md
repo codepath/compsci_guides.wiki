@@ -20,6 +20,9 @@
 - Can a tree have a different structure but still be transformable?
     - Yes.
 
+- Can the trees contain duplicate values?
+    - No, each tree has unique node values (as in LeetCode 951, Flip Equivalent Binary Trees). This matters for efficiency: with unique values, at most one of the two child pairings can match at each node.
+
 ```
 HAPPY CASE
  
@@ -47,8 +50,8 @@ EDGE CASE
     2
 
 Input: root1, root2
-Output: False
-Explanation: The structures are different as one tree has a left child and the other has a right child.
+Output: True
+Explanation: Even though one tree has a left child and the other has a right child, swapping the left and right children of the root in root1 produces root2.
 ```
     
 ## 2: M-atch
@@ -118,5 +121,5 @@ def can_transform(root1, root2):
 
 Assume `N` represents the number of nodes in the trees.
 
-* **Time Complexity**: `O(N)` because we need to compare all nodes in the trees.
-* **Space Complexity**: `O(N)` for the recursion stack in the worst case when the trees are completely unbalanced."
+* **Time Complexity**: `O(N)` because we need to compare all nodes in the trees. This bound relies on the node values being unique: at each node, at most one of the two child pairings can match on values, so the other pairing fails after a constant number of comparisons. (With duplicate values, retrying both pairings could revisit subtrees and the runtime would no longer be linear.)
+* **Space Complexity**: `O(N)` for the recursion stack in the worst case when the trees are completely unbalanced.

@@ -79,9 +79,10 @@ def skip_and_remove(head, m, n):
                 break
             temp = temp.next
 
-        # Connect the current node to the node after the N deleted nodes
-        if current and temp.next:
-            current.next = temp.next
+        # Connect the current node to the node after the n deleted nodes.
+        # When the deletion reached the end of the list, temp.next is None,
+        # and this assignment truncates the list after the kept nodes.
+        current.next = temp.next
         current = temp.next
 
     return head
