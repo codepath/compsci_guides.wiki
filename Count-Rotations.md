@@ -17,6 +17,9 @@
 - Q: What happens if the array has not been rotated?
   - A: If the array has not been rotated, the function should return 0 as the array's minimum element will be at the first index.
 
+- Q: Can the array contain duplicate values?
+  - A: No, all values are unique (as in LeetCode 153, Find Minimum in Rotated Sorted Array). The `nums[low] <= nums[high]` sorted-window test relies on this; with duplicates it can return before finding the true minimum.
+
 ```
 HAPPY CASE
 Input: [11, 12, 15, 18, 2, 5, 6, 8]
@@ -45,13 +48,13 @@ This problem is a variant of binary search, adapted to detect the number of rota
 
 ```markdown
 1) Establish pointers for the beginning (`low`) and end (`high`) of the array.
-2) If the element at `low` is less than or equal to the element at `high`, the array is not rotated.
-3) Use a loop to continue searching as long as `low` is less than `high`:
-   - Calculate the middle index (`mid`).
-   - Check the relationship between `mid`, `low`, and `high` to determine the unsorted part:
-     - If the element at `mid` is greater than the element at `high`, the rotation is in the right half, set `low` to `mid + 1`.
-     - Otherwise, set `high` to `mid`.
-4) At the end of the loop, `low` will point to the smallest element, which is the number of rotations.
+2) Loop as long as `low` is less than or equal to `high`:
+   - If the element at `low` is less than or equal to the element at `high`, the current window is already sorted, so its minimum is at `low`: return `low`.
+   - Calculate the middle index (`mid`) and its circular neighbors (`prev` and `next`).
+   - If the element at `mid` is no larger than both neighbors, `mid` is the minimum: return `mid`.
+   - If the element at `mid` is greater than the element at `high`, the minimum lies to the right: set `low` to `mid + 1`.
+   - Otherwise, the minimum lies to the left: set `high` to `mid - 1`.
+3) The returned index of the minimum element is the number of rotations.
 ```
 
 **⚠️ Common Mistakes**
@@ -80,7 +83,7 @@ def count_rotations(nums):
         else:
             high = mid - 1  # Min must be in the left unsorted portion
 
-    return 0  # This return is technically unreachable due to the logic
+    return 0  # Reached only when the input list is empty
 ```
 
 ## 5: R-eview

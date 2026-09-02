@@ -17,6 +17,9 @@
 - Q: How should the function behave if the target does not exist in the list?
   - A: The function should return -1 if the target is not found.
 
+- Q: Can the list contain duplicate values?
+  - A: No, all values are unique (as in LeetCode 33, Search in Rotated Sorted Array). The sorted-half test `nums[low] <= nums[mid]` relies on this; with duplicates, that test can misidentify which half is sorted.
+
 ```
 HAPPY CASE
 Input: nums = [9, 12, 15, 2, 5, 6, 8], target = 5
