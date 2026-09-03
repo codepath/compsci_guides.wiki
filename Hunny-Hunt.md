@@ -22,7 +22,7 @@
 - Q: What if the list is empty?
   - A: If the list is empty, the function should return `-1`.
 
-- The function `linear_search()` should take a list of items and a `target` value, returning the first index of target in `items`. If target is not found, it should return -1. Built-in search functions like `list.index()` should not be used.
+- The function `linear_search()` should take a list of items and a `target` value, returning the first index of target in `items`. If target is not found, it should return -1. Built-in search helpers like `list.index()` or the `in` operator should not be used.
 
 ```
 HAPPY CASE
