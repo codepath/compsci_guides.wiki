@@ -21,7 +21,7 @@
 1. Initialize an empty stack and a pointer `j` set to `0` to track the current position in the `adopted` sequence.
 2. Iterate over each animal in the `admitted` list:
    1. Push the current animal onto the stack (admitting the animal).
-   2. While the stack is not empty and the top of the stack matches the current animal in the `adopted` sequence:
+   2. While the stack is not empty, there are still animals left to match in the `adopted` sequence, and the top of the stack matches the current animal in the `adopted` sequence:
       * Pop the top animal from the stack (adopting the animal).
       * Move the `j` pointer to the next position in the `adopted` sequence.
 3. After processing all animals in the `admitted` list, check if all animals in the `adopted` list have been matched (i.e., `j` has reached the end of the `adopted` list).
@@ -44,8 +44,9 @@ def validate_shelter_sequence(admitted, adopted):
     for animal in admitted:
         stack.append(animal)  # Admit the animal (push onto stack)
         
-        # While the top of the stack matches the next animal to be adopted, pop the stack
-        while stack and stack[-1] == adopted[j]:
+        # While there are animals left to match and the top of the stack matches
+        # the next animal to be adopted, pop the stack
+        while stack and j < len(adopted) and stack[-1] == adopted[j]:
             stack.pop()
             j += 1
     
