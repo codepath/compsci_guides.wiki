@@ -17,12 +17,12 @@
   - A: The function should return the first index of `target` in the list `items`, and `-1` if `target` is not found.
 
 - Q: Are there any constraints or special conditions?
-  - A: The function should not use any built-in functions and should handle all types of elements that might be in the list.
+  - A: The function should not use built-in search functions like `list.index()` or the `in` operator, and should handle all types of elements that might be in the list.
 
 - Q: What if the list is empty?
   - A: If the list is empty, the function should return `-1`.
 
-- The function `linear_search()` should take a list of items and a `target` value, returning the first index of target in `items`. If target is not found, it should return -1. Built-in functions should not be used.
+- The function `linear_search()` should take a list of items and a `target` value, returning the first index of target in `items`. If target is not found, it should return -1. Built-in search helpers like `list.index()` or the `in` operator should not be used.
 
 ```
 HAPPY CASE
