@@ -51,13 +51,13 @@ For 2D-Array, common solution patterns include:
 
 **General Idea:** Apply BFS to queue up all zero node and look at the next layers from zero as we repeat the bfs call to signify the distance of each position. 
 
-```python
+```markdown
 PYTHON
 1) Queue up all the zero values 
 2) Traverse level order wise and for each level and update distance
     a) Add such element to back of queue also for next level traversal. In this way those who are not reachable to any zero in first attempt (i.e.first level), the new level is checked and hence length counter will increased by 1
 ```
-```java
+```markdown
 JAVA
 1. apply bfs on zero values and store -1 for other matrix data to denote they are not visited yet.
 2. traverse level order wise and for each level update distance only of those

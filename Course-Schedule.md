@@ -143,38 +143,38 @@
 ```
     
 ```python
-    class Solution:
-        def canFinish(self, numCourses: int, prerequisites: List[List[int]]) -> bool:
+class Solution:
+    def canFinish(self, numCourses: int, prerequisites: List[List[int]]) -> bool:
 
-            # create adjacency list
-            ad_list = {i: set() for i in range(numCourses)}
-            for prereq, course in prerequisites:
-                # add prereq to adjacency list
-                ad_list[course].add(prereq)
+        # create adjacency list
+        ad_list = {i: set() for i in range(numCourses)}
+        for prereq, course in prerequisites:
+            # add prereq to adjacency list
+            ad_list[course].add(prereq)
+        
+        # check if there is a cycle
+        while len(ad_list) > 0:
+            next_course = None
+            for course in ad_list:
+                if len(ad_list[course]) == 0:
+                    next_course = course
+                    break
             
-            # check if there is a cycle
-            while len(ad_list) > 0:
-                next_course = None
-                for course in ad_list:
-                    if len(ad_list[course]) == 0:
-                        next_course = course
-                        break
-                
-                if next_course == None:
-                    return False
-    
-                for course in ad_list:
-                    ad_list[course].discard(next_course)
-                
-                ad_list.pop(next_course)
+            if next_course == None:
+                return False
+
+            for course in ad_list:
+                ad_list[course].discard(next_course)
             
-            return True
+            ad_list.pop(next_course)
+        
+        return True
 ```
     
 **Approach #2:** This approach creates a graph out of the prereq-course pairs, and attempts to topologically sort the graph into the `eligibleCourses` array.
     
 ```java
-    # Java Solution
+    // Java Solution
     class Solution {
         public boolean canFinish(int numCourses, int[][] prerequisites) {
             int[] indegree = new int[numCourses];
@@ -216,32 +216,32 @@
 ```
     
 ```python
-    # Python Code
-    class Solution:
-        def canFinish(self, numCourses: int, prerequisites: List[List[int]]) -> bool:
-            ad_list = {i: set() for i in range(numCourses)}
-            degrees = [0] * numCourses
-            for prereq, course in prerequisites:
-                ad_list[prereq].add(course)
-                degrees[course] += 1
-            
-            eligibleCourses = []
-            for course in range(numCourses):
+# Python Code
+class Solution:
+    def canFinish(self, numCourses: int, prerequisites: List[List[int]]) -> bool:
+        ad_list = {i: set() for i in range(numCourses)}
+        degrees = [0] * numCourses
+        for prereq, course in prerequisites:
+            ad_list[prereq].add(course)
+            degrees[course] += 1
+        
+        eligibleCourses = []
+        for course in range(numCourses):
+            if degrees[course] == 0:
+                eligibleCourses.append(course)
+        
+        i = 0
+        while i < len(eligibleCourses):
+            next_course = eligibleCourses[i]
+
+            for course in ad_list[next_course]:
+                degrees[course] -= 1
                 if degrees[course] == 0:
                     eligibleCourses.append(course)
             
-            i = 0
-            while i < len(eligibleCourses):
-                next_course = eligibleCourses[i]
-    
-                for course in ad_list[next_course]:
-                    degrees[course] -= 1
-                    if degrees[course] == 0:
-                        eligibleCourses.append(course)
-                
-                i += 1
-            
-            return len(eligibleCourses) == numCourses
+            i += 1
+        
+        return len(eligibleCourses) == numCourses
 ```
     
 ## 5: R-eview

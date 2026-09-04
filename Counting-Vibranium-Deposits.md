@@ -57,7 +57,7 @@ For **Counting Specific Characters**, we want to consider the following approach
 - Use recursion to traverse the string. If the first character is 'V', add 1 to the count and recurse on the rest of the string. If not, just recurse on the rest of the string without adding to the count.
 
 Recursive Approach:
-```python
+```markdown
 1) Base case: If the string `resources` is empty, return 0.
 2) Recursive case:
    a) If the first character of `resources` is 'V', return 1 plus the result of the recursive call on the rest of the string.

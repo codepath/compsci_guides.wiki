@@ -64,7 +64,7 @@ print(make_same_length(short, long))
 ```
 
 ### Output:
-```python
+```
 (a1 --> a2 --> c1 --> None, b2 --> b3 --> c1 --> None)
 ```
 
@@ -87,7 +87,7 @@ print((get_len_recur(long), get_len_iter(long)))
 ```
 
 #### Output:
-```python
+```
 (4, 4)
 ```
 

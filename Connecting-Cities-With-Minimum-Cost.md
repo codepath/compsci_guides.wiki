@@ -76,7 +76,8 @@ Because of how Dijkstra's algorithm works, when we reach this node the first tim
 > **Implement** the code to solve the algorithm.
 
 ```python
-def minimumCost(self, N, connections):
+class Solution:
+    def minimumCost(self, N, connections):
         parent = [-1] * (N+1)
         forest = [1] * (N+1)
         self.n = N

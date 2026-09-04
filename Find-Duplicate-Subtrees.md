@@ -131,7 +131,7 @@ class Solution {
 }
 ```
 ```python
- def findDuplicateSubtrees(root: TreeNode) -> List[TreeNode]:
+def findDuplicateSubtrees(root: TreeNode) -> List[TreeNode]:
         def createIDs(node, ids):
             if not node:
                 return None

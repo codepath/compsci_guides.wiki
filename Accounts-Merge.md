@@ -64,10 +64,10 @@ For Graph Problems, common solution patterns include:
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** We will create a adjacency list and find the common emails.  Do a DFS on each account in accounts list and look up to tell us which accounts are linked to that particular account via common emails.
+**General Idea:** We will create an adjacency list and find the common emails.  Do a DFS on each account in accounts list and look up to tell us which accounts are linked to that particular account via common emails.
 
-```python
-1. Create adjacency list list of email to emails
+```markdown
+1. Create adjacency list of email to emails
 2. Create primaryEmail to name dictionary
 3. Run DFS call to join associated emails in adjacency list under a single name 
     a. Create result to store results and visited to prevent email cycles.
@@ -76,7 +76,7 @@ For Graph Problems, common solution patterns include:
     d. If primary email had not been seen then we should get allRelatedEmail under one name for storage
 4. Return results
 ```
-```java
+```markdown
 1. Build a graph of an adjacency list of emails. 
 2. Every email should have an edge to the connected email (including itself). From this, we can maintain a list of emails to account name list. 
 3. Next, do a DFS for the unique email (using a hashset 'visited') to fill the emails for the given account name. 

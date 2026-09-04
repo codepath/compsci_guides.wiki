@@ -113,46 +113,46 @@
 
 ```python
 class Solution:
-def getFood(self, grid: List[List[str]]) -> int:
+    def getFood(self, grid: List[List[str]]) -> int:
 
-    k = l = 0
-    # initialize the truth table
-    visited = [[False]*len(grid[0]) for p in range(len(grid))]
+        k = l = 0
+        # initialize the truth table
+        visited = [[False]*len(grid[0]) for p in range(len(grid))]
 
-    # search for the starting position
-    for i in range(len(grid)):
-        for j in range(len(grid[0])):
-            if grid[i][j] == '*':
-                k,l = i,j   
-                break
-                
-    # update the starting position's value in visited
-    visited[k][l] = True
-	
-    # initialize queue with starting position and steps calculated
-    queue = [(k,l, 0)]
-    
-    # start the BFS process from the starting position
-    while queue != []:
-        
-        x,y,s = queue.pop(0)
-        
-	# runs in all directions
-        for l,r in [(-1,0), (0,1), (1,0), (0,-1)]:
-            
-	    # checks for edge case
-            if ((0 <= x+l < len(grid)) and (0 <= y+r < len(grid[0])) and not visited[x+l][y+r]):
-                
-		# found food, return the number of steps
-                if grid[x+l][y+r] == '#':
-                    return s+1
-                
-		# found empty space, add the queue and update visited
-                if grid[x+l][y+r] == 'O':
-                    queue.append((x+l, y+r, s+1))
-                    visited[x+l][y+r] = True
-    # could not find any food, exit the function
-    return -1
+        # search for the starting position
+        for i in range(len(grid)):
+            for j in range(len(grid[0])):
+                if grid[i][j] == '*':
+                    k,l = i,j
+                    break
+
+        # update the starting position's value in visited
+        visited[k][l] = True
+
+        # initialize queue with starting position and steps calculated
+        queue = [(k,l, 0)]
+
+        # start the BFS process from the starting position
+        while queue != []:
+
+            x,y,s = queue.pop(0)
+
+            # runs in all directions
+            for l,r in [(-1,0), (0,1), (1,0), (0,-1)]:
+
+                # checks for edge case
+                if ((0 <= x+l < len(grid)) and (0 <= y+r < len(grid[0])) and not visited[x+l][y+r]):
+
+                    # found food, return the number of steps
+                    if grid[x+l][y+r] == '#':
+                        return s+1
+
+                    # found empty space, add the queue and update visited
+                    if grid[x+l][y+r] == 'O':
+                        queue.append((x+l, y+r, s+1))
+                        visited[x+l][y+r] = True
+        # could not find any food, exit the function
+        return -1
 ```
     
 ## 5: R-eview
