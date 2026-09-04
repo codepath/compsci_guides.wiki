@@ -120,45 +120,45 @@
 ```
 
 ```python
-    class Solution:
-        def swimInWater(self, grid: List[List[int]]) -> int:
-            directions = [(0, 1), (0, -1), (-1, 0), (1, 0)]
-            N = len(grid) 
-            # take a visited[r][c] to keep track of visited nodes
-            visited = [[False] * N for _ in range(N)]
-   
-            # take a priority queue to store grid
-            pq = []
-            ans = 0
+class Solution:
+    def swimInWater(self, grid: List[List[int]]) -> int:
+        directions = [(0, 1), (0, -1), (-1, 0), (1, 0)]
+        N = len(grid) 
+        # take a visited[r][c] to keep track of visited nodes
+        visited = [[False] * N for _ in range(N)]
 
-            # add (grid[0][0], 0, 0) to heap
-            heapq.heappush(pq, (grid[0][0], 0, 0))
-    
+        # take a priority queue to store grid
+        pq = []
+        ans = 0
 
-            # while priority queue is not empty, take top element from priority_queue (max, r, c)
-            while pq:
-                time, r, c = heapq.heappop(pq)
-                if visited[r][c]:
+        # add (grid[0][0], 0, 0) to heap
+        heapq.heappush(pq, (grid[0][0], 0, 0))
+
+
+        # while priority queue is not empty, take top element from priority_queue (max, r, c)
+        while pq:
+            time, r, c = heapq.heappop(pq)
+            if visited[r][c]:
+                continue
+
+            # mark as visited
+            visited[r][c] = True
+            ans = max(ans, time)
+
+            if r == N - 1 and c == N - 1:
+                break
+
+            for dir_r, dir_c in directions:
+                rr, cc = r + dir_r, c + dir_c
+                if not self._isValid(rr, cc, N, visited):
                     continue
+                heapq.heappush(pq, (grid[rr][cc], rr, cc))
 
-                # mark as visited
-                visited[r][c] = True
-                ans = max(ans, time)
-    
-                if r == N - 1 and c == N - 1:
-                    break
-    
-                for dir_r, dir_c in directions:
-                    rr, cc = r + dir_r, c + dir_c
-                    if not self._isValid(rr, cc, N, visited):
-                        continue
-                    heapq.heappush(pq, (grid[rr][cc], rr, cc))
-    
-            return ans
-    
-        # helper function to check for each of the valid neighbors (in 4 directions) and not visited, mark this node as visited
-        def _isValid(self, r, c, N, visited):
-            return r >= 0 and r < N and c >= 0 and c < N and not visited[r][c]
+        return ans
+
+    # helper function to check for each of the valid neighbors (in 4 directions) and not visited, mark this node as visited
+    def _isValid(self, r, c, N, visited):
+        return r >= 0 and r < N and c >= 0 and c < N and not visited[r][c]
 ```
     
 ## 5: R-eview

@@ -170,7 +170,7 @@ class Solution:
         # Run dfs from each start point in the board against our TrieNode to find words.
         for i in range(m):
             for j in range(n):
-                self.dfs(i, j, ", self.root)
+                self.dfs(i, j, "", self.root)
         
         # Return found words
         return self.found

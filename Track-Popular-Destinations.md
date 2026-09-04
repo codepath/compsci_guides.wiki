@@ -46,7 +46,7 @@ def most_popular_destination(visits):
 
     for destination, date in visits:
         if destination not in destination_info:
-            destination_info[destination] = {"count": 0, "latest_date": "}
+            destination_info[destination] = {"count": 0, "latest_date": ""}
 
         destination_info[destination]["count"] += 1
         if date > destination_info[destination]["latest_date"]:
@@ -70,7 +70,7 @@ def most_popular_destination(visits):
 ```markdown
 Example Usage:
 
-visits = ["Paris", "2024-07-15"], ("Tokyo", "2024-08-01"), ("Paris", "2024-08-05"), ("New York", "2024-08-10"), ("Tokyo", "2024-08-15"), ("Paris", "2024-08-20")]
+visits = [("Paris", "2024-07-15"), ("Tokyo", "2024-08-01"), ("Paris", "2024-08-05"), ("New York", "2024-08-10"), ("Tokyo", "2024-08-15"), ("Paris", "2024-08-20")]
 print(most_popular_destination(visits))  
 # Output: ('Paris', 3)
 
