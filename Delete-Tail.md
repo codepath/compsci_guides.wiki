@@ -18,7 +18,7 @@
 2) If the list has only one node or is empty, set `head` to `None` to represent an empty list.
 3) Otherwise, traverse the list to find the second-to-last node using two pointers: `previous` and `current`.
 4) Once the last node is found (`current.next` is `None`), set `previous.next` to `None` to remove the tail.
-5) There's no need to return a value as the function modifies the list in place.
+5) Return the head so the caller keeps a reference to the updated list (`None` when the list becomes empty).
 ```
 
 **⚠️ Common Mistakes**
@@ -45,4 +45,5 @@ def delete_tail(head):
     
     # Set the second-to-last node's next to None, removing the last node
     previous.next = None
+    return head
 ```

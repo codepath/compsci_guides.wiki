@@ -48,6 +48,6 @@ def sort_performances_by_type(performances):
     return even_performances + odd_performances
 
 # Example usage
-print(sort_performances_by_type([3, 1, 2, 4]))  # Output: [4, 2, 1, 3]
+print(sort_performances_by_type([3, 1, 2, 4]))  # Output: [2, 4, 3, 1]
 print(sort_performances_by_type([0]))           # Output: [0]
 ~~~

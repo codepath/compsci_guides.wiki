@@ -23,7 +23,7 @@ def multiples_of_five():
     for num in range(5, 101, 5):
          print(num)
 
-print(multiples_of_five())
+multiples_of_five()
 # Output:
 # 5
 # 10
@@ -45,7 +45,7 @@ def multiples_of_five():
             print(num)
 
 
-print(multiples_of_five())
+multiples_of_five()
 # Output:
 # 5
 # 10
