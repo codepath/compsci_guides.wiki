@@ -35,12 +35,12 @@ collaboration_map = {
 
 start = "Leonardo DiCaprio"
 target = "Chris Hemsworth"
-budget = 500
+budget = 600
 ```
 Output:
 ```markdown
-110
-Explanation: The maximum star power path is Leonardo DiCaprio -> Robert De Niro -> Chris Hemsworth with a total star power of 30 + 50 = 80.
+80
+Explanation: The maximum star power path within budget is Leonardo DiCaprio -> Robert De Niro -> Chris Hemsworth with a total star power of 30 + 50 = 80 and a total cost of 200 + 350 = 550, which stays within the budget of 600. The path through Brad Pitt and Scarlett Johansson has a higher star power of 40 + 20 + 30 = 90, but its cost of 300 + 150 + 250 = 700 exceeds the budget.
 ```
 
 EDGE CASE
@@ -135,18 +135,18 @@ collaboration_map = {
 
 start = "Leonardo DiCaprio"
 target = "Chris Hemsworth"
-budget = 500
+budget = 600
 
-print(find_max_star_power(collaboration_map, start, target, budget))  # Expected output: 110
+print(find_max_star_power(collaboration_map, start, target, budget))  # Expected output: 80
 ```
 - Output: 
 ```markdown
-110
+80
 ```
 
 ## 6: E-valuate
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(V + E)`, where `V` is the number of celebrities (vertices) and `E` is the number of collaborations (edges). Each celebrity and collaboration is visited once in the DFS traversal.
-* **Space Complexity**: `O(V)` for storing the current path and the recursion stack.
+* **Time Complexity**: Exponential in the worst case. Because the DFS un-marks each celebrity after exploring it (backtracking), it enumerates every simple path from `start` to `target`, and a graph can contain exponentially many simple paths.
+* **Space Complexity**: `O(V)`, where `V` is the number of celebrities (vertices), for storing the visited set and the recursion stack.

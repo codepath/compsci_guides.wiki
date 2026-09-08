@@ -161,5 +161,5 @@ print(calculate_cost(flights, 'LAX', 'MIA'))
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(V + E)`, where `V` is the number of locations and `E` is the number of flights. This accounts for exploring all flights in the worst case.
+* **Time Complexity**: Exponential in the worst case. Because the DFS un-marks a location after a failed branch (backtracking), the same location can be re-explored along many different paths — when the destination is unreachable, the search can end up enumerating every simple path from `start`, and a graph can contain exponentially many simple paths. (Without the un-marking, a plain reachability DFS would be `O(V + E)`, but that is not the code shown.)
 * **Space Complexity**: `O(V)` for the `visited` set and recursion stack used in DFS.

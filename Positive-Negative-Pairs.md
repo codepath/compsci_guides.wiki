@@ -49,7 +49,7 @@ def findLargestK(nums):
         elif sum > 0:  # The positive number is too large
             right -= 1
         else:  # Found a pair
-            largestK = nums[right]  # Update largestK
+            largestK = max(largestK, nums[right])  # Update largestK only if this k is greater
             left += 1
             right -= 1
     

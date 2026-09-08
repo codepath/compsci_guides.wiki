@@ -24,8 +24,8 @@ HAPPY CASE
 Input: trailhead = Node(1, Node(2, Node(3, Node(4, Node(5, Node(6, Node(7, Node(8, Node(9, Node(10))))))))))
        m = 2
        n = 3
-Output: 1 -> 2 -> 6 -> 7 -> 11 -> 12
-Explanation: The function keeps the first 2 nodes, deletes the next 3 nodes, and repeats the process until the end.
+Output: 1 -> 2 -> 6 -> 7
+Explanation: The function keeps the first 2 nodes (1, 2), deletes the next 3 nodes (3, 4, 5), keeps the next 2 nodes (6, 7), and deletes the remaining 3 nodes (8, 9, 10).
 
 EDGE CASE
 Input: trailhead = Node(1, Node(2, Node(3)))

@@ -23,7 +23,7 @@
 **General Idea:** Sort the fabrics by their eco-friendliness rating, then push the fabric names onto a stack. Finally, pop the fabrics from the stack to retrieve them in the desired order.
 
 ```markdown
-1) Sort the `fabrics` list by the eco-friendliness rating in ascending order.
+1) Sort the `fabrics` list by the eco-friendliness rating in descending order, so the least eco-friendly fabric is pushed last and ends up on top of the stack.
 2) Initialize an empty list called `stack`.
 3) For each `fabric` in `fabrics`:
    a) Push the `fabric[0]` (fabric name) onto the `stack`.
@@ -42,7 +42,7 @@
 
 ```python
 def organize_fabrics(fabrics):
-    fabrics.sort(key=lambda x: x[1])  # Sort fabrics by eco-friendliness rating
+    fabrics.sort(key=lambda x: x[1], reverse=True)  # Sort by rating, most eco-friendly first, so the least eco-friendly lands on top of the stack
     stack = []
 
     for fabric in fabrics:
