@@ -55,8 +55,8 @@ def find_middle_node(head):
     # First pass: count the number of nodes in the list
     length = ll_length(head)
     
-    # Find the middle index
-    middle_index = int(length / 2)
+    # Find the middle index (left middle for even-length lists)
+    middle_index = (length - 1) // 2
     
     # Reach the middle node
     current = head

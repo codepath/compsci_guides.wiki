@@ -32,7 +32,7 @@ Output: -1
 Explanation: 2 does not exist in nums so return -1
 
 EDGE CASE
-Input: nums = [-1], target = 1
+Input: nums = [-1], target = -1
 Output: 0
 ```   
     

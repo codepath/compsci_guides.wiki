@@ -189,5 +189,5 @@ def lca_youngest_children(root):
 
 Assume `N` represents the number of nodes in the tree.
 
-* **Time Complexity:** `O(N)` because each node in the tree must be visited during the DFS traversal and the LCA computation.
+* **Time Complexity:** `O(N^2)` in the worst case. Finding the deepest leaves is a single `O(N)` DFS, but each `lca` call traverses up to the entire tree in `O(N)`, and the loop makes one `lca` call per additional deepest leaf. A perfect binary tree has `(N + 1) / 2` leaves, all at the maximum depth, so there can be `O(N)` deepest leaves and therefore `O(N)` separate `O(N)` traversals. A single post-order pass that returns each subtree's depth along with its deepest-leaves LCA solves the problem in `O(N)`.
 * **Space Complexity:** `O(N)` due to the recursive call stack, which can go as deep as the height of the tree.

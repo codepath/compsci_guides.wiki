@@ -143,5 +143,5 @@ print(find_max_star_power(collaboration_map, "Leonardo DiCaprio", "Chris Hemswor
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(V + E)`, where `V` is the number of celebrities (vertices) and `E` is the number of collaborations (edges). Each celebrity and collaboration is explored once in the DFS traversal.
-* **Space Complexity**: `O(V)` for the recursion stack and visited set.
+* **Time Complexity**: Exponential in the worst case. Because the DFS un-marks each celebrity after exploring it (backtracking), it enumerates every simple path from `costar_a` to `costar_b`, and a graph can contain exponentially many simple paths.
+* **Space Complexity**: `O(V)`, where `V` is the number of celebrities (vertices), for the recursion stack and visited set.

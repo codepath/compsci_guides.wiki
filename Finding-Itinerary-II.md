@@ -62,7 +62,7 @@ For **Graph Traversal** problems, we want to consider the following approaches:
 3) Define a recursive DFS function `dfs(airport)` that visits all destinations of `airport`.
    a) Pop each destination from the adjacency list and recursively call `dfs` for that destination.
    b) Once all destinations are visited, append the current airport to the result list.
-4) Start DFS from the starting airport (first departure).
+4) Start DFS from the starting airport (a departure that never appears as an arrival).
 5) Reverse the result list to obtain the correct itinerary.
 ~~~
 
@@ -102,8 +102,14 @@ def find_itinerary(boarding_passes):
         # Once all destinations are visited, add the airport to the result
         result.append(airport)
 
-    # Step 4: Start DFS from the starting airport
-    start_airport = boarding_passes[0][0]  # Assumption: we start from the first departure
+    # Step 4: Start DFS from the true starting airport — a departure that
+    # never appears as an arrival (it has no incoming flight)
+    all_arrivals = {arrival for departure, arrival in boarding_passes}
+    start_airport = boarding_passes[0][0]
+    for departure, arrival in boarding_passes:
+        if departure not in all_arrivals:
+            start_airport = departure
+            break
     dfs(start_airport)
     
     # Step 5: The itinerary will be in reverse order due to DFS, so reverse the result

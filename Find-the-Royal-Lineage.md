@@ -29,7 +29,7 @@ Output:
     "Henry": [],
     "Elizabeth": [],
     "George": [],
-    "Mary": ["Elizabeth", "George", "Henry", "William"],
+    "Mary": ["Charles", "Elizabeth", "George", "Henry", "William"],
     "Charles": [],
     "William": ["Charles"]
 }
@@ -76,6 +76,7 @@ For **Lineage (Ancestor relationships)** problems, we want to consider the follo
 **⚠️ Common Mistakes**
 
 - Forgetting to sort the ancestors alphabetically after each update.
+- Duplicating ancestors that are reachable through more than one parent (a diamond in the DAG) — deduplicate when merging ancestor lists.
 - Not handling edge cases where there are no relationships (return an empty list for each member).
 
 ## 4: I-mplement
@@ -104,10 +105,10 @@ def find_kingdom_lineage(names, relationships):
         
         # Propagate the lineage to all descendants
         for descendant in graph[elder]:
-            # Add elder to the descendant's lineage
-            lineage[descendant].extend(lineage[elder])
-            lineage[descendant].append(elder)
-            lineage[descendant] = sorted(lineage[descendant])  # Sort alphabetically
+            # Add elder and elder's ancestors to the descendant's lineage,
+            # deduplicating ancestors reachable through multiple parents
+            merged = set(lineage[descendant]) | set(lineage[elder]) | {elder}
+            lineage[descendant] = sorted(merged)  # Sort alphabetically
             
             # Reduce in-degree and if it becomes 0, add to queue
             in_degree[descendant] -= 1
@@ -131,7 +132,7 @@ Example 1:
     "Henry": [],
     "Elizabeth": [],
     "George": [],
-    "Mary": ["Elizabeth", "George", "Henry", "William"],
+    "Mary": ["Charles", "Elizabeth", "George", "Henry", "William"],
     "Charles": [],
     "William": ["Charles"]
 }
@@ -146,5 +147,5 @@ Example 1:
 
 Assume `n` is the number of names and `m` is the number of relationships.
 
-* **Time Complexity**: `O(m + n log n)` because we process each relationship once and sort the ancestors alphabetically.
+* **Time Complexity**: `O(m * n log n)` in the worst case, because each of the `m` relationships can trigger a merge and re-sort of an ancestor list holding up to `n` names.
 * **Space Complexity**: `O(m + n)` to store the graph, in-degree map, and lineage for each member.
