@@ -19,9 +19,9 @@
 
 ```markdown
 HAPPY CASE
-Input: head = Node(1, Node(2, Node(3, Node(4))))
+Input: head = Node(1, Node(3, Node(2, Node(4))))
 Output: 2
-Explanation: The local maxima are 2 and 3.
+Explanation: 3 is a local maximum and 2 is a local minimum, so there are 2 critical points.
 
 EDGE CASE
 Input: head = Node(3, Node(3, Node(3)))

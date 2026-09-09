@@ -17,7 +17,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - Can we travel through walls or obstacles?
-    - No, walls (`1`s) are impassable.
+    - No, walls (`-1`s) are impassable.
 - What if the grid contains no gates?
     - The distances for all empty rooms should remain `float('inf')`.
 - What is the meaning of "distance"?
@@ -65,7 +65,7 @@ For **Grid Traversal** problems, we want to consider the following approaches:
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** We can treat all gates (`0`s) as starting points and perform BFS from all gates simultaneously. For each empty room (`float('inf')`), its value will be updated to the shortest distance from any gate. Walls and obstacles (`1`s) are impassable and should be ignored.
+**General Idea:** We can treat all gates (`0`s) as starting points and perform BFS from all gates simultaneously. For each empty room (`float('inf')`), its value will be updated to the shortest distance from any gate. Walls and obstacles (`-1`s) are impassable and should be ignored.
 
 ~~~
 1) Initialize a queue with all gates (cells with value `0`).

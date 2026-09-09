@@ -13,7 +13,7 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Q: Can the input list be empty?
-  - A: Yes. Assume the input list will have anywhere from 0 node to 30 nodes.
+  - A: No. Assume the input list will have anywhere from 1 node to 30 nodes.
 - Q: Will the value of n be valid?
   - A: Yes. Assume n will be between 1 and the number of nodes in the list.
 
@@ -75,7 +75,7 @@ For Linked Lists problems, we want to consider the following approaches:
 ```python
 def removeNthFromEnd(head: Node, n: int) -> Node:
     # Create a temp node and attach it to the head of the input list.
-    temp = Node(val=0, next=head)
+    temp = Node(0, next=head)
     
     # Initialize 2 pointers, first and second, to point to the temp node.
     first = temp

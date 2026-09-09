@@ -119,7 +119,7 @@ def can_divide(coffee, n, target, current_sum):
 
 ### Time Complexity:
 - **Time Complexity:** The time complexity is `O(2^N)` in the worst case due to the recursive exploration of all subsets, where `N` is the number of coffee batches. The problem is similar to the subset sum problem, which is NP-complete.
-- **Space Complexity:** The space complexity is `O(N)` due to the recursion stack, where `N` is the depth of recursion proportional to the number of coffee batches.
+- **Space Complexity:** The space complexity is `O(N^2)` in the worst case: beyond the `O(N)` recursion stack itself, each `coffee[1:]` call allocates a new list, and the slices allocated by successive `coffee[1:]` calls (of sizes `N-1`, `N-2`, ..., `1`) remain alive on the call stack while the deeper calls run. Passing an index instead of slicing would reduce this to `O(N)`.
 
 ### Discussion:
 - This recursive solution is straightforward and leverages the recursive nature of partitioning problems. However, the exponential time complexity makes it inefficient for large inputs.
