@@ -102,10 +102,10 @@ def fish_chances(head, fish_name):
 # Example Usage:
 fish_list = Node("Carp", Node("Dace", Node("Cherry Salmon")))
 print(fish_chances(fish_list, "Dace"))          # Output: 0.33
-print(fish_chances(fish_list, "Rainbow Trout")) # Output: 0.00
+print(fish_chances(fish_list, "Rainbow Trout")) # Output: 0.0
 
 empty_list = None
-print(fish_chances(empty_list, "Dace"))         # Output: 0.00
+print(fish_chances(empty_list, "Dace"))         # Output: 0.0
 ```
 
 ## 5: R-eview

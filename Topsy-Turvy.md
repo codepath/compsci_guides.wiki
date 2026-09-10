@@ -99,8 +99,7 @@ For problems involving flipping or reversing the structure of a binary tree, we 
 
 ```python
 class TreeNode:
-    def __init__(self, key, value=None, left=None, right=None):
-        self.key = key
+    def __init__(self, value, left=None, right=None):
         self.val = value
         self.left = left
         self.right = right

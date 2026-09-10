@@ -19,12 +19,12 @@
 
 ```
 HAPPY CASE
-Input: TreeNode(10, TreeNode(5), TreeNode(15, TreeNode(12), TreeNode(20))), key = 15
+Input: TreeNode(10, left=TreeNode(5), right=TreeNode(15, left=TreeNode(12), right=TreeNode(20))), key = 15
 Output: TreeNode structure with TreeNode(20) replacing the deleted node (15); 12 remains as the left child of the new node.
 Explanation: Node 15 is replaced by its in-order successor, 20.
 
 EDGE CASE
-Input: TreeNode(10, TreeNode(5), TreeNode(15)), key = 10
+Input: TreeNode(10, left=TreeNode(5), right=TreeNode(15)), key = 10
 Output: TreeNode structure with TreeNode(15) as the new root.
 Explanation: Root node is deleted and replaced by its in-order successor, 15.
 ```
