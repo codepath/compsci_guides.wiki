@@ -34,7 +34,7 @@ class Player():
         self.kart = kart
         self.items = []
         
-    def set_player(self, name):
+    def set_character(self, name):
         valid_characters = ["Mario", "Luigi", "Peach", "Yoshi", "Toad", "Wario", "Donkey Kong", "Bowser"]
         if name in valid_characters:
             self.character = name

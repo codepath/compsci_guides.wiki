@@ -61,8 +61,8 @@ def find_best_break_pair(break_times, target):
             closest_sum = current_sum
             best_pair = (break_times[left_pointer], break_times[right_pointer])
         elif abs(target - current_sum) == abs(target - closest_sum):
-            # Update if the new pair has smaller values, or if the current sum is closer
-            if not best_pair or (break_times[left_pointer] < best_pair[0] or break_times[right_pointer] < best_pair[1]):
+            # Update if the new pair has smaller break durations
+            if not best_pair or (break_times[left_pointer], break_times[right_pointer]) < best_pair:
                 best_pair = (break_times[left_pointer], break_times[right_pointer])
 
         if current_sum < target:
