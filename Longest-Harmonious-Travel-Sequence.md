@@ -32,23 +32,23 @@
 ## I-mplement
 
 ```python
-def find_longest_harmonious_travel_sequence(durations):
-    # Initialize a dictionary to store the frequency of each duration
+def find_longest_harmonious_travel_sequence(ratings):
+    # Initialize a dictionary to store the frequency of each rating
     frequency = {}
 
-    # Count the occurrences of each duration
-    for duration in durations:
-        if duration in frequency:
-            frequency[duration] += 1
+    # Count the occurrences of each rating
+    for rating in ratings:
+        if rating in frequency:
+            frequency[rating] += 1
         else:
-            frequency[duration] = 1
+            frequency[rating] = 1
 
     max_length = 0
 
     # Find the longest harmonious sequence
-    for duration in frequency:
-        if duration + 1 in frequency:
-            max_length = max(max_length, frequency[duration] + frequency[duration + 1])
+    for rating in frequency:
+        if rating + 1 in frequency:
+            max_length = max(max_length, frequency[rating] + frequency[rating + 1])
 
     return max_length
 ```

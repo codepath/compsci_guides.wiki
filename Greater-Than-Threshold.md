@@ -38,6 +38,11 @@ def num_of_subarrays(lst, k, threshold):
     # Calculate the total sum needed to meet or exceed the threshold for a window
     threshold_sum = threshold * k
     count = 0
+
+    # If the list is smaller than k, no subarrays of size k can be formed
+    if len(lst) < k:
+        return 0
+
     window_sum = sum(lst[:k])  # Sum of the first window of size k
 
     # Check if the first window meets the condition
