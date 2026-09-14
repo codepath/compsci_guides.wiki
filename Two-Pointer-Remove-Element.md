@@ -38,6 +38,5 @@ def remove_element(nums, val):
         if nums[read] != val:
             nums[write] = nums[read]
             write += 1
-    del nums[write:]          
     return write
 ```

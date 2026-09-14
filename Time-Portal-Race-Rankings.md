@@ -112,5 +112,5 @@ print(find_travelers(races2))  # Expected: [[1, 2, 5, 6], []]
 
 > **Evaluate** time and space complexity.
 
-- **Time Complexity:** O(N log N) due to sorting, where N is the number of unique travelers.
+- **Time Complexity:** O(R + N log N), where R is the number of races (the first loop processes every race) and N is the number of unique travelers (sorting the result lists).
 - **Space Complexity:** O(N) to store loss counts and participant set.

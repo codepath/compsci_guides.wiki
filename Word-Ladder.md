@@ -66,7 +66,7 @@ All lowercase alphabet letters.
 
 **General Idea:** Traverse the wordList using BFS, starting from beginWord until we either reach the end or see endWord. As we visit each node, we add all adjacent nodes by looking up if a certain word exists in wordList.
     
-1. Create a set of all words in wordList, including endWord.
+1. Create a set of all words in wordList (if endWord is not in this set, no transformation sequence exists).
 2. Create a set of visited nodes
 3. Start BFS from beginWord, setting current word
     - If current word is equal to endWord, return number of steps

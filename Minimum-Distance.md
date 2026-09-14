@@ -14,7 +14,7 @@
 **General Idea:** Loop through the list of words and identify where word1 and word2 are located.
 
 ```markdown
-1) Set an initial minimum distance to be the worst case (word1 and word2 are first and last in the list of words)
+1) Set an initial minimum distance to a value larger than any possible distance (the length of the list of words), so a never-updated value can be told apart from a real distance
 2) Loop through the list of words
   a) If the word is word1, record a start index
     i) If the end index has already been found, update the minimum distance (if smaller)
