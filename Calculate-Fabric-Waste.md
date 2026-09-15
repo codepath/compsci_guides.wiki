@@ -11,7 +11,7 @@
   - A: The output is an integer representing the total amount of fabric waste after producing all the clothing items.
 
 - Q: How should the fabric rolls be allocated to clothing items?
-  - A: The fabric rolls should be used in such a way that each clothing item is made with a roll that is large enough. The largest available roll should be used first.
+  - A: Each clothing item should be made with the smallest available roll that is large enough (a best-fit choice). Using the smallest sufficient roll keeps the waste on each item low and leaves the larger rolls available for items that need them.
 
 - Q: What should happen if a clothing item cannot be made with the available fabric rolls?
   - A: The problem assumes that there are enough fabric rolls to produce all items, so this scenario does not need to be handled explicitly.
@@ -20,13 +20,13 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Sort the fabric rolls in descending order and try to match each clothing item with the largest possible roll that meets or exceeds its required fabric length. Calculate the waste for each roll used.
+**General Idea:** Sort the fabric rolls in ascending order and match each clothing item with the smallest roll that meets or exceeds its required fabric length. Calculate the waste for each roll used.
 
 ```markdown
-1) Sort the `fabric_rolls` list in descending order.
+1) Sort the `fabric_rolls` list in ascending order.
 2) Initialize a variable `total_waste` to 0.
 3) For each `item, required_length` in `items`:
-   a) Iterate over the `fabric_rolls` to find the first roll that is greater than or equal to `required_length`.
+   a) Iterate over the `fabric_rolls` to find the first roll that is greater than or equal to `required_length`. Because the list is sorted in ascending order, this is the smallest roll that fits.
    b) Subtract the `required_length` from the chosen roll and add the difference to `total_waste`.
    c) Mark the chosen roll as used by setting it to 0 or removing it from the list.
 4) Return the `total_waste`.
@@ -36,12 +36,13 @@
 
 - Forgetting to update the fabric roll after it has been used.
 - Mismanaging the fabric rolls, leading to inefficient allocation and increased waste.
+- Greedily grabbing the largest available roll for each item. This inflates the waste and can strand a later item with no roll big enough: with items `[("a", 3), ("b", 10)]` and rolls `[10, 3]`, giving the 10-roll to "a" leaves no roll that fits "b", while the best-fit choice (the 3-roll for "a", the 10-roll for "b") produces both items with zero waste.
 
 ## I-mplement
 
 ```python
 def calculate_fabric_waste(items, fabric_rolls):
-    fabric_rolls.sort(reverse=True)
+    fabric_rolls.sort()
     total_waste = 0
 
     for item, required_length in items:
