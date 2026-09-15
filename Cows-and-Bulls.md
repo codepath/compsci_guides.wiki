@@ -14,7 +14,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Count the bulls in the first pass and the cows in the second pass using `Counter`.
+**General Idea:** Count the bulls in the first pass and the cows in the second pass using two frequency dictionaries.
 
 ```markdown
 1) Initialize `bulls` and `cows` to 0.

@@ -8,7 +8,7 @@
   - What is the desired outcome? 
     - To return the number of distinct averages calculated by removing the minimum and maximum populations repeatedly.
   - What input is provided? 
-    - A 0-indexed integer array `species_populations`.
+    - A 0-indexed integer array `species_populations` whose length is always even, so the minimum and maximum can be removed in pairs until the list is empty.
 
 ## P-lan
 

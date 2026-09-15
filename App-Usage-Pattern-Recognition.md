@@ -10,8 +10,8 @@
 - Q: What is the output?
   - A: The output is a tuple containing the longest repeating pattern of app usage (as a list of strings) and how many times the pattern repeats (integer).
 
-- Q: What should the function return if there are multiple patterns with the same number of repeats?
-  - A: The function should return the first pattern found.
+- Q: What should the function return if there are multiple repeating patterns of the same longest length?
+  - A: The function should return the first such pattern found.
 
 - Q: Are there any constraints on the input, such as the length of the list?
   - A: It is assumed that the list contains exactly 24 elements, representing a full day's usage.
@@ -63,7 +63,7 @@ def find_longest_repeating_pattern(app_logs):
 
             # Update the longest pattern if it repeats more than once
             if repeat_count > 1 and repeat_count * pattern_length <= n:
-                if pattern_length * repeat_count > max_repeats * len(max_pattern):
+                if pattern_length > len(max_pattern):
                     max_pattern = pattern
                     max_repeats = repeat_count
 

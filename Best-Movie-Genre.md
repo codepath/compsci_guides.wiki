@@ -22,7 +22,7 @@
     ii) Add 1 to that genre's movie total
   b) Otherwise, add the rating as a new entry and set count to 1
 
-4) Highest avg rating starts at 0
+4) Highest avg rating starts at negative infinity so the first genre always becomes the initial best
 5) Loop through each genre
   a) Calculate the average using the ratings and counts for that genre
   b) If the avg is higher, make new highest avg
@@ -52,7 +52,7 @@ def most_popular_genre(movies):
             genre_ratings[curr_genre] += movie['rating']
             genre_counts[curr_genre] += 1
 
-    highest_avg_rating = 0
+    highest_avg_rating = float("-inf")
     most_popular = None
     for genre in genre_ratings:
         avg_rating = genre_ratings[genre] / genre_counts[genre]

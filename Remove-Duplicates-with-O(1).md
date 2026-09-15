@@ -19,8 +19,7 @@
 1) If the list is empty, return 0.
 2) Initialize a pointer j to 1.
 3) Iterate through the list from the second element:
-  a) If the current element is different from the previous one, place it at the j-th position.
-  b) Increment j.
+  a) If the current element is different from the previous one, place it at the j-th position and increment j.
 4) Trim all elements after the j-th index.
 5) Return j as the new length of the list.
 ```
@@ -46,8 +45,7 @@ def remove_duplicates(nums):
             nums[j] = nums[i]
             j += 1
      
-    nums[:] = nums[:j]
+    del nums[j:]
 
-            
     return j  # The new length after removing duplicates
 ```
