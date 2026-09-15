@@ -11,7 +11,7 @@
   - A: The output is an integer representing the total amount of fabric waste after producing all the clothing items.
 
 - Q: How should the fabric rolls be allocated to clothing items?
-  - A: The fabric rolls should be used in such a way that each clothing item is made with a roll that is large enough, minimizing waste. The largest available roll should be used first.
+  - A: The fabric rolls should be used in such a way that each clothing item is made with a roll that is large enough. The largest available roll should be used first.
 
 - Q: What should happen if a clothing item cannot be made with the available fabric rolls?
   - A: The problem assumes that there are enough fabric rolls to produce all items, so this scenario does not need to be handled explicitly.

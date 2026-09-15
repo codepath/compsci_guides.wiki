@@ -13,7 +13,7 @@
 **Two-pointer method:**
 ```markdown
 - **Time Complexity:** O(n) because each element is potentially visited once by either pointer before finding a solution or reaching the convergence point.
-- **Space Complexity:** O(1) since it modifies the input list in place without using extra storage.
+- **Space Complexity:** O(1) since it only tracks two index variables and allocates no extra storage.
 ```
 Dict method:
 ```markdown

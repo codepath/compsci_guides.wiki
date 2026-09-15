@@ -67,6 +67,6 @@ e.g 2-Pointer Tracking for Linked List
 2. **Introduction** - Setup more context for this pattern, the specifics of the mechanics (illustrated with visually / code / description, whatever is easiest)
 3. **Pose Canonical Problem** - Pick a canonical problem that can be solved primarily applying this pattern or technique. Pose the problem and setup context for why this pattern is needed (e.g explain why alternative approach would be insufficient or less efficient)
 4. **Solve Canonical Problem** - In a step-by-step manner, break down the problem and solve this problem by leveraging the pattern described. Do this in a manner that gradually reveals the solution over 2-4 solution iterations to make this easier to pick-up.
-5. (If needed) **Pose 2nd problem** - When needed, if the pattern has multiple distinct variations, to drive the point home, post, breakdown and solve a second problem demonstrating the pattern in a new context. 
+5. (If needed) **Pose 2nd problem** - When needed, if the pattern has multiple distinct variations, to drive the point home, pose, break down and solve a second problem demonstrating the pattern in a new context. 
 6. **Problems List** - List 2-5 other seemingly distinct problems (maybe title with link to LeetCode) in which this pattern (or small variation) would be a principal component of the solution.
 7. **References** - List of external links for additional reading on this algorithm

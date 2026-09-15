@@ -8,19 +8,18 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Create a reversed list by looping through each element in reverse. and adding them to the beginning of another list.
+**General Idea:** Create a reversed list by looping through each element in reverse and adding them to the end of another list.
 
 ```markdown
 1) Create a new list to hold the reversed values
-2) Loop through each value in the original list, starting at the beginning index and incrementing backwards by 1
+2) Loop through each value in the original list, starting at the last index and decrementing by 1
   a) Add each value to the end of the new list
 3) Return the new list
+```
 
 **Alternative Ideas:** 
 - Loop through each value in the original list in the forwards direction, and use the `insert()` function to add elements to the beginning of the results list. 
 - Use string slicing syntax. 
-
-```
 
 ### ⚠️ Common Mistakes
 

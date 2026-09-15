@@ -6,8 +6,6 @@
 * ⏰ **Time to complete**: 10 mins
 * 🛠️ **Topics**: Arrays, Two-pointer technique
     
-*[[TIP101 Unit 1 Session 2]] (Click for link to problem statements)*
-
 ## U-nderstand
 
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
