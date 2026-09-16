@@ -79,8 +79,8 @@ def weave_spells(spell_a, spell_b):
 2. **Complexity**:
    - **Space Complexity**: 
      - The iterative approach has a space complexity of `O(1)` because it uses a constant amount of extra space beyond the input lists.
-     - The recursive approach has a space complexity of `O(N + M)` due to the recursion stack, where `N` and `M` are the lengths of the two linked lists.
-   - **Time Complexity**: Both solutions have a time complexity of `O(N + M)` because they process each node exactly once.
+     - The recursive approach has a space complexity of `O(min(N, M))` due to the recursion stack, where `N` and `M` are the lengths of the two linked lists — the recursion stops as soon as either list is exhausted.
+   - **Time Complexity**: Both solutions have a time complexity of `O(min(N, M))` because they weave one pair of nodes per step and stop as soon as either list is exhausted, attaching the remainder of the longer list in constant time.
 
 3. **Performance**:
    - The iterative approach is generally more efficient in terms of memory usage, as it does not involve the overhead of recursive calls. It is also less prone to stack overflow errors, especially when dealing with large lists.

@@ -25,7 +25,7 @@
 ```markdown
 1) Sort the `fabrics` list by the cost of each fabric.
 2) Initialize two pointers: `left` at the start of the list and `right` at the end.
-3) Initialize variables `best_pair` as an empty tuple and `closest_sum` as 0.
+3) Initialize variables `best_pair` as an empty tuple and `closest_sum` as -1, so that even a zero-cost pair within the budget can be recorded.
 4) While `left` is less than `right`:
    a) Calculate the sum of the costs of the fabrics at the `left` and `right` pointers.
    b) If this sum is closer to the budget than `closest_sum` without exceeding the budget, update `best_pair` and `closest_sum`.
@@ -47,7 +47,7 @@ def find_best_fabric_pair(fabrics, budget):
     left = 0
     right = len(fabrics) - 1
     best_pair = ()
-    closest_sum = 0
+    closest_sum = -1
 
     while left < right:
         cost_sum = fabrics[left][1] + fabrics[right][1]

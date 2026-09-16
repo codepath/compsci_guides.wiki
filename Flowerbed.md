@@ -39,8 +39,8 @@ def can_place_flowers(flowerbed, n):
         # Check if the current plot is empty
         if flowerbed[i] == 0:
             # Check the previous and next plot, considering the edge cases
-            prev_empty = i < 0 or flowerbed[i - 1] == 0
-            next_empty = i >= length or flowerbed[i + 1] == 0
+            prev_empty = i == 0 or flowerbed[i - 1] == 0
+            next_empty = i == length - 1 or flowerbed[i + 1] == 0
             
             # If both adjacent plots are empty, plant a flower here
             if prev_empty and next_empty:

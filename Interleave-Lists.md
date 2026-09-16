@@ -8,7 +8,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Loop from 0 to the longer length, and if valid, add an element from each list at that index,
+**General Idea:** Loop from 0 to the longer length, and if valid, add an element from each list at that index.
 
 ```markdown
 1) Create an empty list for results
