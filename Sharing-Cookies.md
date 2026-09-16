@@ -28,7 +28,7 @@
 **⚠️ Common Mistakes**
 
 - Not sorting the greed factors and cookie sizes could lead to inefficiency and incorrect results.
-- Failing to increment the cookie pointer when a cookie doesn't satisfy a child, leading to unnecessary comparisons.
+- Failing to increment the cookie pointer when a cookie doesn't satisfy a child — since neither pointer would advance in that case, the loop would never terminate.
 
 ## I-mplement
 

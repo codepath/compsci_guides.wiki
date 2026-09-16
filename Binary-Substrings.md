@@ -8,7 +8,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Look for runs of consecutive numbers, and when two adjacent runs match in length, count that substring.
+**General Idea:** Look for runs of consecutive identical characters; each pair of adjacent runs contributes as many balanced substrings as the length of the shorter run, i.e. `min(previous run length, current run length)`.
 
 ```markdown
 1) Previous run length starts at 0
