@@ -20,7 +20,8 @@
 1) Create a dictionary `portal_count` to store the frequency of each portal string.
 2) Iterate through `portals` to populate the dictionary.
 3) Iterate through `portals` again to count valid pairs:
-   - Calculate the required matching string for each portal.
+   - Skip any portal that is not a prefix of `destination`.
+   - Calculate the required matching string (the rest of `destination` after the portal).
    - Check if the required string exists in the dictionary and update the count accordingly.
 4) Return the total count of valid pairs.
 ```
@@ -46,6 +47,10 @@ def num_of_time_portals(portals, destination):
     
     # Iterate through each portal string
     for portal in portals:
+        # Only a portal that is a prefix of destination can start a valid pair
+        if not destination.startswith(portal):
+            continue
+        
         # Determine the required matching string
         required = destination[len(portal):]
         

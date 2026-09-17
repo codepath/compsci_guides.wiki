@@ -32,7 +32,7 @@ Explanation: Removing `t`, `i`, `gg`, and `er` from `Trigger` results in `r`.
 
 Input: `eggplant`
 Expected Output: `eplan`
-Explanation: Removing `g` from `eggplant` results in `eplan`.
+Explanation: Removing `t` and `gg` from `eggplant` results in `eplan`.
 
 EDGE CASE
 Input: `Choir`
