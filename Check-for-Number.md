@@ -16,7 +16,7 @@
 ```markdown
 1) Loop through the input list
   a) If the element matches the num, return true
-2) Return the counter
+2) If no element matched, return false
 ```
 
 ## I-mplement

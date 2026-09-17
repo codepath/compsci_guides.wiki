@@ -19,7 +19,7 @@
 
 ```markdown
 1) Count the frequency of each character in `ingredients` and `target_meal`.
-2) Initialize `max_copies` to infinity.
+2) If `target_meal` is empty, return 0. Otherwise initialize `max_copies` to infinity — the loop below always lowers it, so infinity is never returned.
 3) For each character in `target_meal`, check if it is present in `ingredients`.
    - If not, return 0.
    - Otherwise, update `max_copies` with the minimum value of the integer division of the counts.
@@ -49,6 +49,11 @@ def max_attempts(ingredients, target_meal):
             target_meal_count[char] += 1
         else:
             target_meal_count[char] = 1
+    
+    # An empty target would skip the loop below and leak the
+    # infinity sentinel, so return 0 before initializing it
+    if not target_meal_count:
+        return 0
     
     max_copies = float('inf')
     

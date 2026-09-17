@@ -34,7 +34,7 @@ def get_by_type(my_pokemon, pokemon_type):
 
     for pokemon in my_pokemon:
         if pokemon_type in pokemon.types:
-            have_type.append(pokemon.name)
+            have_type.append(pokemon)
 
     return have_type
 

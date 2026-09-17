@@ -4,14 +4,14 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
-- Can I assume the inputs will always be lists?
+- Can I assume the input will always be a list?
   - Yes.
    
 ## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Write a function that takes two lists as inputs and combines them into one list.
+**General Idea:** Write a function that takes one list as input and returns that list concatenated with itself.
 
 ## I-mplement
 

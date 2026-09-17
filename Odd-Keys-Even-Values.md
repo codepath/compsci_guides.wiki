@@ -7,7 +7,7 @@
 - Will all keys and values in the dict be integers?
   - Yes, unless the dict is empty.
 - What should my function do if the dict is empty?
-  - In that case, it should return 0.
+  - In that case, it should return an empty list.
 
 ## P-lan
 

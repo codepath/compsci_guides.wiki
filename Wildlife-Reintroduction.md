@@ -18,7 +18,7 @@
 
 ```markdown
 1) Count the frequency of each species in `raised_species` and `target_species`.
-2) Initialize `max_copies` to infinity.
+2) If `target_species` is empty, return 0. Otherwise initialize `max_copies` to infinity — the loop below always lowers it, so infinity is never returned.
 3) For each species in `target_species`, calculate how many times it can be formed from `raised_species`.
 4) Return the minimum value from the above calculations.
 ```
@@ -49,7 +49,12 @@ def max_species_copies(raised_species, target_species):
         else:
             target_count[species] = 1
     
-    # Step 2: Initialize the maximum number of copies to a large value
+    # Step 2: An empty target would skip the loop below and leak the
+    # infinity sentinel, so return 0 before initializing it
+    if not target_count:
+        return 0
+    
+    # Initialize the maximum number of copies to a large value
     max_copies = float('inf')
     
     # Step 3: Determine the maximum number of copies that can be formed

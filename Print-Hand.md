@@ -5,7 +5,7 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - What is the format for representing a card in the list? Should it be the card object or a string representation of the card?
-  - The problem solution uses the card object itself, but typically, a string representation could be used for clearer output.
+  - The problem solution builds a string representation of each card (its rank and suit) for clearer output.
 
 ## P-lan
 
@@ -17,7 +17,7 @@
 1) Start with the provided `starting_card`.
 2) Initialize an empty list `cards` to hold the cards encountered.
 3) Use a while loop to traverse the linked cards:
-  a) Append the current card to the `cards` list.
+  a) Append a string representation of the current card to the `cards` list.
   b) Move to the next card by updating `current` to `current.next`.
 4) Continue until `current` is `None` (indicating the end of the hand).
 5) Return the list `cards`.

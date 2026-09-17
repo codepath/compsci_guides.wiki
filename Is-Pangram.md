@@ -27,7 +27,7 @@
 def is_pangram(my_str):
     alphabet = "abcdefghijklmnopqrstuvwxyz"
     for char in alphabet:
-        if char not in my_Str.lower():
+        if char not in my_str.lower():
             return False
     return True
 ```
