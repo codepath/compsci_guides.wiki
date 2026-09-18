@@ -32,7 +32,7 @@ Explanation: All flights between destinations have return flights.
 EDGE CASE
 Input: flights = [[1, 2], [], [0], [2]]
 Output: False
-Explanation: There is no flight from destination 1 or 2 back to 0.
+Explanation: There is no flight from destination 1 back to 0, and no flight from destination 2 back to 3.
 ~~~
     
 ## 2: M-atch

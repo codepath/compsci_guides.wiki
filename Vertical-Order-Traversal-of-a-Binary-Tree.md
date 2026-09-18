@@ -183,6 +183,10 @@ class Solution:
         # step 1). construct the node list, with the coordinates
         DFS(root, 0, 0)
 
+        # an empty tree produces no nodes; return an empty list
+        if not node_list:
+            return []
+
         # step 2). sort the node list globally, according to the coordinates
         node_list.sort()
 

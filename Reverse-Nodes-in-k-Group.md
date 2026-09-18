@@ -55,11 +55,11 @@ A slow and fast pointer may not help the problem.
 **General Idea:** We still count `k` nodes at a time. If we find `k` nodes, then we reverse them.
 
 ```markdown
-1) find size of list
-2) find no. of times we need to reverse the list
-3) start reversing it for that "times" for each group of size k
-4) make sure to point start.next to the node containing remaining linked list elements
-5) return the last node of the first group 
+1) create a dummy node pointing at the head, and keep a pointer at the end of the already-processed part of the list
+2) walk k nodes ahead; if fewer than k nodes remain, leave them as-is and stop
+3) detach the k-node group, reverse it, and splice it back in
+4) advance the pointer to the tail of the just-reversed group and repeat
+5) return the node after the dummy
 ```
 
 ⚠️ **Common Mistakes**
@@ -106,63 +106,41 @@ class Solution:
 ```java
 class Solution {
     public ListNode reverseKGroup(ListNode head, int k) {
-        // find size of list
-        int n = 0;
-        ListNode current = head;
-        while (current != null) {
-            n++;
-            current = current.next;
-        }
-        
-        // find no. of times we need to reverse the list
-        int times = n / k;
-        
-        // start reversing it for that "times" for each group of size k
-        while (times > 0) {
-            ListNode returnHead = null;
-            ListNode start = head;
-            ListNode startNext = null;
-            ListNode end = null;
-
-            ListNode prev = null;
-            ListNode cur = head;
-            ListNode ford = null;
-
-            // case when we are reversing the first group of list
-            // we need to save the last element of this group
-            // because this will become the head in the returning statement
-            if (times == n / k) {
-                for (int i = 0; i < k; i++) {
-                    ford = cur.next;
-                    cur.next = prev;
-                    prev = cur;
-                    cur = ford;
-                }
-
-                returnHead = prev;
-            }
-            
-            startNext = cur;
-            
-            // reverse this group by K elements by basic reversal algorithm
+        // dummy node maintains a pointer to the beginning of the list
+        ListNode dummy = new ListNode(0, head);
+        // pre sits at the end of the already-processed part of the list
+        ListNode pre = dummy;
+        while (pre != null) {
+            // walk k nodes ahead from pre; if fewer than k remain, keep them as-is
+            ListNode cur = pre;
             for (int i = 0; i < k; i++) {
-                ford = cur.next;
-                cur.next = prev;
-                prev = cur;
-                cur = ford;
+                cur = cur.next;
+                if (cur == null) {
+                    return dummy.next;
+                }
             }
-            
-            end = prev;
-            start.next = end;
-            start = startNext;
-            times--;
+            // detach the k-node group, reverse it, and splice it back in
+            ListNode node = pre.next;
+            ListNode nxt = cur.next;
+            cur.next = null;
+            pre.next = reverse(node);
+            node.next = nxt;
+            // advance pre to the tail of the just-reversed group
+            pre = node;
         }
-        
-        // make sure to point start.next to the node containing remaining linked list elements
-        start.next = cur;
-        
-        // return the last node of the first group 
-        return returnHead;
+        return dummy.next;
+    }
+
+    private ListNode reverse(ListNode head) {
+        ListNode dummy = new ListNode();
+        ListNode cur = head;
+        while (cur != null) {
+            ListNode nxt = cur.next;
+            cur.next = dummy.next;
+            dummy.next = cur;
+            cur = nxt;
+        }
+        return dummy.next;
     }
 }
 ```

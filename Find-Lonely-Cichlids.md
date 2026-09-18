@@ -117,7 +117,7 @@ def find_lonely_cichlids(root):
 
 ~~~
 - Example 2:
-    - Input: `family_2 = Cichlid('A', Cichlid('B', Cichlid('D')), Cichlid('C', Cichlid('E', Cichlid('F', None, Cichlid('G')))))`
+    - Input: `family_2 = Cichlid('A', Cichlid('B', Cichlid('D')), Cichlid('C', Cichlid('E'), Cichlid('F', None, Cichlid('G'))))`
     - Execution: 
         - Start at root "A".
         - "F" has only one child "G".

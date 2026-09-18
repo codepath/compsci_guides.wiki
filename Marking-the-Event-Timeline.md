@@ -59,9 +59,12 @@ def mark_event_timeline(event, timeline):
             new_t[start + i] = event[i]
         return new_t
 
-    turns = 0
-    while queue and turns < max_turns:
+    while queue:
         current_t, indices = queue.popleft()
+
+        # Stop extending sequences that have already used up the allowed number of turns
+        if len(indices) >= max_turns:
+            continue
 
         for i in range(t_len - event_len + 1):
             new_t = place_event(current_t, i)
@@ -77,11 +80,9 @@ def mark_event_timeline(event, timeline):
 
             queue.append((new_t, new_indices))
 
-        turns += 1
-
     return []
 
 # Example usage
 print(mark_event_timeline("abc", "ababc"))      # Output: [0, 2]
-print(mark_event_timeline("abca", "aabcaca"))   # Output: [3, 0, 1]
+print(mark_event_timeline("abca", "aabcaca"))   # Output: [0, 3, 1]
 ~~~

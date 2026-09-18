@@ -39,8 +39,8 @@ Input: grid = [
     [1, 0],
     [0, 1]
 ]
-Output: [(0, 0)]
-Explanation: Only the top-left corner can reach the bottom-right corner.
+Output: [(1, 1)]
+Explanation: Only the bottom-right corner itself can reach the safe haven; the top-left cell is sealed off by infected zones.
 ~~~
     
 ## 2: M-atch

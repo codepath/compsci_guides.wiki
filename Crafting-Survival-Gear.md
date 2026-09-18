@@ -92,9 +92,11 @@ def craftable_gear(gear, components, supplies):
         for component in components[i]:
             if component in supplies_set:
                 continue  # If the component is in the initial supplies, skip it
-            # If the component is another gear, set up a dependency
-            if component in adj_list:  # Ensure the component is a gear we need to track
-                in_degree[g] += 1
+            # Count this component as an unmet dependency
+            in_degree[g] += 1
+            # If the component is another gear, crafting it can satisfy the dependency;
+            # otherwise the component is unobtainable and `g`'s in-degree never reaches 0
+            if component in adj_list:
                 adj_list[component].append(g)  # Gear `g` depends on this component
     
     # Queue to process gear that can be crafted immediately

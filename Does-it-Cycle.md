@@ -17,7 +17,7 @@
 
 ```markdown
 HAPPY CASE
-Input: head = Node(1, Node(2, Node(3, Node(1))))
+Input: head = Node(1, Node(2, Node(3))), with the node containing 3 pointing back to the node containing 1
 Output: True
 Explanation: The last node points back to the first node, creating a cycle.
 

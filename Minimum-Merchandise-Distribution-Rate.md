@@ -82,7 +82,7 @@ For problems requiring optimization within constraints, we can consider the foll
 ```markdown
 1) Initialize `hours_needed` to 0.
 2) For each `items` in `booths`:
-    a) Calculate the number of hours needed to distribute `items` at rate `r` using `(items + r * 1) // r`.
+    a) Calculate the number of hours needed to distribute `items` at rate `r` using `(items + r - 1) // r`.
     b) Accumulate the hours in `hours_needed`.
 3) Return `hours_needed <= h`.
 ```
@@ -96,7 +96,7 @@ def min_distribution_rate(booths, h):
     def can_distribute_all_items_at_rate(r):
         hours_needed = 0
         for items in booths:
-            hours_needed += (items + r * 1) // r  # Equivalent to math.ceil(items / r)
+            hours_needed += (items + r - 1) // r  # Equivalent to math.ceil(items / r)
         return hours_needed <= h
     
     # Binary search over r

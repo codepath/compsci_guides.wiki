@@ -160,5 +160,5 @@ Example 1:
 
 Assume `m` is the number of rows and `n` is the number of columns in the grid.
 
-* **Time Complexity**: `O(m * n)` because in the worst case, we must explore all towns in the kingdom.
-* **Space Complexity**: `O(m * n)` due to the queue and the visited set.
+* **Time Complexity**: `O((m * n)^2)` in the worst case. BFS visits each town once, but every enqueue copies the path so far (`path + [neighbor]`), and a path can be up to `m * n` towns long.
+* **Space Complexity**: `O((m * n)^2)` in the worst case, because each queue entry stores its own copy of the path (the visited set adds `O(m * n)`). Storing a predecessor map and reconstructing the path once the castle is found would bring both bounds down to `O(m * n)`.

@@ -149,5 +149,5 @@ class Solution {
     
 Assume `N` represents the length of the s
 
-* **Time Complexity**: O(N) because we will run the algorithm at most twice because recursive call will at most read the entire array once, due to early exit when smaller distance away from c is found. 
+* **Time Complexity**: O(N^2) in the worst case. The early exit (`res[i] <= distance`) does not always prune the flood: when occurrences of `c` are processed left to right, each later occurrence re-writes the indices to its right with strictly smaller distances (e.g. `c` at every other position, as in `s = "eaeaea"`), so the recursive floods repeat work. The standard two-pass iterative sweep (left-to-right then right-to-left, keeping the minimum) meets the O(N) target. 
 * **Space Complexity**: O(N) because we need to store results the length of s. Also recursive call maybe the length of the entire string s. 

@@ -21,9 +21,9 @@
 
 ~~~
 HAPPY CASE
-Input: cat -> mouse -> dog
+Input: dog -> cat -> mouse
 Output: cat -> mouse -> cheese
-Explanation: The `dog` node is removed, and a new node `cheese` with value "Gouda" is added to the end of the list.
+Explanation: The `dog` node at the head is disconnected, and a new node `cheese` with value "Gouda" is added to the end of the list.
 
 EDGE CASE
 Input: cat -> mouse
@@ -37,8 +37,8 @@ Explanation: The list already does not contain a `dog` node, so just the `cheese
 
 For Linked List problems, we want to consider the following approaches:
 
-- **Traversal**: We need to traverse the list to find and remove the `dog` node.
-- **Modification**: We need to modify the pointers to remove the `dog` node and add the `cheese` node.
+- **Traversal**: We need to traverse the list to reach its end before adding the `cheese` node.
+- **Modification**: We need to modify the pointers to disconnect the `dog` node at the head and add the `cheese` node.
 
 ## 3: P-lan
 
@@ -47,11 +47,10 @@ For Linked List problems, we want to consider the following approaches:
 **General Idea:** Traverse the linked list to find and remove the `dog` node, then traverse to the end of the list and add the `cheese` node.
 
 ~~~
-1) Start with the head of the list.
-2) Traverse the list to find the `dog` node.
-3) Disconnect the `dog` node by updating the previous node's next pointer.
-4) Traverse to the end of the list.
-5) Add the `cheese` node to the end of the list.
+1) Start with the `dog` node at the head of the list.
+2) Disconnect the `dog` node by setting its next pointer to `None`.
+3) Traverse to the end of the remaining list.
+4) Add the `cheese` node to the end of the list.
 ~~~
 
 **⚠️ Common Mistakes**

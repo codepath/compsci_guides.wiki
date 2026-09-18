@@ -29,7 +29,7 @@ Explanation: The `item_name` "red shell" is valid, so it is added to the `items`
 
 EDGE CASE
 Input: add_item("super smash")
-Output: items = ["red shell", "super star"]
+Output: items = ["red shell"]
 Explanation: The `item_name` "super smash" is not valid, so it is not added to the `items` list.
 ~~~
     

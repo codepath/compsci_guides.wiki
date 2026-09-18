@@ -32,7 +32,7 @@ Output:
 ```markdown
 3
 Explanation: The initial flight routes are: 0 -> 1, 1 -> 3, 2 -> 3, 4 -> 0, 4 -> 5.
-To ensure every airport can send a flight to airport 0, we need to reorient the routes [1 -> 3], [2 -> 3], and [4 -> 5].
+To ensure every airport can send a flight to airport 0, we need to reorient the routes [0 -> 1], [1 -> 3], and [4 -> 5].
 ```
 
 EDGE CASE

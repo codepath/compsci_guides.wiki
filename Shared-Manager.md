@@ -4,7 +4,7 @@
 
 An org chart is stored as a binary search tree keyed by employee id. Given the `root` and two employee nodes `p` and `q`, find their lowest common ancestor: the deepest employee who manages both.
 
-Return the value of that lowest common ancestor.
+Return the lowest common ancestor node itself (the examples print its `.val`).
 
 ~~~python
 class TreeNode:
