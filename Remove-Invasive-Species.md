@@ -28,7 +28,7 @@ Input:
                   TreeNode("Lionfish", TreeNode("GiantClam"), TreeNode("Seagrass"))), 
       name = "Lionfish"
 Output: Updated BST with "Lionfish" removed and replaced by its inorder successor.
-Explanation: "Lionfish" has two children, so it's replaced by the inorder successor "GiantClam".
+Explanation: "Lionfish" has two children, so it's replaced by the inorder successor "Seagrass".
 
 EDGE CASE
 Input: 
@@ -101,9 +101,9 @@ def remove_species(ecosystem, name):
             return ecosystem.left
         else:
             # Node has two children
-            successor = find_min(ecosystem.left)
+            successor = find_min(ecosystem.right)
             ecosystem.val = successor.val
-            ecosystem.left = remove_species(ecosystem.left, successor.val)
+            ecosystem.right = remove_species(ecosystem.right, successor.val)
     
     return ecosystem
 
@@ -125,13 +125,13 @@ def find_min(node):
     - Execution: 
         - Start at root "Dugong".
         - "Lionfish" > "Dugong", move to the right child "Lionfish".
-        - Node "Lionfish" found with two children, find inorder successor "GiantClam".
-        - Replace "Lionfish" with "GiantClam" and remove "GiantClam".
+        - Node "Lionfish" found with two children, find inorder successor "Seagrass".
+        - Replace "Lionfish" with "Seagrass" and remove "Seagrass".
     - Output: 
     ```
     Dugong
-    BrainCoral GiantClam
-    Clownfish Seagrass
+    BrainCoral Seagrass
+    Clownfish GiantClam
     ```
 ```
 

@@ -86,7 +86,7 @@ class Player:
         
         # Calculate and compare with each opponent's average race outcome
         for opponent in opponents:
-            opponent_average = sum(opponent.race_outcomes) / len(opponent.race_outcomes)
+            opponent_average = sum(opponent.race_outcomes) / len(opponent.race_outcomes) if opponent.race_outcomes else float('inf')
             if opponent_average < own_average:
                 rank += 1 # The opponent did better (lower) than we did!
         

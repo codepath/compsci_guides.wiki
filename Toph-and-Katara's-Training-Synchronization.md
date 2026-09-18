@@ -26,13 +26,13 @@ HAPPY CASE
 Input: 
     katara_moves = "waterbend", toph_moves = "earthbend"
 Output: 
-    5
+    6
 Explanation:
-    The longest common subsequence is "bend" and its length is 5.
+    The longest common subsequence is "atbend" and its length is 6.
 
 EDGE CASE
 Input: 
-    katara_moves = "fire", toph_moves = "air"
+    katara_moves = "fire", toph_moves = "gust"
 Output: 
     0
 Explanation:
@@ -95,14 +95,14 @@ def training_synchronization(katara_moves, toph_moves):
 
 Example 1:
 - Input: `katara_moves = "waterbend", toph_moves = "earthbend"`
-- Expected Output: `5`
+- Expected Output: `6`
 
 Example 2:
 - Input: `katara_moves = "bend", toph_moves = "bend"`
 - Expected Output: `4`
 
 Example 3:
-- Input: `katara_moves = "fire", toph_moves = "air"`
+- Input: `katara_moves = "fire", toph_moves = "gust"`
 - Expected Output: `0`
 
 ## 6: E-valuate

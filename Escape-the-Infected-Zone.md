@@ -39,8 +39,8 @@ Input: safety = [
     [2, 1],
     [1, 2]
 ]
-Output: [[0, 0], [1, 1]]
-Explanation: Zones `[0, 0]` and `[1, 1]` allow survivors to escape to both safety zones.
+Output: [[0, 0], [0, 1], [1, 0], [1, 1]]
+Explanation: All four zones allow survivors to escape to both safety zones. Zones `[0, 1]` and `[1, 0]` border both safety zones directly, zone `[0, 0]` can reach the second safety zone through `[0, 1]`, and zone `[1, 1]` can reach the first safety zone through `[0, 1]` or `[1, 0]`.
 ~~~
     
 ## 2: M-atch

@@ -24,8 +24,8 @@
 ~~~
 HAPPY CASE
 Input: pearls = Pearl(3, Pearl(1, None, Pearl(2)), Pearl(5, Pearl(4), Pearl(8))), min_size = 3
-Output: 5
-Explanation: The smallest pearl greater than 3 is 5.
+Output: 4
+Explanation: The smallest pearl greater than 3 is 4.
 
 EDGE CASE
 Input: pearls = Pearl(3, Pearl(1, None, Pearl(2)), Pearl(5, Pearl(4), Pearl(8))), min_size = 8

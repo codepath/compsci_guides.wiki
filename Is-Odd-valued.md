@@ -20,8 +20,8 @@
 ```
 HAPPY CASE
 Input: TreeNode(3, TreeNode(1), TreeNode(5))
-Output: 2
-Explanation: The nodes with values 3 and 5 have odd values.
+Output: 3
+Explanation: The nodes with values 3, 1, and 5 all have odd values.
 
 EDGE CASE
 Input: None

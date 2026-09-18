@@ -54,12 +54,12 @@ For **Linked List** problems involving **Merging** and **Segment Removal**, we w
 **General Idea:** We will traverse `playlist1` to find the node at position `a-1` (just before the segment to be removed) and the node at position `b`. We will then splice `playlist2` in between, connecting the last node of `playlist2` to the node after position `b`.
 
 ```markdown
-1) Initialize a pointer `prev_a` to `playlist1` and move it to the `(a-1)`th position.
-2) Initialize another pointer `node_b` to the same node and move it to the `b`th position.
+1) Initialize a pointer `prev_a` to a dummy node placed before the head of `playlist1` and move it to the node just before index `a` (the dummy node handles the `a = 0` case).
+2) Initialize another pointer `node_after_b` to the node at index `a` and move it `b - a + 1` steps to the first node after index `b`.
 3) Connect the `next` pointer of `prev_a` to the head of `playlist2`.
 4) Traverse `playlist2` to find its last node.
-5) Connect the last node of `playlist2` to `node_b.next`.
-6) Return the modified `playlist1`.
+5) Connect the last node of `playlist2` to `node_after_b`.
+6) Return the node after the dummy (the head of the modified playlist).
 ```
 
 **⚠️ Common Mistakes**
@@ -78,15 +78,18 @@ class Node:
         self.next = next
 
 def merge_playlists(playlist1, playlist2, a, b):
-    # Step 1: Find the (a-1)th node, i.e., the node before 'a'
-    prev_a = playlist1
-    for _ in range(a - 1):
+    # Use a dummy node before the head so the segment can start at index 0 (a = 0)
+    dummy = Node(None, playlist1)
+
+    # Step 1: Find the node just before index 'a'
+    prev_a = dummy
+    for _ in range(a):
         prev_a = prev_a.next
     
-    # Step 2: Find the bth node
-    node_b = prev_a
-    for _ in range(b - a + 2):  # Moving b-a+1 steps to land on the bth node
-        node_b = node_b.next
+    # Step 2: Find the first node after index 'b'
+    node_after_b = prev_a.next
+    for _ in range(b - a + 1):  # Moving b-a+1 steps past the ath node
+        node_after_b = node_after_b.next
     
     # Step 3: Connect prev_a to the head of playlist2
     prev_a.next = playlist2
@@ -97,9 +100,9 @@ def merge_playlists(playlist1, playlist2, a, b):
         current = current.next
     
     # Step 5: Connect the last node of playlist2 to the node after b
-    current.next = node_b
+    current.next = node_after_b
     
-    return playlist1
+    return dummy.next
 ```
 
 ## 5: R-eview

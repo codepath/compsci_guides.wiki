@@ -119,7 +119,8 @@ def same_width(root):
     - Input: `snakeplant_2 = TreeNode(7, TreeNode(3), TreeNode(7))`
     - Execution: 
         - Start at root (7).
-        - Left leaf (3) does not match the initial leaf width (7).
+        - Left leaf (3) is the first leaf encountered and sets the leaf width to 3.
+        - Right leaf (7) does not match the leaf width (3).
     - Output: `False`
 ~~~
 

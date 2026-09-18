@@ -19,9 +19,9 @@
 
 ```
 HAPPY CASE
-Input: nums = [3, 6, 7, 7, 0]
-Output: 4
-Explanation: There are exactly four numbers that are greater than or equal to 3.
+Input: nums = [0, 4, 3, 0, 4]
+Output: 3
+Explanation: There are exactly three numbers that are greater than or equal to 3.
 
 EDGE CASE
 Input: nums = [0, 0, 0, 0]
@@ -62,6 +62,8 @@ This problem involves identifying a special index using an optimized search stra
 ```python
 def is_special(nums):
     n = len(nums)
+    # Sort the list first so the binary search below is valid
+    nums.sort()
     # Traverse from x = 0 to x = len(nums)
     for x in range(n + 1):
         # Find the position in nums where the elements start being >= x
@@ -85,7 +87,7 @@ def is_special(nums):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Test the function with the input [3, 6, 7, 7, 0] to ensure it returns 3.
+- Test the function with the input [0, 4, 3, 0, 4] to ensure it returns 3.
 - Check the edge case [0, 0, 0, 0] to confirm that it correctly returns -1.
 
 ## 6: E-valuate

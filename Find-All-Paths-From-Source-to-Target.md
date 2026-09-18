@@ -112,5 +112,5 @@ def all_paths(graph):
 
 Assume `V` is the number of nodes and `E` is the number of edges.
 
-* **Time Complexity**: `O(V + E)` since we visit every node and edge during traversal.  
-* **Space Complexity**: `O(V)` due to the recursion stack and storing paths.
+* **Time Complexity**: `O(2^V * V)` in the worst case — a DAG can contain up to `2^(V-2)` distinct source-to-target paths, and each discovered path costs `O(V)` to copy into the result.  
+* **Space Complexity**: `O(V)` for the recursion stack and the current path, plus `O(2^V * V)` for the returned list of all paths.

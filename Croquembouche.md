@@ -87,6 +87,8 @@ For problems involving traversing binary trees in level order, we can consider t
 > **Implement** the code to solve the algorithm.
 
 ```python
+from collections import deque
+
 class Puff:
     def __init__(self, flavor, left=None, right=None):
         self.val = flavor

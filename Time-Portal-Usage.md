@@ -42,8 +42,9 @@ def display_time_portal_usage(usage_records):
         times.add(time)
         portals.add(portal)
 
-    # Sort the times and portals
-    sorted_times = sorted(times)
+    # Sort the times and portals numerically (both are numeric strings,
+    # so a lexicographic sort would misorder "10" before "9")
+    sorted_times = sorted(times, key=int)
     sorted_portals = sorted(portals, key=int)
 
     # Create the frequency dictionary

@@ -56,7 +56,7 @@ For **minimizing energy problems**, we want to consider the following approaches
 ### Steps:
 
 1. **Base Case:**
-    - If the number of steps is less than 2, return the minimum of `cost[0]` or `cost[1]`.
+    - If there is only one step, return `cost[0]`.
 
 2. **Dynamic Programming Array:**
     - Create a DP array `dp` where `dp[i]` stores the minimum energy required to reach step `i`.

@@ -21,7 +21,7 @@
 
 ~~~
 HAPPY CASE
-Input: trail1 = Node(0, Node(3, Node(1, Node(0, Node(4, Node(5, Node(4, Node(2, Node(0)))))))))
+Input: trail1 = Node(0, Node(3, Node(1, Node(0, Node(4, Node(5, Node(2, Node(0))))))))
 Output: 4 -> 11
 Explanation: The modified list contains the sum of the segments between `0`s: 
 - 3 + 1 = 4
