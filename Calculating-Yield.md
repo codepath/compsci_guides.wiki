@@ -67,7 +67,7 @@ For Tree Evaluation problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-~~~
+~~~python
 def calculate_yield(root):
     if root.val == "+":
         return root.left.val + root.right.val

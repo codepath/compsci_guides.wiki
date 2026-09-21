@@ -77,7 +77,7 @@ For Tree Symmetry problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-~~~
+~~~python
 class TreeNode:
     def __init__(self, value, left=None, right=None):
         self.val = value

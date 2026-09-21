@@ -28,7 +28,7 @@ Output: ["CaveA", "CaveB", "CaveD"]
 Explanation: The leftmost path is ["CaveA", "CaveB", "CaveD"].
 
 EDGE CASE
-Input: Binary tree with nodes ["CaveA", "CaveB", "CaveC"] where only the root has children.
+Input: Binary tree with nodes ["CaveA", "CaveB", "CaveC"] where each node has only a right child.
 Output: ["CaveA"]
 Explanation: The root has no left children, so the path only includes the root.
 ~~~
@@ -65,7 +65,7 @@ For Tree Path problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-~~~
+~~~python
 class TreeNode:
     def __init__(self, value, left=None, right=None):
         self.val = value
@@ -90,7 +90,7 @@ def leftmost_path(root):
 - Test with the examples given:
     - Input 1: Binary tree with nodes ["CaveA", "CaveB", "CaveD", "CaveE", "CaveC", "CaveF"]
     - Expected Output: ["CaveA", "CaveB", "CaveD"]
-    - Input 2: Binary tree with nodes ["CaveA", "CaveB", "CaveC"] where only the root has children.
+    - Input 2: Binary tree with nodes ["CaveA", "CaveB", "CaveC"] where each node has only a right child.
     - Expected Output: ["CaveA"]
     - Verify that the outputs match the expected results.
 

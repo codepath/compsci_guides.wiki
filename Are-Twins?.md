@@ -61,7 +61,7 @@ For Tree Comparison problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-~~~
+~~~python
 def mertwins(root):
     if not root.left or not root.right:
         return False  # If either left or right branch is missing, they can't be equal
