@@ -52,16 +52,17 @@ For problems that operate on whole levels of a binary tree, we can consider the 
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Traverse the tree level by level with a queue. Before moving past an odd level, swap the stored values of the nodes currently in the queue from the outside in.
+**General Idea:** Traverse the tree level by level with a queue. Collect each level's nodes into a list, and on odd levels swap the stored values from the outside in.
 
 ```markdown
 1) If the root is None, return None.
 2) Initialize a queue with the root and set the level counter to 0.
 3) While the queue is not empty:
-   a) If the current level is odd, use two pointers (front and back of the queue)
+   a) Pop every node on the current level into a list.
+   b) If the current level is odd, use two pointers (both ends of the list)
       to swap node values until the pointers meet.
-   b) Pop every node on the current level and enqueue its children.
-   c) Increment the level counter.
+   c) Enqueue the children of each node in the list.
+   d) Increment the level counter.
 4) Return the root.
 ```
 
@@ -91,17 +92,21 @@ def reverse_odd_levels(root):
     level = 0
 
     while queue:
+        # Pop every node on the current level into a list for O(1) indexing
+        current_level = []
+        for _ in range(len(queue)):
+            current_level.append(queue.popleft())
+
         # Reverse the stored values across the current level if it is odd
         if level % 2 == 1:
-            left, right = 0, len(queue) - 1
+            left, right = 0, len(current_level) - 1
             while left < right:
-                queue[left].val, queue[right].val = queue[right].val, queue[left].val
+                current_level[left].val, current_level[right].val = current_level[right].val, current_level[left].val
                 left += 1
                 right -= 1
 
-        # Advance the queue to the next level
-        for _ in range(len(queue)):
-            node = queue.popleft()
+        # Enqueue the next level's children
+        for node in current_level:
             if node.left:
                 queue.append(node.left)
                 queue.append(node.right)
@@ -130,4 +135,4 @@ Note: because the tree is perfect, a node either has both children or none, so c
 Assume `N` represents the number of nodes in the tree.
 
 * **Time Complexity**: `O(N)` because each node is enqueued and dequeued exactly once, and each value participates in at most one swap per level.
-* **Space Complexity**: `O(N)` because the queue holds an entire level at a time, and the widest level of a perfect binary tree contains about half of the nodes.
+* **Space Complexity**: `O(N)` because the queue and the per-level list hold an entire level at a time, and the widest level of a perfect binary tree contains about half of the nodes.
