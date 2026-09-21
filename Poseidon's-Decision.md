@@ -62,12 +62,12 @@ For Tree Evaluation problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-~~~
+~~~python
 class TreeNode:
-    def __init__(self, value, right=None, left=None):
+    def __init__(self, value, left=None, right=None):
         self.val = value
-        self.right = right
         self.left = left
+        self.right = right
 
 def get_decision(root):
     # If root node has no children
