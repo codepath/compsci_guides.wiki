@@ -54,7 +54,7 @@ def counting_pirates_action_minutes(logs, k):
     return pam_count
 ```
 
-```markdown
+```python
 # Example usage
 logs1 = [[0, 5], [1, 2], [0, 2], [0, 5], [1, 3]]
 k1 = 5

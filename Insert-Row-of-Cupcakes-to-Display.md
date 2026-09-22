@@ -18,7 +18,7 @@
 * What should be returned if the `depth` is `1`?
   * Create a new root node with the given `flavor` and make the original tree the left subtree of this new root.
 * What should happen if the tree is empty?
-  * If `display` is `None`, return a new tree with a single node having the given `flavor`.
+  * If `display` is `None` and `depth` is `1`, return a new tree with a single node having the given `flavor` (for deeper `depth` values there is no level to attach the new row to).
 * Can the tree have duplicate flavors?
   * Yes, the tree may contain nodes with duplicate flavors.
 

@@ -147,7 +147,7 @@ def find_next_order(order_tree, order):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-* Trace through your code with the input `order_tree = TreeNode("Cupcakes"), order = TreeNode("Cake")`:
+* Trace through your code with the HAPPY CASE input (`order_tree = cupcakes, order = cake`, passing the existing `cake` node from the tree):
   * The BFS should correctly identify the next order after "Cake" as "Eclair" and return it.
 
 ## 6: E-valuate

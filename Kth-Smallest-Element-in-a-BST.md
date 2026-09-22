@@ -60,7 +60,7 @@ If you are dealing with Binary Trees some common techniques you can employ to he
 - Store nodes within a HashMap to refer to later
     - We don't need to access the nodes or their values after they have been processed, so this technique is not useful for this problem
 - Using Binary Search to find an element
-    - We cannot use binary search for this problem because this does not help us identity the sorted order of the item in question.
+    - We cannot use binary search for this problem because this does not help us identify the sorted order of the item in question.
 - Applying a level-order traversal with a queue
     - A level-order traversal is not helpful here. The level-order traversal does not help us with the sorted order.
 
@@ -87,7 +87,7 @@ If you are dealing with Binary Trees some common techniques you can employ to he
 - Choosing the incorrect traversal type
     - Try to walk through the problem by hand and see the order in which you are processing the nodes. This will clue you into the type of traversal necessary
     - Suppose you chose pre-order traversal check - left - right. You will not be getting the smallest element first.
-    - Suppose you chose pre-order traversal left - right - check. You will not be getting the smallest element first.
+    - Suppose you chose post-order traversal left - right - check. You will not be getting the smallest element first.
 - Not recognizing the need for a helper function
     - To help reduce the number of parameters, remove the need for a return value, and retain memory.
 

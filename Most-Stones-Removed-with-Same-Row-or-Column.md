@@ -139,5 +139,5 @@ def remove_stones(stones):
 
 Assume `N` is the number of stones.
 
-* **Time Complexity**: `O(N * α(N))`, effectively `O(N)`, where `α` is the inverse Ackermann function — we perform one union per stone and one find per stone, each nearly constant time with path compression.  
+* **Time Complexity**: `O(N log N)` worst case — we perform one union per stone and one find per stone, and with path compression alone (this implementation does not use union by rank/size) each operation is amortized `O(log N)`, though nearly constant in practice. Adding union by rank or size would tighten the bound to `O(N * α(N))`, where `α` is the inverse Ackermann function.  
 * **Space Complexity**: `O(N)` for the `parent` dictionary, which holds at most `2N` row and column nodes.

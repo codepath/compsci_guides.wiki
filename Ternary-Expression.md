@@ -124,4 +124,4 @@ def evaluate_ternary_expression_recursive(expression):
 
 ### Discussion:
 - This recursive approach effectively handles the nested ternary expression by evaluating the conditions and selecting the appropriate branches to evaluate next.
-- An iterative approach with a stack, as given, might be more efficient in terms of space usage, but the recursive approach is more natural and easier to understand for recursive problems like this one.
+- An iterative approach with a stack might be more efficient in terms of space usage, but the recursive approach is more natural and easier to understand for recursive problems like this one.

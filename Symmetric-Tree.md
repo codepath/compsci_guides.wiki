@@ -169,4 +169,4 @@ Assume `N` represents the number of nodes in binary tree
     
 * **Time Complexity**: `O(N)`
     *  We need to visit each node in the binary tree
-* **Space Complexity**: `O(N)` because unbalanced tree (space is used for the recursion stack). In the general case O(logN) for balanced tree.
+* **Space Complexity**: `O(N)` in the worst case of an unbalanced tree (space is used for the recursion stack); for a balanced tree it is O(logN).

@@ -145,5 +145,5 @@ def smallest_string_with_swaps(s, pairs):
 
 Assume `N` is the length of the string and `P` is the number of pairs.
 
-* **Time Complexity**: `O((N + P) α(N) + N log N)`, where `α` is the near-constant inverse Ackermann factor from Union-Find. The unions cost `O(P α(N))`, grouping the indices costs `O(N α(N))`, and sorting the characters and indices across all groups costs `O(N log N)` total, which dominates in practice.  
+* **Time Complexity**: `O((N + P) log N)`. With path compression alone (this implementation does not use union by rank/size), each union/find is amortized `O(log N)`, so the unions cost `O(P log N)` and grouping the indices costs `O(N log N)`; sorting the characters and indices across all groups adds `O(N log N)` total. Adding union by rank or size would tighten the union-find factor to the near-constant inverse Ackermann `α(N)`.  
 * **Space Complexity**: `O(N)` for the `parent` array, the groups dictionary, and the result character list.

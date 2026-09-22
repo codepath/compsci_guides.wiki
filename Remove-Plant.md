@@ -40,7 +40,7 @@ Input:
                   TreeNode("Pilea", TreeNode("Hoya"), TreeNode("Ivy"))),
       name = "Monstera"
 Output: Updated BST with "Monstera" removed, replaced by its inorder predecessor.
-Explanation: "Monstera" is the root with two children, so it's replaced by the inorder predecessor "Pilea".
+Explanation: "Monstera" is the root with two children, so it's replaced by the inorder predecessor "Pothos" (the rightmost node in its left subtree).
 ~~~
     
 ## 2: M-atch
@@ -155,13 +155,13 @@ def max_value_node(node):
         `name = "Monstera"`
     - Execution: 
         - Start at root "Monstera".
-        - Node "Monstera" found with two children, find inorder predecessor "Pilea".
-        - Replace "Monstera" with "Pilea" and remove "Pilea".
+        - Node "Monstera" found with two children, find inorder predecessor "Pothos" (the rightmost node in the left subtree).
+        - Replace "Monstera" with "Pothos" and remove "Pothos".
     - Output: 
     ```
-    Pilea
-    MoneyTree Hoya
-    Pothos Ivy
+    Pothos
+    MoneyTree Pilea
+    Hoya Ivy
     ```
 ~~~
 

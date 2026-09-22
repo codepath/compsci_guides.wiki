@@ -54,8 +54,8 @@ Output: ""
 
 ```markdown
 1) Create a 2D Boolean Array of N x N size
-2) Iterate through the array in column-major order, variable r (row)
-    a) Nested iteration with upper bound of r, variable c (column)
+2) Iterate through the array in column-major order, variable c (column) — the end index of the slice
+    a) Nested iteration with upper bound of c, variable r (row) — the start index of the slice
         i) If the elements at indices r and c of the input string are identical, 
             and the difference is at max 2, this is a sub-palindrome. 
             Mark DP[r][c] as True.

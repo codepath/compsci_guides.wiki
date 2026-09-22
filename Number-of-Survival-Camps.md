@@ -120,7 +120,7 @@ def num_camps(city):
                 index = row * n + col
                 uf.add_camp()  # Each 1 is initially treated as a separate camp
                 
-                # Check the neighboring cells (up, down, left, right) and union them if they are also camps (1s)
+                # Check the neighboring cells (down and right) and union them if they are also camps (1s)
                 for dr, dc in [(1, 0), (0, 1)]:  # Only check down and right to avoid revisiting cells
                     new_row, new_col = row + dr, col + dc
                     if 0 <= new_row < m and 0 <= new_col < n and city[new_row][new_col] == 1:
