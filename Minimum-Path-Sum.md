@@ -45,7 +45,7 @@ Output: 12
 
 The key to this DP problem is subproblems. Whenever you run into a situation where it seems like you don't know how to solve the problem because you don't know which decision to take at each point in the code, it means use DP to enumerate all the decisions and choose the best one. This problem is easier because the problem tells you the two decisions you have at each recursion is going down or going right. In other problems, it could involve iterating over an entire array and choosing the best answer from those subproblems. This is what dynamic programming is all about - trying to figure out what are my decisions at each subproblem.
 
-In this problem, we start at coordinate (0,0) and we try to decide whether it is better to go right or down. We don't know, so we try both. We recurse startx+1 in one branch and starty+1 in another branch. We choose the minimum of both because we don't know which one will be better! If we ever iterate over the bounds of m x n, we know that is not a viable path, so we can return an absurdly large number to rule it out. We only ever return a real number from our base case is we land on the destination node, which is the bottom right node minMatrix[m-1][n-1].
+In this problem, we start at coordinate (0,0) and we try to decide whether it is better to go right or down. We don't know, so we try both. We recurse startx+1 in one branch and starty+1 in another branch. We choose the minimum of both because we don't know which one will be better! If we ever iterate over the bounds of m x n, we know that is not a viable path, so we can return an absurdly large number to rule it out. We only ever return a real number from our base case if we land on the destination node, which is the bottom right node minMatrix[m-1][n-1].
 
 * Would a Greedy approach work here?
   - As we have to return the minimum path sum, the first approach that comes to our mind is to take a greedy approach and always form a path by locally choosing the cheaper option.
@@ -81,8 +81,8 @@ minMatrix[i][j] is the current value when we are at the corner of the matrix (do
 **⚠️ Common Mistakes**
 
 * Reaching for a greedy approach. Picking the smaller of the two next cells at every step does not yield the global minimum — a locally cheap step can force much more expensive cells downstream, so every viable path has to be considered (memoized recursion or bottom-up DP).
-* Forgetting the first-row and first-column base cases in the bottom-up table. Cells on the top edge can only be reached by moving right (`dp[0][j] = dp[0][j-1] + grid[0][j]`), and cells on the left edge can only be reached by moving down (`dp[i][0] = dp[i-1][0] + grid[i][0]`); skipping these initializations leaves stray zeros in the table that corrupt the rest of the computation.
-* Treating the grid as a general 4-directional traversal. Movement is restricted to right and down, so `dp[i][j]` depends only on `dp[i-1][j]` and `dp[i][j-1]` — adding the `i+1`/`j+1` or up/left neighbors changes the problem.
+* Forgetting the last-row and last-column base cases in the bottom-up table. In this page's destination-to-source table, cells on the bottom edge can only move right (`minMatrix[i][j] = grid[i][j] + minMatrix[i][j+1]`), and cells on the right edge can only move down (`minMatrix[i][j] = grid[i][j] + minMatrix[i+1][j]`); skipping these cases leaves stray zeros in the table that corrupt the rest of the computation.
+* Treating the grid as a general 4-directional traversal. Movement is restricted to right and down, so `minMatrix[i][j]` (the minimum path sum from `(i, j)` to the bottom-right corner) depends only on `minMatrix[i+1][j]` and `minMatrix[i][j+1]` — adding the up/left neighbors changes the problem.
 
 ## 4: I-mplement
 

@@ -47,7 +47,7 @@ For Array problems, we want to consider the following approaches:
 - Sort. 
     - The range of possible numbers is semi-sorted, we can run binary search on the two halves. A full sort would exceed our runtime expectations.
 - Two pointer solutions (left and right pointer variables). 
-    - First we split the problem into two sorted arrays. Then we can use binary search on both sorted havles. 
+    - First we split the problem into two sorted arrays. Then we can use binary search on both sorted halves. 
 - Storing the elements of the array in a HashMap or a Set. 
     - A HashMap or Set just complicates our code.
 - Traversing the array with a sliding window. Similar to the two pointer solution. 
@@ -168,5 +168,5 @@ class Solution {
 
 Assume `N` represents the number of items in the array.
 
-* **Time Complexity**: `O(logN)` because we can used binary search for the inflexion point, then binary search on both sorted halves. 
+* **Time Complexity**: `O(logN)` because we can use binary search for the inflexion point, then binary search on both sorted halves. 
 * **Space Complexity**: `O(1)` because we only need two pointers to do the job.

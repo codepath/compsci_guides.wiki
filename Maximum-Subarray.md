@@ -40,7 +40,7 @@ Output: 1
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
 
-Whenever you see a question that asks for the maximum or minimum of something, consider Dynamic Programming as a possibility. If you want to forego the brute force approach, a more optimal solution for obtaining the maximum sub-array is [Kadane’s algorithm](https://medium.com/@rsinghal757/kadanes-algorithm-dynamic-programming-how-and-why-does-it-work-3fd8849ed73d). Two significant variables used is: current maximum to keep track of whether or not the value at the current index would increase the maximum sum and maximum so far to keep track of the overall maximum that is propagated along the array.
+Whenever you see a question that asks for the maximum or minimum of something, consider Dynamic Programming as a possibility. If you want to forego the brute force approach, a more optimal solution for obtaining the maximum sub-array is [Kadane’s algorithm](https://medium.com/@rsinghal757/kadanes-algorithm-dynamic-programming-how-and-why-does-it-work-3fd8849ed73d). Two significant variables used are: current maximum to keep track of whether or not the value at the current index would increase the maximum sum and maximum so far to keep track of the overall maximum that is propagated along the array.
 
 
 ## 3: P-lan
@@ -73,7 +73,8 @@ class Solution:
         current_subarray = max_subarray = nums[0]
         
         # start with the 2nd element since we already used the first one.
-        for num in nums[1:]:
+        for i in range(1, len(nums)):
+            num = nums[i]
             # if current_subarray is negative, throw it away. Otherwise, keep adding to it.
             current_subarray = max(num, current_subarray + num)
             max_subarray = max(max_subarray, current_subarray)

@@ -144,4 +144,5 @@ def merge_sort_playlist(playlist):
 
 Assume `N` represents the length of the `playlist` array.
 
-* **Time Complexity**: `O(N log N)` because merge sort divides the list into halves recursively (`log N`) and then merges them (`O(N)`
+* **Time Complexity**: `O(N log N)` because merge sort divides the list into halves recursively (`log N` levels) and then merges them (`O(N)` work per level).
+* **Space Complexity**: `O(N)` because merging uses auxiliary lists proportional to the length of the playlist.

@@ -16,8 +16,8 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - What happens when a newcomer encounters one with equal height? Can you provide an example?
-  - When a newcomer encounters one with equal height, the newcomer replace the existing one and stops there. 
-Eg. two persons in stack [height == 4, height == 2], a third one with height == 2 shows up, first person cannot see person 3, because his view of person 3 blocked by person 2.
+  - When a newcomer encounters one with equal height, the newcomer replaces the existing one and stops there. 
+Eg. two persons in stack [height == 4, height == 2], a third one with height == 2 shows up, first person cannot see person 3, because his view of person 3 is blocked by person 2.
 - How is this different from [Number of Visible People in a Queue](https://leetcode.com/problems/number-of-visible-people-in-a-queue/)? 
   - One difference is that we can have duplicates here.
 
@@ -63,25 +63,28 @@ class Solution:
     def seePeople(self, heights: List[List[int]]) -> List[List[int]]:
         m, n = len(heights), len(heights[0])
         ans = [[0] * n for _ in range(m)]
-        s = collections.deque()                   # a deque behave like mono-stack
         for i in range(m):                        # look right
-            for j in range(n-1, -1, -1):
+            stack = []                            # mono-decreasing stack, top is stack[-1]
+            for j in range(n - 1, -1, -1):
                 num = heights[i][j]
-                idx = bisect.bisect_left(s, num)  # binary search on an increasing order sequence
-                ans[i][j] += idx + (idx < len(s)) # if `idx` is not out of bound, meaning the next element in `s` is the first one large than `num`, we can count it too
-                while s and s[0] <= num:          # keep a mono-decreasing stack
-                    s.popleft()
-                s.appendleft(num)    
-            s.clear()
+                while stack and num > stack[-1]:  # count and pop everyone shorter
+                    ans[i][j] += 1
+                    stack.pop()
+                if stack:                         # the first person as tall or taller is visible too
+                    ans[i][j] += 1
+                if not stack or num != stack[-1]: # skip duplicates to avoid over-counting
+                    stack.append(num)
         for j in range(n):                        # look below
-            for i in range(m-1, -1, -1):
+            stack = []
+            for i in range(m - 1, -1, -1):
                 num = heights[i][j]
-                idx = bisect.bisect_left(s, num)
-                ans[i][j] += idx + (idx < len(s))
-                while s and s[0] <= num:
-                    s.popleft()
-                s.appendleft(num)    
-            s.clear()
+                while stack and num > stack[-1]:
+                    ans[i][j] += 1
+                    stack.pop()
+                if stack:
+                    ans[i][j] += 1
+                if not stack or num != stack[-1]:
+                    stack.append(num)
         return ans
 ```
 
@@ -138,5 +141,5 @@ class Solution {
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
     
-* **Time Complexity**: O(MN), where M and N are the sizes of its two inputs
-* **Space Complexity**: O(N) since a stack is used
+* **Time Complexity**: O(MN), where M and N are the number of rows and columns of the grid
+* **Space Complexity**: O(max(M, N)) since the stack holds at most one row or one column at a time

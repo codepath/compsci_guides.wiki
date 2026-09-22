@@ -121,11 +121,11 @@ peaches.next = beetle
 
 # Linked List: slingshot -> peaches -> beetle
 print_linked_list(delete_item(slingshot, "Peaches"))
-# Expected Output: slingshot -> beetle
+# Expected Output: Slingshot -> Scarab Beetle
 
 # Linked List: slingshot -> beetle
 print_linked_list(delete_item(slingshot, "Triceratops Torso"))
-# Expected Output: slingshot -> beetle
+# Expected Output: Slingshot -> Scarab Beetle
 ```
 
 ## 6: E-valuate

@@ -63,7 +63,7 @@ Output: [[],[10]]
 
 **⚠️ Common Mistakes**
 
-This problem is different than the rest of the usual backtracking practice problems in the sense that in this problem, we dont have a separate base case that tells us when to stop with the recursion. We keep looping until we run out of indexes. This will then mark the end of our recursion.
+This problem is different than the rest of the usual backtracking practice problems in the sense that in this problem, we don't have a separate base case that tells us when to stop with the recursion. We keep looping until we run out of indexes. This will then mark the end of our recursion.
 
 ## 4: I-mplement
 
@@ -75,7 +75,8 @@ class Solution:
 	# use dictionary to store combinations
         self.res = {():True}
         self.helper((), nums)
-        return self.res.keys()
+        # convert the stored tuples back to lists to match the expected output shape
+        return [list(subset) for subset in self.res.keys()]
         
     def helper(self, val, data):
         # if we have tried all numbers in the subset  - finish the recursion
@@ -110,7 +111,7 @@ class Solution {
         for(int i=start;i<nums.length;i++)
         {
             permutation.add(nums[i]);
-            // start from next index psition.
+            // start from next index position.
             Function(list,permutation,nums,i+1);
             // delete the last element added.
             permutation.remove(permutation.size()-1);
@@ -141,5 +142,5 @@ class Solution {
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: O(N * 2^N), to generate all subsets and then copy them into output list.
+* **Time Complexity**: O(N * 2^N) for the Java implementation, to generate all subsets and then copy them into the output list. The Python implementation in this page pays an extra factor of N for the `data[:i] + data[i+1:]` slicing on each loop iteration (summing the per-call work gives Σ C(N, d) · (N − d)² = N(N+1) · 2^(N−2), i.e. O(N² * 2^N)).
 * **Space Complexity**: O(N) auxiliary space, where N is the length of `nums` — the backtracking recursion stack reaches depth N, and the Java implementation reuses a single length-N `permutation` list along the path. (We exclude the output, which is itself O(N · 2^N) to store all 2^N subsets.) The Python implementation in this page adds extra work by slicing `data[:i] + data[i+1:]` and accumulating tuples in `self.res`, so its auxiliary footprint is larger than the in-place Java version.

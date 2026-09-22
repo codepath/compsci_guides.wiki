@@ -36,22 +36,22 @@ Input: clients = [
                  ]
 Output:
 id_map = {
-  'Fred Armisen': 0,
-  'Yalitza Aparicio': 1,
-  'Margaret Cho': 2,
-  'Bowen Yang': 3,
-  'Ali Wong': 4,
-  'Julio Torres': 5
+  'Ali Wong': 0,
+  'Bowen Yang': 1,
+  'Fred Armisen': 2,
+  'Julio Torres': 3,
+  'Margaret Cho': 4,
+  'Yalitza Aparicio': 5
 }
 adj_matrix = [
-  [0, 0, 0, 0, 1, 1],  # Fred Armisen
-  [0, 0, 0, 0, 0, 1],  # Yalitza Aparicio
-  [0, 0, 0, 1, 1, 0],  # Margaret Cho
-  [0, 0, 1, 0, 1, 1],  # Bowen Yang
-  [1, 0, 1, 1, 0, 0],  # Ali Wong
-  [1, 1, 0, 1, 0, 0]   # Julio Torres
+  [0, 1, 1, 0, 1, 0],  # Ali Wong
+  [1, 0, 0, 1, 1, 0],  # Bowen Yang
+  [1, 0, 0, 1, 0, 0],  # Fred Armisen
+  [0, 1, 1, 0, 0, 1],  # Julio Torres
+  [1, 1, 0, 0, 0, 0],  # Margaret Cho
+  [0, 0, 0, 1, 0, 0]   # Yalitza Aparicio
 ]
-Explanation: The dictionary maps celebrities to IDs and the adjacency matrix shows their connections.
+Explanation: The dictionary maps celebrities (in sorted order) to IDs and the adjacency matrix shows their connections.
 
 EDGE CASE
 Input: clients = []
@@ -99,8 +99,8 @@ def get_adj_matrix(clients):
     for pair in clients:
         unique_celebs.update(pair)
     
-    # Step 2: Create a map of celebrities to IDs
-    celeb_to_id = {celebrity: idx for idx, celebrity in enumerate(unique_celebs)}
+    # Step 2: Create a map of celebrities to IDs (sorted so the mapping is deterministic)
+    celeb_to_id = {celebrity: idx for idx, celebrity in enumerate(sorted(unique_celebs))}
     
     # Step 3: Initialize an adjacency matrix of size n x n, where n is the number of unique celebrities
     n = len(celeb_to_id)
@@ -138,20 +138,20 @@ print(adj_matrix)
 - Output: 
 ```python
 {
-  'Fred Armisen': 0,
-  'Yalitza Aparicio': 1,
-  'Margaret Cho': 2,
-  'Bowen Yang': 3,
-  'Ali Wong': 4,
-  'Julio Torres': 5
+  'Ali Wong': 0,
+  'Bowen Yang': 1,
+  'Fred Armisen': 2,
+  'Julio Torres': 3,
+  'Margaret Cho': 4,
+  'Yalitza Aparicio': 5
 }
 [
-  [0, 0, 0, 0, 1, 1],  # Fred Armisen
-  [0, 0, 0, 0, 0, 1],  # Yalitza Aparicio
-  [0, 0, 0, 1, 1, 0],  # Margaret Cho
-  [0, 0, 1, 0, 1, 1],  # Bowen Yang
-  [1, 0, 1, 1, 0, 0],  # Ali Wong
-  [1, 1, 0, 1, 0, 0]   # Julio Torres
+  [0, 1, 1, 0, 1, 0],  # Ali Wong
+  [1, 0, 0, 1, 1, 0],  # Bowen Yang
+  [1, 0, 0, 1, 0, 0],  # Fred Armisen
+  [0, 1, 1, 0, 0, 1],  # Julio Torres
+  [1, 1, 0, 0, 0, 0],  # Margaret Cho
+  [0, 0, 0, 1, 0, 0]   # Yalitza Aparicio
 ]
 ```
 
@@ -159,5 +159,5 @@ print(adj_matrix)
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(n)` where `n` is the number of clients (pairs of celebrities). We iterate through the `clients` list to build the adjacency matrix and the mapping.
+* **Time Complexity**: `O(p + n^2)` where `p` is the number of client pairs and `n` is the number of unique celebrities. We iterate through the `clients` list to build the mapping and set the matrix entries, and initializing the `n x n` adjacency matrix itself takes `O(n^2)`.
 * **Space Complexity**: `O(n^2)` for storing the adjacency matrix and `O(n)` for the mapping dictionary.

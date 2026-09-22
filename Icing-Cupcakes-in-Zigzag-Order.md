@@ -69,7 +69,7 @@ For problems involving traversing a binary tree in a zigzag level order, we can 
        * Dequeue the node.
        * Append or appendleft the node's value to the deque based on the `left_to_right` flag.
        * Enqueue the node's children.
-     * Append the deque to the result list.
+     * Extend the result list with the deque's values.
      * Toggle the `left_to_right` flag for the next level.
 3) **Return** the result list.
 

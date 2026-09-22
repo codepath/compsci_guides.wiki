@@ -39,7 +39,7 @@ Input: s = "axc", t = "ahbgdc"
 Output: false
 
 EDGE CASE
-Input: ", "
+Input: s = "", t = ""
 Output: true
 ```   
     
@@ -54,7 +54,7 @@ For Strings, common solution patterns include:
 - Two pointer solutions (left and right pointer variables)
     - Two pointer may help us, if we start at the beginning of each string, we can check if we can match each character in string 's' while we progress through string 't'. Verifying if 's' is a subsequence of 't'.
 - Storing the elements of the array in a HashMap or a Set
-    - A hashset will be not helpful here.
+    - A hashset will not be helpful here.
 - Traversing the array with a sliding window
     - Will viewing pieces of the input at a time help us?
 
@@ -63,7 +63,7 @@ For Strings, common solution patterns include:
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Identify each `s` character in string t in relative order. We will progress through string 's' if it exist in linear order in string 't'. If we get to the end of string 's', we verified that 's' is substring of 't', otherwise it is not. 
+**General Idea:** Identify each `s` character in string t in relative order. We will progress through string 's' if it exists in linear order in string 't'. If we get to the end of string 's', we verified that 's' is a subsequence of 't', otherwise it is not. 
 
 ```markdown
 1) Create two pointers to represent the character progression of string 's' and 't'
