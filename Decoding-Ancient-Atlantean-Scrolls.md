@@ -119,8 +119,8 @@ def decode_scroll_recursive(scroll):
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
 ### Time Complexity:
-- **Time Complexity:** `O(M)`, where `M` is the length of the decoded string. Each input character is scanned once, but building the output (`decoded_substring * num` and the string concatenations) does work proportional to the text produced, and `M` can be much larger than the input — the R-eview example decodes a 16-character scroll into a 45-character message.
-- **Space Complexity:** `O(M + D)`, where `D` is the nesting depth: the decoded string itself takes `O(M)` space, and the recursion stack grows with the nesting level of the encoded messages.
+- **Time Complexity:** `O(N + M)`, where `N` is the length of the encoded input and `M` is the length of the decoded string. Each input character is scanned once (`O(N)`), and building the output (`decoded_substring * num` and the string concatenations) does work proportional to the text produced (`O(M)`). Neither term dominates in general: `M` can be much larger than `N` — the R-eview example decodes a 16-character scroll into a 45-character message — but syntax-heavy inputs like `1[a]` scan more characters than they emit.
+- **Space Complexity:** `O(N + M)`: the decoded string itself takes `O(M)` space, and the recursion stack grows with the nesting depth of the encoded messages, which is at most proportional to the input length `N`.
 
 ### Discussion:
 - This recursive approach effectively decodes the string by correctly handling nested structures and multiple repeat counts.

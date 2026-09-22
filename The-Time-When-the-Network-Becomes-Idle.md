@@ -85,6 +85,7 @@ For Graph Problems, common solution patterns include:
 from collections import defaultdict
 from heapq import heappush, heappop
 from math import ceil
+from typing import List
 
 class Solution:
     def networkBecomesIdle(self, edges: List[List[int]], patience: List[int]) -> int:
