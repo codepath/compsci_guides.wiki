@@ -129,5 +129,5 @@ def find_redundant_connection(edges):
 
 Assume `N` is the number of nodes (which equals the number of edges).
 
-* **Time Complexity**: `O(N * α(N))`, where `α` is the inverse Ackermann function — effectively `O(N)`. Each of the `N` edges performs a near-constant-time `find`/`union` thanks to path compression.  
+* **Time Complexity**: `O(N log N)` worst case — each of the `N` edges performs one `find`/`union`, and with path compression alone (this implementation does not use union by rank/size) each operation is amortized `O(log N)`, though nearly constant in practice. Adding union by rank or size would tighten the bound to `O(N * α(N))`, where `α` is the inverse Ackermann function.  
 * **Space Complexity**: `O(N)` for the `parent` array.

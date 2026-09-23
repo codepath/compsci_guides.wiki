@@ -29,18 +29,23 @@ Run through this example case:
 HAPPY CASE
 Input:
 ["MyQueue","push","push","peek","pop","empty"]
-Output:
 [[],[1],[2],[],[],[]]
+Output:
+[null,null,null,1,1,false]
 
 
 Input:
 ["MyQueue","push","push","peek","pop","empty","empty"]
-Output:
 [[],[1],[2],[],[],[],[]]
+Output:
+[null,null,null,1,1,false,false]
 
 EDGE CASE
+Input:
 ["MyQueue","push","push","peek","empty","empty"]
 [[],[1],[2],[],[],[]]
+Output:
+[null,null,null,1,false,false]
 ```   
     
 ## 2: M-atch

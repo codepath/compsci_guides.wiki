@@ -143,5 +143,5 @@ def find_redundant_directed_connection(edges):
 
 Assume `N` is the number of nodes (and also the number of edges, since a rooted tree of `N` nodes plus one extra edge has exactly `N` edges).
 
-* **Time Complexity**: `O(N * α(N))`, effectively `O(N)`, because we make two linear passes over the edges and each Union-Find operation with path compression runs in near-constant amortized time (`α` is the inverse Ackermann function).  
+* **Time Complexity**: `O(N log N)` worst case — we make two linear passes over the edges, and with path compression alone (this implementation does not use union by rank/size) each Union-Find operation is amortized `O(log N)`, though nearly constant in practice. Adding union by rank or size would tighten the bound to `O(N * α(N))`, where `α` is the inverse Ackermann function.  
 * **Space Complexity**: `O(N)` for the `parent_of` array and the Union-Find `root` array.
