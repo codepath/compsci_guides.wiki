@@ -115,6 +115,21 @@ def copy_seating(seat):
 
 - Input: 
 ```python
+def compare_graphs(original, copy, seen=None):
+    """Return True if copy mirrors original's values and structure without sharing any node."""
+    if seen is None:
+        seen = {}
+    if original is None or copy is None:
+        return original is None and copy is None
+    if original is copy:
+        return False  # a deep copy must not share nodes with the original
+    if original in seen:
+        return seen[original] is copy
+    seen[original] = copy
+    if original.val != copy.val or len(original.neighbors) != len(copy.neighbors):
+        return False
+    return all(compare_graphs(o, c, seen) for o, c in zip(original.neighbors, copy.neighbors))
+
 lily = Node("Lily Gladstone")
 mark = Node("Mark Ruffalo")
 cillian = Node("Cillian Murphy")

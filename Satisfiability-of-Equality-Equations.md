@@ -140,5 +140,5 @@ def equations_possible(equations):
 
 Assume `N` is the number of equations. Since variables are single lowercase letters, there are at most 26 distinct variables.
 
-* **Time Complexity**: `O(N * α(26))`, effectively `O(N)` — each of the two passes touches every equation once, and each find/union is near-constant time with path compression (α is the inverse Ackermann function).  
+* **Time Complexity**: `O(N)` — each of the two passes touches every equation once, and each find/union costs at most `O(26) = O(1)` because the universe is fixed at 26 lowercase letters, so no tree can ever hold more than 26 nodes. (The near-constant inverse-Ackermann bound `α` would additionally require union by rank/size, which this implementation does not use.)  
 * **Space Complexity**: `O(1)` — the `parent` map holds at most 26 entries regardless of `N`.
