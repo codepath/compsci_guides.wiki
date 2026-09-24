@@ -59,7 +59,7 @@ For Linked List connection problems, we want to consider the following approache
 
 > **Implement** the code to solve the algorithm.
 
-~~~
+~~~python
 class Node:
     def __init__(self, value, next=None):
         self.value = value

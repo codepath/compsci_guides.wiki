@@ -66,11 +66,11 @@ def remove_by_value(head, val):
 
     current = head
     while current.next:
-	# print(f"Current: {current.value}")
-	# print(f"Current Next: {current.next.value}")
+        # print(f"Current: {current.value}")
+        # print(f"Current Next: {current.next.value}")
         if current.next.value == val:
             current.next = current.next.next  # FIX: change from incorrect "current = current.next.next"
-            # print(f"New Current Next: {current.next.value}")
+            # print(f"New Current Next: {current.next.value if current.next else None}")
             return head  
         current = current.next
     return head

@@ -64,7 +64,7 @@ For Linked List problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-~~~
+~~~python
 class Node:
     def __init__(self, value, next=None):
         self.value = value
