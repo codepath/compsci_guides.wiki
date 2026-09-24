@@ -14,6 +14,8 @@
     - A: The problem asks to determine the maximum "twin stability sum" in a linked list, where the "twin" of a node at index `i` is the node at index `(n-1-i)`.
 - Q: What approach can be used?
     - A: Use the slow and fast pointer technique to find the middle of the list, reverse the second half, and then compare node values to find the maximum twin sum.
+- Q: Can the list have an odd number of nodes?
+    - A: In the canonical version of this problem (LeetCode 2130, Maximum Twin Sum of a Linked List), the number of nodes is guaranteed to be even, so every node pairs with a distinct twin. Note that if this implementation is given an odd-length list, the middle node is its own twin under the `(n-1-i)` definition, so its value is counted twice.
 
 ```
 HAPPY CASE

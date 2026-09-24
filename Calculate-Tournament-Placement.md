@@ -69,7 +69,7 @@ For Object-Oriented Programming problems, we want to consider the following appr
 
 > **Implement** the code to solve the algorithm.
 
-~~~
+~~~python
 class Player:
     def __init__(self, character, kart, outcomes):
         self.character = character

@@ -62,7 +62,7 @@ For Linked List problems, we want to consider the following approaches:
 
 > **Implement** the code to solve the algorithm.
 
-~~~
+~~~python
 def add_second(head, val):
     # Create the new node that needs to be added
     new_node = Node(val)
