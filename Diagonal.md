@@ -27,8 +27,6 @@
 - Q: How should the function handle the center element in an odd-sized matrix?
   - A: In an odd-sized matrix, the center element is part of both diagonals, so it should only be counted once.
 
-## P-lan
-
 - The function `diagonal_sum()` should take a 2D n x n matrix grid and return the sum of the primary and secondary diagonals. The center element should be counted only once if it is part of both diagonals.
 
 ```

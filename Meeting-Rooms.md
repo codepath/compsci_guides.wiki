@@ -105,4 +105,4 @@ def can_attend_meetings(intervals):
 Assume `N` is the number of intervals.
 
 * **Time Complexity**: `O(N log N)` due to sorting the intervals.  
-* **Space Complexity**: `O(1)` as no additional space is used beyond a constant amount.
+* **Space Complexity**: `O(N)` auxiliary space in the worst case: even though the list is sorted in place, Python's built-in sort can allocate a temporary array of up to `N/2` element pointers while merging. The scan after sorting uses only `O(1)` extra space (a loop index).
