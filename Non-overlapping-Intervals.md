@@ -127,4 +127,4 @@ def erase_overlap_intervals(intervals):
 Assume `N` is the number of intervals in the input list.
 
 * **Time Complexity**: `O(N log N)` because sorting the intervals dominates; the single pass afterward is `O(N)`.  
-* **Space Complexity**: `O(1)` extra space beyond the input, since we sort in place and track only `kept` and `prev_end`. (Python's sort itself may use `O(N)` auxiliary space internally.)
+* **Space Complexity**: `O(N)` auxiliary space in the worst case: even though the list is sorted in place, Python's built-in sort can allocate a temporary array of up to `N/2` element pointers while merging. The pass after sorting uses only `O(1)` extra space (`kept` and `prev_end`).

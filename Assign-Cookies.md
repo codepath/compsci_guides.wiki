@@ -128,4 +128,4 @@ def find_content_children(g, s):
 Assume `N` is the number of children (length of `g`) and `M` is the number of cookies (length of `s`).
 
 * **Time Complexity**: `O(N log N + M log M)` to sort both lists; the two-pointer pass afterward is only `O(N + M)`.  
-* **Space Complexity**: `O(1)` extra space beyond the input, since we sort in place and use only two pointers. (If the sort's internal space is counted, Python's Timsort uses up to `O(N + M)`.)
+* **Space Complexity**: `O(max(N, M))` auxiliary space in the worst case: even though both lists are sorted in place, Python's built-in sort can allocate a temporary array of up to half a list's length while merging, and the two sorts run one after the other, so the peak is set by the longer list. The two-pointer pass afterward uses only `O(1)` extra space.
