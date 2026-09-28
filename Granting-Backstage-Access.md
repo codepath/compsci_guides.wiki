@@ -111,4 +111,4 @@ def get_group_sum(group_sizes, room_capacity):
 Assume `N` represents the length of the `group_sizes` array.
 
 * **Time Complexity**: `O(N log N)` because we sort the array and perform binary search within the loop.
-* **Space Complexity**: `O(1)` because we use a constant amount of extra space.
+* **Space Complexity**: `O(N)` auxiliary space in the worst case: even though the list is sorted in place, Python's built-in sort (Timsort) can allocate a temporary array of up to `N/2` elements while merging. The binary-search loop afterward uses only `O(1)` extra space.

@@ -95,4 +95,4 @@ def is_special(nums):
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
 * **Time Complexity**: `O(n log n)` due to the sorting step followed by a binary search operation.
-* **Space Complexity**: `O(1)` since the sorting can be in-place and no additional significant space is used.
+* **Space Complexity**: `O(n)` auxiliary space in the worst case: `nums.sort()` sorts in place but uses Timsort, which can allocate a temporary array of up to `n/2` elements while merging. The binary-search loop afterward uses only `O(1)` extra space.

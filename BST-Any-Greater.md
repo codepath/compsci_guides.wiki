@@ -71,8 +71,8 @@ def contains_greater_bst(node, value):
     if node is None:
         return False
 
-    # If the current node's value is greater than `value`, it's a candidate,
-    # and we also need to search the left subtree for other candidates.
+    # If the current node's value is greater than `value`, we have found such
+    # a node, so we can stop and return True immediately.
     if node.val > value:
         return True
 

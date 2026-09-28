@@ -22,7 +22,7 @@
 - Are the intervals in sorted order?
     - No the intervals are not guaranteed to be sorted order.
 - What is my time and space complexity?
-    - O(nlogn) time and O(1) space not including the resulting output array.
+    - O(nlogn) time and O(n) space not including the resulting output array, since the implementation copies the intervals with `sorted`.
    
 ```markdown
 HAPPY CASE
@@ -142,4 +142,4 @@ class Solution {
 Assume N represents the number of intervals.
 
 * **Time Complexity**: `O(NlogN)`, we need to sort the intervals before using the sliding window technique.
-* **Space Complexity**: `O(1)`, not including the resulting output array.
+* **Space Complexity**: `O(N)`, not including the resulting output array — `sorted(intervals)` returns a new sorted list of all `N` intervals rather than sorting in place.

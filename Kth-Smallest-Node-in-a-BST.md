@@ -128,5 +128,5 @@ def kth_smallest(root, k):
 
 Assume `N` represents the number of nodes in the tree.
 
-* **Time Complexity**: `O(N)` because we need to traverse all the nodes in the tree.
+* **Time Complexity**: `O(N * H)` where `H` is the height of the tree — `O(N log N)` for a balanced tree, `O(N^2)` for a skewed one. Every node is visited once, but `return left + current + right` allocates a new list and copies the entire subtree's values at every frame (Python's `+` on sequences builds a new sequence), and that copying cost sums to at most `N` copied elements per level across `H` levels. Appending into a single shared list during the traversal would restore `O(N)` time.
 * **Space Complexity**: `O(N)` for storing the node values during the inorder traversal.
