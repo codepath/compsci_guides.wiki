@@ -60,4 +60,4 @@ def calculate_fabric_waste(items, fabric_rolls):
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
 * **Time Complexity**: `O(m log m + n * m)` where `n` is the number of clothing items and `m` is the number of fabric rolls. The initial sort is `O(m log m)`, and the nested loop scans up to `m` rolls for each of the `n` items.
-* **Space Complexity**: `O(1)` because the fabric rolls list is modified in place and no additional data structures are used.
+* **Space Complexity**: `O(m)` auxiliary space in the worst case: the fabric rolls list is sorted in place, but Python's built-in sort (Timsort) can allocate a temporary array of up to `m/2` elements while merging. The scan afterward adds no additional data structures.

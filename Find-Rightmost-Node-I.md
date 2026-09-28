@@ -83,5 +83,5 @@ def right_most(root):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(n)` in the worst case where n is the height of the tree, particularly if it is skewed to one side.
+* **Time Complexity**: `O(H)` where `H` is the height of the tree, since each call descends one level along the right children. In the worst case of a tree skewed to the right this is `O(N)`, where `N` is the number of nodes; for a balanced tree it is `O(log N)`.
 * **Space Complexity**: `O(1)` if recursion stack space is not considered, as no extra space beyond input is used.

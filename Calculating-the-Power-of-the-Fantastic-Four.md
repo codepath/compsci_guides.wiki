@@ -45,14 +45,14 @@ Explanation: 4 raised to the power of 0 is 1 (by definition of any number raised
 
 For **Recursive Exponentiation Problems**, we want to consider the following approaches:
 
-- **Recursive Calculation**: Multiply 4 by the result of the function called with `n-1` for positive `n`. For negative `n`, multiply 1/4 by the result of the function called with `-n-1`.
+- **Recursive Calculation**: Multiply 4 by the result of the function called with `n-1` for positive `n`. For negative `n`, take the reciprocal: return 1 divided by (4 times the result of the function called with `-n-1`).
 
 ## 3: P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
 **General Idea:**
-- Use recursion to calculate 4 raised to the power of `n`. For positive `n`, recursively multiply by 4. For negative `n`, recursively multiply by 1/4.
+- Use recursion to calculate 4 raised to the power of `n`. For positive `n`, recursively multiply by 4. For negative `n`, compute the corresponding positive power recursively and return its reciprocal.
 
 Recursive Approach:
 ~~~

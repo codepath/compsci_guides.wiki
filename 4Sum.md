@@ -147,4 +147,4 @@ def four_sum(nums, target):
 Assume `N` is the length of the input array.
 
 * **Time Complexity**: `O(N^3)` since we have two nested loops and the two-pointer search takes linear time.  
-* **Space Complexity**: `O(1)` for the extra space used in storing results (excluding the output list).
+* **Space Complexity**: `O(N)` auxiliary space in the worst case: `nums.sort()` uses Timsort, which can allocate a temporary array of up to `N/2` elements while merging. The two-pointer search itself uses only `O(1)` extra space beyond the output list `res`.
