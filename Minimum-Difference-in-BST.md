@@ -18,7 +18,7 @@
     - No, it is a binary search tree (BST) which has unique values.
 
 - What should be returned if the tree has only one node?
-    - This situation won't occur since the problem specifies different nodes.
+    - A single-node tree has no pair of nodes to compare, so this implementation returns `float('inf')`, as shown in the edge case below.
 
 ```
 HAPPY CASE

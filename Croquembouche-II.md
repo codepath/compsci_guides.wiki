@@ -20,7 +20,7 @@
 * What if the tree has only one node?
   * Return a list containing one inner list with the flavor of that node.
 * Is the tree guaranteed to be balanced?
-  * The problem assumes the input tree is balanced when calculating time complexity.
+  * No balance guarantee is needed — the BFS visits every node exactly once, so the time complexity is `O(N)` regardless of the tree's shape.
 
 ```markdown
 HAPPY CASE

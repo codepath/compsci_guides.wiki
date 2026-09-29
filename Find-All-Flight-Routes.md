@@ -76,7 +76,7 @@ For **All Path Finding in a DAG**, we want to consider the following approaches:
 
 **⚠️ Common Mistakes**
 
-- Forgetting to backtrack, which could result in incomplete paths or infinite recursion.
+- Forgetting to backtrack (`path.pop()`), which leaves airports from already-explored branches in the shared `path` list, so later recorded routes contain stale extra airports.
 - Not correctly handling cases where there are no outgoing flights from an airport, which should naturally end the current path.
 
 ## 4: I-mplement

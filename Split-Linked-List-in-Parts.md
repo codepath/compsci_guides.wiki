@@ -149,5 +149,5 @@ def split_list(head, k):
 
 Assume `N` is the length of the linked list.
 
-* **Time Complexity**: `O(N)` because we traverse the list to find its length and then split it.  
+* **Time Complexity**: `O(N + k)` because we traverse the list once to find its length, and the splitting loop always runs `k` times — when `k > N`, the extra iterations emit empty parts.  
 * **Space Complexity**: `O(k)` for storing the result list with `k` parts.

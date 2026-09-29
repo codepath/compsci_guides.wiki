@@ -14,7 +14,7 @@
   - A: The function should return an empty dictionary.
 
 - Q: Are there any constraints on the input, such as the app names or time values?
-  - A: It is assumed that the app names are unique strings and the time values are non-negative integers.
+  - A: The time values are non-negative integers, and the same app name can appear in multiple log entries — that is why the totals are aggregated.
 
 ## P-lan
 

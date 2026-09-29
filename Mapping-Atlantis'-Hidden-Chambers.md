@@ -49,12 +49,12 @@ For **Mapping Nested Structures**, we want to consider the following approaches:
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
 **General Idea:**
-- To convert the nested list into a dictionary, treat the first element as the key and the rest of the list as the value, recursively processing the value.
+- To convert the nested list into a dictionary, treat the first element as the key and the second element (the nested sublist) as the value, recursively processing the value.
 
 Recursive Approach:
 ~~~
 1) Base case: If the list `sections` contains only one element, return that element.
-2) Recursive case: Return a dictionary where the first element of `sections` is the key, and the result of recursively processing the rest of the list is the value.
+2) Recursive case: Return a dictionary where the first element of `sections` is the key, and the result of recursively processing the second element (`sections[1]`) is the value.
 ~~~
 
 **⚠️ Common Mistakes**

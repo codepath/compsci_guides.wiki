@@ -32,8 +32,8 @@ Input: position = (3, 2), grid = [
     [1, 1, 1, 1, 0],
     [0, 0, 0, 1, 0]
 ]
-Output: [(3, 1), (3, 3), (2, 2)]
-Explanation: The cell to the left, right, and above of (3, 2) are safe. The one below is not safe.
+Output: [(2, 2), (3, 1), (3, 3)]
+Explanation: The cell above, to the left, and to the right of (3, 2) are safe. The one below is not safe.
 
 EDGE CASE
 Input: position = (0, 1), grid = [
@@ -117,7 +117,7 @@ Example 1:
     [1, 1, 1, 1, 0],
     [0, 0, 0, 1, 0]
 ]
-- Expected Output: [(3, 1), (3, 3), (2, 2)]
+- Expected Output: [(2, 2), (3, 1), (3, 3)]
 - Watchlist:
     - d_row, d_col values during iteration
     - new_row, new_col values and their validity
