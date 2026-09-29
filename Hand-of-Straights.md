@@ -72,7 +72,7 @@ Count the frequency of every card value, then walk the values in sorted order. W
 
 **⚠️ Common Mistakes**
 
-- Forgetting the early `len(hand) % group_size != 0` check, which the main loop does not otherwise catch.
+- Skipping the early `len(hand) % group_size != 0` check. The greedy pass still returns `False` for such hands, but the check rejects them in `O(1)` time instead of after a full pass.
 - Deducting only one copy of each consecutive value instead of `count` copies — every copy of the smallest card starts its own group.
 - Iterating over the hand in its original order instead of sorted order, which breaks the greedy guarantee.
 

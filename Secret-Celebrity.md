@@ -54,10 +54,10 @@ For **Graph Traversal** problems, we want to consider the following approaches:
 
 The celebrity will be the one who:
 - Is trusted by exactly `n-1` people.
-- Trusts no one (trusted by 0 people).
+- Trusts no one (the number of people they trust is 0).
 
 ~~~
-1) Initialize two arrays `trust_count` and `trusted_by` of size `n + 1` to count the number of people each contestant trusts and the number of people who trust each contestant.
+1) Initialize two arrays `trust_count` and `trusted_by` of size `n + 1` to count the number of people who trust each contestant (`trust_count`) and the number of people each contestant trusts (`trusted_by`).
 2) Iterate over the `trust` list and update `trust_count` and `trusted_by` for each contestant.
 3) After populating the arrays, iterate through all contestants. 
    a) If a contestant is trusted by `n-1` people and trusts no one, return the contestant's number as the celebrity.

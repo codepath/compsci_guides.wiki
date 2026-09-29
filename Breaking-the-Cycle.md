@@ -138,5 +138,5 @@ def collect_false_evidence(evidence):
 
 Assume `N` represents the number of nodes in the linked list.
 
-- **Time Complexity**: `O(N)` because each node is visited at most twice.
+- **Time Complexity**: `O(N)` because the algorithm makes `O(N)` total pointer moves: the slow pointer takes at most `N` steps before the two pointers meet, the start-finding phase advances each pointer at most `N` more steps, and collecting the cycle values takes one lap of the cycle. Individual nodes inside the cycle can be landed on more than twice when the tail before the cycle is long.
 - **Space Complexity**: `O(K)` where `K` is the length of the cycle, to store the nodes in the cycle.

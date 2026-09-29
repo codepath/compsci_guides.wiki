@@ -129,5 +129,5 @@ def max_protein_pair_stability(head):
 
 Assume `N` represents the number of nodes in the linked list.
 
-- **Time Complexity**: `O(N)` because each node is visited at most twice.
+- **Time Complexity**: `O(N)` because each phase — finding the middle, reversing the second half, and the twin-sum pass — makes a single pass over at most the whole list, for a constant number of passes in total. An individual node can be touched more than twice across the phases.
 - **Space Complexity**: `O(1)` because the algorithm uses a constant amount of extra space for pointers.

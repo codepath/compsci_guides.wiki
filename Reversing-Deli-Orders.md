@@ -85,7 +85,7 @@ def reverse_orders(orders):
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
 - Trace through the `reverse_orders` function with the input `"Bagel Sandwich Coffee"`. The function should return `"Coffee Sandwich Bagel"` after reversing the order of words.
-- Test the function with edge cases like an empty string `"`. The function should return `"`, correctly handling the base case.
+- Test the function with edge cases like an empty string `""`. The function should return `""`, correctly handling the base case.
 
 ## 6: E-valuate
 
