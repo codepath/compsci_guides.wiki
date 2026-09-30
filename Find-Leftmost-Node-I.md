@@ -45,7 +45,7 @@ This problem matches a common tree traversal pattern, specifically finding a spe
 
 ```
 1) Start with the root node.
-2) If the root node or the left child is not present, return the root's value.
+2) If the root node is not present, return None. If the left child is not present, return the root's value.
 3) Recursively call the function with the left child of the current node until you reach the leftmost node.
 ```
 
@@ -83,5 +83,5 @@ def left_most(root):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(n)` in the worst case where n is the height of the tree, as it depends on the number of nodes to the leftmost leaf.
-* **Space Complexity**: `O(1)` if recursion stack space is not considered, as no extra space beyond input is used.
+* **Time Complexity**: `O(h)`, where `h` is the depth of the leftmost path, since the function only follows left children; the worst case is `O(n)` for a left-skewed tree with `n` nodes.
+* **Space Complexity**: `O(h)` due to the recursion stack — one frame per left child followed — with the worst case being `O(n)` for a left-skewed tree.

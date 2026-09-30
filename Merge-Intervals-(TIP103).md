@@ -24,7 +24,7 @@
   - A: If the input array is empty, the function should return an empty array.
 
 - The function merge_intervals() should take a list of intervals and return a new list where all overlapping intervals are merged.
-Overlapping intervals are defined as intervals where one interval starts before another ends.
+Overlapping intervals are defined as intervals where the one with the later start begins before — or exactly when — the other ends; after sorting by start point, the code checks this with `current[0] <= last[1]`.
 
 ```
 HAPPY CASE

@@ -68,7 +68,7 @@ For **Flight Itinerary** problems, we want to consider the following approaches:
 
 **⚠️ Common Mistakes**
 
-- Not properly handling the case where an airport has no outgoing flights, leading to infinite recursion.
+- Assuming every airport appears as a key in `flights` — indexing `flights[current]` directly raises a `KeyError` when a dead-end airport is missing from the dictionary. Using `flights.get(current, [])` returns an empty list instead; note it is the `visited` set, not this guard, that prevents infinite loops on cyclic routes.
 - Forgetting to backtrack after exploring an invalid path, which can lead to incorrect results.
 
 ## 4: I-mplement
@@ -121,5 +121,5 @@ print(get_itinerary(flights, 'LAX', 'MIA'))  # Expected output: ['LAX', 'SFO', '
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(V + E)`, where `V` is the number of airports (vertices) and `E` is the number of flights (edges). Each airport and flight is visited once in the DFS traversal.
-* **Space Complexity**: `O(V)` for storing the current path and the recursion stack.
+* **Time Complexity**: `O(V + V * E)` in the worst case, where `V` is the number of airports (vertices) and `E` is the number of flights (edges). The `visited` set ensures each airport is expanded at most once and each flight is tried at most once, but every recursive call builds a new list with `path + [neighbor]`, an `O(V)` copy in the worst case, so the copies dominate the traversal itself.
+* **Space Complexity**: `O(V^2)` in the worst case: the recursion stack can be `O(V)` deep and each frame holds its own copy of the path, which can grow to `V` airports. Appending to and popping from a single shared path list instead would bring this down to `O(V)` and make the traversal `O(V + E)` time.

@@ -124,5 +124,5 @@ def combine(n, k):
 
 Assume `N` is the value of `n` (the size of the number range) and `K` is the value of `k` (the size of each combination).
 
-* **Time Complexity**: `O(C(N, K) * K)` — there are `C(N, K)` ("N choose K") combinations in the output, and each one costs `O(K)` to copy into the results list.  
+* **Time Complexity**: `O(C(N, K) * K)` when `K <= N/2` — there are `C(N, K)` ("N choose K") combinations in the output, and each one costs `O(K)` to copy into the results list. Because the loop has no remaining-capacity prune, the recursion also visits every increasing sequence of fewer than `K` numbers, and when `K` is close to `N` those dead-end paths dominate: `combine(N, N)` makes `2^N` recursive calls — one per subset of the numbers, since the sum of `C(N, j)` over all `j` is `2^N` — to emit its single combination.  
 * **Space Complexity**: `O(K)` auxiliary space for the recursion stack and the `current` partial combination (the output itself takes `O(C(N, K) * K)` space, which is required by the problem).

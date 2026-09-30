@@ -125,5 +125,5 @@ def rotate_right(head, k):
 
 Assume `N` represents the number of nodes in the linked list.
 
-- **Time Complexity**: `O(N)` because each node is visited exactly once.
+- **Time Complexity**: `O(N)` because the algorithm makes at most two passes over the list — one to count its length and one to walk to the new tail — so each node is visited at most twice.
 - **Space Complexity**: `O(1)` because the algorithm uses a constant amount of extra space for pointers.
