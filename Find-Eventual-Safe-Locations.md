@@ -136,5 +136,5 @@ Example 1:
 
 Assume `V` is the number of nodes (locations) and `E` is the number of edges (communication lines).
 
-* **Time Complexity**: `O(V + E)` because we process each node and edge once.
+* **Time Complexity**: `O(V log V + E)`: the Kahn-style pass processes each node and edge once in `O(V + E)`, and the final `sorted(safe_locations)` call adds `O(V log V)` to order up to `V` node ids.
 * **Space Complexity**: `O(V + E)` due to the reverse graph and in-degree array.

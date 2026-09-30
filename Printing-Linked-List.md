@@ -38,7 +38,7 @@ def print_linked_list(head):
     current = head
     values = []
     while current:
-        values.append(current.value)
+        values.append(str(current.value))
         current = current.next
     print(" -> ".join(values))
 ```
