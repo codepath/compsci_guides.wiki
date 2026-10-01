@@ -125,5 +125,5 @@ def clear_trail(trailhead):
 
 Assume `N` represents the number of nodes in the linked list.
 
-- **Time Complexity**: `O(N)` because each node is visited exactly once during cycle detection and removal.
+- **Time Complexity**: `O(N)` because the algorithm makes `O(N)` total pointer moves: the slow pointer takes at most `N` steps before the two pointers meet (the fast pointer takes at most twice that), and the start-finding and cycle-removal phases each advance a pointer at most `N` more steps. Individual nodes inside the cycle can be landed on more than twice when the tail before the cycle is long.
 - **Space Complexity**: `O(1)` because the algorithm uses a constant amount of extra space for pointers.

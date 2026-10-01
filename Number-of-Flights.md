@@ -67,14 +67,15 @@ For **Shortest Path** problems, we want to consider the following approaches:
 2) Initialize a queue with `(start_airport, num_flights)` and a set `visited` to track the visited airports.
 3) Perform BFS:
    a) Dequeue the current airport and number of flights.
-   b) If the current airport is the destination, return the number of flights.
-   c) For each neighboring airport (next_airport), if there is a direct flight and the neighbor hasn't been visited, add it to the queue and mark it as visited.
+   b) For each neighboring airport (next_airport), if there is a direct flight and the neighbor hasn't been visited:
+      i) If the neighbor is the destination, return the number of flights plus 1.
+      ii) Otherwise, add it to the queue with the number of flights plus 1 and mark it as visited.
 4) If BFS completes without finding the destination, return `-1`.
 ~~~
 
 **⚠️ Common Mistakes**
 
-- Forgetting to check whether the current airport is the destination after each BFS step.
+- Forgetting to check whether a newly discovered neighbor is the destination before enqueueing it, or to handle the case where the start airport already is the destination.
 - Not marking airports as visited, which can lead to infinite loops or revisiting airports unnecessarily.
 
 ## 4: I-mplement

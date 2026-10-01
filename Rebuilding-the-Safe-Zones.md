@@ -93,7 +93,9 @@ class UnionFind:
             self.components -= 1  # Reduce the number of components when we unite two
     
     def connected(self):
-        return self.components == 1
+        # Camps are 1-based, so index 0 stays its own component forever:
+        # all camps are connected when exactly 2 components remain ({0} and the camps).
+        return self.components == 2
 
 def min_rebuilding_cost(n, connections):
     # Sort the connections by the cost in ascending order

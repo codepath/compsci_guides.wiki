@@ -108,5 +108,5 @@ def on_repeat(playlist_head):
 
 Assume `N` represents the number of nodes in the linked list.
 
-- **Time Complexity**: `O(N)` because each node is visited at most once.
+- **Time Complexity**: `O(N)` because the algorithm makes `O(N)` total pointer moves: the slow pointer takes at most `N` steps before the pointers meet or the fast pointer reaches the end, and the fast pointer takes at most twice as many. Individual nodes inside a cycle can be landed on more than twice when the tail before the cycle is long.
 - **Space Complexity**: `O(1)` because only a constant amount of extra space is used for the pointers.
