@@ -102,5 +102,5 @@ def find_middle_potion(potions):
 
 Assume `N` represents the number of nodes in the linked list.
 
-- **Time Complexity**: `O(N)` because each node is visited at most once.
+- **Time Complexity**: `O(N)` because the loop runs about `N/2` iterations, with the slow pointer covering the first half of the list and the fast pointer covering the entire list — a node in the first half can be stepped on by both pointers.
 - **Space Complexity**: `O(1)` because only a constant amount of extra space is used for pointers.

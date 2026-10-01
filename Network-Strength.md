@@ -42,7 +42,7 @@ celebrities2 = {
     "Meryl Streep": []
 }
 Output: False
-Explanation: "Meryl Streep" cannot reach anyone, and no one can reach her, making the network not strongly connected.
+Explanation: "Meryl Streep" cannot reach anyone (her list is empty), even though every other celebrity can reach her directly, so the network is not strongly connected.
 ~~~
     
 ## 2: M-atch
