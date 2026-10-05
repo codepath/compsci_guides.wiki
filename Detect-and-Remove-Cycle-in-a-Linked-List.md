@@ -50,7 +50,7 @@ This problem involves detecting and removing cycles from a linked list, typicall
 
 **⚠️ Common Mistakes**
 
-- Failing to check for a null list or a list with only one element which cannot have a cycle.
+- Failing to check for a null list or a single node whose `next` is `None`. (Note that a one-element list can still contain a cycle when the node points to itself — the fast and slow pointers handle that case correctly.)
 - Incorrectly identifying the last node before the start of the cycle.
 
 ## 4: I-mplement

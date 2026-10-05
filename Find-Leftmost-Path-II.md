@@ -47,7 +47,7 @@ This problem is categorized under tree traversal, particularly focusing on an it
 1) Start with the root node.
 2) While a current node exists, add its value to the path list.
 3) Move to the left child of the current node.
-4) Return the path list once the leftmost child is reached or when a leaf is encountered.
+4) Return the path list after reaching a node with no left child.
 ```
 
 **⚠️ Common Mistakes**
@@ -61,7 +61,8 @@ This problem is categorized under tree traversal, particularly focusing on an it
 ```python
 def left_path(root):
     """
-    Prints the leftmost path of the binary tree rooted at `root`.
+    Return the leftmost path of the binary tree rooted at `root` as a list.
+    If the tree is empty, return an empty list.
     """
 
     current = root

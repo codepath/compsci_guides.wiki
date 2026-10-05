@@ -53,7 +53,7 @@ For **Star Graph** problems, we want to consider the following approaches:
 1) Create an empty dictionary `count` to store the frequency of each terminal.
 2) Iterate through the list `terminals`, and for each edge `[u, v]`, increment the count of both `u` and `v`.
 3) The center terminal will have a count of `n-1` (because it is connected to all other terminals).
-4) Return the terminal that appears in more than 1 edge.
+4) Return the terminal that appears in every edge (its count equals the number of edges, `n-1`).
 ~~~
 
 **⚠️ Common Mistakes**
@@ -76,7 +76,7 @@ def find_center(terminals):
     
     # The center node is the one with the highest count (appears n-1 times)
     for terminal, c in count.items():
-        if c > 1:  # Appears in more than 1 edge, must be the center
+        if c == len(terminals):  # Appears in every edge (count n-1), must be the center
             return terminal
 ```
  

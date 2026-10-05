@@ -73,5 +73,5 @@ def analyze_weekly_usage(weekly_usage):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(d * c)` where `d` is the number of days and `c` is the number of categories per day, because we iterate through every category for every day. The final `max()` calls over the dictionaries are each `O(d)` or `O(c)` and do not change the overall complexity.
-* **Space Complexity**: `O(d + c)` for the `daily_totals` dictionary (one entry per day) and the `total_category_usage` dictionary (one entry per unique category).
+* **Time Complexity**: `O(d * c)` where `d` is the number of days and `c` is the number of categories per day, because we iterate through every category for every day. The final `max()` calls are linear in the dictionary sizes (`O(d)` for `daily_totals` and up to `O(d * c)` for `total_category_usage`) and do not change the overall complexity.
+* **Space Complexity**: `O(d * c)` in the worst case. The `daily_totals` dictionary holds one entry per day (`O(d)`), while the `total_category_usage` dictionary holds one entry per unique category across the whole week — up to `d * c` entries when each day's categories are all distinct, and only `O(c)` when every day shares the same `c` categories.
