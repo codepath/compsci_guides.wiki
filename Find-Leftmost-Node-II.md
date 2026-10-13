@@ -44,9 +44,10 @@ This problem involves a straightforward tree traversal to locate the leftmost no
 **General Idea:** Iteratively traverse to the leftmost node using a while loop until no left child is available.
 
 ```
-1) Start at the root.
-2) Use a loop to follow the left child until it no longer exists.
-3) Return the value of the node where the loop terminates.
+1) If the tree is empty, return None.
+2) Start at the root.
+3) Use a loop to follow the left child until it no longer exists.
+4) Return the value of the node where the loop terminates.
 ```
 
 **⚠️ Common Mistakes**
@@ -83,5 +84,5 @@ def left_most(root):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(n)` in the worst case where n is the height of the tree, particularly if it is skewed to one side.
+* **Time Complexity**: `O(h)` where h is the height of the tree. The worst case is `O(n)`, where n is the number of nodes, when every node has only a left child (a left-skewed tree).
 * **Space Complexity**: `O(1)` as no additional space is used apart from the input tree structure.
