@@ -47,7 +47,7 @@ For Linked List problems, we want to consider the following approaches:
 ```markdown
 1) If the head is `None`, return `None`.
 2) Initialize `max_val` to the value of the head node.
-3) Traverse the linked list starting from the second node.
+3) Traverse the linked list starting from the head node.
 4) If the current node's value is greater than `max_val`, update `max_val`.
 5) Continue until all nodes have been visited.
 6) Return `max_val`.
