@@ -13,12 +13,6 @@
 > - Established a set (1-2) of edge cases to verify their solution handles complexities.
 > - Have fully understood the problem and have no clarifying questions.
 
-Initial list: "Carp" -> "Dace" -> "Cherry Salmon"
-After catching "Carp": "Dace" -> "Cherry Salmon"
-When the list is empty: "Aw! Better luck next time!" and returns None
-
-Assume N represents the number of nodes in the linked list.
-
 - What should the function do if the linked list is empty?
     - Print "Aw! Better luck next time!" and return `None`.
 - What should the function do if the linked list is not empty?

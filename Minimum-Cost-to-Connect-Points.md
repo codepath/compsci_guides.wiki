@@ -75,7 +75,7 @@ Treat the points as nodes of a complete graph where each edge weight is the Manh
 
 **⚠️ Common Mistakes**
 
-- Forgetting to skip stale heap entries for points that were already visited, which double-counts edges and inflates the total.
+- Forgetting to skip stale heap entries for points that were already visited — each stale pop then re-adds a cost and increments the connected count, so the loop exits before every point is absorbed and returns a non-spanning total (18 instead of 20 on the first happy case, with point (3, 10) never connected).
 - Using Euclidean distance instead of Manhattan distance for edge weights.
 - Stopping after `N - 1` heap pops rather than after `N` points are absorbed (the first pop has cost 0 and only seeds the tree).
 - Trying to build and sort every pairwise edge up front when memory is tight — with `N` points that is `O(N^2)` edges, which Prim's with lazy edge generation avoids materializing all at once.

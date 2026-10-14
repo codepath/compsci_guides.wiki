@@ -90,4 +90,4 @@ class Villager:
 Assume N represents the number of friends in the current villager's list and M represents the number of friends in the new contact's list.
 
 - Time Complexity: O(N * M) because we need to check each friend of the current villager against all friends of the new contact.
-- Space Complexity: O(L) where L is the number of mutual friends."
+- Space Complexity: O(L) where L is the number of mutual friends.

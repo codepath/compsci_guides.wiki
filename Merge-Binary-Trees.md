@@ -95,5 +95,5 @@ def merge_trees(root1, root2):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(n)` where n is the number of nodes in the smaller tree. This is because each node in both trees needs to be visited at least once.
+* **Time Complexity**: `O(n)` where n is the number of nodes in the smaller tree. The recursion only visits positions where both trees have a node; as soon as one tree's node is `None`, the other subtree is attached by reference without being traversed.
 * **Space Complexity**: `O(m)` where m is the minimum height of the two trees. This is the space needed for the recursion stack, which can grow with the height of the smaller tree.
