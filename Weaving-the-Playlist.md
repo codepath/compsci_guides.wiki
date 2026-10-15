@@ -79,7 +79,7 @@ For **Linked List Rearrangement Problems**, we can consider the following approa
 The reordered list alternates between the front of the list and the back of the list. Split the list at its midpoint, reverse the second half so the last node comes first, and then merge the two halves by alternating one node from each. All three steps only rewire `next` pointers, so no new nodes are created.
 
 ~~~
-1) If the list has fewer than 3 nodes, it is already reordered; return.
+1) If the list has fewer than 2 nodes, it is already reordered; return.
 2) Find the middle of the list using a slow pointer and a fast pointer.
    a) Advance `slow` by one and `fast` by two until `fast` reaches the end.
    b) `slow` now sits at the end of the first half.

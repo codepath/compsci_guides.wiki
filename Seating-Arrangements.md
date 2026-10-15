@@ -141,4 +141,4 @@ def permute(nums):
 Assume `N` is the number of guests in `nums`.
 
 * **Time Complexity**: `O(N * N!)` because there are `N!` permutations, and each one takes `O(N)` work to build and copy (the list slicing at each level also costs `O(N)`).  
-* **Space Complexity**: `O(N)` auxiliary space for the recursion stack and the `current` lineup, not counting the `O(N * N!)` space occupied by the returned list of arrangements.
+* **Space Complexity**: `O(N^2)` auxiliary space, not counting the `O(N * N!)` space occupied by the returned list of arrangements: the recursion stack is `O(N)` deep, and the new lists allocated by successive `remaining[:i] + remaining[i + 1:]` calls stay alive on that stack — slicing a list copies it, so the live copies along the active path have lengths `N - 1`, `N - 2`, and so on. Marking guests as used in a shared structure instead of slicing would bring the auxiliary space down to `O(N)`.

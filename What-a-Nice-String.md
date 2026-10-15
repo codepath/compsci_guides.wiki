@@ -105,4 +105,4 @@ def longest_nice_substring(s):
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
 * **Time Complexity**: Potentially O(n^2) in the worst case, depending on the distribution of characters and the length of the string as the entire string is checked at each recursion level.
-* **Space Complexity**: O(n) for the recursion stack, especially if the recursion depth approaches the length of the string.
+* **Space Complexity**: O(n^2) in the worst case for the recursive solution: the recursion depth can reach n (an all-lowercase input splits at its first character on every level), and the new strings allocated by each call's `s[:i]` and `s[i + 1:]` slices stay alive while its recursive calls run — the copies alive along the active path have lengths of roughly n - 1, n - 2, and so on. Passing start/end indices into the recursion instead of slicing would reduce this to O(n) for the recursion stack. The iterative solution uses O(1) extra space beyond the answer substring.

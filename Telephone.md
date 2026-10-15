@@ -77,7 +77,7 @@ For Linked List problems, we want to consider the following approaches:
 
 **⚠️ Common Mistakes**
 
-- Forgetting to check for `None` to avoid infinite loops.
+- Forgetting to check for `None`, which raises an `AttributeError` on `current.neighbor` once the end of the chain is reached without finding the target.
 - Not correctly updating the `current` variable to move to the next neighbor.
 
 ## 4: I-mplement

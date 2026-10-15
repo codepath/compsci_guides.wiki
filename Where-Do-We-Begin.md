@@ -93,6 +93,6 @@ def get_loop_start(head):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(n)` where `n` is the number of nodes before the cycle starts plus the cycle's length itself. The slow and fast pointers traverse the list, with fast covering twice the ground. However, both pointers will traverse at most `2n` steps in total (including the steps to find the start of the cycle).
+* **Time Complexity**: `O(n)` where `n` is the number of nodes before the cycle starts plus the cycle's length itself. The algorithm makes `O(n)` total pointer moves: the slow pointer takes at most `n` steps before the two pointers meet (the fast pointer takes at most twice that), and the start-finding phase advances each pointer at most `n` more steps. Individual nodes inside the cycle can be landed on more than twice when the tail before the cycle is long.
 * **Space Complexity**: `O(1)` because the space used does not scale with the size of the input. Only a fixed number of node pointers are used regardless of the list size.
 
