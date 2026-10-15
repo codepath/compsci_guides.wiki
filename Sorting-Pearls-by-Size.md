@@ -123,16 +123,10 @@ def smallest_to_largest_iterative(pearls):
 
 ### Time Complexity:
 
-- **Recursive Solution** (`smallest_to_largest_recursive`): `O(N)`
-    - **Explanation**: We visit each of the `N` nodes exactly once during the traversal.
-  
 - **Iterative Solution** (`smallest_to_largest_iterative`): `O(N)`
-    - **Explanation**: Similarly, we visit each of the `N` nodes exactly once, and the stack operations (push and pop) are performed `N` times.
+    - **Explanation**: We visit each of the `N` nodes exactly once, and the stack operations (push and pop) are performed `N` times.
 
 ### Space Complexity:
-
-- **Recursive Solution** (`smallest_to_largest_recursive`): `O(H)`
-    - **Explanation**: The recursion stack will use space proportional to the height `H` of the tree. In a balanced tree, `H` is `O(log N)`, but in the worst case (skewed tree), it could be `O(N)`.
 
 - **Iterative Solution** (`smallest_to_largest_iterative`): `O(H)`
     - **Explanation**: The stack will hold at most `H` nodes at any time, where `H` is the height of the tree. In a balanced tree, `H` is `O(log N)`, and in the worst case, it could be `O(N)`.

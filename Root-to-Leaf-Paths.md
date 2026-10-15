@@ -118,5 +118,5 @@ def binary_tree_paths(root):
 
 Assume `N` represents the number of nodes in the binary tree.
 
-* **Time Complexity**: `O(N)` because we need to traverse all the nodes in the tree.
-* **Space Complexity**: `O(N)` for the recursion stack in the worst case when the tree is completely unbalanced.
+* **Time Complexity**: `O(N * H)` where `H` is the height of the tree — `O(N log N)` for a balanced tree, `O(N^2)` for a skewed one. Every node is visited once, but `path += "->" + str(node.val)` copies the entire path built so far into a new string at every node (Python strings are immutable, so concatenating always creates a new object), and that copy costs time proportional to the node's depth.
+* **Space Complexity**: `O(N * H)` rather than `O(N)`: the recursion stack is `O(H)` deep (`O(N)` when the tree is completely unbalanced), each live frame holds its own copy of the path string, and the returned list stores one root-to-leaf string per leaf. Appending values to a single shared list and joining them into a string only at each leaf would cut the cost down to the recursion stack plus the returned paths.

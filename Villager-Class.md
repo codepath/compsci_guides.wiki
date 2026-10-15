@@ -101,4 +101,4 @@ Verify the example usage produces the correct output.
 Assume N represents the number of instances created.
 
 - Time Complexity: O(1) because the initialization of properties is a constant-time operation.
-- Space Complexity: O(N) because each instance takes a fixed amount of space, and more instances require more space linearly."
+- Space Complexity: O(N) because each instance takes a fixed amount of space, and more instances require more space linearly.

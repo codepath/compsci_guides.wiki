@@ -61,7 +61,7 @@ For Array problems, we want to consider the following approaches:
 1) Initialize Hash Table
 2) Iterate through numbers
     a) Count each number
-3) Return if duplicate values exist in hash table
+3) Return whether all occurrence counts in the hash table are unique
 ```
 
 **⚠️ Common Mistakes**
@@ -82,7 +82,7 @@ class Solution:
         for num in arr:
             hashTable[num] += 1
         
-        # Return if duplicate values exist in hash table
+        # Return whether all occurrence counts in the hash table are unique
         return len(list(hashTable.values())) == len(set(hashTable.values()))
 ```
 ```java
@@ -96,7 +96,7 @@ class Solution {
         for(int i:arr)
             hmap.put(i,hmap.getOrDefault(i,0)+1);
 
-        // Return if duplicate values exist in hash table
+        // Return whether all occurrence counts in the hash table are unique
         HashSet<Integer> hset=new HashSet<>(hmap.values());
         return hset.size()==hmap.size();
     }
