@@ -165,7 +165,7 @@ class Solution {
     if (index == arr.length - 1) {
       return true;
     }
-    // Mark the current position as valid and visited by replacing it with a space character
+    // Mark the current position as valid and visited by replacing it with a '#' character
     char temp = board[row][col];
     board[row][col] = '#';
 
