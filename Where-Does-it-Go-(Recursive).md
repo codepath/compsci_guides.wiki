@@ -67,8 +67,8 @@ def search_insert_recursive(nums, target):
 
 def binary_search(nums, left, right, target):
     if left > right:
-        # If we exit the loop without finding the target,
-        # 'left' will be at the correct insertion position.
+        # Base case: the search range is empty without finding the target,
+        # so 'left' is the correct insertion position.
         return left
 
     mid = (left + right) // 2

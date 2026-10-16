@@ -99,4 +99,4 @@ def survey_tree(root):
 Assume `N` represents the number of nodes in the binary tree.
 
 * **Time Complexity**: `O(N log N)` on balanced trees, `O(N^2)` worst case. Each node is visited once, but the return `survey_tree(root.left) + survey_tree(root.right) + [root.val]` allocates a new list and copies both sub-results at every frame — Python's `+` on sequences copies elements. Summed across a balanced tree that is `O(N log N)`; on a skewed tree the top call alone copies about `N` elements and recursion adds another `N-1, N-2, ...`, giving `O(N^2)`. Appending into a shared accumulator (or using an iterative-with-stack version) restores linear time.
-* **Space Complexity**: `O(H)` where `H` is the height of the tree, due to the recursive call stack.
+* **Space Complexity**: `O(N)`. The recursive call stack is only `O(H)` where `H` is the height of the tree, but each frame holds its already-built `left_subtree` copy alive while the right subtree recursion runs, so the copied sublists retained across frames total up to `N` elements even on a balanced tree. The append-into-a-shared-accumulator variant brings auxiliary space down to `O(H)`.

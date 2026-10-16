@@ -70,7 +70,7 @@ For **Cycle Detection in a Directed Graph**, we want to consider the following a
    a) If the course is already in the recursion stack, return `False` (cycle detected).
    b) If the course has been visited and is not part of the current recursion stack, return `True`.
    c) Mark the course as visited and add it to the recursion stack.
-   d) Recursively perform DFS on all its prerequisite courses.
+   d) Recursively perform DFS on all its neighbors (the courses that depend on it).
    e) Remove the course from the recursion stack once all its neighbors are processed.
 4) For each course, run DFS to check if a cycle exists.
 5) If no cycle is detected, return `True`.
