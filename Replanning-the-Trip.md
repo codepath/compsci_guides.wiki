@@ -42,7 +42,7 @@ Explanation: Starting at JFK, the only chain that uses all four tickets is JFK -
 
 Input: tickets = [["JFK", "SFO"], ["JFK", "ATL"], ["SFO", "ATL"], ["ATL", "JFK"], ["ATL", "SFO"]]
 Output: ['JFK', 'ATL', 'JFK', 'SFO', 'ATL', 'SFO']
-Explanation: Two full itineraries exist, but ['JFK', 'ATL', ...] is lexically smaller than ['JFK', 'SFO', ...], so we take the ATL ticket out of JFK first.
+Explanation: Three full itineraries exist, and ['JFK', 'ATL', 'JFK', 'SFO', 'ATL', 'SFO'] is the lexically smallest of them, so we take the ATL ticket out of JFK first.
 ~~~
 
 ~~~
@@ -87,7 +87,7 @@ Build a directed graph mapping each departure airport to a min-heap of its ticke
 **⚠️ Common Mistakes**
 
 - Greedily flying to the smallest destination and appending airports in pre-order — this strands the traversal at dead ends (see the KUL/NRT edge case) and drops unused tickets.
-- Forgetting to remove (consume) a ticket when it is used, causing infinite loops on cyclic routes.
+- Forgetting to remove (consume) a ticket when it is used — the `while graph[airport]:` loop then never empties, looping forever on any input with at least one ticket.
 - Using a sorted list and popping from the front with `pop(0)` inside the loop, or re-sorting per visit, which inflates the runtime.
 - Forgetting to reverse the post-order list before returning it.
 - Marking airports as "visited" like a standard DFS — nodes may be revisited; it is the edges (tickets) that are used exactly once.

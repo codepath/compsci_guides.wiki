@@ -126,4 +126,4 @@ Time Complexity:
 Space Complexity:
 
 * O(1), since we are only using a constant amount of extra space for pointers (slow, fast, prev, left, right).
-This solution is efficient because it only requires one traversal of the linked list and uses minimal extra space.
+This solution is efficient because it only requires a constant number of passes over the linked list (find the middle, reverse the second half, compare the halves) and uses minimal extra space.

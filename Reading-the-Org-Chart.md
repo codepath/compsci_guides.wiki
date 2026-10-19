@@ -96,7 +96,7 @@ Use a queue to perform BFS. At the start of each round, the queue holds exactly 
 - Popping from the queue until it is empty instead of snapshotting `level_size` first, which merges all levels into one list.
 - Using `list.pop(0)` instead of a `deque`, turning each dequeue into an `O(N)` operation.
 - Forgetting to handle a `None` root, causing the queue to start with `None` and crash on `node.val`.
-- Enqueuing `None` children and appending `None` values into the output.
+- Enqueuing `None` children, which makes the next level's loop crash when it calls `node.val` on `None`.
 
 ## 4: I-mplement
 

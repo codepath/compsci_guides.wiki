@@ -15,7 +15,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - Q: How is this different from generating all permutations of a list?
-    - A: The input may contain duplicate values, so swapping two equal "plus-ones" produces an ordering that looks identical. Each distinct ordering should appear exactly once in the result.
+    - A: The input may contain duplicate values, so swapping two equal values produces an ordering that looks identical. Each distinct ordering should appear exactly once in the result.
 
 - Q: Does the order of the returned permutations matter?
     - A: No. The permutations may be returned in any order, as long as each unique permutation appears exactly once.
@@ -38,11 +38,11 @@ Explanation: With no duplicates, all 3! = 6 permutations are unique.
 EDGE CASE
 Input: nums = [1]
 Output: [[1]]
-Explanation: A single guest has only one seating.
+Explanation: A single element has only one ordering.
 
 Input: nums = [2, 2, 2]
 Output: [[2, 2, 2]]
-Explanation: Every guest is interchangeable, so all 3! orderings collapse into one unique permutation.
+Explanation: Every element is interchangeable, so all 3! orderings collapse into one unique permutation.
 ~~~
 
 ## 2: M-atch
