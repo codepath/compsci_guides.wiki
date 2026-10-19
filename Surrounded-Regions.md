@@ -50,7 +50,7 @@ Output: [
     ['O', 'O', 'O'],
     ['X', 'X', 'X']
 ]
-Explanation: The middle region is connected to the top and bottom edges and thus cannot be captured.
+Explanation: The middle region is connected to the left and right edges and thus cannot be captured.
 ~~~
     
 ## 2: M-atch

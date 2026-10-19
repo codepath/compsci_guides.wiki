@@ -73,7 +73,7 @@ Keep a hashmap `need` of how many of each character the window still requires, p
 4) For each right index, absorb character s[right] into the window:
    a) If need[s[right]] > 0, this character was still required, so decrement missing.
    b) Decrement need[s[right]] (counts below zero mean surplus copies in the window).
-5) While missing == 0 (the window covers all of t):
+5) If missing == 0 (the window covers all of t):
    a) Shrink from the left while s[left] is surplus (need[s[left]] < 0), restoring counts as it exits.
    b) If the current window is shorter than the best so far, record it.
 6) Return the best window found, or "" if none was ever recorded.
