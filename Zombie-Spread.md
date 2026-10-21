@@ -69,7 +69,7 @@ For **Grid Traversal** problems, we want to consider the following approaches:
     a) For each infected zone in the queue, infect adjacent safe zones and add them to the queue.
     b) Decrease the count of safe zones each time a zone is infected.
     c) Increment the hour after each BFS level.
-5) If there are no safe zones left, return the number of hours it took to infect the entire city.
+5) If there are no safe zones left, return `hours - 1`: the final BFS level processes the last infected zones without infecting anything new, so the hour counter ends one past the number of hours it took to infect the entire city.
 6) If there are still safe zones remaining after BFS, return `-1`.
 ~~~
 
