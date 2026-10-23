@@ -98,7 +98,7 @@ For problems involving mapping the nodes of a binary tree by level, we can consi
 ```python
 from collections import deque
 
-class TreeNode:
+class Room:
     def __init__(self, value, left=None, right=None):
         self.val = value
         self.left = left
