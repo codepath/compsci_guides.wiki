@@ -38,7 +38,7 @@ Explanation: Node 0 can reach 2 in 2 steps, and node 2 can reach itself in 0 ste
 EDGE CASE
 Input: edges = [-1,-1,-1], node1 = 0, node2 = 2
 Output: -1
-Explanation: No nodes are reachable from either node.
+Explanation: Each node can only reach itself, so there is no node reachable from both node1 and node2.
 
 Input: edges = [1,1,1], node1 = 0, node2 = 1
 Output: 1
