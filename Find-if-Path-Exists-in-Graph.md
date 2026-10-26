@@ -15,8 +15,8 @@
 > - Have fully understood the problem and have no clarifying questions.
 > - Have you verified any Time/Space Constraints for this problem?
 
-- Does the graph have to a connected graph?
-  - Yes, this graph does not need to be a connected graph.
+- Does the graph have to be a connected graph?
+  - No, this graph does not need to be a connected graph.
 - How many vertices could there be?
     - between 1 and 10000
 - Are all edges are unique, there are no duplicate edges correct?
@@ -180,6 +180,8 @@ class Solution {
 ***Approach #2 BFS:***
 
 ```python
+from collections import defaultdict, deque
+
 class Solution:
     def validPath(self, n: int, edges: List[List[int]], source: int, destination: int) -> bool:
         # Create an adjacency dictionary to hold the graph, vertex to edges
@@ -192,9 +194,9 @@ class Solution:
         visited = set()
 
         # # BFS call to visit neighboring vertex
-        queue = [source]
+        queue = deque([source])
         while queue:
-            vertex = queue.pop(0)
+            vertex = queue.popleft()
             # If vertex was visited, then try the next vertex in queue
             if vertex in visited:
                 continue

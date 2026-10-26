@@ -112,6 +112,8 @@
 ```
 
 ```python
+from collections import deque
+
 class Solution:
     def getFood(self, grid: List[List[str]]) -> int:
 
@@ -130,12 +132,12 @@ class Solution:
         visited[k][l] = True
 
         # initialize queue with starting position and steps calculated
-        queue = [(k,l, 0)]
+        queue = deque([(k,l, 0)])
 
         # start the BFS process from the starting position
-        while queue != []:
+        while queue:
 
-            x,y,s = queue.pop(0)
+            x,y,s = queue.popleft()
 
             # runs in all directions
             for l,r in [(-1,0), (0,1), (1,0), (0,-1)]:

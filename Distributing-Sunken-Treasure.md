@@ -132,9 +132,9 @@ print(distribute_coins(root2))  # 3
     - Input: 
         `root2 = TreeNode(0, TreeNode(3), TreeNode(0))`
     - Execution: 
-        - Start at the left child (3 coins): 2 moves needed to balance the excess of 2.
-        - Move to the right child (0 coins): no moves needed, excess is -1.
-        - At the root (0 coins): 1 move needed to balance the excess of -1 from the children.
+        - Start at the left child (3 coins): no moves added (it has no children), excess is 2.
+        - Move to the right child (0 coins): no moves added, excess is -1.
+        - At the root (0 coins): moves += |2| + |-1| = 3 — two coins travel up from the left child and one coin travels down to the right child.
     - Output: 
         3
 ~~~

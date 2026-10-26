@@ -124,6 +124,8 @@ All lowercase alphabet letters.
 ```
     
 ```python
+from collections import deque
+
 LETTERS = set('abcdefghijklmnopqrstuvwxyz')
    
 def word_ladder(start, end, words):
@@ -132,10 +134,10 @@ def word_ladder(start, end, words):
    
     # create a set of visited nodes
     visited = set()
-    queue = [(start, 1)] # queue for BFS, which stores the word and distance
+    queue = deque([(start, 1)]) # queue for BFS, which stores the word and distance
 
     while len(queue) > 0:
-        word, length = queue.pop(0)
+        word, length = queue.popleft()
         if word == end:
             return length
         for i, char in enumerate(word):
