@@ -22,7 +22,7 @@
 - Can I expect to receive an empty tree as input?
   - No, the input tree can have 1-10000 nodes.
 - Is it possible that the depth given is deeper than the given tree?
-    - No, the depth given will be within the given tree.
+    - It can be at most one level deeper: `1 <= depth <= the depth of tree + 1`. When `depth` is one past the deepest level, the new row is attached as children of the current leaves.
 - What is the time and space constraints for this problem?
     - Time `O(n)` and space `O(N)`
  
@@ -144,6 +144,8 @@ class Solution {
 ***Approach #2 BFS:***
 
 ```python
+from collections import deque
+
 # Definition for a binary tree node.
 # class TreeNode:
 #     def __init__(self, val=0, left=None, right=None):
@@ -157,10 +159,10 @@ class Solution:
             return TreeNode(val, root)
 
         # Create queue and iterate until desired depth
-        queue = [root]
+        queue = deque([root])
         while depth > 2:
             for _ in range(len(queue)):
-                node = queue.pop(0)
+                node = queue.popleft()
                 if node.left:
                     queue.append(node.left)
                 if node.right:
@@ -169,7 +171,7 @@ class Solution:
         
         # Attach new node to all items in queue
         while queue:
-            node = queue.pop(0)
+            node = queue.popleft()
             node.left = TreeNode(val, left = node.left)
             node.right = TreeNode(val, right = node.right)
         

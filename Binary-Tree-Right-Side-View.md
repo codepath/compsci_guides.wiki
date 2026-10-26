@@ -77,6 +77,8 @@ If you are dealing with Binary Trees some common techniques you can employ to he
 > **Implement** the code to solve the algorithm.
 
 ```python
+from collections import deque
+
 # Definition for a binary tree node.
 # class TreeNode:
 #     def __init__(self, val=0, left=None, right=None):
@@ -93,12 +95,12 @@ class Solution:
         results = []
 
         # Create a queue with root node and process until no more nodes in queue
-        queue = [root]
+        queue = deque([root])
         while queue:
             # Process the current number of nodes in queue to exclude new nodes added to queue. 
             levelCount = len(queue)
             for i in range(levelCount):
-                node = queue.pop(0)
+                node = queue.popleft()
                 # Store the last node of each level and add children from each node to queue, to be processed in next level.  
                 if node.left:
                     queue.append(node.left)
@@ -158,6 +160,5 @@ class Solution {
 
 Assume `N` represents the number nodes in tree
     
-* **Time Complexity**: `O(N)` because we need to visit each node in binary tree.
-* **Space Complexity**: `O(N)` because we need to store each node's val into results.
-  
+* **Time Complexity**: `O(N)` because we need to visit each node in binary tree, and each `deque.popleft()` is `O(1)` (popping from the front of a plain Python list with `pop(0)` is `O(N)` per call and would make the traversal quadratic on wide trees).
+* **Space Complexity**: `O(N)` because the queue can hold an entire level of the tree at once (up to about `N/2` nodes on the last level of a complete tree); `results` only stores one value per level.
