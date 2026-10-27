@@ -91,7 +91,7 @@ Build a directed graph over the distinct letters. For each adjacent pair of word
 
 - Comparing every pair of words instead of only **adjacent** pairs — only adjacent pairs in a sorted list carry direct ordering information.
 - Deriving rules from characters **after** the first difference; only the first differing position is meaningful.
-- Adding the same edge twice (e.g. two word pairs implying `t < f`), which inflates the in-degree and strands letters in the queue.
+- Adding the same edge twice (e.g. two word pairs implying `t < f`), which inflates the in-degree so the letter never reaches 0, never enters the queue, and gets misreported as part of a cycle.
 - Forgetting the prefix check, so `["abc", "ab"]` incorrectly returns an ordering instead of `""`.
 - Forgetting to include letters that never appear in any rule — they still belong in the output.
 

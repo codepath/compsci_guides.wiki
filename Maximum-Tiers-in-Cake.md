@@ -20,7 +20,7 @@
 * What if the tree has only one node?
   * Return `1` since the maximum number of tiers is 1.
 * Is the tree guaranteed to be balanced?
-  * The problem assumes the input tree is balanced when calculating time complexity.
+  * No balance guarantee is needed. Each node is visited once, so the `O(N)` time bound holds for any tree shape, and the space bound in E-valuate is a worst-case figure that also holds for any shape.
 
 ```markdown
 HAPPY CASE

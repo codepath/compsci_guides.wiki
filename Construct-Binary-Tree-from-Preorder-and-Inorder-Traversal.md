@@ -18,7 +18,7 @@
 - Can I expect to receive an empty Array as input?
   - No, there may be at least one item in the array
 - What is the time and space constraints for this problem?
-    - `O(n^2)` worst-case time complexity for this approach (`O(n)` is possible with a hashmap index) and `O(n)` space complexity
+    - `O(n^2)` worst-case time complexity for both implementations below (`O(n)` is possible with a hashmap index and index bounds in place of popping and slicing); `O(n)` space for the Java version, and `O(n^2)` worst case for the Python version, whose list slices stay alive on the call stack
    
 ```markdown
 HAPPY CASE
@@ -155,5 +155,10 @@ public class Solution {
 
 Assume `N` represents the number of nodes in Tree
     
-* **Time Complexity**: `O(N^2)` in the worst case. We make `N` recursive calls, and each call locates the root value with a linear search of the inorder array (`inorder.index`) and copies subarrays when slicing. For a balanced tree the searches and slices shrink quickly enough that the work is closer to `O(NlogN)`, but a skewed tree degrades to `O(N^2)`. A way to improve this to `O(N)` would be to create a hashmap with the value as key and index as value.  
-* **Space Complexity**: `O(N)` because we need to create a resulting tree with the values from array. 
+* **Time Complexity**:
+  * Python: `O(N^2)` for every tree shape. `preorder.pop(0)` shifts every remaining element of `preorder` one slot to the left, and it runs once per node on lists of size `N, N-1, ..., 1`, which alone costs `O(N^2)`. The linear `inorder.index` search and the `inorder[:index]` / `inorder[index+1:]` slices add `O(NlogN)` work for a balanced tree and `O(N^2)` for a skewed tree.
+  * Java: `O(N^2)` in the worst case. There is no popping or slicing, so the only per-call cost is the linear `findInorderIndex` scan over the current `start..end` range: about `O(NlogN)` in total for a balanced tree, degrading to `O(N^2)` for a skewed tree.
+  * A way to improve this to `O(N)` would be to create a hashmap with the value as key and inorder index as value, so each root lookup is `O(1)` on average. The Python version also needs a running preorder index instead of `pop(0)`, and `start`/`end` bounds instead of slices, as the Java version already uses.
+* **Space Complexity**: `O(N)` for the resulting tree, plus:
+  * Python: the slices allocated by successive recursive calls stay alive on the call stack, so the extra space is `O(N)` for a balanced tree but `O(N^2)` for a skewed tree, where slices of sizes `N-1, N-2, ..., 1` coexist at the deepest point of the recursion.
+  * Java: only the recursion stack, `O(H)` where `H` is the height of the tree, which is `O(N)` for a skewed tree.

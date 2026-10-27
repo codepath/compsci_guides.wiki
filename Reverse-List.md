@@ -19,7 +19,7 @@
 
 **Alternative Ideas:** 
 - Loop through each value in the original list in the forwards direction, and use the `insert()` function to add elements to the beginning of the results list. 
-- Use string slicing syntax. 
+- Use list slicing syntax. 
 
 ### ⚠️ Common Mistakes
 
