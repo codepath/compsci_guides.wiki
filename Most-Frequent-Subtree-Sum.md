@@ -64,7 +64,6 @@ After populating this hashmap, we need to find the most frequent sums and return
 Traverse the tree with a post order traversal. Get the subtree sum by adding the node's value to the left subtree sum + right subtree sum (which are calculated recursively), and use a hashmap to store frequencies of sums. Then iterate over the hashmap to return those sums which appear most frequently.
 
 ```markdown
-Setup: create a dictionary that maps node values to nodes to ids
 1) Create a hashmap to store frequencies of sums
 2) Traverse the tree
 3) When we visit a node, generate its subtree sum
@@ -105,7 +104,7 @@ class Solution {
         int sum=root.val; // after reaching the leaf node it is obvious that the subtree sum will be node's value itself
         if(root.left != null) sum+= root.left.val; // if not the leaf node we will calculate the subtree sum
         if(root.right != null) sum+= root.right.val;
-        map.put(sum,map.getOrDefault(sum,0)+1); // tracking the frequency of the sunstree sum
+        map.put(sum,map.getOrDefault(sum,0)+1); // tracking the frequency of the subtree sum
         max = Math.max(max,map.get(sum)); // keeping track of the maximum frequency of any subtree sum
         root.val = sum; // as we are operating bottom-up we will update the value of the root with it's subtree sum
     }

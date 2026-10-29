@@ -51,8 +51,6 @@ Output: [0]
 For trees, some things we should consider are:
 - Using a traversal (ie. Pre-Order, In-Order, Post-Order, Level-Order)
   - With a traversal we can visit every node, including the leaf nodes
-  - If we can find the depth of every leaf, we can find the min depth
-  - We should find a way to keep track of the depth of each node we visit while traversing
   - We can visit & flatten the left subtree of a node, visit & flatten the right subtree of a node, then connect them somehow
 Since we are visiting left, visiting right, then doing something, it seems like this will utilize a post-order traversal
 We need to figure out what information we need to keep track of to be able to connect the flatten subtrees
@@ -185,4 +183,4 @@ def flatten(root: Optional[TreeNode]) -> None:
 Assume `N` represents the number of nodes in the tree.
 
 * Time Complexity: O(N)
-* Space Complexity: O(1)
+* Space Complexity: O(H), where H is the height of the tree, for the recursion call stack used by both implementations. This is O(N) in the worst case for a skewed tree.

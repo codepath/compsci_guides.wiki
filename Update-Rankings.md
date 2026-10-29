@@ -25,6 +25,9 @@
   
 - What if the list is empty?
     - If the list is empty, the function should return `None`.
+
+- What if `target` is larger than the number of nodes?
+    - There is no node at `target` to swap, so this solution's defensive policy is to return the original list unchanged.
   
 ~~~
 HAPPY CASE
@@ -62,7 +65,7 @@ We need to traverse the list to the node at index `target - 1` and swap its valu
 ~~~
 1) If `target <= 1`, or the list is empty, return the head as no swap is needed.
 2) Initialize a variable `current` to the head and a variable `prev` to None.
-3) Traverse the list until the `current` node is the node at the `target` index.
+3) Traverse the list until the `current` node is the node at the `target` index. If the list ends first, `target` is out of range, so return the head unchanged.
 4) Once the `target` node is found, swap the `player` values between the node at `target` and the node at `target - 1`.
 5) Return the modified head of the list.
 ~~~
@@ -71,6 +74,7 @@ We need to traverse the list to the node at index `target - 1` and swap its valu
 
 - Forgetting to handle the edge case where `target` is 1 or the list has only one node.
 - Not correctly adjusting the pointer to `target - 1` before swapping.
+- Walking past the end of the list when `target` is larger than the list length, which leaves `current` as `None` and raises `AttributeError` at the swap.
 
 ## 4: I-mplement
 
@@ -101,6 +105,9 @@ def increment_rank(head, target):
   while index < target:
       prev = current
       current = current.next
+      if current is None:
+          # target is past the end of the list, so no swap is possible
+          return head
       index += 1
 
   # Swap the values between the node at target-1 and the node at target
