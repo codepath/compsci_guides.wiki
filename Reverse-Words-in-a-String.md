@@ -69,16 +69,18 @@ Output: "blue is sky the"
 class Solution:
     def reverseWords(self, s: str) -> str:
         # Tokenize the input string to create a separate array 
+        # (collect each word's characters in a list and join once, since
+        # repeated str concatenation can cost quadratic time)
         arr = []
-        temp = ""
+        temp = []
         for c in s:
             if c != " ":
-                temp += c 
-            elif temp != "":
-                arr.append(temp)
-                temp = ""
-        if temp != "":
-            arr.append(temp)
+                temp.append(c)
+            elif temp:
+                arr.append("".join(temp))
+                temp = []
+        if temp:
+            arr.append("".join(temp))
 
         # Return a joined string version of the reversed array
         l, r = 0, len(arr) - 1
@@ -92,18 +94,19 @@ class Solution:
 class Solution {
     public String reverseWords(String s) {
         // Tokenize the input string to create a separate array
+        // (a StringBuilder avoids creating a new String for every character)
         ArrayList<String> arr = new ArrayList<>();
-        String temp = "";
+        StringBuilder temp = new StringBuilder();
         for (char c : s.toCharArray()) {
             if (c != ' ') {
-                temp += c;
-            } else if (!temp.isEmpty()) {
-                arr.add(temp);
-                temp = "";
+                temp.append(c);
+            } else if (temp.length() > 0) {
+                arr.add(temp.toString());
+                temp.setLength(0);
             }
         }
-        if (!temp.isEmpty()) {
-            arr.add(temp);
+        if (temp.length() > 0) {
+            arr.add(temp.toString());
         }
 
         // Return a joined string version of the reversed array

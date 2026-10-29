@@ -63,8 +63,6 @@ In this case, we should return NULL (this would be a good clarifying question to
 For trees, some things we should consider are:
 - Using a traversal (ie. Pre-Order, In-Order, Post-Order, Level-Order)
   - With a traversal we can visit every node, including the leaf nodes
-  - If we can find the depth of every leaf, we can find the min depth
-  - We should find a way to keep track of the depth of each node we visit while traversing
   - For each node, we need to determine if it's the root of a subtree containing at least one 1
 To fulfill that condition, either its value needs to be 1, or either its left or right subtree needs to contain a 1
 - Using binary search to find an element

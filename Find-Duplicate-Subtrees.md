@@ -55,8 +55,6 @@ Output: Since there are no nodes passed in, we should return NULL
 For trees, some things we should consider are:
 - Using a traversal (ie. Pre-Order, In-Order, Post-Order, Level-Order)
   - With a traversal we can visit every node, including the leaf nodes
-  - If we can find the depth of every leaf, we can find the min depth
-  - We should find a way to keep track of the depth of each node we visit while traversing
   - We can visit each node one by one, and if its value matches the value of a previously seen node, we can try comparing their subtrees to see if their structures are equal. We would compare them by traversing the trees simultaneously, and on each node visit we should see 2 nodes with the same value. This would also require using some data structure to store previously seen nodes so we can compare them to new nodes we visit
 - Using binary search to find an element
   - The tree is not ordered in any way, and we should probably visit all leaves, so searching for a specific node won't work
@@ -71,7 +69,7 @@ For a node n, its id will be (n.val, ID(n.left), ID(n.right)) (ID is NULL if the
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
 ```markdown
-Setup: create a dictionary that maps node values to nodes to ids
+Setup: create a dictionary that maps each node to its ID
 1) Traverse the tree
 2) When we visit a node, generate its ID to be (node.val, ID(node.left), ID(node.right))
     - the ids of the left and right children are computed recursively
