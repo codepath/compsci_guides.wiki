@@ -181,5 +181,12 @@ def findDuplicateSubtrees(root: TreeNode) -> List[TreeNode]:
 
 Assume `N` represents the number of nodes in the tree.
 
-* Time Complexity: O(N^2), since string copying takes O(n) extra time.
-* Space Complexity: O(N^2), since we are hashing a string for each node and length of this string can be of the order N.
+Java (string serialization):
+
+* Time Complexity: O(N^2) in the worst case. Each node's key string `cur` is built by concatenating its children's strings, so its length grows with the size of the subtree it describes. Building and hashing it costs O(n) for a subtree of n nodes, which adds up to O(N^2) on a skewed tree.
+* Space Complexity: O(N^2) in the worst case, since the map stores a key string for every distinct subtree and each string can be O(N) characters long.
+
+Python (nested ID tuples):
+
+* Time Complexity: O(N^2) in the worst case. Building the IDs is O(N), since each new tuple holds only three references. But when a set lookup in `seenIDs` or `addedIDs` finds a matching ID, Python compares the two tuples element by element, recursing into the nested child IDs. Two duplicate subtrees are separate tuple objects all the way down, so one such comparison can cost O(n) for a subtree of n nodes. A root whose left and right subtrees are identical chains of about N/2 nodes each reaches O(N^2).
+* Space Complexity: O(N). Each ID tuple stores references to its children's ID tuples rather than copies, so all IDs together take O(N) space. The `ids` dictionary, the sets and the recursion stack are each O(N) as well.

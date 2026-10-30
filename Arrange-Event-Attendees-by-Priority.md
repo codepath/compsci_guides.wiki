@@ -15,7 +15,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Use a three-way partitioning approach similar to the Dutch National Flag problem to rearrange the `attendees` list according to the specified priority while maintaining the relative order within each group.
+**General Idea:** Use a stable three-way partition: collect the attendees into three separate lists (less than, equal to, and greater than the specified priority) in the order they are encountered, then concatenate the lists. Unlike the in-place Dutch National Flag algorithm, which partitions by swapping elements between regions of the array, appending to separate lists preserves the relative order within each group.
 
 ```markdown
 1. Initialize three empty lists:
@@ -35,9 +35,9 @@
 
 **⚠️ Common Mistakes**
 
-- Incorrectly swapping elements, which could disrupt the relative order within priority groups.
+- Partitioning in place by swapping elements (as the Dutch National Flag algorithm does), which can reorder attendees within a priority group.
 - Failing to handle edge cases where all elements are less than, equal to, or greater than the specified priority.
-- Mismanaging the pointers, leading to an infinite loop or incorrect partitioning.
+- Using `<=` instead of `<` in the first comparison, which puts attendees with exactly the specified priority into `less` instead of `equal`.
 
 ## I-mplement
 

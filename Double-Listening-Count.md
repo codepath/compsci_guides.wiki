@@ -116,5 +116,5 @@ def double_listeners(monthly_listeners):
 
 Assume `N` represents the length of the linked list.
 
-- **Time Complexity**: `O(N)` because we traverse the entire linked list once.
+- **Time Complexity**: `O(N)` because we traverse the linked list a constant number of times: once to reverse it, once to double the digits, and once to reverse it back.
 - **Space Complexity**: `O(1)` because the algorithm uses a constant amount of extra space for pointers and carry.
