@@ -60,7 +60,7 @@ For **Linked List** problems involving **Finding Next Greater Element**, we want
 3) Initialize an array `next_greater` of the same length as `scores`, filled with `0`s.
 4) Initialize an empty stack to store indices of nodes.
 5) Traverse the `scores` array:
-    a) For each element, check the stack. If the current element is greater than the element at the index stored at the top of the stack, update the corresponding value in `next_greater`.
+    a) For each element, check the stack. While the stack is not empty and the current element is greater than the element at the index stored at the top of the stack, pop that index and set its value in `next_greater` to the current element.
     b) Push the current index onto the stack.
 6) Return the `next_greater` array.
 ```
@@ -114,5 +114,5 @@ def next_highest_scoring_contestant(contestant_scores):
 
 Assume `N` represents the number of nodes in the linked list.
 
-- **Time Complexity**: `O(N)` because each node is visited exactly once.
+- **Time Complexity**: `O(N)` because the list is traversed once to collect the scores, and each index is pushed onto and popped from the stack at most once.
 - **Space Complexity**: `O(N)` because we store the values in an array and use a stack to track indices.
