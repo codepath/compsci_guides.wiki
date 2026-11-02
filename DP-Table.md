@@ -74,7 +74,7 @@ From here can often be the most challenging step in the algorithm design process
 
 ![len1 DP Table](https://i.imgur.com/kPDpSVj.png)
 
-Now we continue to the next diagonal to the right where `j - i == 2` or 3 character strings. Let's look at the first one `s[0:2] == "bab"`. Here we can now apply our general recursive formula, `is_p(s,0,2)` => `s[0] == s[2] and is_p(s,1,1)` or `"b" == "b" and True` because `is_p(s,1,1)` is simply the value stored in the second row, second col.
+Now we continue to the next diagonal to the right where `j - i == 2` or 3 character strings. Let's look at the first one `s[0:3] == "bab"`. Here we can now apply our general recursive formula, `is_p(s,0,2)` => `s[0] == s[2] and is_p(s,1,1)` or `"b" == "b" and True` because `is_p(s,1,1)` is simply the value stored in the second row, second col.
 
 ![len1 DP Table](https://i.imgur.com/dfw8KIr.png)
 
