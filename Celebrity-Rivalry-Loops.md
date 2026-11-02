@@ -15,7 +15,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - Q: What does the `rivalries` list represent?
-    - A: Each index `i` in `rivalries` represents a celebrity, and the list contains other celebrities they have a rivalry with.
+    - A: Each index `i` in `rivalries` represents a celebrity, and the list contains other celebrities they have a rivalry with. A rivalry is mutual, so this solution treats `rivalries` as an undirected adjacency list: if `j` appears in `rivalries[i]`, then `i` also appears in `rivalries[j]` (as in both examples below).
 - Q: What is the goal of the problem?
     - A: The goal is to determine whether any group of celebrities is involved in a rivalry loop (cycle), where the rivalry eventually leads back to the original celebrity.
 - Q: How should the function return the result?
@@ -42,16 +42,16 @@ EDGE CASE
 Input: 
 ```python
 rivalries_2 = [
-    [1],
-    [2],
-    [3],
-    [0]
+    [1, 3],
+    [0, 2],
+    [1, 3],
+    [2, 0]
 ]
 ```
 Output:
 ```markdown
 True
-Explanation: There is a rivalry loop between the celebrities: 0 -> 1 -> 2 -> 3 -> 0.
+Explanation: There is a rivalry loop between the celebrities: 0 - 1 - 2 - 3 - 0.
 ~~~
     
 ## 2: M-atch
@@ -131,10 +131,10 @@ rivalries_1 = [
     [2]
 ]
 rivalries_2 = [
-    [1],
-    [2],
-    [3],
-    [0]
+    [1, 3],
+    [0, 2],
+    [1, 3],
+    [2, 0]
 ]
 
 print(has_rivalry_loop(rivalries_1))  # Expected output: False
