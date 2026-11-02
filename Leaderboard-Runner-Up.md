@@ -134,7 +134,7 @@ def find_kth_largest(nums, k):
 
 Assume `N` is the number of scores in `nums` and `K` is the rank we are asked for.
 
-* **Time Complexity**: `O(N log K)` because each of the `N` scores triggers at most one push and one pop on a heap of size at most `K + 1`, and each heap operation costs `O(log K)`.
+* **Time Complexity**: `O(N log(K + 1))` because each of the `N` scores triggers at most one push and one pop on a heap of size at most `K + 1`, and each heap operation costs `O(log(K + 1))`. For `K >= 2` this is the familiar `O(N log K)`; for `K = 1` it is `O(N)`, since every score is still pushed once.
 * **Space Complexity**: `O(K)` for the heap, which briefly holds `K + 1` scores right after a push and is trimmed back to `K` by the eviction.
 
 ### Discussion:
