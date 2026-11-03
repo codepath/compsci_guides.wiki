@@ -151,7 +151,8 @@ class Solution:
 
 Assume `N` represents the number of nodes in the tree.
 
-* **Time Complexity**: O(N)
-    *  We need to visit each value in the array to create a Binary Search Tree with each value.
+* **Time Complexity**: O(N) for the Java solution, O(N log N) for the Python solution
+    * We need to visit each value in the array to create a Binary Search Tree with each value. The Java `helper` passes index bounds into the recursion, so each call does constant work besides its recursive calls, giving O(N) total.
+    * The Python version passes the slices `nums[:mid]` and `nums[mid + 1:]`, and each slice copies its elements into a new list. The slices made at any one recursion depth together hold fewer than N elements, and each call halves its list, so the depth is about log N and the copying costs O(N log N) in total. Passing index bounds, as the Java version does, brings the Python version down to O(N).
 * **Space Complexity**: O(N) 
-    * O(N) because we need O(N) space to represent each value in the array as nodes in the binary search tree. 
+    * O(N) because we need O(N) space to represent each value in the array as nodes in the binary search tree. In the Python version, the slices held by the calls on the current recursion path halve at each level, so together they also stay under N elements.
