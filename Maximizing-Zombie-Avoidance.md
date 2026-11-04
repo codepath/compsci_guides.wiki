@@ -18,12 +18,19 @@
     - The nodes represent safe zones and the edges represent roads between them with probabilities of survival.
 - How should we find the safest path?
     - Use a graph traversal algorithm like Dijkstra's to find the path with the highest probability of survival.
+- Should the returned probability be rounded?
+    - No. This page follows the contract of the canonical LeetCode 1514 (Path with Maximum Probability) problem: return the unrounded probability, which is accepted if it is within 1e-5 of the exact answer. Round only when displaying the value, never before returning it.
   
 ~~~
 HAPPY CASE
 Input: edges = [[0, 1], [1, 2], [0, 2]], succ_prob = [0.5, 0.5, 0.2], n = 3, start = 0, end = 2
 Output: 0.25
 Explanation: The safest path is 0 -> 1 -> 2, with probability 0.5 * 0.5 = 0.25.
+
+HAPPY CASE 2
+Input: edges = [[0, 1], [1, 2]], succ_prob = [0.5, 0.25], n = 3, start = 0, end = 2
+Output: 0.125
+Explanation: The only path is 0 -> 1 -> 2, with probability 0.5 * 0.25 = 0.125. Rounding to two decimal places would wrongly return 0.12.
 
 EDGE CASE
 Input: edges = [[0, 1]], succ_prob = [0.5], n = 2, start = 0, end = 1
@@ -59,6 +66,7 @@ For **Shortest Path (Max Probability)** problems, we want to consider the follow
 
 - Forgetting to multiply probabilities along paths.
 - Not using a max-heap to ensure the best paths are processed first.
+- Rounding the probability before returning it (for example with `round(prob, 2)`), which turns a correct 0.125 into 0.12. Return the raw value.
 
 ## 4: I-mplement
 
@@ -90,7 +98,7 @@ def max_survival_probability(n, edges, succ_prob, start, end):
         
         # If we reached the end node, return the probability
         if u == end:
-            return round(current_prob, 2)
+            return current_prob
         
         # Visit each neighbor of the current node
         for v, prob in graph[u]:
@@ -113,6 +121,13 @@ Example 1:
 - Watchlist:
     - Ensure that Dijkstra’s algorithm correctly computes the maximum survival probability.
     - Verify that all paths are considered and only the best path is chosen.
+
+Example 2:
+- Input: edges = [[0, 1], [1, 2]], succ_prob = [0.5, 0.25], start = 0, end = 2
+- Expected Output: 0.125
+- Watchlist:
+    - Zone 1 is popped with probability 0.5, which pushes zone 2 with probability 0.5 * 0.25 = 0.125.
+    - Zone 2 is popped next and its probability 0.125 is returned as-is, without rounding.
 
 ## 6: E-valuate
 
