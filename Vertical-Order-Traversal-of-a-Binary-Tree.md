@@ -153,7 +153,9 @@ class Solution {
 
         for (Triplet<Integer, Integer, Integer> triplet : this.nodeList) {
             Integer column = triplet.first, value = triplet.third;
-            if (column == currColumnIndex) {
+            // compare boxed Integers with equals(); == compares references and is
+            // only guaranteed to work for values in the cached range -128 to 127
+            if (column.equals(currColumnIndex)) {
                 currColumn.add(value);
             } else {
                 output.add(currColumn);
@@ -222,4 +224,4 @@ class Solution:
 Let N be the number of nodes in the input tree.
 
 * Time Complexity: O(NlogN) since we used DFS and we sorted the obtained list of coordinates which contains N elements.
-* Space Complexity: O(N). we used a queue data structure to maintain the order of visits.
+* Space Complexity: O(N) for the list of `(column, row, value)` coordinates, plus the DFS recursion stack, which is O(N) in the worst case of a skewed tree.

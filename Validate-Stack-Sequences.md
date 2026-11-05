@@ -53,14 +53,10 @@ Output: true
 **General Idea:** For each value, push it to the stack. Then, pop values from the stack if they are the next values to pop. At the end, we check if we have popped all the values successfully.
 
 ```markdown
-1. use an actual stack to verify the input
-2. have a pointer index for each array to keep track of our operations
-3. if the current val in pushed does not match that of popped, push that val
-4. else if they do match, then pop
-5. if after popping, the popped val does not match, then this is an incorrect popped arr and return false
-6. after going through both the pushed arr with no issues, we should check our stack
-7. start popping each val from the stack and compare it to the remaining values of the popped array. 
-8. if there are no mismatched results, success!
+1. use an actual stack to simulate the operations, and a pointer index into the popped arr
+2. for each val in the pushed arr, push it onto the stack
+3. after each push, while the stack is not empty and its top matches the current val of popped, pop it and advance the popped pointer
+4. after going through the whole pushed arr, the sequences are valid exactly when the popped pointer has reached the end of the popped arr (equivalently, the stack is empty)
 ```
 
 ⚠️ **Common Mistakes**

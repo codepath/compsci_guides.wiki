@@ -76,6 +76,8 @@ b) the stack of interest is not empty
 > **Implement** the code to solve the algorithm.
 
 ```python
+import heapq
+
 class DinnerPlates:
     def __init__(self, capacity):
         self.c = capacity
@@ -166,6 +168,10 @@ public:
     }
     
     int pop() {
+        // no stack has been created yet, so there is nothing to pop
+        // (indexing stks[rightMost] on an empty vector would be out of range)
+        if(stks.empty()) return -1;
+
         while(rightMost >= 0 and stks[rightMost].empty()) {
             rightMost--;
         }
@@ -219,10 +225,17 @@ public:
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
     
+Assume `N` is the number of entries in the Python heap and `S` is the number of stacks created.
+
 * **Time Complexity**: 
 
-   - push, `O(logN)` time
-   - pop, amortized `O(1)` time
-   - popAtStack, `O(logN)` time
+   - Python (heap of available stack indices):
+      - push, amortized `O(logN)` time, because each index pushed onto the heap is popped at most once and every binary-heap push or pop costs `O(logN)`
+      - pop, amortized `O(logN)` time: dropping empty stacks from the right is amortized `O(1)`, but the call to `popAtStack` pushes the index back onto the heap
+      - popAtStack, `O(logN)` time for that heap push
+   - C++ (`leftMost` / `rightMost` pointers, no heap):
+      - push, `O(S)` time, because `popAtStack` can move `leftMost` back to index 0, and the next push that finds that stack full walks `leftMost` forward across every full stack again
+      - pop, amortized `O(1)` time, because `rightMost` only moves left during the scan and each push moves it right by at most one
+      - popAtStack, `O(1)` time
 
-* **Space Complexity**: O(n) since a stack data structure was used
+* **Space Complexity**: `O(P + S)` for the stacks, where `P` is the number of plates stored, plus `O(N)` for the heap in the Python version

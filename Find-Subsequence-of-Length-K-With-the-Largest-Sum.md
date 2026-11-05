@@ -18,7 +18,7 @@
 - Will there be at least one number?
     - Yes, the array contains at least one number
 - Will the number of selected numbers be less than total numbers?
-    - Yes, the number of selected numbers will be less than total numbers.
+    - Not necessarily. `k` is at most the total count and can equal it (`1 <= k <= nums.length`), as in the edge case below, where the whole array is returned.
 - What is the space and time complexity?
     - We want O(nlogn) run time and O(n) space complexity. 
 
@@ -147,7 +147,7 @@ class Solution {
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-Assume `N` represents the number of items in the array.
+Assume `N` represents the number of items in the array and `k` the number of items selected.
 
-* **Time Complexity**: `O(NlogN)` because we needed to use sort to collect the numbers ascending by value and then by index.
-* **Space Complexity**: `O(N)` because we needed to create a hashmap/tuple pair of numbers and index. 
+* **Time Complexity**: Python: `O(NlogN)` because we needed to use sort to collect the numbers ascending by value and then by index. Java: `O(N log(k + 1))`, because each of the `N` offers and evictions works on a heap that never holds more than `k + 1` entries, and the final index scan is `O(N)`. That is `O(N)` when `k = 1` and `O(N log k)` for `k >= 2`.
+* **Space Complexity**: Python: `O(N)` because we needed to create a hashmap/tuple pair of numbers and index. Java: `O(k)` for the heap and the set of chosen indices.

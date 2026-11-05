@@ -17,7 +17,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - How many neighbors do we have at each point?
-  - At each point, we can have 8 neighbors. We need to consider only neighbors to the right (or left) of the given point. This means for `(0,0)`, we need to consider only 4 neighbors to its right to get to `(x,y)`.
+  - At each point, we can have 8 neighbors, and a shortest path may need moves in both horizontal directions. For example, reaching `(1, 1)` takes `(0, 0) -> (2, -1) -> (1, 1)`: one move to the right and one to the left. So we cannot keep only the 4 neighbors on one side of a point.
     
 - How can we make sure neighbors are not added multiple times?
   - You can use a data structure like a hashMap to make sure neighbors are not added multiple times.
@@ -42,9 +42,9 @@
     
 - BFS:  Use BFS to find the shortest path with optimizations:
     1. don't go down visited paths by using a set to keep track of visited paths.
-    2. pruning out directions that head away from the target `x,y`. 
+    2. optionally pruning positions that wander far from the target `x,y` (a single move that heads away can still be on a shortest path, as the quadrant note below shows). 
     
-    At each point, we've got 8 coordinates (8 neighbors) that we can move to in any given location. As with normal BFS, we build a queue, keep track of what we've visited, and explore our 8 neighbors. Observe that our movements are completely symmetric. Whether our destination was `(x,y)`, `(x,-y)`, `(-x,y)`, or `(-x,-y)`, our answer would be the exact same. So what we can do is restrict our search space to just one quadrant (namely the 1st quadrant where `x,y` are both positive). When exploring our neighbors, if we ever fall outside of quadrant 1, ignore that neighbor. 
+    At each point, we've got 8 coordinates (8 neighbors) that we can move to in any given location. As with normal BFS, we build a queue, keep track of what we've visited, and explore our 8 neighbors. Observe that our movements are completely symmetric. Whether our destination was `(x,y)`, `(x,-y)`, `(-x,y)`, or `(-x,-y)`, our answer would be the exact same. So what we can do is map the target to `(|x|, |y|)` and restrict our search space to roughly one quadrant (namely the 1st quadrant where `x,y` are both positive). We cannot ignore every neighbor outside quadrant 1, though: reaching `(1, 1)` in its minimum of 2 moves requires `(0, 0) -> (2, -1) -> (1, 1)`, which briefly leaves the quadrant. As the Common Mistakes section notes, it is safe to ignore only neighbors that fall more than 2 squares outside quadrant 1. The implementations below skip this pruning and run a plain BFS. 
 
 - DFS: DFS would explore one movement chain to its full depth before backtracking, so it does not naturally find the *minimum* number of moves this problem asks for. BFS is preferred because it explores positions in order of distance from the origin.
 - Adjacency List: We can use an adjacency list to store the graph, especially when the graph is sparse.

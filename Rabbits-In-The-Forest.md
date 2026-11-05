@@ -27,7 +27,7 @@
   - 0: add 1 to our count every time
   - 1: add 2 to our count every two rabbits
   - 2: add 3 to our count every 3 rabbits
-  - n: add n+1 to our count every n rabbits
+  - n: add n+1 to our count every n+1 rabbits
    
 ```markdown
 HAPPY CASE
@@ -55,18 +55,12 @@ Output: 11
 **General Idea:** 
 
 ```markdown
-1. Create a hashtable counts
+1. Create a hashtable counts, where counts[x] is the number of rabbits that answered x
 2. Set sum = 0
-3. For each answer in answers
-If answer == 0, sum += 1
-If answer not in counts:
-counts[answer] = 1
-sum += answer + 1
-If counts[answer]  < answer + 1
-counts[answer] ++
-else
-counts[answer] += 1
-sum += answer + 1
+3. For each distinct answer x with v = counts[x]:
+   a) Rabbits that answer x come in color groups of size x + 1, so they need ceil(v / (x + 1)) groups
+   b) Add ceil(v / (x + 1)) * (x + 1) to sum, which is v rounded up to the next multiple of x + 1
+      (the Python code computes this as -v % (x + 1) + v; the Java code uses Math.floorMod(-v, x + 1) + v)
 4. Return sum
 ```
 

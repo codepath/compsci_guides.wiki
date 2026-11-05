@@ -176,6 +176,6 @@ class Solution {
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: O(s⋅n⋅m^n), where s is the length of special, n is the length of price and needs, and m is the number of unique values price[i] and needs[i] can take on.
+* **Time Complexity**: Java: O(s⋅n⋅m^n), where s is the length of special, n is the length of price and needs, and m is the number of unique values price[i] and needs[i] can take on. The `dp` map memoizes each remaining-needs state, so each state is expanded once. Python: the backtracking has no memoization and tries every offer at every level, so it revisits the same purchase state once for every order in which its offers can be applied. Each offer adds at least one item (the problem guarantees a non-zero item count in every offer), so one path applies at most D = sum(needs) offers. That gives at most 1 + s + s^2 + ... + s^D recursive calls, each doing O(n) work, which is exponential in D.
 
-* **Space Complexity**: O(m^n), where m is the number of unique values price[i] and needs[i] can take on, and n is the length of price and needs.
+* **Space Complexity**: Java: O(m^n) for the memo, where m is the number of unique values price[i] and needs[i] can take on, and n is the length of price and needs. Python: O(n + D) for the shared `current_items` list and the recursion stack.
