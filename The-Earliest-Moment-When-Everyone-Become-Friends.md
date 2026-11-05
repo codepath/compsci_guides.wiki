@@ -98,9 +98,7 @@ class Solution {
         // sort the events in chronological order
         Arrays.sort(logs, new Comparator<int[]>() {
             public int compare(int[] log1, int[] log2) {
-                Integer tsp1 = new Integer(log1[0]);
-                Integer tsp2 = new Integer(log2[0]);
-                return tsp1.compareTo(tsp2);
+                return Integer.compare(log1[0], log2[0]);
             }
         });
 
