@@ -22,6 +22,8 @@
     - A: Yes, if there is a flight from `i` to `j`, then there is also a flight from `j` to `i`.
 - Q: What should be returned?
     - A: The minimum number of flights (edges) that need to be added to make sure there is a path from any airport to every other airport.
+- Q: What should be returned if `flights` is empty?
+    - A: This page treats it as needing `0` new flights: with no airports there is no pair left to connect, and a minimum count of added flights can never be negative.
 
 ~~~
 HAPPY CASE
@@ -37,6 +39,14 @@ flights = {
 Output:
 1
 Explanation: The airports form two connected components: {'JFK', 'LAX', 'SFO'} and {'ORD', 'ATL'}. Only one flight is needed to connect the two components.
+
+EDGE CASE
+Input: 
+flights = {}
+
+Output:
+0
+Explanation: There are no airports, so there are zero components and no flights need to be added.
 ~~~
     
 ## 2: M-atch
@@ -60,7 +70,7 @@ For **Graph Connectivity** problems, we want to consider the following approache
 3) Use DFS to traverse through each connected component.
    a) For each unvisited airport, perform a DFS to explore all airports in its component.
    b) Increment the number of components whenever a new component is found.
-4) The minimum number of flights needed to connect all components is `(number of components - 1)`.
+4) The minimum number of flights needed to connect all components is `(number of components - 1)`, or `0` when there are no airports at all.
 ~~~
 
 **⚠️ Common Mistakes**
@@ -106,8 +116,9 @@ def min_flights_to_expand(flights):
             dfs(airport, visited)
             num_components += 1
 
-    # Step 4: The minimum number of flights needed is (number of components - 1)
-    return num_components - 1
+    # Step 4: The minimum number of flights needed is (number of components - 1);
+    # an empty graph has zero components and needs no new flights
+    return max(num_components - 1, 0)
 ```
  
 ## 5: R-eview

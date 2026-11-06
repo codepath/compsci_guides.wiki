@@ -68,7 +68,7 @@ Output: 90
 **⚠️ Common Mistakes**
 
 * Forgetting to unmark the current cell on the way out of the recursion. The mark is only meant to prevent revisiting a cell on the *same* path — leaving it marked will corrupt subsequent DFS launches from other starting cells.
-* Sharing one `visited` set (or one mutated grid) across DFS calls from different starting cells. Each starting cell needs its own path state so we don't leak the previous walk's marks.
+* Returning between the mark and the unmark. Sharing one `visited` set (or one mutated grid, as the Java version does) across DFS launches from different starting cells is safe only because every call that marks a cell also unmarks it before returning, so each launch starts from a clean state.
 * Skipping the "cell value is 0" early-return, which causes the DFS to wander through empty cells and blows the branching-factor analysis.
 
 ## 4: I-mplement
