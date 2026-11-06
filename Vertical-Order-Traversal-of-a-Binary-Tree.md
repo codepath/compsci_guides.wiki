@@ -1,7 +1,7 @@
 ## Problem Highlights
 
-* 🔗 **Geeks for Geeks link:** [Print Binary Tree Vertical Order](https://www.geeksforgeeks.org/print-binary-tree-vertical-order/)
-* 💡 **Difficulty:** Medium
+* 🔗 **Leetcode Link:** [Vertical Order Traversal of a Binary Tree](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/)
+* 💡 **Difficulty:** Hard
 * ⏰ **Time to complete**: 15 mins
 * 🛠️ **Topics**: Binary Trees
 * 🗒️ **Similar Questions**: TBD
@@ -50,7 +50,8 @@ Input:    1
       / \    / \  
      4   5  6   7
 
-Output: [[4],[2],[1,5,6],[3],[7]] or [[4],[2],[1,6,5],[3],[7]]
+Output: [[4],[2],[1,5,6],[3],[7]]
+Explanation: Nodes 5 and 6 share row 2 and column 0, so they are ordered by value (5 before 6).
 ```   
     
 ## 2: M-atch
@@ -75,18 +76,16 @@ This problem is very similar to a level-order traversal. However, we are perform
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-Traverse through the tree and keep track of the horizontal distance to the center as we traverse. Place node values in a HashMap with the key being their horizontal distance from the center.
+Traverse through the tree and record each node's `(column, row, value)` coordinates. The root is at `(row 0, column 0)`, a left child is at `(row + 1, column - 1)`, and a right child is at `(row + 1, column + 1)`. Sorting the coordinates by column, then row, then value puts every column in top-to-bottom order and breaks ties between nodes that share a row and column by value.
 
 ```markdown
-1) Create a HashMap to store hd -> nodes [Int --> List]
-2) Keep track of min hd and max hd with an array
-3) Traverse through the tree using pre-order traversal (others work as well)
-    a) Keep track of current horizontal distance to root
-        i) Update min/max hd array
-    b) Place node value in List with the proper 'hd' key
-    c) Call left with 'hd - 1'
-    d) Call right with 'hd + 1'
-4) Iterate from min_hd -> max_hd and transfer data into a nested list
+1) Create a list to store (column, row, value) entries
+2) Traverse through the tree using pre-order traversal (others work as well)
+    a) Append (column, row, node value) for the current node
+    b) Call left with 'row + 1' and 'column - 1'
+    c) Call right with 'row + 1' and 'column + 1'
+3) Sort the list by column, then row, then value
+4) Walk the sorted list, starting a new inner list whenever the column changes
 5) Return nested list
 ```
 

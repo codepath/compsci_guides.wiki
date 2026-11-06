@@ -19,7 +19,7 @@
 - Q: How is the replacement done?
   - A: 
     - If `k > 0`, each element at index `i` is replaced by the sum of the next `k` elements.
-    - If `k < 0`, each element at index `i` is replaced by the sum of the previous `k` elements.
+    - If `k < 0`, each element at index `i` is replaced by the sum of the previous `-k` elements.
     - If `k == 0`, each element is replaced by `0`.
 
 - Q: How does the circular nature of the array affect the replacement?
@@ -59,7 +59,7 @@ Expected Output: [5]
    - Initialize `sum_val` to 0.
    - If `k > 0`, sum the next `k` elements:
      - For `j` from 1 to `k`, add `code[(i + j) % n]` to `sum_val`.
-   - If `k < 0`, sum the previous `k` elements:
+   - If `k < 0`, sum the previous `-k` elements:
      - For `j` from 1 to `-k`, add `code[(i - j) % n]` to `sum_val`.
    - Set `result[i]` to `sum_val`.
 4. Return `result`

@@ -61,7 +61,7 @@ Output: [1]
 For trees, some things we should consider are:
 
 - Using a Pre/In/Post-Order Traversal to generate a unique sequence of nodes
-We want to be able to compute maximum values a row at a time. These types of traversals don’t perform level-order traversals that are needed in this problem.
+We want to be able to compute maximum values a row at a time. These traversals don’t visit the tree a row at a time, but they still work if we pass the current depth down the recursion and keep one running maximum per depth (a list indexed by depth). A level-order traversal is the more direct fit, since each iteration processes exactly one row.
 - Using Binary Search to find an element
 We aren’t looking for a specific value, so its hard to use Binary Search in this problem. In addition, the tree is not a BST, so Binary Search couldn’t apply to this problem.
 - Applying a level-order traversal with a queue
@@ -88,7 +88,8 @@ Perform a level-order traversal of the tree with a Queue. Calculate a running ma
 
 **⚠️ Common Mistakes**
 
-* Your interviewee may not know about level-order traversals in trees. As an effect, they may try to traverse the tree with a pre/in/post order traversal and store level associations in a HashMap.
+* Your interviewee may not know about level-order traversals in trees. A pre/in/post-order traversal that passes the current depth and records a per-depth maximum is also correct. The mistake is dropping the depth, which loses track of which row each node belongs to.
+* Starting each row's running max at 0 instead of the smallest possible value, which returns 0 for a row whose values are all negative (the root row in the second HAPPY CASE should be -1).
 
 ## 4: I-mplement
 
@@ -124,24 +125,26 @@ class Solution {
 ```
 ```python
 import sys, queue
+from typing import List
 
-def largestValues(self, root: TreeNode) -> List[int]:
-    if not root:
-        return []
-    output = []
-    q = queue.Queue()
-    q.put(root)
-    while q.qsize() > 0:
-        cur_max = -sys.maxsize # running max value for this row
-        for _ in range(q.qsize()): # fixed size iteration for this row
-            node = q.get()
-            cur_max = max(cur_max, node.val)
-            if node.left:
-                q.put(node.left)
-            if node.right:
-                q.put(node.right)
-        output.append(cur_max)
-    return output
+class Solution:
+    def largestValues(self, root: TreeNode) -> List[int]:
+        if not root:
+            return []
+        output = []
+        q = queue.Queue()
+        q.put(root)
+        while q.qsize() > 0:
+            cur_max = -sys.maxsize # running max value for this row
+            for _ in range(q.qsize()): # fixed size iteration for this row
+                node = q.get()
+                cur_max = max(cur_max, node.val)
+                if node.left:
+                    q.put(node.left)
+                if node.right:
+                    q.put(node.right)
+            output.append(cur_max)
+        return output
 ```
     
 ## 5: R-eview
