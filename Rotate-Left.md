@@ -11,7 +11,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Slide the input string into two components and then combine them at the end.
+**General Idea:** Slice the input string into two components and then combine them at the end.
 
 ```markdown
 1) Slice the second half of the string (the characters from n onward)

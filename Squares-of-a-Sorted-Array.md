@@ -32,9 +32,9 @@ After sorting, it becomes [0,1,9,16,100].
 Input: nums = [-7,-3,2,3,11]
 Output: [4,9,9,49,121]
 
-EDGE CASE (Empty Input)
-Input: []
-Output: [] 
+EDGE CASE (Single Element)
+Input: nums = [-5]
+Output: [25]
 ```   
     
 ## 2: M-atch
@@ -67,7 +67,7 @@ For Array/Strings, common solution patterns include:
 2) Initialize resultant array
 3) While left is less than or equal right
     a) If left is larger, square it and add it to the resultant array, and shift left forward
-    b) Else right is larger, square it, add it to the resultant array, and shift right forward.
+    b) Else right is larger, square it, add it to the resultant array, and shift right backward.
 4) Return the reversed resultant array
 ```
 
@@ -102,7 +102,7 @@ class Solution:
             if abs(nums[left]) > abs(nums[right]):
                 res.append(nums[left] ** 2)
                 left += 1
-            # Else right is larger, square it, add it to the resultant array, and shift right forward.
+            # Else right is larger, square it, add it to the resultant array, and shift right backward.
             else:
                 res.append(nums[right] ** 2)
                 right -= 1
@@ -139,6 +139,12 @@ class Solution:
 Assume `N` represents the number of items in the array.
 
 
-* **Time Complexity**: O(n), we need to visit every item in the array to create squares of a sorted array.
-* **Space Complexity**: O(n), we will need `N` space to create a sorted array. 
-    * Do note O(1) space is possible with a squaring of each number and sorting, but this results in O(nlogn) time.
+Approach #1 (two pointers):
+
+* **Time Complexity**: `O(N)`. Each loop iteration appends one square and moves one pointer inward, so the loop runs `N` times, and reversing `res` is another `O(N)` pass.
+* **Space Complexity**: `O(N)`. `res` holds all `N` squares, and `list(reversed(res))` builds the returned copy.
+
+Approach #2 (square, then sort):
+
+* **Time Complexity**: `O(N log N)`. Squaring is `O(N)`, and `A.sort()` (Timsort) takes `O(N log N)` in the worst case.
+* **Space Complexity**: `O(N)` auxiliary in the worst case. The squares overwrite `A` in place, but Timsort's merge step can need a temporary array of up to `N // 2` pointers.
