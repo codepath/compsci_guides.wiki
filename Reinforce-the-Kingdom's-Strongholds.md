@@ -15,9 +15,9 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - What is the goal of the problem?
-    - The goal is to remove the maximum number of strongholds while maintaining at least one stronghold per row and column.
+    - The goal is to find the maximum number of strongholds that can be removed, one at a time, under the removal rule below.
 - How is a stronghold removed?
-    - A stronghold can be removed if there is another stronghold in the same row or column.
+    - A stronghold can be removed if it shares a row or a column with another stronghold that has not been removed yet.
 
 ~~~
 HAPPY CASE
@@ -26,7 +26,7 @@ Input:
 Output: 
     5
 Explanation:
-    5 strongholds can be removed while maintaining at least one stronghold per row and column.
+    All 6 strongholds are linked through shared rows and columns, so 5 can be removed one at a time. The last one left, such as [0,0], shares no row or column with a remaining stronghold.
 
 EDGE CASE
 Input: 
@@ -150,5 +150,5 @@ Example 3:
 
 Assume `n` is the number of strongholds.
 
-* **Time Complexity**: `O(n log n)` due to Union-Find operations (find and union) being nearly constant time (amortized `O(log n)` due to path compression).
+* **Time Complexity**: `O(n α(n))`, where `α` is the inverse Ackermann function. The loop makes `n` `add` calls and at most `2n` `union` calls, and with both path compression and union by rank each Union-Find operation takes amortized `O(α(n))` time, which is effectively constant.
 * **Space Complexity**: `O(n)` to store the Union-Find structure and maps for rows and columns.
