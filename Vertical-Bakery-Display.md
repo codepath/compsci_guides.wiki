@@ -131,7 +131,7 @@ inventory_items = ["Bread", "Croissant", "Donut", "Muffin", "Scone", "Bagel", "T
 inventory2 = build_tree(inventory_items)
 
 print(vertical_inventory_display(inventory1))  # [['Croissant'], ['Bread', 'Bagel'], ['Donut'], ['Tart']]
-print(vertical_inventory_display(inventory2))  # [['Muffin'], ['Croissant', 'Pie'], ['Bread', 'Scone', 'Bagel'], ['Donut', 'Cake'], ['Tart']]
+print(vertical_inventory_display(inventory2))  # [['Muffin'], ['Croissant', 'Pie', 'Cake'], ['Bread', 'Scone', 'Bagel'], ['Donut'], ['Tart']]
 ~~~
  
 ## 5: R-eview
@@ -155,9 +155,11 @@ print(vertical_inventory_display(inventory2))  # [['Muffin'], ['Croissant', 'Pie
         `inventory_items = ["Bread", "Croissant", "Donut", "Muffin", "Scone", "Bagel", "Tart", None, None, "Pie", None, "Cake"]`
     - Execution: 
         - Perform BFS, group nodes by column index.
+        - "Pie" is the left child of "Scone" (column 0) and "Cake" is the left child of "Bagel" (column 0),
+          so both land in column -1, with "Pie" first because it is further left in the same row.
         - Sort the columns and prepare the final output.
     - Output: 
-        [['Muffin'], ['Croissant', 'Pie'], ['Bread', 'Scone', 'Bagel'], ['Donut', 'Cake'], ['Tart']]
+        [['Muffin'], ['Croissant', 'Pie', 'Cake'], ['Bread', 'Scone', 'Bagel'], ['Donut'], ['Tart']]
 ~~~
 
 ## 6: E-valuate

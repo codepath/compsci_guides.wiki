@@ -27,13 +27,15 @@ Input:
     rooms = ["Lobby", 101, 123, 201, None, 101, 201, None, None, 201]
 Output: 
     Subtree 1   Subtree 2
-       101         201
-       /
-     201
+       201         101
+                   /
+                 201
 Explanation: 
     There are two duplicate subtrees in the given tree. 
-    The first duplicate subtree is rooted at node 101 with a left child 201.
-    The second duplicate subtree is rooted at node 201.
+    The first duplicate subtree is rooted at node 201.
+    The second duplicate subtree is rooted at node 101 with a left child 201.
+    The code below returns them in this order because the postorder traversal
+    reaches the second copy of 201 before the second copy of 101 -> 201.
 
 EDGE CASE
 Input: 
@@ -141,7 +143,7 @@ for subtree in subtree_lst:
         - Traverse the tree in postorder and serialize each subtree.
         - Use the serialized form as a key in the hash map to track duplicates.
     - Output: 
-        [Subtree 1: 101 -> 201, Subtree 2: 201]
+        [Subtree 1: 201, Subtree 2: 101 -> 201]
 ~~~
 
 ~~~

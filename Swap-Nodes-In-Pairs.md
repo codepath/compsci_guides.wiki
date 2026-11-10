@@ -3,7 +3,7 @@
 * 🔗 **Leetcode Link:** [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/)
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 10 to 12 mins
-* 🛠️ **Topics**: Linked Lists, Recursion
+* 🛠️ **Topics**: Linked Lists
 * 🗒️ **Similar Questions**: [Swapping Nodes in a Linked List](https://leetcode.com/problems/swapping-nodes-in-a-linked-list/)
     
 ## 1: U-nderstand
@@ -63,7 +63,10 @@ A slow and fast pointer may not help the problem.
 
 ⚠️ **Common Mistakes**
 
-* The trick is updating the pointers carefully. Key takeaway is: to avoid mistakes first update the deepest pointers, e.g. .next.next, then more shallow ones, etc. Try using a simple recursive technique to swap adjacent pairs. We swap the 2 adjacent nodes and find the next of swapped second adjacent node through recursion. Base case occurs when either the node passed contains null value or adjacent node of passed node does not exist.
+* The trick is updating the pointers carefully. Save the node after the pair (`second.next`) into `first.next` before overwriting `second.next`; otherwise the rest of the list is lost.
+* After the swap, `first` is the second node of the pair, so the pointer must move to `first` (not `second`) before the next iteration. Moving it to `second` attaches the next pair to the wrong node.
+* The loop must check that both nodes ahead of the pointer exist, so an odd-length list leaves its last node in place and an empty list returns immediately.
+* A recursive version (swap the first pair, then recurse on the rest of the list) also works, but it uses `O(N)` call-stack space, while the iterative version with a temp head shown below uses `O(1)` extra space.
 
 ## 4: I-mplement
 

@@ -26,13 +26,14 @@ HAPPY CASE
 Input: 
     cookies1 = TreeNode(5, TreeNode(2), TreeNode(-3))
 Output: 
-    [2, 4, -3]
+    [2, -3, 4]
 Explanation: 
     The subtree sums are:
     - Subtree rooted at node with value 2: sum = 2
     - Subtree rooted at node with value -3: sum = -3
     - Subtree rooted at node with value 5: sum = 4
-    All sums appear once, so they are all returned.
+    All sums appear once, so they are all returned. Any order is accepted; the code below
+    returns them in the order postorder traversal first records them.
 
 EDGE CASE
 Input: 
@@ -130,7 +131,7 @@ def most_popular_cookie_combo(root):
 cookies1 = TreeNode(5, TreeNode(2), TreeNode(-3))
 cookies2 = TreeNode(5, TreeNode(2), TreeNode(-5))
 
-print(most_popular_cookie_combo(cookies1))  # Output: [2, 4, -3]
+print(most_popular_cookie_combo(cookies1))  # Output: [2, -3, 4]
 print(most_popular_cookie_combo(cookies2))  # Output: [2]
 ~~~
  
@@ -146,7 +147,7 @@ print(most_popular_cookie_combo(cookies2))  # Output: [2]
         - Traverse the tree using postorder traversal and calculate subtree sums.
         - Record the frequency of each sum.
     - Output: 
-        [2, 4, -3]
+        [2, -3, 4]
 ~~~
 
 ~~~
