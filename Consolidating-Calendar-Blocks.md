@@ -74,8 +74,8 @@ Sort the busy blocks by start time. Keep a `merged` list whose last entry is the
 
 ~~~
 1) If `intervals` is empty, return an empty list.
-2) Sort `intervals` by start time.
-3) Initialize `merged` with the first block.
+2) Build a new list of the blocks sorted by start time, leaving `intervals` unchanged.
+3) Initialize `merged` with a copy of the first block, so extending it does not modify the input.
 4) For each remaining block `[start, end]`:
    a) If `start` <= end of the last block in `merged`, the blocks overlap or touch:
       set the last block's end to max(last end, `end`).
@@ -98,11 +98,13 @@ def merge(intervals):
     if not intervals:
         return []
 
-    # Sort blocks by start time so mergeable blocks are adjacent
-    intervals.sort(key=lambda block: block[0])
+    # Sort blocks by start time so mergeable blocks are adjacent.
+    # sorted() builds a new list, so the caller's list order is unchanged.
+    blocks = sorted(intervals, key=lambda block: block[0])
 
-    merged = [intervals[0]]
-    for start, end in intervals[1:]:
+    # Copy the first block so extending it never modifies the caller's block
+    merged = [list(blocks[0])]
+    for start, end in blocks[1:]:
         last = merged[-1]
         if start <= last[1]:
             # Overlaps or touches the last merged block; extend it
@@ -137,4 +139,4 @@ def merge(intervals):
 Assume `N` is the number of busy blocks in `intervals`.
 
 * **Time Complexity**: `O(N log N)` because sorting the blocks dominates; the merging sweep itself is a single `O(N)` pass.
-* **Space Complexity**: `O(N)` for the `merged` output list (or `O(log N)` to `O(N)` auxiliary space for sorting, depending on the sort implementation).
+* **Space Complexity**: `O(N)` for the sorted copy of the blocks and the `merged` output list. Sorting in place with `intervals.sort()` would avoid the copy but would reorder the caller's list, and seeding `merged` with `intervals[0]` itself would let the merge step change the caller's first block.

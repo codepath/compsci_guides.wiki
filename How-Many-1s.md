@@ -44,10 +44,9 @@ This is an application of binary search to efficiently locate the first occurren
 **General Idea:** Employ binary search to find the first index where 1 appears and then calculate the count of 1's based on its position.
 
 ```markdown
-1) If the last element of the array is 0, return 0.
-2) Use binary search to find the first occurrence of 1.
-3) If 1 is found, subtract its index from the length of the array to get the count of 1's.
-4) If no 1 is found during the search, return 0.
+1) Use binary search to find the first occurrence of 1. Start with `low = 0` and `high = len(lst) - 1`, so an empty list skips the loop entirely.
+2) If 1 is found, subtract its index from the length of the array to get the count of 1's.
+3) If no 1 is found during the search (the list is empty or all 0's), return 0.
 ```
 
 **⚠️ Common Mistakes**

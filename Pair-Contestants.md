@@ -21,7 +21,8 @@
 2) Iterate over `scores` to populate the dictionary.
 3) Check if valid pairs can be formed:
    - For remainder `0`, the count must be even.
-   - For remainder `r`, the count must match the count of `k - r`.
+   - For remainder `r` where `r * 2 == k` (so `r` pairs only with itself), the count must be even.
+   - For any other remainder `r`, the count must match the count of `k - r`.
 4) If all checks pass, return `True`; otherwise, return `False`.
 
 ```

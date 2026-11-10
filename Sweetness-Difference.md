@@ -74,7 +74,7 @@ For **Binary Tree** problems, we want to consider the following approaches:
 **⚠️ Common Mistakes**
 
 - Not correctly handling the case where the tree is empty.
-- Forgetting to calculate the difference for the last level after the loop ends.
+- Forgetting to reset `current_min` and `current_max` at the start of each level, which mixes sweetness values from different levels into one difference.
 
 ## 4: I-mplement
 
