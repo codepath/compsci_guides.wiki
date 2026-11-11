@@ -1,7 +1,7 @@
 ## Problem Highlights
 
 * 🔗 **Leetcode Link:** [https://leetcode.com/problems/minimum-knight-moves](https://leetcode.com/problems/minimum-knight-moves) 
-* 💡 **Problem Difficulty:** Hard
+* 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: __ mins
 * 🛠️ **Topics**: Graphs
 * 🗒️ **Similar Questions**: TBD
@@ -110,6 +110,8 @@ class Solution {
 ```
 
 ```python
+from collections import deque
+
 class Solution:
     def minKnightMoves(self, x: int, y: int) -> int:
         # the offsets in the eight directions
@@ -153,6 +155,9 @@ class Solution:
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity:** O(xy), where (x, y) are the coordinates of the target. 
+Let `d = max(|x|, |y|)`, where `(x, y)` is the target.
 
-* **Space Complexity:** O(xy), where (x, y) are the coordinates of the target. 
+* **Time Complexity:** `O(d^2)`. The BFS stops at the level equal to the knight distance of the target, and that distance grows linearly with `d`. A knight move changes each coordinate by at most 2, so every square the search enqueues lies inside a box whose side length is `O(d)`, which holds `O(d^2)` squares. The visited check keeps every square from being enqueued more than once, apart from the start square `(0, 0)`, which neither version marks as visited before the loop and which can therefore be enqueued one more time. A product bound such as `O(xy)` does not describe this search: it is zero for a target on an axis, such as `(5, 0)`, even though the BFS still explores every square within the target's knight distance. (For the target `(0, 0)` the loop returns on its first dequeue.)
+
+* **Space Complexity:** `O(d^2)` for the visited set and the queue in the Python version, which hold the squares explored so far. The Java version allocates a fixed `607 x 607` `visited` array sized for the problem's `|x| + |y| <= 300` constraint, so that array has the same size for every valid input, and its queue holds `O(d^2)` entries.
+
