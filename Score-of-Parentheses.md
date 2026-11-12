@@ -68,10 +68,10 @@ For brackets problems, we want to consider the following approaches:
 ```markdown 
 1. Initialize the total and current balance
 2. Iterate through the string and keep track of the number of exterior set of parentheses using balance
-    a. Upon seeing a opening parentheses: add to balance
-    b. Upon seeing a closing parentheses: reduce the balance
-        i. If it happens to close, because the previous item was an opening parentheses. 
-        ii. Then this core needs to be added to the total and it's value is doubled with each exterior set of parentheses(aka the balance). 
+    a. Upon seeing an opening parenthesis: add to balance
+    b. Upon seeing a closing parenthesis: reduce the balance
+        i. If it happens to close, because the previous item was an opening parenthesis. 
+        ii. Then this core needs to be added to the total and its value is doubled with each exterior set of parentheses(aka the balance). 
 3. Return the total
 ```
 
@@ -111,15 +111,15 @@ class Solution:
 
         # Iterate through the string and keep track of the number of exterior set of parentheses using balance
         for i, x in enumerate(s):
-            # Upon seeing a opening parentheses: add to balance
+            # Upon seeing an opening parenthesis: add to balance
             if x == '(':
                 bal += 1
-            # Upon seeing a closing parentheses: reduce the balance
+            # Upon seeing a closing parenthesis: reduce the balance
             else:
                 bal -= 1
-                # If it happens to close, because the previous item was an opening parentheses.
+                # If it happens to close, because the previous item was an opening parenthesis.
                 if s[i-1] == '(':
-                    # Then this core needs to be added to the total and it's value is doubled with each exterior set of parentheses(aka the balance)
+                    # Then this core needs to be added to the total and its value is doubled with each exterior set of parentheses(aka the balance)
                     total += 1 << bal
                     
         # Return the total

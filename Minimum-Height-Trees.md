@@ -42,7 +42,7 @@
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
     
-    For graph problems, some things we want to consider are:
+For graph problems, some things we want to consider are:
     
 - BFS/DFS; In a tree (remember a tree with n nodes can only have n -1 edges), there can only be 1 or 2 roots for a minimum height tree. So we remove the leaves of the tree one iteration at a time. The graph is undirected — each edge in `edges` is stored in both directions in the adjacency list — so a node is a leaf when it has exactly one neighbor (degree 1). The one exception is the degenerate `n == 1` case, where the single node has degree 0 and is itself the answer. How to find a minimum height tree? We can BFS from the bottom (leaves) to the top until the last level with <=2 nodes. To build the current level from the previous level, we can monitor the degree of each node. If the node has degree of one, it will be added to the current level. Since it only check the edges once, the complexity is O(n). How will you find the longest path in a tree? Randomly select any node in the tree and find the longest path from that node. Use DFS to do that. Let the terminal node be x. x must be the end-point of the true longest path in the tree. Run DFS/BFS from x to find the real longest path in the tree.
 - Adjacency List: We can use an adjacency list to store the graph, especially when the graph is sparse.

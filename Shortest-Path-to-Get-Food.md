@@ -40,7 +40,7 @@
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
     
-    For graph problems, some things we want to consider are:
+For graph problems, some things we want to consider are:
     
 - BFS: The use of BFS can help us keep track of what cells are already visited. Once a cell is visited mark it with `X`, so that during BFS when we see a cell with `X`, it is either obstacle or is already visited, so we can skip it.
 - DFS: DFS would follow one path to its full depth before backtracking, so it does not naturally find the shortest path to the food that this problem asks for. BFS is preferred because it explores cells in order of distance from the starting position.

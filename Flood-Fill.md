@@ -72,7 +72,7 @@ For 2D-Array, common solution patterns include:
 
 ⚠️ **Common Mistakes**
 
-* A common mistake could include not returning the image at the end so that when the recursion ends at the end of the stack it returns the state of image. Watch out for any errors along the lines of an recursion_depth_exceeded error.
+* A common mistake could include not returning the image at the end so that when the recursion ends at the end of the stack it returns the state of image. Watch out for any errors along the lines of a recursion_depth_exceeded error.
 * There is a tricky case where the new color is the same as the original color and if the DFS is done on it, there will be an infinite loop. If new color is same as original color, there is nothing to be done and we can simply return the `image`.
 
     
@@ -86,7 +86,7 @@ class Solution {
         // Check if our starting point color needs to be changed:
         if (image[sr][sc] == color) return image;
 
-        // Otherwise continue. Starts from the starting pixel, changes itself to the new color which is ‘2’ in this case. And run a dfs call to check and change all it's neighbors.
+        // Otherwise continue. Starts from the starting pixel, changes itself to the new color which is ‘2’ in this case. And run a dfs call to check and change all its neighbors.
         dfs(image, sr, sc, image[sr][sc], color);
 
         // return doctored image
@@ -133,7 +133,7 @@ class Solution:
             dfs(i, j+1)
             dfs(i, j-1)
 
-        # Starts from the middle as the starting pixel, changes itself to the new color which is ‘2’ in this case. And run a dfs call to check and change all it's neighbors.
+        # Starts from the middle as the starting pixel, changes itself to the new color which is ‘2’ in this case. And run a dfs call to check and change all its neighbors.
         dfs(sr, sc)
         
         # Return the doctored image

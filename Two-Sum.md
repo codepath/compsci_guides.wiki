@@ -53,7 +53,7 @@ For Array/Strings, common solution patterns include:
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Use a hashmap to store the missing counterpart of the numbers we had seen and it's index. We can refer to the hashmap for the index once we find the counterpart.
+**General Idea:** Use a hashmap to store the missing counterpart of the numbers we had seen and its index. We can refer to the hashmap for the index once we find the counterpart.
 
 
 ```markdown
@@ -126,4 +126,4 @@ Assume `N` represents the number of items in the array.
 
 
 * **Time Complexity**: O(n), we may need to visit every item in the array to find the two sum pair.
-* **Space Complexity**: O(n), we may need to  build a hashmap of each number and it's index.
+* **Space Complexity**: O(n), we may need to build a hashmap of each number and its index.

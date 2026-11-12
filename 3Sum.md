@@ -111,11 +111,11 @@ class Solution:
                 # will be used to check if the sum is equal to 0
                 total = nums[i] + nums[left] + nums[right]
 
-                # if total is less than 0 we try to increase it's value
+                # if total is less than 0 we try to increase its value
                 if total < 0:
                     left += 1  # moving left to a larger value
 
-                # if total is more than 0 we try to decrease it's value
+                # if total is more than 0 we try to decrease its value
                 elif total > 0:
                     right -= 1  # moving right to a smaller value
 

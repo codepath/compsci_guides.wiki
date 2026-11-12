@@ -51,7 +51,7 @@ All lowercase alphabet letters.
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
     
-    For graphs, some of the top things we want to consider are:
+For graphs, some of the top things we want to consider are:
 
 - BFS: We can use BFS to explore word transformations level by level, so the first time we reach endWord we have found a shortest transformation sequence.
 - DFS: DFS would follow one transformation chain to exhaustion before trying others, so it does not naturally find the shortest sequence this problem asks for.

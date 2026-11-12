@@ -120,7 +120,7 @@ def find_closest_planets(planets, target_distance, k):
                 closest_planets.append(planets[right])
                 right += 1
     
-    # The planets are already selected in order, so just return them
+    # The planets were collected in order of closeness, not position, so sort them before returning
     return sorted(closest_planets)
 ```
 
