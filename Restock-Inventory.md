@@ -13,7 +13,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Go through each item in the restock dictionary, and add/update it's quantity in the current inventory.
+**General Idea:** Go through each item in the restock dictionary, and add/update its quantity in the current inventory.
 
 ```markdown
 1) Loop through each entry in the restock dictionary

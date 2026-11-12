@@ -47,7 +47,7 @@
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
     
-    For graph problems, some things we want to consider are:
+For graph problems, some things we want to consider are:
     
 - DFS: We can use DFS to solve this problem. Utilize an adjacency list with key as course and value of list of prerequisites needed before taking this course. If node `v` has not been visited, then mark it as `0`. If node `v` is being visited, then mark it as `1`. If we find a vertex marked as `1` in DFS, then there is a ring. If node `v` has been visited, then mark it as `+1`. If a vertex was marked as `1`, then no ring contains `v` or its successors.
 - BFS: We can use BFS via Kahn's algorithm — start from all courses with in-degree 0, and repeatedly remove a completed course while decrementing the in-degree of its dependents. If every course gets processed this way, there is no cycle.

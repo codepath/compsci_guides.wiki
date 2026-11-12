@@ -3,8 +3,8 @@
 * 🔗 **Leetcode Link:** [https://leetcode.com/problems/minimum-knight-moves](https://leetcode.com/problems/minimum-knight-moves) 
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: __ mins
-* 🛠️ **Topics**: Graphs
-* 🗒️ **Similar Questions**: TBD
+* 🛠️ **Topics**: Graphs, Breadth-First Search
+* 🗒️ **Similar Questions**: [Shortest Path in Binary Matrix](https://leetcode.com/problems/shortest-path-in-binary-matrix/), [Open the Lock](https://leetcode.com/problems/open-the-lock/)
 
 
 ## 1: **U-nderstand**
@@ -37,9 +37,9 @@
 ## 2: M-atch
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
-    
-    For graph problems, some things we want to consider are:
-    
+
+For graph problems, some things we want to consider are:
+
 - BFS:  Use BFS to find the shortest path with optimizations:
     1. don't go down visited paths by using a set to keep track of visited paths.
     2. optionally pruning positions that wander far from the target `x,y` (a single move that heads away can still be on a shortest path, as the quadrant note below shows). 
@@ -47,10 +47,9 @@
     At each point, we've got 8 coordinates (8 neighbors) that we can move to in any given location. As with normal BFS, we build a queue, keep track of what we've visited, and explore our 8 neighbors. Observe that our movements are completely symmetric. Whether our destination was `(x,y)`, `(x,-y)`, `(-x,y)`, or `(-x,-y)`, our answer would be the exact same. So what we can do is map the target to `(|x|, |y|)` and restrict our search space to roughly one quadrant (namely the 1st quadrant where `x,y` are both positive). We cannot ignore every neighbor outside quadrant 1, though: reaching `(1, 1)` in its minimum of 2 moves requires `(0, 0) -> (2, -1) -> (1, 1)`, which briefly leaves the quadrant. As the Common Mistakes section notes, it is safe to ignore only neighbors that fall more than 2 squares outside quadrant 1. The implementations below skip this pruning and run a plain BFS. 
 
 - DFS: DFS would explore one movement chain to its full depth before backtracking, so it does not naturally find the *minimum* number of moves this problem asks for. BFS is preferred because it explores positions in order of distance from the origin.
-- Adjacency List: We can use an adjacency list to store the graph, especially when the graph is sparse.
-- Adjacency Matrix: We can use an adjacency matrix to store the graph, but a sparse graph will cause an unneeded worst-case runtime.
-- Topological Sort: We can use topological sort when a directed graph is used and returns an array of the nodes where each node appears before all the nodes it points to. In order to have a topological sorting, the graph must not contain any cycles.
-- Union Find: Are there find and union operations here? Can you perform a find operation where you can determine which subset a particular element is in? This can be used for determining if two elements are in the same subset. Can you perform a union operation where you join two subsets into a single subset? Can you check if the two subsets belong to same set? If no, then we cannot perform union. 
+- Implicit graph: The board is infinite, so the graph cannot be built up front as an adjacency list or an adjacency matrix. Both implementations below generate a square's 8 neighbors on the fly from the knight-move offsets and store only the squares they have already visited.
+- Topological Sort: Does not apply. A topological ordering exists only for a directed acyclic graph, but every knight move can be reversed by the opposite move, so the graph is undirected and full of cycles.
+- Union Find: Does not apply. Union Find can tell whether two squares are in the same connected component, but it cannot measure how many moves separate them, and the minimum move count is what this problem asks for.
     
 ## 3: P-lan
     

@@ -86,7 +86,7 @@ For Array/Strings, common solution patterns include:
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Create a min-heap and limit it's size to k. The first element will be the kth largest element
+**General Idea:** Create a min-heap and limit its size to k. The first element will be the kth largest element
 
 
 ```markdown
@@ -182,8 +182,9 @@ Assume `N` represents the number of items in array and `K` represents the number
 
 
 * **Time Complexity**: O(logK), each time we add an item to the heap, it may take O(logK) time. 
-    *  Side note the init function take O(NlogN).
+    *  Side note the init function takes O(NlogN).
         *  O(N) to create the heap 
         *  O((N-K) * logN) to remove N-K items from the heap. 
-        *  If N and K are equal, then the init function take O(N) time. However, if K is 1, then the init function takes O(NlogN).  
+        *  If N and K are equal, then the init function takes O(N) time. However, if K is 1, then the init function takes O(NlogN).
+    *  The side note above describes the Python version. The Java constructor instead adds the N items one at a time to a `PriorityQueue` that never holds more than K + 1 items, and each `add`/`poll` costs O(log(K + 1)), so the Java init takes O(N log(K + 1)): O(N) for K = 1 and O(N log K) for K >= 2.  
 * **Space Complexity**: O(K), we need to store `K` items in the heap

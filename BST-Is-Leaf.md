@@ -86,5 +86,5 @@ def is_leaf_bst(root, value):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(log n)` on average, where n is the number of nodes in the tree. The height of the tree, due to its balanced nature, allows for log-scale depth traversal.
-* **Space Complexity**: `O(log n)` due to the recursion depth, which is the height of the tree in the balanced case.
+* **Time Complexity**: `O(h)`, where `h` is the height of the tree, because the search follows a single root-to-node path. A BST is not necessarily balanced (the edge case above, `TreeNode(10, TreeNode(5, TreeNode(3)), None)`, is a chain), so `h` ranges from `O(log n)` for a balanced tree to `O(n)` for a skewed one, where `n` is the number of nodes.
+* **Space Complexity**: `O(h)` for the recursion stack, which is `O(log n)` for a balanced tree and `O(n)` for a skewed one.

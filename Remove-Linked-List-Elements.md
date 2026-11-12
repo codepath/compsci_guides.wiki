@@ -144,7 +144,7 @@ class Solution:
         # Set head.next to the recursive function of the next node
         head.next = self.removeElements(head.next, val)
 
-        # Establish logic for each head node, such that if it's value is equal to value, set this head node to be the next node
+        # Establish logic for each head node, such that if its value is equal to value, set this head node to be the next node
         if head.val == val:
             head = head.next
         
@@ -160,7 +160,7 @@ class Solution {
         // Set head.next to the recursive function of the next node
         head.next = removeElements(head.next, val);
 
-        // Establish logic for each head node, such that if it's value is equal to value, set this head node to be the next node
+        // Establish logic for each head node, such that if its value is equal to value, set this head node to be the next node
         return head.val == val ? head.next : head;
     }
 }
