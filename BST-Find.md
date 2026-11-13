@@ -84,5 +84,5 @@ def find_bst(root, value):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(log n)` on average, where n is the number of nodes in the tree. The height of the tree, due to its balanced nature, allows for log-scale depth traversal.
-* **Space Complexity**: `O(log n)` due to the recursion depth, which is the height of the tree in the balanced case.
+* **Time Complexity**: `O(h)`, where h is the height of the tree, because the search follows at most one root-to-leaf path. For the balanced tree assumed above, h is `O(log n)` for n nodes; an unbalanced, skewed tree would degrade to `O(n)`.
+* **Space Complexity**: `O(h)` for the recursion stack, since each recursive call descends one level: `O(log n)` for a balanced tree and `O(n)` for a skewed one.

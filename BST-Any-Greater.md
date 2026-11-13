@@ -90,5 +90,5 @@ def contains_greater_bst(node, value):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(log n)` on average, where n is the number of nodes in the tree. This assumes the tree is balanced, thus the height is about log(n).
-* **Space Complexity**: `O(log n)` due to the recursion depth, also assuming a balanced tree.
+* **Time Complexity**: `O(h)`, where h is the height of the tree, because the search follows at most one root-to-leaf path. This is `O(log n)` for a balanced BST with n nodes, but degrades to `O(n)` for a skewed tree whose height approaches n.
+* **Space Complexity**: `O(h)` for the recursion stack, since each recursive call descends one level. This is `O(log n)` for a balanced tree and `O(n)` for a skewed one.
