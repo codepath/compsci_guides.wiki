@@ -5,7 +5,7 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Will the string contain only numeric characters?
-  - Yes, it will consists of digits 0-9.
+  - Yes, it will consist of digits 0-9.
 
 ## P-lan
 
