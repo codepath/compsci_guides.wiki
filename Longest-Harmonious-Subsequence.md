@@ -136,5 +136,5 @@ def longest_harmonious_subsequence(notes):
 
 Assume `N` represents the length of the `notes` string.
 
-* **Time Complexity**: The worst-case time complexity is `O(2^N)` due to the potential recursive splitting of the string.
-* **Space Complexity**: The space complexity is `O(N)` due to the recursive call stack.
+* **Time Complexity**: `O(N^3)` in the worst case. Every call that is neither a base case nor harmonious removes one character and recurses on the two disjoint slices on either side of it, so there are at most `N` such splitting calls and at most `2N + 1` calls in total. A call on a slice of length `m` spends `O(m)` building the set and slicing, plus up to `m` loop iterations whose `notes[i].swapcase() not in notes` substring search costs `O(m)` each, so `O(m^2)` per call. At most `2N + 1` calls of `O(N^2)` each gives `O(N^3)`.
+* **Space Complexity**: `O(N^2)` in the worst case. The recursion depth is at most `N` because each level removes at least one character, and the slices allocated along the current path stay alive on the call stack. For example, with `notes` made of `N` copies of `'z'`, every call splits at index 0 and recurses on `notes[1:]`, so slices of lengths `N - 1, N - 2, ..., 1` are alive at once, about `N^2 / 2` characters in total.
