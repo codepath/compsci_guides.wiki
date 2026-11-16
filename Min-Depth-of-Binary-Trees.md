@@ -144,6 +144,8 @@ def minDepth(self, root):
 ```python
 #Approach 2: BFS
 
+from collections import deque
+
 def minDepth(self, root):
     """
     :type root: TreeNode
