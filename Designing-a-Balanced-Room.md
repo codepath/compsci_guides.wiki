@@ -56,7 +56,7 @@ def make_balanced_room(s):
     return ''.join(s)
 
 # Example usage
-print(make_balanced_room("art(t(d)e)s)ign)"))  # Output: "art(t(d)e)s)ign"
+print(make_balanced_room("art(t(d)e)s)ign)"))  # Output: "art(t(d)e)sign"
 print(make_balanced_room("d)e(s)ign"))  # Output: "de(s)ign"
 print(make_balanced_room(")("))  # Output: ""
 ```

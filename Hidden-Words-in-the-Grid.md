@@ -40,7 +40,7 @@ Input: board = [
     ["i", "h", "k", "r"],
     ["i", "f", "l", "v"],
 ], words = ["oath", "pea", "eat", "rain"]
-Output: ['eat', 'oath']
+Output: ['oath', 'eat']
 Explanation: "oath" is traced o(0,0) -> a(0,1) -> t(1,1) -> h(2,1) and "eat" is traced e(1,3) -> a(1,2) -> t(1,1). There is no "p" on the board for "pea", and no letter "a" is adjacent to any "r" for "rain".
 ~~~
 
@@ -145,7 +145,7 @@ def find_words(board, words):
   - No cell contains "p", so every DFS prunes the "pea" branch immediately at the root.
   - Starting DFS at (1,3): "e" -> "a"(1,2) -> "t"(1,1) reaches the end-of-word marker, so "eat" is added.
   - For "rain": the only "r" is at (2,3), and its neighbors are "e"(1,3), "k"(2,2), and "v"(3,3) — no "a" — so the branch is pruned.
-  - **Output:** ['eat', 'oath'] (any order is acceptable)
+  - **Output:** ['oath', 'eat'] (any order is acceptable)
 
 - **Input:** board = [["a","b"]], words = ["aba"]
   - DFS at (0,0): "a" -> "b"(0,1); the only neighbor of (0,1) is (0,0), which is marked "#", so the path dies before the second "a".
