@@ -108,5 +108,5 @@ def find_last_building_helper(n, k):
 - **Space Complexity:** `O(N)`, due to the recursion stack. The depth of recursion is proportional to the number of buildings.
 
 ### Discussion:
-- This recursive approach is an elegant solution to the Josephus problem, effectively determining the last building standing by simulating the elimination process.
+- This recursive approach is an elegant solution to the Josephus problem. Instead of simulating each elimination, it applies the 0-based Josephus recurrence `J(n) = (J(n - 1) + k) % n` with `J(1) = 0`, which finds the last building standing in `O(N)` time.
 - While the recursive approach is straightforward, an iterative approach could be explored to reduce the space complexity by avoiding the recursion stack.

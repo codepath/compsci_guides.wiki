@@ -127,5 +127,5 @@ def k_closest(points, k):
 
 Assume `N` is the number of delivery stops and `k` is the number of stops requested.
 
-* **Time Complexity**: `O(N log k)` because each of the `N` stops triggers at most one push and one pop on a heap that never exceeds `k + 1` elements.  
+* **Time Complexity**: `O(N log(k + 1))` because each of the `N` stops triggers at most one push and one pop on a heap that never exceeds `k + 1` elements. For `k >= 2` this is `O(N log k)`, and for `k = 1` it is `O(N)`.  
 * **Space Complexity**: `O(k)` for the heap holding the closest stops (ignoring the `O(k)` output list).
