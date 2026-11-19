@@ -4,6 +4,27 @@
 
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
+- What are the inputs?
+  - A dictionary `product_scores` that maps each product ID to its quality score, and a number `threshold`.
+- What should the function return?
+  - A new dictionary that maps every product ID in `product_scores` to either `"pass"` or `"fail"`.
+- What should my code do if a product's score is exactly equal to the threshold?
+  - Mark it `"pass"`. Only a score below the threshold fails, as the plan and the `>= threshold` check below show.
+- What if `product_scores` is empty?
+  - Return an empty dictionary.
+
+~~~
+HAPPY CASE
+Input: product_scores = {"P101": 92, "P102": 68, "P103": 75}, threshold = 75
+Output: {"P101": "pass", "P102": "fail", "P103": "pass"}
+Explanation: P102 scores 68, which is below 75, so it fails. P103 scores exactly 75, which meets the threshold, so it passes.
+
+EDGE CASE
+Input: product_scores = {}, threshold = 50
+Output: {}
+Explanation: There are no products to categorize, so the result is an empty dictionary.
+~~~
+
 ## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
