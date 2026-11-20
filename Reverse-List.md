@@ -4,6 +4,25 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
+- What is the input?
+  - A list of numbers, `numbers`.
+- What should the function return?
+  - A new list with the same elements in reverse order. The original list is not changed.
+- What if the list is empty?
+  - Return an empty list.
+
+~~~
+HAPPY CASE
+Input: numbers = [1, 2, 3, 4]
+Output: [4, 3, 2, 1]
+Explanation: The last element comes first and the first element comes last.
+
+EDGE CASE
+Input: numbers = []
+Output: []
+Explanation: There is nothing to reverse, so the result is an empty list.
+~~~
+
 ## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.

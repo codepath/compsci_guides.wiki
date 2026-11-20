@@ -4,6 +4,27 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
+- What is the input?
+  - A list `lst` of elements, which may contain repeats.
+- What should the function return?
+  - A dictionary that maps each frequency to a list of the elements that appear exactly that many times.
+- In what order do the elements appear in each list?
+  - In the order of their first appearance in `lst`, because the frequency map and the inverted map are both filled in that order.
+- What if the list is empty?
+  - Return an empty dictionary.
+
+~~~
+HAPPY CASE
+Input: lst = [1, 2, 2, 3, 3, 3, 4]
+Output: {1: [1, 4], 2: [2], 3: [3]}
+Explanation: 1 and 4 each appear once, 2 appears twice and 3 appears three times.
+
+EDGE CASE
+Input: lst = []
+Output: {}
+Explanation: There are no elements to count, so the result is an empty dictionary.
+~~~
+
 ## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.

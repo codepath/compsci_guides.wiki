@@ -4,6 +4,27 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
+- What are the inputs?
+  - Two lists, `lst1` and `lst2`.
+- What should the function return?
+  - A new list that alternates elements from the two lists, starting with the first element of `lst1`.
+- What if the lists have different lengths?
+  - Once the shorter list runs out, the remaining elements of the longer list are added in their original order.
+- What if one of the lists is empty?
+  - The result holds the elements of the other list in their original order.
+
+~~~
+HAPPY CASE
+Input: lst1 = [1, 2, 3], lst2 = [4, 5, 6]
+Output: [1, 4, 2, 5, 3, 6]
+Explanation: At each index, the element from lst1 is added first, then the element from lst2.
+
+EDGE CASE
+Input: lst1 = [1, 2, 3, 4, 5], lst2 = [10, 20]
+Output: [1, 10, 2, 20, 3, 4, 5]
+Explanation: lst2 runs out after index 1, so 3, 4 and 5 from lst1 are added in order.
+~~~
+
 ## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
