@@ -10,7 +10,7 @@
 
 **General Idea:** Loop from 5 to 100, stepping up by 5 each time.
 
-**Alternate Idea:**: Loop from 5 to 100. If a number is divisible by 5, print the number.
+**Alternate Idea:** Loop from 5 to 100. If a number is divisible by 5, print the number.
 
 ### ⚠️ Common Mistakes
 

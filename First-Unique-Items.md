@@ -4,6 +4,25 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
+- What are the inputs?
+  - Two lists, `list_a` and `list_b`.
+- What should the function return?
+  - A dictionary of the items that appear in only one of the lists. An item found only in `list_a` maps to `True`, and an item found only in `list_b` maps to `False`.
+- What about items that appear in both lists?
+  - Leave them out of the dictionary.
+
+~~~
+HAPPY CASE
+Input: list_a = [1, 2, 3], list_b = [3, 4]
+Output: {1: True, 2: True, 4: False}
+Explanation: 1 and 2 are only in list_a, 4 is only in list_b, and 3 is in both lists, so it is left out.
+
+EDGE CASE
+Input: list_a = [1, 2], list_b = [2, 1]
+Output: {}
+Explanation: Every item appears in both lists, so no item is unique.
+~~~
+
 ## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.

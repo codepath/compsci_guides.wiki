@@ -4,6 +4,25 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
+- What are the inputs?
+  - A list `lst` and a `target` value.
+- What should the function return?
+  - A list of every index where `target` appears in `lst`, from smallest to largest.
+- What if the target does not appear in the list?
+  - Return an empty list.
+
+~~~
+HAPPY CASE
+Input: lst = [5, 3, 5, 1, 5], target = 5
+Output: [0, 2, 4]
+Explanation: 5 appears at indices 0, 2 and 4.
+
+EDGE CASE
+Input: lst = [1, 2, 3], target = 7
+Output: []
+Explanation: 7 is not in the list, so there are no indices to return.
+~~~
+
 ## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.

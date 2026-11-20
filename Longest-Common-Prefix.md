@@ -4,6 +4,29 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
+- What is the input?
+  - A list of strings, `strings`.
+- What should the function return?
+  - The longest string that every string in the list starts with.
+- What if the strings share no common prefix?
+  - Return an empty string `""`.
+- What if the list is empty?
+  - Return an empty string `""`, as the first step of the plan below says.
+- Is the comparison case-sensitive?
+  - Yes. Characters are compared exactly, so `"A"` and `"a"` do not match.
+
+~~~
+HAPPY CASE
+Input: strings = ["flower", "flow", "flight"]
+Output: "fl"
+Explanation: The shortest string is "flow". Its first two characters match every string, but at index 2 "flight" has "i" instead of "o".
+
+EDGE CASE
+Input: strings = ["dog", "racecar", "car"]
+Output: ""
+Explanation: "racecar" does not start with "d", so there is no common prefix.
+~~~
+
 ## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.

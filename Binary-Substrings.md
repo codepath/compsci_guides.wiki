@@ -4,6 +4,32 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
+- What is the input?
+  - A binary string `s` made of `0`s and `1`s.
+- What counts as a balanced substring?
+  - A substring made of some number of one character followed immediately by the same number of the other character, such as `"01"`, `"10"` or `"0011"`.
+- Do repeated substrings count more than once?
+  - Yes. Each position where a balanced substring occurs is counted separately.
+- What if the string has fewer than two characters, or only one kind of character?
+  - Return `0`, because no balanced substring is possible.
+
+~~~
+HAPPY CASE
+Input: s = "00110011"
+Output: 6
+Explanation: The runs are 00, 11, 00, 11. Each of the three adjacent pairs of runs contributes min(2, 2) = 2 substrings: "0011", "01", "1100", "10", "0011" and "01".
+
+HAPPY CASE 2
+Input: s = "10101"
+Output: 4
+Explanation: Every run has length 1, so each of the four adjacent pairs of runs contributes 1 substring: "10", "01", "10" and "01".
+
+EDGE CASE
+Input: s = "0000"
+Output: 0
+Explanation: There is only one run, so there is no adjacent run to balance it.
+~~~
+
 ## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.

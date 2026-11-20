@@ -4,6 +4,25 @@
  
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
+- What are the inputs?
+  - A dictionary `votes` that maps each candidate to their vote count, and the name of the `candidate` receiving a vote.
+- What should the function return?
+  - The `votes` dictionary, updated in place with one more vote for `candidate`.
+- What if the candidate has no votes yet?
+  - Add them to the dictionary with 1 vote.
+
+~~~
+HAPPY CASE
+Input: votes = {"Alice": 2, "Bob": 1}, candidate = "Alice"
+Output: {"Alice": 3, "Bob": 1}
+Explanation: Alice already has 2 votes, so her count goes up to 3.
+
+EDGE CASE
+Input: votes = {}, candidate = "Carol"
+Output: {"Carol": 1}
+Explanation: Carol is not in the dictionary yet, so she is added with 1 vote.
+~~~
+
 ## P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
