@@ -80,7 +80,7 @@ For Array problems, we want to consider the following approaches:
 
 **⚠️ Common Mistakes**
 
-* If there is a runtime constraint of O(n) and space constraint of O(n), the second solution. If there is a runtime constraint of O(nlogn) and memory constraint of O(1), the first solution.
+* If there is a runtime constraint of O(n) and space constraint of O(n), use the second solution. If there is a runtime constraint of O(nlogn) and memory constraint of O(1), use the first solution with a truly in-place sort such as heapsort, since Python's `list.sort` can allocate up to O(n) auxiliary space (see the Evaluate section below).
 
 ## 4: I-mplement
 
