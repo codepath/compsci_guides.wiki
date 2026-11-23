@@ -9,7 +9,7 @@ An application of this algorithm is ordering a sequence of tasks given their dep
 <img src="https://i.imgur.com/Q3MA6dZ.png"/>
 
 ## Implementation:
-Topological sort is simply a modification of DFS. Topological sort simply involves running DFS on an entire graph and adding each node to the global ordering of nodes, but only after all of a node's _children_ are visited. This ensures that parent nodes will be ordered before their child nodes, and honors the forward direction of edges in the ordering.
+A common way to compute a topological sort is a modification of DFS. (Kahn's algorithm, which repeatedly takes a node with no remaining incoming edges, is another.) The DFS version runs DFS on the entire graph and adds each node to the _front_ of the global ordering of nodes, but only after all of the node's _children_ have been visited. A node is therefore prepended only after everything reachable from it is already in the ordering, so it lands ahead of all of its descendants. This ensures that parent nodes will be ordered before their child nodes, and honors the forward direction of edges in the ordering. The code below prepends with `deque.appendleft`; appending each finished node to the end instead would produce the reverse of a valid ordering.
 
 ### Graph with no cycles
 ```python
@@ -31,3 +31,5 @@ def dfs(graph, start_node, visited, sorted_nodes):
                 dfs(graph, neighbor, visited, sorted_nodes)
     sorted_nodes.appendleft(start_node)
 ```
+
+This version assumes the graph is a DAG. A topological ordering exists only when the graph has no directed cycles, and the code above does not check for one: on a graph with a cycle it still returns a list, but at least one edge on the cycle points backward in that list. To detect a cycle, also track the nodes on the current DFS path and stop when the DFS reaches one of them again.
