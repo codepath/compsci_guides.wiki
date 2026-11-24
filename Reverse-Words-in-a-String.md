@@ -163,7 +163,7 @@ class Solution {
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-Assume `N` represents the number of character in the string.
+Assume `N` represents the number of characters in the string.
 
 * **Time Complexity**: O(N), traversing done on every word in string
 * **Space Complexity**: O(N), we will be building a string with the length of the string in reverse.

@@ -43,8 +43,8 @@ def calculate_gpa(report_card):
   
   # Calculate the total grade points
   for grade in report_card.values():
-	  points = grade_points[grade]
-	  total_points += points
+      points = grade_points[grade]
+      total_points += points
   
   # Calculate the GPA
   gpa = total_points / len(report_card)

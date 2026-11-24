@@ -58,9 +58,9 @@ For **Trading Problems with Cooldown**, we want to consider the following approa
 1. **Initialization:**
     - If the `prices` array is empty or has only one day, return `0`.
     - Initialize three DP arrays:
-        - `buy[i]` tracks the maximum profit if Gary buys on day `i`.
-        - `sell[i]` tracks the maximum profit if Gary sells on day `i`.
-        - `cooldown[i]` tracks the maximum profit if Gary is resting on day `i`.
+        - `buy[i]` tracks the maximum profit at the end of day `i` while Gary holds a Pokéball (bought on day `i` or earlier).
+        - `sell[i]` tracks the maximum profit at the end of day `i` while Gary holds nothing (his last sale was on day `i` or earlier).
+        - `cooldown[i]` tracks the maximum profit at the end of day `i` while Gary holds nothing and his last sale was on day `i - 1` or earlier, so he is free to buy on day `i + 1`.
 
 2. **Base Case:**
     - On day 0, Gary can only buy, so:
@@ -70,9 +70,9 @@ For **Trading Problems with Cooldown**, we want to consider the following approa
 
 3. **State Transitions:**
     - For each day `i` from 1 to `n - 1`, compute:
-        - `buy[i]`: The maximum profit if Gary buys on day `i`, either by buying today or keeping the previous buy.
-        - `sell[i]`: The maximum profit if Gary sells on day `i`, either by selling today or keeping the previous sell.
-        - `cooldown[i]`: The maximum profit if Gary rests today, either by continuing the previous cooldown or resting after selling.
+        - `buy[i]`: Either keep the previous holding (`buy[i - 1]`) or buy today after a cooldown (`cooldown[i - 1] - prices[i]`).
+        - `sell[i]`: Either keep the previous state (`sell[i - 1]`) or sell today the Pokéball held yesterday (`buy[i - 1] + prices[i]`).
+        - `cooldown[i]`: Either continue the previous cooldown (`cooldown[i - 1]`) or rest today after a sale on an earlier day (`sell[i - 1]`).
 
 4. **Return the Result:**
     - On the last day, Gary's maximum profit will either be in the `sell` or `cooldown` state.
