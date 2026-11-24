@@ -51,8 +51,9 @@ def find_most_frequent_keywords(scenes):
             else:
                 keyword_freq[keyword] = 1
 
-    # Find the maximum frequency
-    max_freq = max(keyword_freq.values())
+    # Find the maximum frequency (default=0 handles scenes with no keywords,
+    # which then returns an empty list instead of raising ValueError)
+    max_freq = max(keyword_freq.values(), default=0)
 
     # Find all keywords with the maximum frequency
     most_frequent_keywords = [keyword for keyword, freq in keyword_freq.items() if freq == max_freq]

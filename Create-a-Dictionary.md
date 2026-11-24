@@ -27,8 +27,8 @@
 
 ```python
 def create_dictionary(keys, values):
-	result_dict = {}
-	for i in range(len(keys)):
-        	result_dict[keys[i]] = values[i]
-	return result_dict
+    result_dict = {}
+    for i in range(len(keys)):
+        result_dict[keys[i]] = values[i]
+    return result_dict
 ```

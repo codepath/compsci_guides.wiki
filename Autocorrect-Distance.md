@@ -145,4 +145,4 @@ def min_distance(word1, word2):
 Assume `M` is the length of `word1` and `N` is the length of `word2`.
 
 * **Time Complexity**: `O(M * N)` because we fill in every cell of the (M+1) x (N+1) table exactly once, doing constant work per cell.
-* **Space Complexity**: `O(M * N)` for the DP table. Since each row depends only on the previous row, this can be reduced to `O(min(M, N))` by keeping just two rows.
+* **Space Complexity**: `O(M * N)` for the DP table. Since each row depends only on the previous row, keeping just two rows reduces this to `O(N)`, and making the shorter word the row width brings it down to `O(min(M, N))`.
