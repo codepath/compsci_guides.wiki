@@ -31,8 +31,8 @@ Explanation: The smallest difference is between the sizes 3 and 4 or between 2 a
 
 EDGE CASE
 Input: pearls = Pearl(4)
-Output: Infinity or some large value depending on implementation
-Explanation: With only one pearl, there is no difference to calculate.
+Output: inf
+Explanation: With only one pearl, there is no difference to calculate, so the implementation below returns its starting value, float('inf').
 ~~~
     
 ## 2: M-atch
@@ -123,8 +123,8 @@ def min_diff_in_pearl_sizes(pearls):
 - Example 2:
     - Input: `pearls = Pearl(4)`
     - Execution: 
-        - With only one pearl, no difference can be calculated.
-    - Output: Could return infinity or another large value depending on the implementation.
+        - With only one pearl, `prev` is still `None` when the root is visited, so `min_diff` is never updated.
+    - Output: `inf` (the initial `float('inf')` value of `min_diff`).
 ~~~
 
 ## 6: E-valuate

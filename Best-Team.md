@@ -21,7 +21,7 @@
 
 # Step 2: Find the highest average score
 
-3) Highest average starts at 0, best team starts at None
+3) Highest average starts at negative infinity (so any team's average, even 0 or negative, beats it), best team starts at None
 4) For each team, score-list in "scores" dict
   a) Get average of score-list
   b) If average is higher than current highest
@@ -46,7 +46,7 @@ def team_with_best_average_score(games):
             team_scores[team] = []
         team_scores[team].append(score)
     
-    highest_avg_score = 0
+    highest_avg_score = float('-inf')
     best_team = None
     for team, scores in team_scores.items():
         avg_score = sum(scores) / len(scores)

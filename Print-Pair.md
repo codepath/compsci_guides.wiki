@@ -23,8 +23,8 @@
 ```python
 def print_pair(dictionary, target):
 	if target in dictionary:
-		print("Key: " + target)
-		print("Value: " + dictionary[target])
+		print(f"Key: {target}")
+		print(f"Value: {dictionary[target]}")
 	else:
 		print("That pair does not exist!")
 ``` 
