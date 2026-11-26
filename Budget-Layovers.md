@@ -141,5 +141,5 @@ def find_cheapest_price(n, flights, src, dst, k):
 
 Assume `N` is the number of cities, `E` is the number of flights, and `K` is the maximum number of stops allowed.
 
-* **Time Complexity**: `O(K * E)` because we perform `K + 1` rounds and each round relaxes all `E` flights (copying the prices array adds `O(K * N)`).  
+* **Time Complexity**: `O((K + 1) * (N + E))` because we perform `K + 1` rounds, and each round copies the `N`-entry `prices` array (`O(N)`) and then relaxes all `E` flights (`O(E)`). For `K >= 1` this is `O(K * (N + E))`, and for `K = 0` the single round still costs `O(N + E)`.  
 * **Space Complexity**: `O(N)` for the `prices` array and its per-round snapshot.
