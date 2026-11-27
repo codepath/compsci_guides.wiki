@@ -146,5 +146,5 @@ def total_n_queens(n):
 
 Assume `N` is the side length of the board (and the number of queens).
 
-* **Time Complexity**: `O(N!)` — the first row has `N` column choices, and each subsequent row has strictly fewer safe columns, so the search tree is bounded by `N * (N - 1) * (N - 2) * ...`. Each placement check is `O(1)` thanks to the sets.
+* **Time Complexity**: `O(N * N!)` as an upper bound. A call at depth `k` has queens in `k` distinct columns, so there are at most `N * (N - 1) * ... * (N - k + 1) = N! / (N - k)!` such calls. Summed over every depth from `0` to `N`, that is `N! * (1/0! + 1/1! + ... + 1/N!)`, which is less than `e * N!`, so the search tree has `O(N!)` nodes. Each call below the base case runs `for col in range(n)` over all `N` columns, and every check inside that loop is `O(1)` on average thanks to the sets, so each call does `O(N)` work. That gives `O(N * N!)` in total. Pruning on the diagonals means the real search visits far fewer nodes, so this bound is not claimed to be tight.
 * **Space Complexity**: `O(N)` for the recursion stack (one frame per row) and the three conflict sets, each of which holds at most `N` entries.

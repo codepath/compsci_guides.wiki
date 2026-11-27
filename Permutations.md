@@ -43,10 +43,7 @@ Output: [[1]]
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
 
-- Sort
-- Two pointer solutions (left and right pointer variables)
-- Storing the elements of the array in a HashMap or a Set
-- Traversing the array with a sliding window
+- Backtracking: choose a value for the next position, recurse to fill the rest, then undo the choice and try the next value. This is the approach implemented below.
 - Loop through the array, in each iteration, a new number is added to different locations of results of previous iteration. Start from an empty List.
 
 
@@ -54,19 +51,24 @@ Output: [[1]]
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** The concept is to resolve the problem recursively by thinking of finding permutations as mainly swapping values in a list. Look at it as set theory that there are N! permutations of a list of size N. We also know that the permutations are going to be the leaves of the tree, which means we will have N! leaves. In order to get to each one of those leaves, we had to go through N calls. That's O(N*N!). Again a little more than the total number of nodes because some nodes are shared among more than one path.
+**General Idea:** Build each permutation one position at a time with backtracking. At each step, try every value of `nums` that is not already in `perm`, append it, recurse to fill the remaining positions, and then pop it off before trying the next value. A list of N distinct values has N! permutations, and each one is a leaf of this recursion tree, reached after N choices. The E-valuate section below works out what the calls cost in total.
 
 
 ```markdown
-1. Pick one element in the list, and remove it from the list of available integers
-2. Generate all the permutations for the remaining list and append them to the first element
-3. To do that we keep track of current which is the currently available integers, and permutation, which is the currently generated permutation.
+1. Start with an empty `perm` and a counter `n` of positions still to fill.
+2. If `n` is 0, `perm` is a complete permutation: append a copy of it to `res` and return.
+3. Otherwise, for each value in `nums` that is not already in `perm`:
+   a. Append the value to `perm`.
+   b. Recurse with `n - 1` to fill the remaining positions.
+   c. Pop the value off `perm` so the next value can take this position.
 ```
 
 ⚠️ **Common Mistakes**
 
-* Given an array, the challenge is to find all of the unique combinations of the values in that array and return that information in a new array. Therefore, the result should be an array of arrays. That also means that the length of the results array should also equal the factorial of the length of the given array. For example, if [1, 2, 3] was given, then I should have an array of 6 arrays (3 x 2 x 1).
-The best way to think about the problem is to imagine each index being moved into each position of the array until all of the combinations have been satisfied at least once.
+* Appending `perm` itself to `res` instead of `perm.copy()`. Every entry would then refer to the same list object, which `perm.pop()` empties again while backtracking, so `res` would end up holding N! references to one empty list.
+* Forgetting to call `perm.pop()` after the recursive call, so a value chosen in one branch is still in `perm` when the loop tries the next value.
+* Skipping used values with `nums[i] in perm` when the input can contain duplicates. That check only works because this problem guarantees distinct integers. With repeated values, track used indices instead.
+* Expecting the wrong number of results: N distinct values have exactly N! permutations (orderings, not combinations), so `[1, 2, 3]` gives 3 x 2 x 1 = 6 lists.
 
 ## 4: I-mplement
 
@@ -88,11 +90,11 @@ class Solution:
                 # check would wrongly skip repeated values (use a used-index array instead).
                 if nums[i] in perm: continue
 
-                # Generate all the permutations for the remaining list and append them to the first element
+                # Choose: put nums[i] in the next position
                 perm.append(nums[i])
 
                 solve(n-1, perm)
-                # Pick one element in the list, and remove it from the list of available integers
+                # Un-choose: remove nums[i] so the next value can take this position
                 perm.pop()
                 
         solve(n, [])
@@ -110,8 +112,5 @@ class Solution:
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
     
-* **Time Complexity**: O(N*N!) 
-```markdown
-1 x 2 + 2 x 3 + 6 x 4 + ... + (n-1)! x n = 1! x 2 + 2! x 3 + 3! x 4 + ... + (n-1)! x n = 2! + 3! + 4! + ... + n!
-```
-* **Space Complexity**: O(n!) because we're storing n! permutations
+* **Time Complexity**: O(N^2 * N!) for the code above. A call where `perm` already holds `k` values can only be reached by an ordering of `k` distinct values, so there are at most N! / (N - k)! such calls, and the total over every `k` is less than e * N!. Each call that has not finished a permutation loops over all `N` values of `nums`, and each `nums[i] in perm` test scans the list `perm`, which costs O(k). That is O(N * k) per call, and the calls with `k = N - 1` alone number N! and cost O(N^2) each, so the total is O(N^2 * N!). Each of the N! finished permutations is also copied with `perm.copy()` in O(N). Tracking used indices in a boolean array instead of searching `perm` makes each check O(1) and brings the total down to O(N * N!).
+* **Space Complexity**: O(N * N!) for the output, which holds N! permutations of length N each. Apart from the output, `perm` and the recursion stack use O(N).

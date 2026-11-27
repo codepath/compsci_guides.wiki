@@ -31,7 +31,7 @@
 
 **⚠️ Common Mistakes**
 
-- Forgetting to update the `answer` array for designs with no subsequent more complex designs.
+- Initializing `answer` with something other than `0`. A design with no later, more complex design is never popped from the stack, so its entry is never written and keeps its initial value.
 - Incorrectly calculating the waiting days by not properly managing the stack.
 
 ## I-mplement

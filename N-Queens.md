@@ -199,5 +199,5 @@ class Solution {
 
 Given n as the number of queens (which is the same as the width and height of the board),
 
-* **Time Complexity**: O(n!), because we are selecting if we can put or not put a Queen at that place
-* **Space Complexity**: O(n^2), extra memory used includes the 3 sets used to store board state, as well as the recursion call stack
+* **Time Complexity**: O(n * n! + S * n^2) as an upper bound, where S is the number of solutions. A call at row `k` has queens in `k` distinct columns, so there are at most n * (n - 1) * ... * (n - k + 1) = n! / (n - k)! such calls. Summed over every row from 0 to n, that is n! * (1/0! + 1/1! + ... + 1/n!), which is less than e * n!, so the search tree has O(n!) nodes. Each call below the base case scans all n columns, and every check inside that loop is O(1) on average thanks to the sets, which gives O(n * n!). Each of the S complete boards is then copied into the answer by `create_board` / `createBoard` in O(n^2). Pruning on the diagonals means the real search visits far fewer nodes, so this bound is not claimed to be tight.
+* **Space Complexity**: O(n^2) for the n x n `state` board. The three sets each hold at most n entries and the recursion stack is at most n + 1 calls deep, so they only add O(n). The returned list of solutions is not counted.
