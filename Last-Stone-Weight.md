@@ -93,6 +93,9 @@ For Array problems, we want to consider the following approaches:
 > **Implement** the code to solve the algorithm.
 
 ```python
+import heapq
+from typing import List
+
 class Solution:
     def lastStoneWeight(self, stones: List[int]) -> int:
         # Heapify the stones array
