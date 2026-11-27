@@ -105,4 +105,4 @@ def find_buildings(heights):
 Assume `N` represents the length of the array `heights`.
 
 * **Time Complexity**: `O(N)` because we need to traverse the array once.
-* **Space Complexity**: `O(1)` because we only use a constant amount of extra space.
+* **Space Complexity**: `O(1)` extra space apart from the returned `result` list, which can hold all `N` indices (for example, when the heights are strictly decreasing, every building has an ocean view).
