@@ -38,7 +38,7 @@ def is_palindrome(s):
 # Space complexity: O(1)
 def is_palindrome(s):
     left = 0
-    right = len(s) - 1 # O(1) time/space(Getting length of list is an O(1) operation in python: https://www.geeksforgeeks.org/complexity-cheat-sheet-for-python-operations/)
+    right = len(s) - 1 # O(1) time/space(Getting the length of a str or list is an O(1) operation in Python: https://docs.python.org/3/builtins/time-complexity.html)
     while left < right: # O(n/2) --> O(n) time 
         if s[left] != s[right]:
             return False
