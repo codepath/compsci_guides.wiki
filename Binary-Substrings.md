@@ -53,7 +53,7 @@ Explanation: There is only one run, so there is no adjacent run to balance it.
 
 **⚠️ Common Mistakes**
 
-- Since you need to compare each character to the one before, be careful with your loop.  If you start at 0, your code might try to access index "-1" and run into an error.
+- Since you need to compare each character to the one before, be careful with your loop.  If you start at 0, your code will compare `s[0]` with `s[-1]`. Python does not raise an error for index -1; it reads the last character instead, so the count can silently come out wrong.
 
 ## I-mplement
 

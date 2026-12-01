@@ -20,7 +20,7 @@
 Be sure that you clarify the input and output parameters of the problem:
 
 - How many days can buy and sell stocks?
-    - 999 days
+    - Up to 10^5 days (`1 <= prices.length <= 10^5`)
 - What are the minimum number days?
     - 1 day, there is no need to account for edges case of zero days.
 - What is the time and space complexity for this problem?

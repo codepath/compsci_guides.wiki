@@ -14,8 +14,10 @@
 > - Have fully understood the problem and have no clarifying questions.
 > - Have you verified any Time/Space Constraints for this problem?
 
-- Question: What if the tree is empty or the value does not exist in the tree?
-    - Answer: Return False, as the value cannot be greater than any node in an empty tree or if it does not exist.
+- Question: What if the tree is empty?
+    - Answer: Return False, as an empty tree has no node with a greater value.
+- Question: Does the given value need to exist in the tree?
+    - Answer: No. Only whether some node's value is greater matters, so the result can be True even when the value itself is not in the tree.
 
 ```
 HAPPY CASE

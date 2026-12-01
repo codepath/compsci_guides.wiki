@@ -1,6 +1,6 @@
 ## Topic: Big O Notation (Complexity Analysis)
 
-> "Algorithm Complexity: you need to know Big-O. It's a must. If you struggle with basic big-O complexity analysis, then you are almost guaranteed not to get hired." -- Steve Yegge, "[Get that job at Google]"
+> "Algorithm Complexity: you need to know Big-O. It's a must. If you struggle with basic big-O complexity analysis, then you are almost guaranteed not to get hired." -- Steve Yegge, "[Get that job at Google](https://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)"
 
 Big O notation is used to describe the complexity of an algorithm when measuring its _efficiency_, which in this case means _how well the algorithm scales with the size of the dataset_. (Broadly speaking, the process of measuring this type of efficiency is known as "Complexity Analysis," and "Big O" simply refers to the notational system we use to talk about it.)
 

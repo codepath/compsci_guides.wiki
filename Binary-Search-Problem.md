@@ -62,7 +62,7 @@ For Array problems, we want to consider the following approaches:
 
 ```markdown
 1. Initialize left and right pointers
-2. While left pointer is less than right pointer we have not exhausted the num list
+2. While left pointer is less than or equal to right pointer we have not exhausted the num list
     a. Get the mid point of the two pointers 
     b. Check if mid point is less than, greater than, or equal to target
         i.if mid point is less than target, then we know everything to the left of mid point can be eliminated from search
@@ -85,7 +85,7 @@ class Solution:
         # Initialize left and right pointers
         l, r = 0, len(nums) - 1
         
-        # While left pointer is less than right pointer we have not exhausted the num list
+        # While left pointer is less than or equal to right pointer we have not exhausted the num list
         while l <= r:
             # Get the mid point of the two pointers 
             mid = (l + r) // 2
@@ -112,7 +112,7 @@ class Solution {
         int low = 0;
         int high = nums.length - 1;
         
-        // While left pointer is less than right pointer we have not exhausted the num list
+        // While left pointer is less than or equal to right pointer we have not exhausted the num list
         while(low <= high){
             // Get the mid point of the two pointers 
             int mid = (low + high) / 2;
