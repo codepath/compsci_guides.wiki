@@ -30,7 +30,7 @@
 # Time complexity: O(n)
 # Space complexity: O(n)
 def is_palindrome(s):
-    reverse = s[::-1] # O(n) space and time: https://www.geeksforgeeks.org/python-reversing-list/
+    reverse = s[::-1] # O(n) space and time: the step -1 slice builds a new string holding all n characters in reverse order (https://docs.python.org/3/library/stdtypes.html#common-sequence-operations)
     return reverse == s
         
 # TWO POINTER

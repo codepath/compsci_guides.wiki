@@ -45,9 +45,9 @@ This problem aligns with a mathematical and recursive decomposition problem, foc
 **General Idea:** Use a recursive method to determine if a number is a power of two by continuously dividing the number by two.
 
 ```markdown
-1) Base Case: If `n` is 1, return True because \(2^0 = 1\).
+1) Base Case: If `n` is 1, return True because 2^0 = 1.
 2) If `n` is less than 1 or not divisible by 2, return False.
-3) Recursive Case: Recursively call the function with \(n/2\).
+3) Recursive Case: Recursively call the function with `n // 2`.
 ```
 
 **⚠️ Common Mistakes**
