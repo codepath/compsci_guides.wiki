@@ -11,7 +11,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Create a function that takes parameters `base` and `exponent` and uses repeated multiplication to calculate the exponent.
+**General Idea:** Create a function that takes parameters `base` and `exponent` and uses repeated multiplication to calculate `base` raised to the power of `exponent`.
 
 ```markdown
 1) Create a variable to store the running total

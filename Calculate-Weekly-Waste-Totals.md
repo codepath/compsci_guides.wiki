@@ -44,9 +44,9 @@ def calculate_weekly_waste_totals(weekly_waste):
     return total_waste
 ```
 
-```markdown
 Example Usage:
 
+```python
 weekly_waste = {
     'Monday': [5, 3, 7],
     'Tuesday': [2, 4, 6],
