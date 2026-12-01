@@ -19,6 +19,7 @@
 - Are there constraints on input?
     - The input can be an empty string or contain any combination of characters.
 
+```markdown
 HAPPY CASE
 Input: 
     s = "aabbccdde"
@@ -34,6 +35,7 @@ Output:
     ""
 Explanation:
     An empty string results in an empty output.
+```
 
 ## 2: M-atch
 

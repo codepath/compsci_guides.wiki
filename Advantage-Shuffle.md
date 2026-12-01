@@ -15,10 +15,10 @@
 > - Have fully understood the problem and have no clarifying questions.
 > - Have you verified any Time/Space Constraints for this problem?
 
-- Why should we pair a and b if a > b?
-  - Because every card in A is larger than b, any card we place in front of b will score a point. We might as well use the weakest card to pair with b as it makes the rest of the cards in A strictly larger, and thus have more potential to score points.
+- Why should we pair a and b if a, the smallest remaining card in A, beats b, the smallest remaining card in B (a > b)?
+  - Because every remaining card in A is at least as large as a, any of them placed in front of b will score a point. We might as well use the weakest card to pair with b, since that leaves the stronger cards in A free to score points against larger values in B.
 - Can we assume array nums2 is sorted?
-  - Yes
+  - No. `nums2` can be in any order (for example `[1,11,4,11]` below), and the answer must line up with `nums2`'s original order, so the solutions sort a copy of `nums2` (or its indices) and map assignments back.
 
 Run through a set of example cases:
 

@@ -108,5 +108,5 @@ Example 2:
 
 Assume `n` is the length of the input array.
 
-* **Time Complexity**: `O(n)` because we iterate through the list of Pokémon once.
-* **Space Complexity**: `O(n)` to store the `dp` list of subsequences.
+* **Time Complexity**: `O(n^2)` in the worst case. The loop runs `n - 1` times, but each extension `dp[-1][0] + [pokemon[i]]` builds a new list by copying the previous run, which costs time proportional to that run's length. When every pair of neighbors alternates, the copies have lengths 1, 2, ..., n, for about `n^2 / 2` element copies in total.
+* **Space Complexity**: `O(n^2)` in the worst case, because `dp` keeps every run it builds. In the all-alternating case those lists hold 1 + 2 + ... + n = `n(n + 1) / 2` elements in total.
