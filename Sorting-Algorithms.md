@@ -98,7 +98,7 @@ If the pivot happens to be the median of the list, then the list will be divided
 
 In the worst case, however, the list will be divided into a single-element list and an N - 1 length list. Thus, in the worst possible case, quick sort has O(N<sup>2</sup>) performance, since we'll have to recursively quicksort (N - 1), (N - 2), ... many lists. However, on average and in practice, quick sort is still very fast due to how fast swapping array elements is.
 
-The space complexity for this version of quick sort comes from the recursion stack. When the partitions are balanced, the calls nest only O(log N) deep, but in the worst case the stack grows to O(N): on an already sorted list, the first-element pivot makes every partition split off a single element, so the recursive calls nest N - 1 deep. Recursing into the smaller partition first and handling the larger partition with a loop (or a tail call) keeps the stack at O(log N) even in the worst case.
+The space complexity for this version of quick sort comes from the recursion stack. When the partitions are balanced, the calls nest only O(log N) deep, but in the worst case the stack grows to O(N): on an already sorted list, the first-element pivot makes every partition split off a single element, so the recursive calls nest N - 1 deep. To keep the stack at O(log N) even in the worst case, make the recursive call only on the smaller partition and handle the larger partition with a loop in the same call instead of a second recursive call. Making both recursive calls, in either order, still leaves the stack O(N) deep on sorted input.
 
 **Summary**
 * Worst case: O(N<sup>2</sup>)
