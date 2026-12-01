@@ -20,8 +20,13 @@
 ```
 HAPPY CASE
 Input: 5
-Output: "5 4 3 2 1"
-Explanation: The countdown from 5 should print numbers decrementing to 1.
+Output:
+5
+4
+3
+2
+1
+Explanation: The countdown from 5 prints the numbers from 5 down to 1, one per line, because each print(i) call ends with a newline by default.
 
 EDGE CASE
 Input: 0
@@ -68,7 +73,7 @@ def countdown_iterative(n):
 
 > **Review** the code by running specific example(s) and recording values (watchlist) of your code's variables along the way.
 
-- Trace through your code with an input of 5 to check for the expected output of "5 4 3 2 1".
+- Trace through your code with an input of 5 and check that it prints 5, 4, 3, 2 and 1, each on its own line.
 - Validate that input 0 results in no output, correctly handling the edge case.
 
 ## 6: E-valuate
