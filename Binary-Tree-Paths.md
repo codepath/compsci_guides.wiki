@@ -72,7 +72,7 @@ If you are dealing with Binary Trees some common techniques you can employ to he
 1) Basecase: If the current element is Null, return
 2) Recursive: Build Current Path 
     a) Add the current node to the current path data structure
-    b) If the current node is a leaf node, store the current path in the tree
+    b) If the current node is a leaf node, store the current path in allPaths
     c) Recurse Left and Recurse Right
     d) Pop the current node off the current path, since we will no longer have more root-to-leaf paths that go through the current node.
 3) Create allPaths array to retain memory of allPaths
@@ -121,7 +121,7 @@ class Solution:
             # Add the current node to the current path data structure
             currPath.append(str(root.val))
 
-            # If the current node is a leaf node, store the current path in the tree
+            # If the current node is a leaf node, store the current path in allPaths
             if not root.left and not root.right:
                 allPaths.append("->".join(currPath))
 
@@ -218,6 +218,6 @@ Assume `N` represents the number of nodes in tree
 
 * **Solutions 1 & 2**
 
-  * **Time Complexity**: `O(N)` because we need to visit each node in binary tree.
-  * **Space Complexity**: `O(N)` because we need to create a results array of all root-to-leaf paths which is `(n+1)/2` leaves.
+  * **Time Complexity**: `O(N * H)`, where `H` is the height of the tree. This is `O(N^2)` in the worst case and `O(N log N)` for a balanced tree. Visiting every node is only `O(N)`, but building the path strings costs more. Solution 1 joins a path of up to `H + 1` values at every leaf. Solution 2 builds a new string of up to `H + 1` values at every node, because strings are immutable in both Python and Java, so each concatenation creates a new string.
+  * **Space Complexity**: `O(N * H)` for the output, which holds up to `(N+1)/2` root-to-leaf paths of up to `H + 1` values each. Besides the output, Solution 1 uses `O(H)` for the recursion stack and `currPath`. Solution 2 keeps its own partial path string of up to `H + 1` values in each of up to `H + 1` stack frames, which is `O(H^2)`.
   

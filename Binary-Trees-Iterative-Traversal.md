@@ -9,7 +9,7 @@ The common pattern involves:
  
     b) queues are first-in-first-out.
 
-2) While our stack/queue is not null, retrieve nodes from it.
+2) While our stack/queue is not empty, retrieve nodes from it.
 
     a) When we pop a node to visit, we also have to figure out how to push its child nodes.
 
@@ -62,7 +62,7 @@ At this point, we've printed `1` and our stack looks like this:
     (2)
     (3)
 
-3) As our stack is not empty yet, we can pop from it again. We pop`2`, and we have to decide whether to push node `4` first or node `5`. 
+3) As our stack is not empty yet, we can pop from it again. We pop `2`, and we have to decide whether to push node `4` first or node `5`. 
 
    * Again, if we look at our desired traversal outcome from our recursive approach, we see that `4` should be printed before `5`. Following step 2a, it looks like we should push `5` onto the stack first, followed by `4`.
 
@@ -127,13 +127,13 @@ Going back to the beginning to see how we approached this problem from start to 
 1. Recall the recursive way to solve the problem
 2. Working from the recursive solution, we know what our desired output should be
 3. Using the desired output, we then tried to create a new approach that would give us the same outcome
-4. Once we saw a pattern, we were able come up with an algorithm
+4. Once we saw a pattern, we were able to come up with an algorithm
 
 ## Example problems 
 
 These are problems that can be solved with similar approaches of using stacks / queues
 
-- Binary Tree Iterator:
+- Binary Search Tree Iterator:
 https://leetcode.com/problems/binary-search-tree-iterator/description/
 - Binary Tree Inorder Traversal:
 https://leetcode.com/problems/binary-tree-inorder-traversal/

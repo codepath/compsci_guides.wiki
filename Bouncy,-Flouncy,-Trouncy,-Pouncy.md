@@ -19,6 +19,7 @@
 - Are there constraints on input?
     - Operations are always one of the four valid strings: "bouncy", "flouncy", "trouncy", or "pouncy".
 
+```
 HAPPY CASE
 Input: 
     operations = ["trouncy", "flouncy", "flouncy"]
@@ -34,6 +35,7 @@ Output:
     1
 Explanation:
     With no operations, the initial value of tigger remains unchanged.
+```
 
 ## 2: M-atch
 

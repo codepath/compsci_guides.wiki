@@ -94,8 +94,8 @@ Unbalanced tree:
 
  * **Leaf** nodes have no left or right children.
  * **Full binary tree** means every node has exactly zero or two children nodes. 
- * **Balanced binary tree** means the depth difference between two leaves is at most 1.
- * The **order** of a node (or tree) is its number of children.
+ * **Balanced binary tree** means the heights of the left and right subtrees of every node differ by at most 1.
+ * The **degree** of a node is its number of children, and the degree of a tree is the largest degree of any node in it.
  * **Height** of a node is the number of edges on the longest path from the node to a leaf. 
 
 ## Traversing Binary Trees

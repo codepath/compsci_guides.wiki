@@ -102,7 +102,7 @@ The space complexity of `bouncy_flouncy_trouncy_pouncy()` is **O(1)**.
    - Expected Output: Initial `tigger` value (1).
    - Observed Output: Matches expected output with no iterations.
 
-3. Input: Very large list of operations (`operations = ["bouncy"] * 10^6`)
+3. Input: Very large list of operations (`operations = ["bouncy"] * 10**6`)
    - Expected Output: Linear runtime scaling with \(n\).
    - Observed Output: Matches expected runtime scaling.
 
