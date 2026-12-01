@@ -104,13 +104,11 @@ def add_treasure(grotto, new_item):
         - "Thingamabob" > "Snarfblat", move to the right child "Whatzit".
         - "Thingamabob" < "Whatzit", left child is `None`, insert "Thingamabob".
     - Output: 
-    ```
                Snarfblat
             /             \
         Gadget            Whatzit
        /     \           /       \
 Dinglehopper Gizmo  Thingamabob  Whozit
-    ```
 ```
 
 ```
