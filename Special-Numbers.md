@@ -45,9 +45,9 @@ This problem involves identifying a special index using an optimized search stra
 
 ```markdown
 1) Use binary search on the value range [0, n] where n is the length of the array:
-   - For each mid point during the binary search, count how many numbers are greater than or equal to \( mid \).
+   - For each mid point during the binary search, count how many numbers are greater than or equal to `mid`.
    - If count equals mid, then mid is the answer.
-   - Adjust the binary search bounds based on whether the count is greater or less than \( mid \).
+   - Adjust the binary search bounds based on whether the count is greater or less than `mid`.
 2) Return -1 if no valid x is found.
 ```
 

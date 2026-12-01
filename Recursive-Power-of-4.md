@@ -45,7 +45,7 @@ This is a straightforward recursive problem where the strategy is:
 **General Idea:** Implement a recursive function that checks if a number can be divided by four without leaving a remainder until it is reduced to 1.
 
 ```markdown
-1) Base Case 1: If `n` is 1, return True (since \(1 = 4^0\)).
+1) Base Case 1: If `n` is 1, return True (since 1 = 4^0).
 2) Base Case 2: If `n` is less than 1 or if `n` modulo 4 is not zero, return False.
 3) Recursive Case: Return a recursive call with `n` divided by 4.
 ```

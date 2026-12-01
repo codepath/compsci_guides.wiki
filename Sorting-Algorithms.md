@@ -58,7 +58,7 @@ Merge sort is a recursive, divide and conquer algorithm. It takes O(log N) recur
 
 ## Quick sort
 
-**Quick sort** is also a divide and conquer strategy, but uses a two-pointer swapping technique instead of `merge`. The core idea of quick sort is to select a "pivot" element in the list (typically the middle element), and swap elements in the list such that everything left of the pivot is less than it, and everything right of the pivot is greater. We call this operation `partition`. Quick sort is notable in its ability to sort efficiently in-place.
+**Quick sort** is also a divide and conquer strategy, but uses a two-pointer swapping technique instead of `merge`. The core idea of quick sort is to select a "pivot" element in the list (the code below uses the first element of the range; choosing the middle element instead avoids the sorted-input worst case described below), and swap elements so that the list splits into a left part whose elements are all less than or equal to the pivot and a right part whose elements are all greater than or equal to it. We call this operation `partition`. In this two-pointer (Hoare) scheme the pivot can end up anywhere inside its part, which is why both parts, including the returned index, are sorted recursively. Quick sort is notable in its ability to sort efficiently in-place.
 
 ```python
 def partition(nums, left_idx, right_idx):
@@ -96,9 +96,9 @@ The best case performance of quick sort is O(N log N), but depending on the stru
 
 If the pivot happens to be the median of the list, then the list will be divided in half after the partition. 
 
-In the worst case, however, the list will be divided into an N - 1 length list and an empty list. Thus, in the worst possible case, quick sort has O(N<sup>2</sup>) performance, since we'll have to recursively quicksort (N - 1), (N - 2), ... many lists. However, on average and in practice, quick sort is still very fast due to how fast swapping array elements is.
+In the worst case, however, the list will be divided into a single-element list and an N - 1 length list. Thus, in the worst possible case, quick sort has O(N<sup>2</sup>) performance, since we'll have to recursively quicksort (N - 1), (N - 2), ... many lists. However, on average and in practice, quick sort is still very fast due to how fast swapping array elements is.
 
-The space complexity for this version of quick sort is O(log N), due to the number of call stacks created during recursion, but an iterative version can make space complexity O(1).
+The space complexity for this version of quick sort comes from the recursion stack. When the partitions are balanced, the calls nest only O(log N) deep, but in the worst case the stack grows to O(N): on an already sorted list, the first-element pivot makes every partition split off a single element, so the recursive calls nest N - 1 deep. Recursing into the smaller partition first and handling the larger partition with a loop (or a tail call) keeps the stack at O(log N) even in the worst case.
 
 **Summary**
 * Worst case: O(N<sup>2</sup>)
