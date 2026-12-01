@@ -17,6 +17,7 @@
 - Is the tree guaranteed to have unique values?
     - Assume all values in the tree are unique.
 
+```
 HAPPY CASE
 Input: root = TreeNode(10, TreeNode(5), None), value = 7
 Output: 5
@@ -26,6 +27,7 @@ EDGE CASE
 Input: root = TreeNode(10), value = 0
 Output: None
 Explanation: There are no values less than or equal to 0 in the tree.
+```
 
 ## 2: M-atch
 
@@ -90,5 +92,5 @@ def find_floor(root, value):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(log n)` for a balanced binary search tree, because each step halves the number of nodes to examine.
+* **Time Complexity**: `O(h)`, where h is the height of the tree, because each step moves one level down a single root-to-leaf path. This is `O(log n)` for a balanced binary search tree with n nodes, but degrades to `O(n)` for a skewed tree whose height approaches n.
 * **Space Complexity**: `O(1)` because we only use a few pointers for iteration.

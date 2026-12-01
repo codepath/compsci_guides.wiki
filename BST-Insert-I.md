@@ -19,13 +19,13 @@
 
 ```
 HAPPY CASE
-Input: TreeNode(10, TreeNode(5), TreeNode(15)), key = 7, value = "new"
+Input: TreeNode(10, left=TreeNode(5), right=TreeNode(15)), key = 7, value = "new"
 Output: TreeNode structure including new TreeNode(7) under TreeNode(5).
 Explanation: Node 7 does not exist, it is inserted in the correct position to maintain BST properties.
 
 EDGE CASE
-Input: TreeNode(10, TreeNode(5), TreeNode(15)), key = 5, value = "updated"
-Output: TreeNode(10, TreeNode(5, value="updated"), TreeNode(15))
+Input: TreeNode(10, left=TreeNode(5), right=TreeNode(15)), key = 5, value = "updated"
+Output: TreeNode(10, left=TreeNode(5, value="updated"), right=TreeNode(15))
 Explanation: Key 5 exists, so its value is updated instead of inserting a new node.
 ```
 
