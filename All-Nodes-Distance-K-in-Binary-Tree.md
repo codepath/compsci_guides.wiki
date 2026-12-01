@@ -182,7 +182,7 @@ class Solution {
     // DFS function that gets the nodes at a distance k from the target
     private void getNodes(TreeNode node, int k) {
         // Basecase: If node is None, or have been traversed, or node is more than k away, return
-        if(node == null || visited.contains(node)) {
+        if(node == null || visited.contains(node) || k < 0) {
             return;
         }
 
