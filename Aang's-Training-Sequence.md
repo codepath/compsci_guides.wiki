@@ -107,5 +107,5 @@ Example 3:
 
 Assume `n` is the length of `sequence` and `m` is the length of `move`.
 
-* **Time Complexity**: `O(n * m)` because we construct the string `move * k` and check if it is a substring of `sequence` for increasing values of `k`.
-* **Space Complexity**: `O(k * m)` to store the repeated string `move * k` while checking for each repetition.
+* **Time Complexity**: `O(n^2 / m + n + m)`. The answer `k` is at most `n / m`, so the loop condition is checked at most `n / m + 1` times. Each check builds `move * (k + 1)`, which costs `O((k + 1) * m)` and is never longer than `n + m` characters, and then searches `sequence` for it in `O(n)` time. When a short `move` repeats many times (for example `sequence = "a" * n` and `move = "a"`), building the strings alone copies about `n^2 / (2m)` characters, so the time is not `O(n * m)`.
+* **Space Complexity**: `O((k + 1) * m)`, where `k` is the returned answer, because the longest string built is `move * (k + 1)` in the check that fails. This is at most `O(n + m)`.

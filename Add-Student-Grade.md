@@ -19,6 +19,7 @@
 - Are there constraints on input?
     - The input dictionary may be empty or already populated.
 
+~~~
 HAPPY CASE
 Input: 
     grades = {"Alice": [90, 85], "Bob": [70, 80]}
@@ -36,7 +37,8 @@ Input:
 Output: 
     {"Alice": [100]}
 Explanation:
-    A new dictionary is created with "Alice" and their grade of 100.
+    "Alice" is added to the empty dictionary with a grade of 100.
+~~~
 
 ## 2: M-atch
 

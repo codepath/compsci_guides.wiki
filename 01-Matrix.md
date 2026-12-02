@@ -70,7 +70,7 @@ that cell has -1.
 ```
 
 ⚠️ **Common Mistakes**
-* How do you avoid having the recursion relation going on forever? We can start sweeps from top right and bottom left. With min(up, left) first, then this part of recursion relation ends at bottom right. After that, min(right, down) in the second sweep to end the recursion relation at top left.
+* How do you avoid having the recursion relation going on forever if you use the two-pass dynamic programming alternative instead of BFS? Start the first sweep at the top left with min(up, left), so this part of the recursion relation ends at the bottom right. After that, start the second sweep at the bottom right with min(right, down), which ends the recursion relation at the top left.
 
 ## 4: I-mplement
 
