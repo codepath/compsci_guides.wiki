@@ -58,7 +58,7 @@ For **Path Sum** problems, we want to consider the following approaches:
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
 **General Idea:** 
-- Traverse the tree using DFS, keeping track of the current path's sum. For each node, check how many times the difference between the current sum and the `target_sum` has been seen so far. This difference will indicate the number of valid paths ending at the current node that add up to `target_sum`.
+- Traverse the tree using DFS, keeping the values on the current root-to-node path in a list. At each node, add up the path values from the current node back toward the root, and count every point where that running sum equals `target_sum`. Each match is a valid downward path that ends at the current node. (The prefix-sum hash map from the M-atch section is a faster alternative that this plan does not use.)
 
 ~~~
 1) Define a helper function `dfs(node, current_path)`:

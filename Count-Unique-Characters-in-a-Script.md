@@ -48,8 +48,8 @@ def count_unique_characters(script):
     return len(unique_characters)
 ```
 
-```markdown
-Example Usage:
+```python
+# Example Usage:
 
 script = {
     "Alice": ["Hello there!", "How are you?"],
