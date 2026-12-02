@@ -26,7 +26,7 @@ Explanation: All nodes in the tree have values less than 5.
 EDGE CASE
 Input: TreeNode(6, TreeNode(5), TreeNode(7)), val = 5
 Output: False
-Explanation: The root node and its right child have values greater than or equal to 5.
+Explanation: All three nodes (6, 5 and 7) have values greater than or equal to 5.
 ```
 
 ## 2: M-atch

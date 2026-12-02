@@ -21,7 +21,7 @@
 HAPPY CASE
 Input: TreeNode(10, TreeNode(5, TreeNode(2), TreeNode(7)), TreeNode(15)), value = 7
 Output: True
-Explanation: The node with value 7 is a leaf node (nodes 2 and 7 are leaves, 7 is checked).
+Explanation: The node with value 7 is a leaf node (the leaves are 2, 7 and 15, and 7 is checked).
 
 EDGE CASE
 Input: TreeNode(10, TreeNode(5, TreeNode(2), None), None), value = 5

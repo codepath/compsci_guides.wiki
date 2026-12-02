@@ -1,7 +1,7 @@
 ## Problem Highlights
 
 * 🔗 **Leetcode Link:** [https://leetcode.com/problems/basic-calculator/](https://leetcode.com/problems/basic-calculator/)
-* 💡 **Problem Difficulty:** Medium
+* 💡 **Problem Difficulty:** Hard
 * ⏰ **Time to complete**: 20 mins
 * 🛠️ **Topics**: String
 * 🗒️ **Similar Questions**: [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/), [Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/)
@@ -65,33 +65,33 @@ For this string problem, we can think about the following techniques:
 **General Idea:** Whenever we see a (, put the intermediate result into the stack, and start new calculation right after this (. When we see a ), pop the add/minus the result with the last item in the stack.
 
 ```markdown
-1. Iterate the expression string in reverse order one character at a time. 
+1. Scan the expression from left to right, keeping a running result, the number currently being read, and the sign that applies to it.
 
-2. Once we encounter a character which is not a digit, we push the operand onto the stack. When we encounter an opening parenthesis (, this means an expression just ended. 
+2. When we read a digit, append it to the current number.
 
-3. Push the other non-digits onto to the stack.
+3. When we read + or -, add the current number to the running result with its pending sign, then reset the number and store the new sign.
 
-4. Do this until we get the final result.
+4. When we read (, push the running result and the pending sign onto stacks, then start a fresh running result for the inner expression.
+
+5. When we read ), finish the inner result, pop the saved sign (negating the inner result if it was -) and add the popped outer result.
+
+6. After the loop, add any leftover number to the running result and return it.
 ```
 
 ⚠️ **Common Mistakes**
 
-* A tricky aspect of this problem includes handling a unary operator, such as "-3+3", "4+(-5)". For example, consider 12-3+(4-(5+6)) and what happens to array:
+* A tricky aspect of this problem includes handling a unary operator, such as "-3+3", "4+(-5)". Because the current number starts as "0", a leading - just adds 0 to the running result and sets the pending sign, so no special case is needed.
+* Forgetting to save the pending sign along with the running result at each (. For example, consider 12-3+(4-(5+6)) traced through the code below:
 
-We start with [0], the current sum of the top level being zero.
-The two ) push one zero each so we're at [0, 0, 0].
-The 6 gets pushed: [0, 0, 0, 6]
-The + adds the 6 to the parent level: [0, 0, 6]
-The 5 gets pushed: [0, 0, 6, 5]
-The ( adds the 5 to the parent level: [0, 0, 11]. Note that this is the same as if the input were 12-3+(4-11) and we had just processed the 11. So we already fully processed that innermost parenthesis expression (5+6) correctly.
-The - subtracts the 11 from the parent level: [0, -11].
-The 4 gets pushed: [0, -11, 4]
-The ( adds the 4 to the parent level: [0, -7].
-The + adds the -7 to parent level: [-7].
-The 3 gets pushed: [-7, 3]
-The - subtracts the 3 from the parent level: [-10]
-The 12 gets pushed: [-10, 12]
-Now we have processed the whole input string and we have running sum -10 at the base level and the 12 hasn't been incorporated yet. Just add them to get the final result -10+12=2.
+  - 12 is read, then - adds it: running result 12, pending sign -.
+  - 3 is read, then + subtracts it: running result 9, pending sign +.
+  - ( pushes 9 and +: nums_stack [9], ops_stack [+]. The running result resets to 0.
+  - 4 is read, then - adds it: running result 4, pending sign -.
+  - ( pushes 4 and -: nums_stack [9, 4], ops_stack [+, -]. The running result resets to 0.
+  - 5 is read, then + adds it: running result 5, pending sign +.
+  - 6 is read, then ) adds it to get the inner result 11. Popping 4 and - gives 4 - 11 = -7. Note that this is the same as if the input were 12-3+(4-11).
+  - ) adds the leftover 0, then pops 9 and + to give 9 + (-7) = 2.
+  - Nothing is left over after the loop, so the final result is 2.
 
 ## 4: I-mplement
 
@@ -135,7 +135,7 @@ class Solution:
                 running_result += -1*int(cur_num) if cur_op == "-" else int(cur_num)
                 
                 # take out previous context
-                prev_num = nums_stack.pop() if nums_stack else  "0"
+                prev_num = nums_stack.pop() if nums_stack else 0
                 prev_op = ops_stack.pop() if ops_stack else "+"
                 
                 

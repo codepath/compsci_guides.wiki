@@ -42,9 +42,11 @@ This problem is a fundamental tree traversal challenge where the goal is to find
 **General Idea:** Traverse the tree to find the highest value using a recursive depth-first search.
 
 ```
-1) If the current node is None, return a very small number (to ensure it's not considered as the max).
-2) Recursively find the maximum value in both the left and right subtrees.
-3) Return the maximum of the current node’s value and the maximum values from both subtrees.
+1) At the top-level call, if the root is None, return None (an empty tree has no maximum).
+2) Otherwise hand off to a recursive helper:
+   a) If the current node is None, return a very small number (to ensure it's not considered as the max).
+   b) Recursively find the maximum value in both the left and right subtrees.
+   c) Return the maximum of the current node’s value and the maximum values from both subtrees.
 ```
 
 **⚠️ Common Mistakes**
