@@ -25,7 +25,7 @@ Explanation: 'c' and 'b' come first in the order, followed by 'a' and then 'd'.
 
 HAPPY CASE
 Input: order = "xyz", s = "xyzyxy"
-Output: "xxxyyyzz"
+Output: "xxyyyz"
 Explanation: 'x' comes first, then 'y', then 'z'.
 
 EDGE CASE

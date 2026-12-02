@@ -19,6 +19,7 @@
 - Are there constraints on input?
     - Input linked list may or may not contain a cycle.
 
+~~~
 HAPPY CASE
 Input:
     A linked list: A -> T -> C -> G -> A (loop)
@@ -42,6 +43,7 @@ Output:
     1
 Explanation:
     The loop contains only one node.
+~~~
 
 ## 2: M-atch
 

@@ -127,5 +127,5 @@ def find_treasure(matrix, treasure):
 
 Assume `M` represents the number of rows and `N` represents the number of columns in the matrix.
 
-* **Time Complexity**: `O(M + N)` because the algorithm may traverse the entire top row and rightmost column in the worst case.
+* **Time Complexity**: `O(M + N)` because each step either moves one column left or one row down, so the search takes at most `M + N - 1` steps before it finds the treasure or leaves the matrix.
 * **Space Complexity**: `O(1)` as the space used is constant regardless of input size.

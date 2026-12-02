@@ -47,14 +47,14 @@ Explanation: There is a cycle involving the 'c' roads in the center of the kingd
 
 For **Graph Traversal** problems, we want to consider the following approaches:
 
-- **Depth-First Search (DFS)**: DFS can be used to explore all roads starting from each square. We need to check if we can form a cycle by returning to the starting point after visiting other squares.
+- **Depth-First Search (DFS)**: DFS can be used to explore all roads starting from each square. We need to check whether the search reaches an already-visited square of the same type without stepping straight back.
 - **Cycle Detection**: This problem involves detecting a cycle in a grid, where each square with the same character is a part of the cycle.
 
 ## 3: P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Perform DFS starting from each unvisited square in the grid. While performing DFS, track the previous square to avoid returning directly to the last visited square. If we encounter the starting square and the path length is 4 or more, we have found a cycle.
+**General Idea:** Perform DFS starting from each unvisited square in the grid. While performing DFS, track the previous square to avoid returning directly to the last visited square. If we reach a same-type square that is already visited and is not the square we just came from, we have found a cycle. The cycle does not have to pass through the square where the DFS started. Because grid squares only connect up, down, left and right, and we never step straight back, any cycle found this way has length 4 or more.
 
 ~~~
 1) Define a helper function `next_moves` to get valid neighboring cells with the same road type (character).
@@ -66,7 +66,7 @@ For **Graph Traversal** problems, we want to consider the following approaches:
 **⚠️ Common Mistakes**
 
 - Forgetting to track the previous square can result in false positives for cycles.
-- Not ensuring that the path length is at least 4 before checking for a cycle.
+- Only checking for a return to the starting square. The DFS can start on a road that leads into a cycle without being part of it, so any already-visited same-type neighbor other than the previous square must count as a cycle.
 
 ## 4: I-mplement
 
@@ -91,16 +91,15 @@ def next_moves(kingdom, row, col, prev_row, prev_col):
     return possible
 
 # DFS function to check for cyclical roads
-def dfs(kingdom, row, col, start_row, start_col, prev_row, prev_col, visited, path_length):
+def dfs(kingdom, row, col, prev_row, prev_col, visited):
     visited.add((row, col))
     
     for r, c in next_moves(kingdom, row, col, prev_row, prev_col):
-        if (r, c) not in visited:
-            # Continue the DFS
-            if dfs(kingdom, r, c, start_row, start_col, row, col, visited, path_length + 1):
-                return True
-        elif (r, c) == (start_row, start_col) and path_length >= 4:
-            # If we encounter the starting cell and the path length is >= 4, we have found a cycle
+        if (r, c) in visited:
+            # An already-visited same-type square (other than the previous one) closes a cycle
+            return True
+        # Continue the DFS
+        if dfs(kingdom, r, c, row, col, visited):
             return True
     
     return False
@@ -112,7 +111,7 @@ def detect_cyclical_roads(kingdom):
     for row in range(len(kingdom)):
         for col in range(len(kingdom[0])):
             if (row, col) not in visited:
-                if dfs(kingdom, row, col, row, col, -1, -1, visited, 1):
+                if dfs(kingdom, row, col, -1, -1, visited):
                     return True
     
     return False

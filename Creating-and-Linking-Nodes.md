@@ -19,6 +19,7 @@
 - Are there constraints on input?
     - The `Node` class is provided, and the problem assumes valid input.
 
+~~~
 HAPPY CASE
 Input:
     node_one = Node("a")
@@ -37,6 +38,7 @@ Output:
     node.next = None
 Explanation:
     Without a second node to link, `next` remains as `None`.
+~~~
 
 ## 2: M-atch
 

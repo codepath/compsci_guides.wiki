@@ -68,8 +68,8 @@ class Node:
         self.prev = prev
 
 # Create the nodes
-head = Node("First")
-tail = Node("Last")
+head = Node("Isabelle")
+tail = Node("K.K. Slider")
 
 # Link the nodes to form a doubly linked list
 head.next = tail
