@@ -19,6 +19,7 @@
 - Are there constraints on input?
     - Strings may contain lowercase alphabets only. Input may be empty.
 
+```
 HAPPY CASE
 Input: 
     words = ["eat", "tea", "tan", "ate", "nat", "bat"]
@@ -44,6 +45,7 @@ Output:
     3
 Explanation:
     The duplicate "a" belongs to the same group as the first "a", leaving 3 unique groups: "a", "b", "c".
+```
 
 ## 2: M-atch
 
