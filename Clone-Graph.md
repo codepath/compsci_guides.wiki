@@ -15,14 +15,14 @@
 > - Have fully understood the problem and have no clarifying questions.
 > - Have you verified any Time/Space Constraints for this problem?
 
-- Does the graph have to a connected graph?
-  - Yes, this graph has to be a connected graph. If it’s not connected, it’s impossible to clone a graph give only one node.
-- What do we go after copying every single node?
+- Does the graph have to be a connected graph?
+  - Yes, this graph has to be a connected graph. If it’s not connected, it’s impossible to clone a graph given only one node.
+- What do we do after copying every single node?
   - We need to copy each single node and assign the correct reference to the copied node.
 - Can a node in this graph have more than one neighbor?
   - Yes, a node could have any number of neighbors. This is why neighbors can be thought of as a list.
 - How do we choose how to traverse the graph?
-  - Based on the kind of graph we are expecting, we can chose a BFS or DFS implementation. 
+  - Based on the kind of graph we are expecting, we can choose a BFS or DFS implementation. 
     
 
 ```markdown
@@ -42,7 +42,7 @@ Explanation: Note that the input contains one empty list. The graph consists of 
 
 Input: adjList = []
 Output: []
-Explanation: This an empty graph, it does not have any nodes.
+Explanation: This is an empty graph, it does not have any nodes.
 ```   
     
 ## 2: M-atch
@@ -52,9 +52,9 @@ Explanation: This an empty graph, it does not have any nodes.
 For Graph Problems, common solution patterns include:
 
 
-- DFS: We can use DFS to traverse all node of original graph. As soon as we reach a node, we will make a copy node. And recur for rest of the graph.
+- DFS: We can use DFS to traverse all nodes of the original graph. As soon as we reach a node, we will make a copy node. And recur for rest of the graph.
 - BFS: If the recursion stack is what we are worried about, then DFS is not the best solution. We use the BFS way of doing iterative traversal of the graph.
-- Union Find: Are there find and union operations here? Can you perform a find operation where you can determine which subset a particular element is in? This can be used for determining if two elements are in the same subset. Can you perform a union operation where you join two subsets into a single subset? Can you check if the two subsets belong to same set? If no, then we cannot perform union. We can use union find to count the number of islands by adding each stone to union-find set, and counting number of sets.
+- Union Find: Are there find and union operations here? Can you perform a find operation where you can determine which subset a particular element is in? This can be used for determining if two elements are in the same subset. Can you perform a union operation where you join two subsets into a single subset? Can you check if the two subsets belong to same set? If no, then we cannot perform union.
 - Adjacency List: We can use an adjacency list to store the graph, especially when the graph is sparse.
 - Adjacency Matrix: We can use an adjacency matrix to store the graph, but a sparse graph will cause an unneeded worst-case runtime.
 - Topological Sort: We can use topological sort when a directed graph is used and returns an array of the nodes where each node appears before all the nodes it points to. In order to have a topological sorting, the graph must not contain any cycles.
@@ -70,7 +70,7 @@ Note: The difference is only in the traversal of DFS and BFS. DFS explores the d
 ```dfs
 0. Create visited dictionary to save created nodes in memory
 1. Define dfs function:
-    a. Check is current node is empty.
+    a. Check if current node is empty.
     b. Check if cached.
     c. Create a new node and save it into map.
     d. Use DFS to copy all its neighbors.
@@ -103,7 +103,7 @@ class Solution:
         visited = defaultdict(Node)
         
         def dfs(node: 'Node') -> 'Node':
-            # Check is current node is empty.
+            # Check if current node is empty.
             if not node:
                 return None
             # Check if cached.

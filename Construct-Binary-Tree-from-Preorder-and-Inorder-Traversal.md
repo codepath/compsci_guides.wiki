@@ -16,7 +16,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - Can I expect to receive an empty Array as input?
-  - No, there may be at least one item in the array
+  - No, there will be at least one item in the array
 - What is the time and space constraints for this problem?
     - `O(n^2)` worst-case time complexity for both implementations below (`O(n)` is possible with a hashmap index and index bounds in place of popping and slicing); `O(n)` space for the Java version, and `O(n^2)` worst case for the Python version, whose list slices stay alive on the call stack
    
@@ -44,13 +44,13 @@ Output: [-1]
 If you are dealing with Binary Trees some common techniques you can employ to help you solve the problem:
 
 - Think about appropriate Tree Traversal: Pre-Order, In-Order, Post-Order, Level-Order
-    - Since are traversing a binary tree. We should think about the order, and the order given is Pre-Order and In-Order
+    - Since we are traversing a binary tree. We should think about the order, and the order given is Pre-Order and In-Order
 - Store nodes within a HashMap to refer to later
-    - We will need access to the inorder index as determined by value to split the left and right nodes. This will help us improve out time complexity. 
+    - We will need access to the inorder index as determined by value to split the left and right nodes. This will help us improve our time complexity. 
 - Using Binary Search to find an element
     - We are not looking to find an element in this problem so this technique is not useful for this problem
 - Applying a level-order traversal with a queue
-    - Since are traversing tree with the idea of returning a tree using Pre-Order and In-Order values. Level Order Tree Traversal does not apply very well here.
+    - Since we are traversing the tree with the idea of returning a tree using Pre-Order and In-Order values. Level Order Tree Traversal does not apply very well here.
 
 ## 3: P-lan
 

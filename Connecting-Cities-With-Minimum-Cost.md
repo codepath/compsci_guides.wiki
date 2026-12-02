@@ -3,7 +3,7 @@
 * 🔗 **Leetcode Link:** <https://leetcode.com/problems/connecting-cities-with-minimum-cost/>
 * 💡 **Difficulty:** Medium
 * ⏰ **Time to complete**: __ mins
-* 🛠️ **Topics**: Graphs, Dijkstra's, Union Find, Minimum Spanning Tree
+* 🛠️ **Topics**: Graphs, Union Find, Minimum Spanning Tree
 * 🗒️ **Similar Questions**: [Minimum Cost to Reach City With Discounts](https://leetcode.com/problems/minimum-cost-to-reach-city-with-discounts/)
     
 ## 1: U-nderstand
@@ -15,24 +15,33 @@
 > - Have fully understood the problem and have no clarifying questions.
 > - Have you verified any Time/Space Constraints for this problem?
 
-- How can we find the minimum weight path?
-  - You can use Dijkstra's algorithm to find the minimum weight path. Keep track of the minimum distance to each vertex with d discounts left
-- Are there duplicate highways?
-  - There are no duplicate highways.
-- How does adding edges to a data structure like a heap affect the time complexity?
-  - As you're adding all edges to the heap, it affects the time complexity. You need to use a heap that can bubble up keys already inside it, and store the vertex's min edge weights to the connected set.
+- How are the cities labeled?
+  - From `1` to `n`, so arrays indexed by city need `n + 1` slots.
+- Are the connections one-way?
+  - No. Each `[x, y, cost]` connects `x` and `y` in both directions.
+- What should we return if the cities cannot all be connected?
+  - Return `-1`.
+- What are we minimizing?
+  - The total cost of the connections we choose, such that every pair of cities is joined by some path. That set of connections is a minimum spanning tree of the graph.
    
 ```markdown
 HAPPY CASE
-Input: n = 5, highways = [[0,1,4],[2,1,3],[1,4,11],[3,2,3],[3,4,2]], discounts = 1
-Output: 9
+Input: n = 3, connections = [[1,2,5],[1,3,6],[2,3,1]]
+Output: 6
+Explanation: Any two of the three connections link all three cities, so choose the two cheapest: [2,3,1] and [1,2,5].
 
-Input: n = 4, highways = [[1,3,17],[1,2,7],[3,2,5],[0,1,6],[3,0,20]], discounts = 20
-Output: 8
+Input: n = 4, connections = [[1,2,3],[2,3,1],[1,3,2],[3,4,4]]
+Output: 7
+Explanation: Take [2,3,1] and [1,3,2]. Skip [1,2,3], because cities 1 and 2 are already connected through city 3. Take [3,4,4], the only connection to city 4. 1 + 2 + 4 = 7.
 
 EDGE CASE
-Input: n = 4, highways = [[0,1,3],[2,3,2]], discounts = 0
+Input: n = 4, connections = [[1,2,3],[3,4,4]]
 Output: -1
+Explanation: Even using every connection, cities 1 and 2 stay separated from cities 3 and 4.
+
+Input: n = 4, connections = [[1,2,1],[2,3,1],[1,3,1]]
+Output: -1
+Explanation: There are 3 connections, which is the n - 1 a spanning tree needs, but none of them reaches city 4.
 ```   
     
 ## 2: M-atch
@@ -45,9 +54,9 @@ For graph problems, we want to consider the following approaches:
 
 * Union Find: At every single step, we use the shortest/cheapest route. The only issue will be, we might construct redundant routes. We use
 union find to avoid this issue. After we finish constructing the route, we can do one last check to make sure all the nodes are in this one single set. We can greedily pick the smallest edge at each iteration to connect cities together. Then, in the end, the result will be the smallest.
-* Dijkstra’s: We essentially need to find the minimum distance to get from node 0 to node n - 1 in an undirected weighted graph. What algorithm should we use to do this? Since, Dijkstra’s algorithm that seeks the minimum weighted vertex on every iteration, so the original Dijkstra’s algorithm will output the first path but the result should be the second path as it contains minimum number of edges.
+* Dijkstra’s: Dijkstra’s algorithm finds the cheapest path from one source city to every other city. That is a different goal from finding the cheapest set of connections that links all the cities, so it does not solve this problem directly.
 * Prim's: With Prim's, the algorithm resembles Dijkstra's algorithm. The MST is constructed starting from a single vertex and adding in new edges to the MST that link the partial tree to a new vertex outside of the MST
-* Kruskal's: With Kruskal's, we first arrange all edges from smallest to largest according to their weights, and then select each edge in order. If the two endpoints of this edge do not belong to the same set, then merge them until all the points belong to the same set Until the collection. As for how to merge into a collection, then here we can use a tool and search collection. The Kruskal algorithm is a greedy algorithm based on union search.
+* Kruskal's: With Kruskal's, we first sort all edges from smallest to largest weight, and then consider each edge in order. If the two endpoints of the edge are not yet in the same set, we keep the edge and merge the two sets; otherwise the edge would create a cycle, so we skip it. Union Find is the standard tool for tracking and merging these sets, which makes Kruskal's a greedy algorithm built on Union Find.
 * BFS: We can use a queue for traversal. BFS can help us avoid processing a node more than once, because we can divide the vertices into two categories: Visited and Not visited. A boolean visited array is used to mark the visited vertices. For simplicity, it is assumed that all vertices are reachable from the starting vertex. 
 
 Note: Which one is better --- Prims or Kruskal?
@@ -61,15 +70,18 @@ If the graph consists of lots of edges, i.e. for dense graphs, then Prim’s Alg
 **General Idea:** If we model the cities and connections as a graph, each connection is an edge (undirected) and each city is a node of the graph. We need to find a subset of edges which connects all the nodes of the graph with the minimum possible total weight
 
 ```markdown
-1. Implement the Union find first as usual with Path Compression using forest
+1. Implement the Union find first, using union by size: the `forest` array stores the size of each root's set, and the smaller set is attached under the larger one
 2. This is a greedy Algorithm, the way it works is every time you need to find the minimum cost from the connections and check if including this Edge would cause a loop or cycle, which is where our Union Find would come Handy.
-3. Union Find Algo finds the parent of two cities and checks if they are not the same, because if they are then you are already forming a cycle that would violate the minimum spanning tree property so then out check helps over there.
+3. Union Find Algo finds the parent of two cities and checks if they are not the same, because if they are then you are already forming a cycle that would violate the minimum spanning tree property so then our check helps over there.
 4. After that, you can append the cost and in the end make these cities a new set using Union
+5. At the end, return the total cost only if every city ended up in one set (exactly `n - 1` successful unions); otherwise return -1
 ```
 
 **⚠️ Common Mistakes**
 
-Because of how Dijkstra's algorithm works, when we reach this node the first time, we will reach there with the lowest cost.  However, we may reach this node again with a highest cost, but more discount tickets, which can lead to a more optimal solution at the end.  If we ever come back to this node with the same or fewer discounts, the solution is not optimal.
+- Deciding whether the cities are connected by counting the input connections (for example, `connections.length < N - 1`). Having at least `N - 1` connections does not mean they reach every city: in the last edge case above, three connections form a cycle among cities 1, 2 and 3 and never reach city 4. Count the successful unions instead.
+- Sizing the Union Find arrays with `N` slots. The cities are labeled `1` to `N`, so the arrays need `N + 1` slots.
+- Keeping an edge whose two cities already share a root. That edge closes a cycle and adds its cost without connecting anything new.
 
 ## 4: I-mplement
 
@@ -130,14 +142,18 @@ class Solution {
         });
        
         int cost = 0;
+        int edgesUsed = 0;
         for(int i = 0; i < connections.length; i++) {
             int x = connections[i][0], y = connections[i][1];
             if(!uf.find(x, y)) {
                 uf.union(x, y);
                 cost += connections[i][2];
+                edgesUsed++;
             }
         }
-        return connections.length < N - 1 ? -1 : cost;
+        // a spanning tree over N cities uses exactly N - 1 edges;
+        // fewer successful unions means some city was never connected
+        return edgesUsed == N - 1 ? cost : -1;
     }
     
     // each time we connect a city into the union, there will be one less isolated city
@@ -181,5 +197,9 @@ class Solution {
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(V+E + ElogE)`, `V+E` for building adjacency list, and `ElogE` for the process of Dijkstra's.
-* **Space Complexity**: `O(V+E+ V*discounts)`
+Assume `V` is the number of cities (`n`) and `E` is the number of connections.
+
+* **Time Complexity**:
+  * Python: `O(E log E + E log V)`. Sorting the connections costs `O(E log E)`. Union by size keeps every tree at most `O(log V)` tall, so each of the `O(E)` `find` calls costs `O(log V)`.
+  * Java: `O(E log E + E * V)` in the worst case. The sort is the same, but `union` points one root at the other city without comparing set sizes, and `root` does not compress paths, so a tree can grow into a chain of `V` nodes and a single `root` walk can take `O(V)` steps. Adding union by size, as the Python version does, brings each walk down to `O(log V)`.
+* **Space Complexity**: `O(V + E)`. The Union Find arrays take `O(V)`. Sorting takes up to `O(E)`: Python's `sorted()` builds a new list of all `E` connections, and Java's `Arrays.sort` on an object array can use up to `E/2` temporary references.
