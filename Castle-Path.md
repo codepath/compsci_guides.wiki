@@ -44,7 +44,7 @@ Input: kingdom = [
     ['X', 'O', 'X', 'X', 'X']
 ], town = (0, 4), castle = (3, 4)
 Output: None
-Explanation: There is no path from the starting position (0, 4) to the castle (3, 4) because the path is blocked by bandits.
+Explanation: The starting town (0, 4) is itself a bandit town (`O`), so no safe path can begin there and the function returns `None` before searching.
 ~~~
     
 ## 2: M-atch
