@@ -22,7 +22,7 @@
 **⚠️ Common Mistakes**
 
 - Forgetting to link the nodes by not setting the `next` attribute.
-- Misunderstanding the sequence of the list and linking nodes in the wrong orde
+- Misunderstanding the sequence of the list and linking nodes in the wrong order.
 
 ## I-mplement
 

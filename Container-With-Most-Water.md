@@ -20,7 +20,7 @@
 - What is the minimum number of heights?
     - The minimum number of heights is 2.
 - What is the time and space complexity considerations?
-    - Lets try for a runtime of O(n) and space of O(1)
+    - Let's try for a runtime of O(n) and space of O(1)
    
 ```markdown
 HAPPY CASE
@@ -43,9 +43,9 @@ Output: 0
 For Array, common solution patterns include:
 
 - Sort
-    - The array should not to be altered, the index of each height represents the width of the rectangle, which is important for us in determining the maximum area of a rectangle.
+    - The array should not be altered, the index of each height represents the width of the rectangle, which is important for us in determining the maximum area of a rectangle.
 - Two pointer solutions (left and right pointer variables): 
-    - Intuition, the largest possible area is the max width by max height. We know the max width, but we do not know the max height.If we start at the max width and reduce the width while maintaining the max height for each width, then we can get find the maximum area at each width.Using the left and right pointer we can determine every possible width of the rectangle.And we can maintain the maximum height at each width, by progressing the pointer with the lower height.
+    - Intuition, the area is the width times the shorter of the two heights. Start with the left and right pointers at the two ends, which gives the max width. The shorter line caps the height of every container it is part of, so pairing it with any line between the pointers gives a narrower container that is no taller, and so no larger area. That means we can safely discard the shorter line and move its pointer inward. We do not find the maximum area at every width, but we never discard the pair that gives the overall maximum.
 - Storing the elements of the array in a HashMap or a Set
     - Sort values into a hashmap might not be very useful here
 - Traversing the array with a sliding window
@@ -55,18 +55,18 @@ For Array, common solution patterns include:
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Use the two pointer solution, we start at the max width and reduce the width while maintaining the max height for each width, then we can find the maximum area at each width. 
+**General Idea:** Use the two pointer solution. Start at the max width, and at each step move the pointer at the shorter line inward, because that line cannot form a larger area with any narrower pair. Track the largest area seen along the way.
 
 ```markdown
 1. Create largest range, by creating a left and right pointer
 2. At every part of the range calculate the current area at this width and check against our max area
-    a. Reduce the range/width while maintaining the maximum height
+    a. Reduce the range/width by moving the pointer at the shorter height
 3. Return max area found
 ```
 
 ⚠️ **Common Mistakes**
 
-* A less optimized approached would be to check every height against every other height. A n^2 approach.
+* A less optimized approach would be to check every height against every other height. A n^2 approach.
 
 ## 4: I-mplement
 
@@ -86,7 +86,7 @@ class Solution:
             currArea = minHeight * width
             maxArea = max(maxArea, currArea)
 
-            # Reduce the range/width while maintaining the maximum height 
+            # Reduce the range/width by moving the pointer at the shorter height
             if height[l] < height[r]:
                 l += 1
             else:
@@ -110,7 +110,7 @@ class Solution {
             int area = h * w;
             max = Math.max(max, area);
 
-            //Reduce the range/width while maintaining the maximum height 
+            //Reduce the range/width by moving the pointer at the shorter height (both pointers when the heights are equal)
             if(height[left] < height[right]) left++;
             else if(height[left] > height[right]) right--;
             else {
@@ -139,4 +139,4 @@ class Solution {
 Assume N represents the number of heights in array.
 
 * **Time Complexity**: `O(N)`, because we need to check the entire range of heights once. 
-* **Space Complexity**: `O(1)`, because we only use a constant number of variable to hold our area information.
+* **Space Complexity**: `O(1)`, because we only use a constant number of variables to hold our area information.

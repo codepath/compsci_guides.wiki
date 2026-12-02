@@ -18,7 +18,7 @@
 - Could the input array be null or empty?
   - Yep! In that case, let’s just return a null reference.
 - Could values be negative?
-  - Yes. the node values will range from -100000 to 100000. Our solution shouldn’t change because of that.
+  - Yes. The node values will range from -10^4 to 10^4. Our solution shouldn’t change because of that.
 - After creating the tree, do we need to verify its height-balanced property?
   - I don’t believe you need to verify it after you make it. Rather, your process in generating the tree should guarantee that it should be height-balanced. Does that make sense?
 - Will the input list always be sorted?
@@ -63,7 +63,7 @@ Output: None
 
 For trees, some things we should consider are:
 - Using a traversal (ie. Pre-Order, In-Order, Post-Order, Level-Order)
-  - Since are traversing a array. Tree Traversal does not apply here
+  - Since we are traversing an array, Tree Traversal does not apply here
 - Using binary search to find an element
   - We are not looking to find an element in this problem so this technique is not useful for this problem
 - Storing nodes within a HashMap to refer to later

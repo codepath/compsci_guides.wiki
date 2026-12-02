@@ -23,14 +23,14 @@
 HAPPY CASE
 Input: nums = [1,2,3,1]
 Output: true
-Explanation: There are two 1 found in this array of numbers.
+Explanation: There are two 1s found in this array of numbers.
 
 Input: nums = [1,2,3,4]
 Output: false
 Explanation: There are no duplicates found in this array of numbers.
 
 EDGE CASE
-Input: head = [1]
+Input: nums = [1]
 Output: false
 Explanation: There are no duplicates found in this array of numbers
 ```   
