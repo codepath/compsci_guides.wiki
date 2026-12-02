@@ -4,7 +4,7 @@
 * 💡 **Problem Difficulty:** Easy
 * ⏰ **Time to complete**: 15 mins
 * 🛠️ **Topics**: Recursion
-* 🗒️ **Similar Questions**: [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/), [Shortest Distance to a Character](https://leetcode.com/problems/shortest-distance-to-a-character/), [Check Distances Between Same Letters](https://leetcode.com/problems/check-distances-between-same-letters/)
+* 🗒️ **Similar Questions**: [Baseball Game](https://leetcode.com/problems/baseball-game/), [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/)
     
 ## 1: U-nderstand
  
@@ -20,7 +20,7 @@ Be sure that you clarify the input and output parameters of the problem:
 - How should I handle an empty log file?
     - All log files will have at least one input
 - What are the time and space constraints?
-    - Time should be `O(N)` and space should be `O(1)` including the recursive stack, `N` being the length of the logs
+    - Time should be `O(N)`, `N` being the length of the logs. A depth counter needs only `O(1)` extra space, but the recursive solution below also uses `O(N)` space for its call stack (see E-valuate)
 
 Run through a set of example cases:
 
@@ -55,7 +55,7 @@ Output: 0
 - Two pointer solutions (left and right pointer variables)
     - Not helpful, we need to move in one direction
 - Storing the elements of the array in a HashMap or a Set
-    - Not helpful, how does the hashmap help us find the distance between characters
+    - Not helpful, we only need to track the current folder depth
 - Traversing the array with a sliding window
     - Not helpful, we are not looking for a window size
 - Stack
