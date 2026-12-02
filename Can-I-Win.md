@@ -68,7 +68,7 @@ The strategy is to avoid repeatedly solving sub-problems. That is a clue to use 
 
 ```markdown
 We create an array allowed which has all the integers from 1 to maxChoosableInteger.
-At each state, if the maximum usable number plus the numbers you already summed up (denote as already) is greater than the desired total, it means you can definitely win at this state.
+At each state, if the maximum usable number plus the numbers you already summed up (denote as already) is greater than or equal to the desired total, it means you can definitely win at this state.
 Else, you loop through the usable numbers, each time pick one number, and see whether your opponent can win at the new state. If he can't, then you can win. And remember to cache the result.
 ```
 
