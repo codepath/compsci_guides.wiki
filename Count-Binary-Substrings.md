@@ -19,6 +19,7 @@
 - Are there constraints on input?
     - The string consists only of `0` and `1`.
 
+```
 HAPPY CASE
 Input: 
     s = "00110011"
@@ -41,7 +42,8 @@ Input:
 Output: 
     0
 Explanation:
-    No valid substrings because there are no consecutive groups of `0`'s and `1`'s.
+    No valid substrings because there are no consecutive groups of 0's and 1's.
+```
 
 ## 2: M-atch
 

@@ -4,7 +4,7 @@
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: 30 mins
 * 🛠️ **Topics**: Binary Trees, Binary Search Tree, Linked List
-* 🗒️ **Similar Questions**: [Path Sum II](https://leetcode.com/problems/path-sum-ii/), [Smallest String Starting From Leaf](https://leetcode.com/problems/smallest-string-starting-from-leaf/), [Step-By-Step Directions From a Binary Tree Node to Another](https://leetcode.com/problems/step-by-step-directions-from-a-binary-tree-node-to-another/)
+* 🗒️ **Similar Questions**: [Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/), [Balance a Binary Search Tree](https://leetcode.com/problems/balance-a-binary-search-tree/)
     
 ## 1: U-nderstand
  
@@ -23,9 +23,12 @@ HAPPY CASE
 Input: [-10,-3,0,5,9]
 Output:   0
          / \
-       -3   9
-       /   /
-     -10  5
+      -10   5
+         \   \
+         -3   9
+(This is the tree built by the code below, which picks the left middle of each
+range. Other height-balanced BSTs, such as [0,-3,9,-10,null,5], are equally
+valid, and LeetCode accepts any of them.)
 
 Input: head = [0]
 Output: [0]
@@ -46,7 +49,7 @@ If you are dealing with Binary Trees some common techniques you can employ to he
 - Store nodes within a HashMap to refer to later
     - Since the nodes are sorted and there aren’t any reasons to refer to earlier nodes with a specific key, a HashMap would not help.
 - Using Binary Search to find an element
-    - We are not working with a Binary Search Tree. 
+    - We are building a Binary Search Tree, not searching one for an element, so this technique does not help here.
 - Applying a level-order traversal with a queue
     - Using this approach may complicate our code
 
@@ -185,9 +188,9 @@ class Solution {
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-Assume `N` represents the number of items in array 
+Assume `N` represents the number of nodes in the linked list.
     
 * **Time Complexity**: O(N)
     *  We need to visit each node in the Linked List to build binary search tree.
-* **Space Complexity**: O(logN) 
-    * O(logN) because we need O(logN) space to represent the system recursion stack. Otherwise O(1) because we are reusing the nodes from the LinkedList.
+* **Space Complexity**: O(N) including the output tree, O(logN) auxiliary
+    * The code creates a new `TreeNode` for every list node, so the returned tree takes O(N) space. Apart from the output, the recursion stack is O(logN) deep, because each call halves its index range.
