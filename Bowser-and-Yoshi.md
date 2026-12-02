@@ -19,6 +19,7 @@
 - Are there constraints on input?
     - The `Node` class is provided, and the problem assumes valid input.
 
+```
 HAPPY CASE
 Input:
     yoshi = Node("Super Blooper")
@@ -37,6 +38,7 @@ Output:
     yoshi.next = None
 Explanation:
     Without an additional node to link, the `next` remains `None`.
+```
 
 ## 2: M-atch
 

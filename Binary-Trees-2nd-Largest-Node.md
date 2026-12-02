@@ -52,7 +52,7 @@ Using inorder traversal, we would be able to print every node in the binary sear
 
 The above method would certainly work and return the correct answer, but what would be the time and space complexity?
 
-Since we have to look at every node in the tree, it would take us **O(n) time and O(h) space**, h being the height of the tree.
+Since we have to look at every node in the tree, it would take us **O(n) time and O(n) space**: the array holds every node, on top of the O(h) recursion stack, h being the height of the tree.
 
 Given what we know about binary search trees, perhaps we don't have to look at every node. The trick with most binary search problems is that there is a straight-forward approach that will get you O(n) running time, but there is almost always an optimization you can make to get O(logN) running time.
 
@@ -70,7 +70,7 @@ To fully prove this, we can take the tree below as an example:
         (2)            (9)
      (1)   (3)      (6)   (12)
      
-Given that we want the maintain this tree as a binary search tree, is there anywhere else `12` can be put?
+Given that we want to maintain this tree as a binary search tree, is there anywhere else `12` can be put?
 
 If we were looking for the largest element in the tree, our method can be more formally translated into:
 1) Does the current node we're looking at have a right child?
@@ -93,7 +93,7 @@ Now that we have a method to get the largest element, how can we use that to get
      (1)   (3)      (6)   (12)
      
 
-At this point, we might be inclined to write a method to return the parent of the largest element. However, if we look back to the original question, it never states that the tree we're given will be a balance binary tree. That means, it has the potential to look something like this:
+At this point, we might be inclined to write a method to return the parent of the largest element. However, if we look back to the original question, it never states that the tree we're given will be a balanced binary tree. That means, it has the potential to look something like this:
 
                 (5)
         (2)             (12)
@@ -128,7 +128,7 @@ And yet another:
                 
 In all of these cases, notice that when the right most element has a left child, the second largest element is the right most element of its left subtree. 
 
-We can reason this is true because if the largest element has a subtree, nothing in its subtree can be greater, so the greatest element in its subtree must be the second great element in the whole tree.
+We can reason this is true because if the largest element has a subtree, nothing in its subtree can be greater, so the greatest element in its subtree must be the second greatest element in the whole tree.
 
 Following are steps we are going to take to solve the problem:
 

@@ -51,7 +51,7 @@ If we were to put our winning lottery numbers into BST form, it could look somet
 
 BSTs are the best options when trying to optimize for **efficient searching and flexible updates**. Unsorted linked lists have `O(1)` insertion and deletion operations, but require `O(N)` for search operations. If an array is sorted, searching can be` O(logN)`, but updating the array by adding or deleting elements can be `O(N)` in the worst cases.
 
-On the other hand, BSTs have more overhead and complexity to initialize and maintain. Arrays and linked lists are more straight forward due to their one dimensional structure. Trees require more thought due to its multi-dimension structure.
+On the other hand, BSTs have more overhead and complexity to initialize and maintain. Arrays and linked lists are more straight forward due to their one dimensional structure. Trees require more thought due to their multi-dimensional structure.
 
 Check out [CodePath guide on Binary Trees](https://guides.codepath.com/compsci/Binary-Trees)
 
@@ -84,7 +84,7 @@ Prerequisites that you should be familiar with before: Recursion, stack, queue
 * Path problems
   * You are given root, you have to perform operations on a path, (path is root to leaf). Think upon the type of traversal you will apply when going from root to leaf. 
 * Lowest Common Ancestor
-  * You are given two nodes and you have to return their ancestor at as least depth possible.
+  * You are given two nodes and you have to return their lowest common ancestor: the deepest node that has both of them as descendants (a node counts as a descendant of itself).
 * Depth First Search
   * When the problem asks the traversal of a tree, you should think about Depth First Search (DFS) pattern and using it in combination with a recursive approach. Most tree DFS problems can be solved by in-order, pre-order, or post-order traversal. Hence, the first step to solve this problem is to decide which kind of traversal we should apply.
   * It is quite obvious that the pre-order traversal is a more suitable way as a path contains nodes starting from root to leaf, which is a top-down traversal. Therefore, the algorithm process will be like:
