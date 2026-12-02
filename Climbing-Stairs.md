@@ -4,7 +4,7 @@
 * 💡 **Problem Difficulty:** Easy
 * ⏰ **Time to complete**: 15 mins
 * 🛠️ **Topics**: Recursion
-* 🗒️ **Similar Questions**: [Sqrt(x)](https://leetcode.com/problems/sqrtx/), [Super Pow](https://leetcode.com/problems/super-pow/),  [Pow(x, n)](https://leetcode.com/problems/powx-n/)
+* 🗒️ **Similar Questions**: [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/), [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/)
     
 ## 1: U-nderstand
  
@@ -53,7 +53,7 @@ Output: 1
 
 For problems outside of the main categories, we want to consider the input and output:
 
-We are working with a `n` steps to climb and the ability to take one step or two steps. And the number of ways to climb it. Let's start with the premise there is 1 way to climb 1 step and 2 ways to climb 2 steps. How do we climb 3 steps? We have to be at step 1 or step 2, to get to step 3. So lets take 2 steps from step 1 and 1 step from step 2, which is equalivent to adding the number of ways from step 1 and step 2. A total of 3 ways to climb 3 steps. 
+We are working with a `n` steps to climb and the ability to take one step or two steps. And the number of ways to climb it. Let's start with the premise there is 1 way to climb 1 step and 2 ways to climb 2 steps. How do we climb 3 steps? We have to be at step 1 or step 2, to get to step 3. So let's take 2 steps from step 1 and 1 step from step 2, which is equivalent to adding the number of ways from step 1 and step 2. A total of 3 ways to climb 3 steps. 
 
 
 ## 3: P-lan

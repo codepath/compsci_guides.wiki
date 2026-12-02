@@ -54,7 +54,7 @@ For Binary Search problems, we want to consider the following approaches:
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**Note** that like many problems, this problem can be solved multiple ways. If you used an iterative approach to solve this problem, check out the [[Concert Ticket Search II]] solution.
+**Note** that like many problems, this problem can be solved multiple ways. If you used a recursive approach to solve this problem, check out the [[Concert Ticket Search II]] solution.
 
 **General Idea:** Use binary search to find the closest ticket price that does not exceed the budget.
 
