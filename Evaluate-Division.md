@@ -25,7 +25,7 @@
    - There can be up to 5 characters in a variable name.
 
 - Can variable names be empty?
-   - No, variable names must have at least one alphabetical character
+   - No, variable names are 1 to 5 characters long and consist of lowercase English letters and digits.
 
 - How many queries are performed?
    - There can be up to 20 queries.
@@ -67,19 +67,19 @@ For graph problems, some things we want to consider are:
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
     
-**General Idea:** We will build a graph of the equation where the nodes are variables, edges are the equations, and edge weights are the equation values. Then, we will perform a topological sort to return the weight contribution of the children to the parent node.
+**General Idea:** We will build a graph of the equation where the nodes are variables, edges are the equations, and edge weights are the equation values. Then, for each query, we will run a depth-first search from the dividend to the divisor and multiply the edge weights along the path. (A topological sort does not apply here, because every equation adds edges in both directions, so the graph always has cycles.)
     
 1) Create a map as our graph. 
 2) For each equation,
       a) Add edge from A to B with V[i]
       b) Add edge from B to A with 1/V[i]
 3) For each query
-        a) Perform topological sort from start node
-            i)   Keep track of product weights for each neighbor, 
-                computed by neighbor * topoSort(neighbor)
+        a) Perform a depth-first search from the start node, skipping visited nodes
+            i)   For each unvisited neighbor, compute the product
+                edge weight * dfs(neighbor)
             ii)  If all neighbor product weights were -1, return -1
-            iii) Return tracked product weights
-        b) Add result of topological sort call from start to end variable to list
+            iii) Otherwise return the first product found
+        b) Add result of the depth-first search from start to end variable to list
 4) Return result list
     
 
@@ -137,6 +137,8 @@ For graph problems, some things we want to consider are:
             graph.putIfAbsent(v, new HashMap<>());
             graph.get(v).put(u, 1 / values[i]);
         }
+        return graph;
+    }
 ```
     
 ```python
