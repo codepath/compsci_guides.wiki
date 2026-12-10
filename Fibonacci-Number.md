@@ -62,12 +62,12 @@ Output: 0
 **General Idea:** Bottom-Up DP Technique, we will build up our answer. 
 
 ```markdown
-1. Create a array to store fibonacci numbers to build upon
+1. Create an array to store fibonacci numbers to build upon
     a. Set the given numbers fibonacci at 0 is 0 and fibonacci at 1 is 1.
 2. From the given numbers we can build up to any number of fibonacci.
     a. Fibonacci is the result of the addition of the two previous numbers.
     b. Append such numbers to array until array has reached target number
-4. Return the target fibonacci number stored in our array
+3. Return the target fibonacci number stored in our array
 ```
 
 **Solution 2:**
@@ -119,7 +119,7 @@ Output: 0
 ```python
 class Solution:
     def fib(self, n: int) -> int:
-        # Create a array to store fibonacci numbers to build upon
+        # Create an array to store fibonacci numbers to build upon
         # Set the given numbers fibonacci at 0 is 0 and fibonacci at 1 is 1.
         fib = [0,1]
 
@@ -135,7 +135,7 @@ class Solution:
 ```java
 class Solution {
 	public int fib(int N) {
-		// Create a array to store fibonacci numbers to build upon
+		// Create an array to store fibonacci numbers to build upon
 		int[] map = new int[N+2];
 		
 		// Set the given numbers fibonacci at 0 is 0 and fibonacci at 1 is 1

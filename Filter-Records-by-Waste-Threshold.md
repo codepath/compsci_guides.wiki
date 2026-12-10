@@ -32,7 +32,7 @@
 
 - Forgetting to compare the waste amount correctly, which could result in filtering out valid records.
 - Not preserving the order of the records when filtering, although this is naturally handled by the iteration.
-- Assuming that the input might contain no records that meet the threshold, which should result in an empty list being returned.
+- Assuming that at least one record always meets the threshold. When none do, the function should return an empty list.
 
 ## I-mplement
 
