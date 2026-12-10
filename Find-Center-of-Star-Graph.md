@@ -15,10 +15,10 @@
 > - Have fully understood the problem and have no clarifying questions.
 > - Have you verified any Time/Space Constraints for this problem?
 
-- Does the graph have to a connected graph?
-  - Yes, this graph need to be a connected graph. There would be no star graph if graph is disconnected.
+- Does the graph have to be a connected graph?
+  - Yes, this graph needs to be a connected graph. There would be no star graph if the graph is disconnected.
 - How many nodes could there be?
-    - Between 3 and 10000 nodes
+    - Between 3 and 10^5 nodes
 - Are all node and edge pairs unique, there are no duplicate pairs correct?
     - Yes all pairs are unique and there are no duplicate pairs
 - What is the time and space constraints for this problem?
@@ -49,7 +49,7 @@ Output: 2
 For Graph Problems, common solution patterns include:
 
 
-- DFS/BFS: This may is a connected graph, a DFS/BFS approach help us identify a node with n-1 connections.
+- DFS/BFS: This is a connected graph, so a DFS/BFS approach can help us identify a node with n-1 connections.
 - Adjacency List: We already have an adjacency list that we can use.
 - Adjacency Matrix: We can use an adjacency matrix to store the graph, but this will make the problem more complicated
 - Topological Sort: This sort will make this problem more complicated.

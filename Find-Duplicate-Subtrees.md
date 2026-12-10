@@ -41,7 +41,7 @@ Output:     [2]             and all its subtrees ([3] and [4]) are duplicate sub
 
 EDGE CASE
 Input: NULL  
-Output: Since there are no nodes passed in, we should return NULL
+Output: Since there are no nodes passed in, there are no duplicate subtrees, so we should return an empty list
 (this would be a good clarifying question to ask your interviewer).
 ```   
     

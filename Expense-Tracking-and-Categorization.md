@@ -11,7 +11,7 @@
 - Q: What are the outputs?
   - A: The output is a dictionary with categories as keys and their total expenses as values, and a string representing the category with the highest total expense.
 - Q: Can there be ties for the highest expense?
-  - A: The problem assumes there is a unique category with the highest expense.
+  - A: Yes. In the second example below, Food and Accommodation both total 40.0. Because the code only updates `max_category` when a total is strictly greater than `max_expense`, it returns the category whose running total reached the highest value first (Food).
 - Q: How should expenses be handled if a category appears multiple times?
   - A: Expenses should be summed across all entries for each category.
 
