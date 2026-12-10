@@ -7,7 +7,7 @@
 - Are all elements in the list positive integers?
   - Yes.
 - Can the list be empty?
-  - Yes.  In that case, your function should return zero.
+  - Yes.  In that case, your function should return an empty list.
 
 ## P-lan
 

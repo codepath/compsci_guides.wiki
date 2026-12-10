@@ -18,7 +18,7 @@
   - If pop() is called on an empty Stack, it will cause Error.
 - What is the input type?
   - The input is a List/Array of String
-- What if the list if empty?
+- What if the list is empty?
     - The size range of the List/Array is from 1 to 10^4. Therefore the input can never be empty.
 
    

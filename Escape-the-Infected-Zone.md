@@ -89,7 +89,8 @@ def next_moves(position, safety, visited):
     for d_row, d_col in directions:
         new_row, new_col = row + d_row, col + d_col
         if 0 <= new_row < rows and 0 <= new_col < cols:
-            # Check if the next zone is less or equally safe
+            # Search backward from the border: move to a zone that is equally or more safe,
+            # since survivors there can step down to the current zone
             if safety[new_row][new_col] >= safety[row][col] and (new_row, new_col) not in visited:
                 valid_moves.append((new_row, new_col))
     

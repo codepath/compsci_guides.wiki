@@ -34,7 +34,7 @@ Dict method:
 # Time complexity: O(n)
 # Space complexity: O(n)
 def two_sum(nums, target):
-    prev_map = {}  # O(n) space complexit
+    prev_map = {}  # O(n) space complexity
     
     for i in range(len(nums)): # O(n) time complexity
         diff = target - nums[i]

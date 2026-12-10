@@ -79,10 +79,10 @@ class Codec:
         url_id = hash(longUrl)
         header = 'http://tinyurl.com/'
         
-        # generate shour url
+        # generate short url
         short_url = header + str(url_id)
 
-		# update key-value pair in dictionary, url_table
+        # update key-value pair in dictionary, url_table
         self.url_table[url_id] = longUrl
         
         return short_url
