@@ -56,7 +56,7 @@ For Linked List problems, we want to consider the following approaches:
 ```
 1) Initialize the current pointer to the head of the list.
 2) Traverse the list, keeping the first `m` nodes:
-    a) Move the current pointer `m` steps forward.
+    a) Move the current pointer `m - 1` steps forward, so it stops on the `m`-th kept node.
 3) Start the deletion process:
     a) Initialize a temporary pointer to the node after the current node.
     b) Move the temporary pointer `n` steps forward to skip `n` nodes.

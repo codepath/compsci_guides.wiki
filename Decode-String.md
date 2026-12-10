@@ -20,7 +20,7 @@
 - Is the input always valid?
   - Yes, the input is always valid. 
 - How does the pattern start?
-  - The pattern begins with a number k, followed by opening braces [, followed by string
+  - The pattern begins with a number k, followed by an opening bracket [, followed by a string
 
    
 ```markdown
@@ -156,7 +156,9 @@ class Solution {
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-Assume `N` represents the length of output
+Assume `N` is the length of the input `s`, `M` is the length of the decoded output, and `D` is the deepest bracket nesting. Every repeat count `k` is a positive integer, so each bracket's expansion appears at least once in the output, and the brackets at any one depth expand to at most `M` characters in total.
 
-* **Time Complexity**: `O(N)` since we basically traverse the string and do constant operation on each character
-* **Space Complexity**: `O(N)` for the worst case, as the explicit stack can hold up to O(n) items. Think about what the maximum number of pairs of parenthesis could be in a string of size n.
+* **Time Complexity**: Neither fence is linear in the input or the output, because text decoded inside nested brackets is copied again at every enclosing bracket.
+  * Java: each input character is pushed once, and each `]` pops its bracket's decoded content and pushes `k` copies of it, so the stack work is `O(N + M * D)`. For `s = "1[a" * D + "]" * D` (`N = 4D`, `M = D`), the bracket `i` levels from the inside pops and pushes `i` characters, about `D^2` operations in total.
+  * Python: each `]` joins the current level and builds `k` copies of it, which is `O(M * D)` in total, as in Java. Each `[` and `]` also copies a whole level list (`[*cur_level]` or `[*prev_level, ...]`), and a level can hold up to `N` items, which adds `O(N^2)`. For `s = "1[a]" * m` (`N = 4m`), the top-level list gains one item per repetition and is copied twice per repetition, about `m^2` copied items. Overall the Python fence runs in `O(N^2 + M * D)`.
+* **Space Complexity**: `O(N + M)`. The Java stack holds input characters that are not yet decoded plus decoded characters, and `decodedString` and `result` hold at most `M` characters each. In Python, the saved level lists hold at most one item per input character or closed bracket, and each joined or repeated string is at most `M` characters long.
