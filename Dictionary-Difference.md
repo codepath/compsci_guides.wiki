@@ -11,14 +11,12 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Loop through each key in d1, check if it's in d2.  If not, add to a list of results.
+**General Idea:** Loop through each key in d1, check if it's in d2 with the same value.  If not, add the key : value pair from d1 to the result dict.
 
 ```markdown
 1) Create an empty dict for the result
 2) Loop through each key in d1
-  a) If the key is not in d2 OR has a different value
-    i) Add key : value pair from d1 to results
-  b) If the key is in d2, but has a different value
+  a) If the key is not in d2 OR has a different value in d2
     i) Add key : value pair from d1 to results
 3) Return results dict
 ```

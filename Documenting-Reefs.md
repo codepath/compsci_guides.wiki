@@ -100,5 +100,5 @@ def explore_reef(root):
 
 Assume `N` represents the number of nodes in the binary tree.
 
-* **Time Complexity:** `O(N)` because the algorithm visits each node once.
+* **Time Complexity:** `O(N * H)` where `H` is the height of the tree, counted in levels (so a single-node tree has `H = 1`). Each node is visited once, but `result += explore_reef(...)` extends `result` with every value returned from the subtree, which costs time proportional to the size of that subtree. Each value is therefore copied once for every ancestor above it, so the total work is the sum of all node depths: `O(N log N)` for a balanced tree and `O(N^2)` for a skewed tree.
 * **Space Complexity:** `O(H)` where `H` is the height of the tree, due to the recursive call stack.

@@ -18,7 +18,7 @@
 - Can the input tree be Null?
   - No, there will be at least one node. 
 - Will the total number of coins always be the total number of nodes?
-    - Yes, there will be always be 1 coin for nodes.
+    - Yes, there will always be 1 coin for each node.
 - What is the time and space constraints for this problem?
     - `O(N)` time and `O(1)` space if we do not count the recursion stack.
 
@@ -43,7 +43,7 @@ Explanation: From the left child of the root, we move two coins to the root [tak
 EDGE CASE 
 Input: root = [1], 
 Output: 0
-Explanation: Since the tree is has only one coin and one node, no moves are made.
+Explanation: Since the tree has only one coin and one node, no moves are made.
 ```   
     
 ## 2: M-atch

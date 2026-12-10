@@ -78,6 +78,6 @@ def has_cycle(head):
 
 Assume `n` represents the number of nodes in the linked list.
 
-* **Time Complexity**: `O(n)` because, in the worst-case scenario, the fast pointer might need to travel around the entire list once before meeting the slow pointer, assuming there is a cycle.
+* **Time Complexity**: `O(n)` because the algorithm makes `O(n)` total pointer moves. Without a cycle, `fast` reaches the end after about `n / 2` iterations. With a cycle, `slow` takes at most `n` steps before the two pointers meet: it reaches the cycle after walking the part of the list before it, and `fast` then catches up within one lap of the cycle. `fast` may go around a short cycle many times in that span, but it only takes two steps per iteration.
 * **Space Complexity**: `O(1)` because no additional space is used regardless of the size of the input list.
 

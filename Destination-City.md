@@ -73,7 +73,7 @@ For Array/Strings, common solution patterns include:
 
 ⚠️ **Common Mistakes**
 
-* Remember to use 2 hashset to store the start and end cities. 
+* Remember to use 2 hashsets to store the start and end cities. 
 
 ## 4: I-mplement
 

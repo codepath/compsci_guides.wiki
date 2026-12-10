@@ -1,7 +1,7 @@
 ## Problem Highlights
 
 * 🔗 **Leetcode Link:** <https://leetcode.com/problems/dungeon-game/>
-* 💡 **Difficulty:** Medium
+* 💡 **Difficulty:** Hard
 * ⏰ **Time to complete**: __ mins
 * 🛠️ **Topics**: Dynamic Programming
 * 🗒️ **Similar Questions**: [Minimum Path Cost in a Grid](https://leetcode.com/problems/minimum-path-cost-in-a-grid/)
@@ -43,7 +43,7 @@ Output: 1
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
 
-As a general pattern of dynamic programming, usually we construct a array of one or two dimensions (i.e. dp[i]) where each element holds the optimal solution for the corresponding subproblem.
+As a general pattern of dynamic programming, usually we construct an array of one or two dimensions (i.e. dp[i]) where each element holds the optimal solution for the corresponding subproblem.
 
 To calculate one particular element in the dp[i] array, we would refer to the previously calculated elements. And the last element that we figure out in the array would be the desired solution for the original problem. We need to examine the optimal path and look at our knight's health at each step along the journey. The lowest health points is the worst health condition that our knight had to endure during the journey. That value should be the basis upon which the minimum initial health is to be calculated.
 
