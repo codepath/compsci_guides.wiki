@@ -20,16 +20,18 @@
     - If no path exists initially, the city is already disconnected, and the answer is `True`.
 - How do we define "disconnected"?
     - Disconnected means that no path exists between the entrance `(0, 0)` and the safehouse `(m - 1, n - 1)`.
+- Which moves are allowed along a path?
+    - From `(row, col)` you can only move down to `(row + 1, col)` or right to `(row, col + 1)`, and only onto cells with value `1`.
 
 ~~~
 HAPPY CASE
 Input: city = [
     [1, 1, 1],
-    [0, 0, 1],
+    [1, 0, 1],
     [1, 1, 1]
 ]
 Output: False
-Explanation: No single flip can disconnect the path from (0,0) to (m-1,n-1).
+Explanation: Two paths share no cells except the entrance and the safehouse: along the top row and down the right column, or down the left column and along the bottom row. Flipping one cell blocks at most one of them, and flipping the center 0 to 1 only adds paths, so no single flip can disconnect (0,0) from (m-1,n-1).
 
 EDGE CASE
 Input: city = [
@@ -139,7 +141,7 @@ def can_disconnect_safehouse(city):
 Example 1:
 - Input: city = [
     [1, 1, 1],
-    [0, 0, 1],
+    [1, 0, 1],
     [1, 1, 1]
 ]
 - Expected Output: False
@@ -153,5 +155,5 @@ Example 1:
 
 Assume `m` is the number of rows and `n` is the number of columns in the grid.
 
-* **Time Complexity**: `O(m * n * (m + n))` because for each cell, we perform a BFS which can traverse the entire grid.
+* **Time Complexity**: `O((m * n)^2)` because for each of the `m * n` cells, we perform a BFS which can traverse the entire grid in `O(m * n)` time.
 * **Space Complexity**: `O(m * n)` due to the BFS queue and visited array.
