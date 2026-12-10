@@ -15,7 +15,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Use a two-pointer approach to evaluate all possible pairs of segments from both ends of the list and calculate the area for each pair. Keep track of the maximum area encountered during the process.
+**General Idea:** Use a two-pointer approach that starts from both ends of the list and calculates the area for each pair the pointers land on. Instead of checking every possible pair, always move the pointer at the shorter segment inward, because keeping the shorter segment can only give smaller areas as the distance shrinks. Keep track of the maximum area encountered during the process.
 
 ```markdown
 1. Initialize two pointers: `left` at the beginning of the list and `right` at the end of the list.
