@@ -63,7 +63,7 @@ For trees, some things we should consider are:
 - Using a Pre/In/Post-Order Traversal to generate a unique sequence of nodes
 We want to be able to compute maximum values a row at a time. These traversals don’t visit the tree a row at a time, but they still work if we pass the current depth down the recursion and keep one running maximum per depth (a list indexed by depth). A level-order traversal is the more direct fit, since each iteration processes exactly one row.
 - Using Binary Search to find an element
-We aren’t looking for a specific value, so its hard to use Binary Search in this problem. In addition, the tree is not a BST, so Binary Search couldn’t apply to this problem.
+We aren’t looking for a specific value, so it's hard to use Binary Search in this problem. In addition, the tree is not a BST, so Binary Search couldn’t apply to this problem.
 - Applying a level-order traversal with a queue
 Using a level-order traversal for this problem is essential since we are looking for a computation on each level.
 
