@@ -51,19 +51,19 @@ Output: [[1,3],[2,3]]
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** For finding the `k` smallest pairs, use a max-heap of size `k`. The idea is to take all combinations of elements from both lists, and keep adding them to a max-heap until it becomes full.
+**General Idea:** For finding the `k` smallest pairs, the Python solution uses a max-heap of size `k`. The idea is to take all combinations of elements from both lists, and keep adding them to a max-heap until it becomes full. The Java solution, outlined in the pseudocode below, uses a min-heap instead: it starts with the first column of pairs and only moves forward in the second list.
 
 ```markdown
 1) Initialize a heap to store the sum of pairs and their respective indexes.
-2) Initially, we start making pairs by pairing only the first element of the second list with each element of the first list. We push the pairs onto a max-heap, sorted by the sum of each pair.
-3) Use another loop to pop the smallest pair from the max-heap, noting the sum of the pair and the list indexes of each element, and add the pair to a result list.
-4) To make new pairs, we move forward in the second list and pair the next element in it with each element of the first list, pushing each pair on the max-heap.
-5) We keep pushing and popping pairs from the max-heap until we have collected the required k smallest pairs in the result list.
+2) Initially, we start making pairs by pairing only the first element of the second list with each of the first k elements of the first list. We push the pairs onto a min-heap, ordered by the sum of each pair.
+3) Use another loop to pop the smallest pair from the min-heap, noting the sum of the pair and the list indexes of each element, and add the pair to a result list.
+4) To make a new pair, we keep the popped pair's element from the first list and pair it with the next element of the second list (if one exists), pushing that pair onto the min-heap.
+5) We keep popping and pushing pairs from the min-heap until we have collected the required k smallest pairs in the result list.
 ```
 
 ⚠️ **Common Mistakes**
 
-*  Is it possible for `nums1[0]` + `nums2[k+1]` can be a candidate? This cannot be, because `nums1[0] + nums2[0....k]` is always smaller than `nums1[0] + nums2[k+1]`. Each time after we pick the pair with min sum, we put the new pair with the second index +1. ie, pick (0,0), we put back (0,1). Therefore, the heap always maintains at most min(k, len(nums1)) elements.
+*  Can `nums1[0]` + `nums2[k+1]` be a candidate? It is never needed, because the `k + 1` sums `nums1[0] + nums2[0....k]` are never larger than `nums1[0] + nums2[k+1]`. Each time after we pick the pair with min sum, we put the new pair with the second index +1. ie, pick (0,0), we put back (0,1). Therefore, the heap always maintains at most min(k, len(nums1)) elements.
 
 ## 4: I-mplement
 

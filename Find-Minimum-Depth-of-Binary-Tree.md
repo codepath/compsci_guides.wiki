@@ -122,7 +122,7 @@ def min_depth(root):
 
 ### Time Complexity: 
 - **O(N)**, where N is the number of nodes in the tree.
-- This is because we must enqueue and dequeue each node exactly once to check the depth of each path.
+- This is because each node is enqueued and dequeued at most once. The search stops at the first leaf it dequeues, so the worst case is when the shallowest leaf is on the last level, which means every node above that level is dequeued and the last level is enqueued before the search returns.
 
 ### Space Complexity:
 - **O(N)**, where N is the number of nodes in the tree.

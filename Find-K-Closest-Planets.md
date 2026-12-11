@@ -69,7 +69,7 @@ For Binary Search problems, we want to consider the following approaches:
 2) Create an empty list `closest_planets` to store the result.
 3) While `closest_planets` has fewer than `k` elements:
     a) Compare the absolute differences between `target_distance` and the planets at `left` and `right`.
-    b) Append the closer planet to `closest_planets` and move the corresponding pointer inward.
+    b) Append the closer planet to `closest_planets` and move the corresponding pointer outward (`left` one step left, `right` one step right).
 4) Sort the `closest_planets` before returning to ensure they are in ascending order.
 ```
 

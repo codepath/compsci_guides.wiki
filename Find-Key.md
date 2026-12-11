@@ -19,6 +19,7 @@
 - Are there constraints on input?
     - The input dictionary values will always be dictionaries themselves.
 
+```markdown
 HAPPY CASE
 Input: 
     nested_dict = {
@@ -40,6 +41,7 @@ Output:
     None
 Explanation:
     The key "age" is not found in any nested dictionary.
+```
 
 ## 2: M-atch
 
