@@ -45,9 +45,9 @@ Input: order_tree = None, order = None
 Output: None
 Explanation: The tree is empty, so return None.
 
-Input: order_tree = TreeNode("Cupcakes"), order = TreeNode("Cupcakes")
+Input: root = TreeNode("Cupcakes"); order_tree = root, order = root
 Output: None
-Explanation: There is only one order in the tree, so return None.
+Explanation: There is only one order in the tree, so it is the last node on its level and the function returns None. Pass the same `root` node as `order`: the code compares nodes by identity, so a second TreeNode("Cupcakes") would not match any node in the tree.
 ```
 
 ## 2: M-atch

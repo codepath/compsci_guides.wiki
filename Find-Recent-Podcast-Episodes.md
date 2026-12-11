@@ -5,7 +5,7 @@
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 
 - Q: What is the goal of the problem?
-  - A: The goal is to retrieve the most recent `n` podcast episodes from a list, in the order they were added.
+  - A: The goal is to retrieve the most recent `n` podcast episodes from a list that stores episodes in the order they were added.
 - Q: What are the inputs?
   - A: The input is a list of episode IDs and an integer `n` representing the number of most recent episodes to retrieve.
 - Q: What are the outputs?

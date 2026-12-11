@@ -16,7 +16,7 @@
 - Q: How does the function handle multiple occurrences of the `villain` in the `crowd`?
   - A: The function should return a list of all indices where the `villain` is found.
 
-- The function `find_villain(crowd, villain`) should return a list of indices where the `villain` is found in the `crowd`.
+- The function `find_villain(crowd, villain)` should return a list of indices where the `villain` is found in the `crowd`.
 
 ```
 HAPPY CASE

@@ -61,8 +61,8 @@ print(unique_genres_with_min_length([("Episode 1", "Tech", 30), ("Episode 2", "H
 # Output: ['Entertainment', 'Health', 'Tech']
 
 print(unique_genres_with_min_length([("Episode A", "Science", 40), ("Episode B", "Science", 50), ("Episode C", "Art", 25), ("Episode D", "Art", 30)], 30))  
-# Output: ['Art', 'Science']
+# Output: ['Science']
 
 print(unique_genres_with_min_length([("Episode X", "Music", 20), ("Episode Y", "Music", 15), ("Episode Z", "Drama", 25)], 20))  
-# Output: ['Drama', 'Music']
+# Output: ['Drama']
 ```

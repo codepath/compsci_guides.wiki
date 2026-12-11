@@ -45,7 +45,7 @@ This problem matches a common tree traversal pattern, specifically finding a spe
 
 ```
 1) Start with the root node.
-2) If the root node or the right child is not present, return the root's value.
+2) If the root node is not present, return None. If the right child is not present, return the root's value.
 3) Recursively call the function with the right child of the current node until you reach the rightmost node.
 ```
 
@@ -84,4 +84,4 @@ def right_most(root):
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
 * **Time Complexity**: `O(H)` where `H` is the height of the tree, since each call descends one level along the right children. In the worst case of a tree skewed to the right this is `O(N)`, where `N` is the number of nodes; for a balanced tree it is `O(log N)`.
-* **Space Complexity**: `O(1)` if recursion stack space is not considered, as no extra space beyond input is used.
+* **Space Complexity**: `O(H)` for the recursion stack, because each recursive call adds one frame while it waits for the call on its right child. That is `O(N)` for a tree skewed to the right and `O(log N)` for a balanced tree. The iterative version in [[Find Rightmost Node II]] uses `O(1)` space.
