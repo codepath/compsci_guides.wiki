@@ -19,7 +19,7 @@
 3) For each index in nums:
   a) If we haven't seen this num before, store its index in the dict
   b) If it's already in the dict, it's a duplicate!
-     i) If it's first-seen index is smaller than our min_index, update min_index
+     i) If its first-seen index is smaller than our min_index, update min_index
 4) Return min_index
 ```
 

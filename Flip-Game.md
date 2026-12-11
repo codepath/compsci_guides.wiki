@@ -93,5 +93,5 @@ def generate_possible_next_moves(current_state):
 
 Assume `N` represents the length of the string `current_state`.
 
-* **Time Complexity**: `O(N)` because we need to iterate through the string once.
-* **Space Complexity**: `O(N)` because we need to store the result list.
+* **Time Complexity**: `O(N^2)`. The loop runs `N - 1` times, and each valid move builds a new string of length `N` from two slices and `'--'`, which costs `O(N)`. A string of all `'+'` characters has `N - 1` valid moves.
+* **Space Complexity**: `O(N^2)` for the result list, which can hold up to `N - 1` strings of length `N`. Apart from the output, each new state needs `O(N)` temporary space.

@@ -63,7 +63,7 @@ For 2D-Array, common solution patterns include:
     b. Otherwise continue.    
 1. Store our starting point color in a variable. We are given our starting point through the parameters `image`, `sr`, and `sc`. `sr` represents the row, and `sc` represents the column. 
 2. Starts from the starting pixel, changes itself to the new color which is ‘2’ in this case. 
-3. Using a dfs call we. can checks its neighbors (left, right, top, bottom), replaces those that had the same number as the one the starting pixel had (which is 1) before it changed to the new color (2). So it changes all the 1s to 2s as long as they are neighbors. Then moves to its left neighbor (1st column) to go through the same process.
+3. Using a dfs call we can check its neighbors (left, right, top, bottom), replaces those that had the same number as the one the starting pixel had (which is 1) before it changed to the new color (2). So it changes all the 1s to 2s as long as they are neighbors. Then moves to its left neighbor (1st column) to go through the same process.
     a. Check if neighbor is inbound and is the same as the originalColor.
         i. if it is out of bound or a different color, then stop
         ii. else repeat.
@@ -133,7 +133,7 @@ class Solution:
             dfs(i, j+1)
             dfs(i, j-1)
 
-        # Starts from the middle as the starting pixel, changes itself to the new color which is ‘2’ in this case. And run a dfs call to check and change all its neighbors.
+        # Starts from the starting pixel (sr, sc), changes itself to the new color which is ‘2’ in this case. And run a dfs call to check and change all its neighbors.
         dfs(sr, sc)
         
         # Return the doctored image
