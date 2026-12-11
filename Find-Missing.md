@@ -15,7 +15,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - Q: What happens if there are no missing numbers?
-  - A: If no numbers are missing, the missing number would logically be \( n \), since the numbers are from 0 to \( n-1 \).
+  - A: If no numbers are missing, the missing number would logically be `n`, since the numbers are from 0 to `n-1`.
 
 ```
 HAPPY CASE
@@ -54,7 +54,7 @@ This problem is a variant of the classic binary search:
 
 **⚠️ Common Mistakes**
 
-- Not considering the possibility that the missing number could be at the very end of the sequence (i.e., \( n \)).
+- Not considering the possibility that the missing number could be at the very end of the sequence (i.e., `n`).
 
 ## 4: I-mplement
 

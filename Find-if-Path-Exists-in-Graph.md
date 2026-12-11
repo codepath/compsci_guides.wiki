@@ -18,7 +18,7 @@
 - Does the graph have to be a connected graph?
   - No, this graph does not need to be a connected graph.
 - How many vertices could there be?
-    - between 1 and 10000
+    - between 1 and 200000 (`1 <= n <= 2 * 10^5`)
 - Are all edges are unique, there are no duplicate edges correct?
     - Yes
 - What is the time and space constraints for this problem?
@@ -225,7 +225,9 @@ class Solution {
       // BFS call to visit neighboring vertex
       Queue<Integer> queue = new LinkedList<>();
 
+      // Mark each vertex as visited when it is enqueued, so no vertex enters the queue twice
       queue.offer(source);
+      visited[source] = true;
 
       while(!queue.isEmpty()) {
         int current = queue.poll();
@@ -233,12 +235,12 @@ class Solution {
         // We have a matching vertex to destination, return True
         if (current == destination) return true;
 
-        // Add vertex to visited set to not revisit visited vertex(avoid infinite loop)
-        visited[current] = true;
-
         for(int neighbor: graph.get(current)) {
-          // If vertex was NOT visited, Add neighbors to queue
-          if (!visited[neighbor]) queue.offer(neighbor);
+          // If vertex was NOT visited, mark it visited (avoid infinite loop) and add it to the queue
+          if (!visited[neighbor]) {
+            visited[neighbor] = true;
+            queue.offer(neighbor);
+          }
         }
       }
 

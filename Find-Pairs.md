@@ -19,6 +19,7 @@
 - Are there constraints on input?
     - The input may contain nested lists of integers or integers directly in the main list.
 
+```markdown
 HAPPY CASE
 Input: 
     nums = [1, 2, [3, 4], [5], 6]
@@ -36,6 +37,7 @@ Output:
     []
 Explanation:
     An empty list results in no pairs.
+```
 
 ## 2: M-atch
 

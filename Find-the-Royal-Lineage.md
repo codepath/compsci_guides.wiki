@@ -148,4 +148,4 @@ Example 1:
 Assume `n` is the number of names and `m` is the number of relationships.
 
 * **Time Complexity**: `O(m * n log n)` in the worst case, because each of the `m` relationships can trigger a merge and re-sort of an ancestor list holding up to `n` names.
-* **Space Complexity**: `O(m + n)` to store the graph, in-degree map, and lineage for each member.
+* **Space Complexity**: `O(m + n^2)` in the worst case. The graph and in-degree map take `O(m + n)`, but each member's lineage list can hold up to `n - 1` ancestor names. In a chain where each member is the elder of the next, the lists hold `0 + 1 + ... + (n - 1) = n(n - 1) / 2` names in total.
