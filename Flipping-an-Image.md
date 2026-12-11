@@ -36,8 +36,9 @@ Then invert the image: [[1,1,0,0],[0,1,1,0],[0,0,0,1],[1,0,1,0]]
 
 EDGE CASE
 
-Input: matrix = [[1]]
-Output: [[1]]
+Input: image = [[1]]
+Output: [[0]]
+Explanation: Reversing a one-element row leaves [[1]]. Then invert the image: [[0]]
 ```   
     
 ## 2: M-atch

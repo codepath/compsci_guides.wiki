@@ -39,7 +39,7 @@
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
     
 - BFS: BFS uses the indegrees of each node. We will first try to find a node with 0 indegree. If we fail to do so, there must be a cycle in the graph and we return false. Otherwise we set its indegree to be -1 to prevent from visiting it again and reduce the indegrees of its neighbors by 1. This process will be repeated for n (number of nodes) times.
-- DFS: All tasks are nodes of the graph and if task u is a prerequisite of task v, we will add a directed edge from node u to node v. Now, this problem is equivalent to detecting a cycle in the graph represented by prerequisites. If there is a cycle in the graph, then it is not possible to finish all tasks (because in that case there is no any topological order of tasks). Both BFS and DFS can be used to solve it.
+- DFS: All tasks are nodes of the graph and if task u is a prerequisite of task v, we will add a directed edge from node u to node v. Now, this problem is equivalent to detecting a cycle in the graph represented by prerequisites. If there is a cycle in the graph, then it is not possible to finish all tasks (because in that case there is no topological order of tasks). Both BFS and DFS can be used to solve it.
 Since pair is inconvenient for the implementation of graph algorithms, we first transform it to a graph. If task u is a prerequisite of task v, we will add a directed edge from node u to node v.
 - Adjacency List: We can use an adjacency list to store the graph, especially when the graph is sparse.
 - Adjacency Matrix: We can use an adjacency matrix to store the graph, but a sparse graph will cause an unneeded worst-case runtime.
@@ -55,7 +55,7 @@ Since pair is inconvenient for the implementation of graph algorithms, we first 
     
 ```
 1) in each visit, we start from a node and keep visiting its neighbors, 
-2) if at a time we return to a visited node, there is a cycle. Otherwise, start again from another unvisited node and repeat this process. 
+2) if at a time we reach a node that is still on the current DFS path (`onpath`), there is a cycle. Reaching a node whose DFS has already finished is not a cycle, so we skip it. Otherwise, start again from another unvisited node and repeat this process. 
 ```
     
 ⚠️ **Common Mistakes**
@@ -158,4 +158,4 @@ def canFinish(numTasks, prerequisites):
 
 Time Complexity: O(E+V), where E is the number of dependencies and V is the number of tasks
 <br>
-Space Complexity: O(V), where V is the number of tasks
+Space Complexity: O(V + E), where V is the number of tasks and E is the number of dependencies. The adjacency list stores every dependency once, the `onpath` and `visited` arrays take O(V), and the recursion stack can be O(V) deep.

@@ -23,7 +23,7 @@
 HAPPY CASE
 Input: A linked list with nodes "Carp" -> "Dace" -> "Cherry Salmon", fish_name = "Dace"
 Output: 0.33
-Explanation: The probability of catching "Dace" is 1/3, which is 0.33 when rounded down to the nearest hundredth.
+Explanation: The probability of catching "Dace" is 1/3, which is 0.33 when rounded to the nearest hundredth.
 
 EDGE CASE
 Input: An empty linked list, fish_name = "Dace"

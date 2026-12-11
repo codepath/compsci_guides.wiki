@@ -91,7 +91,7 @@ from collections import deque
 
 def find_shortest_path(flights, source, destination):
     queue = deque([(source, [source])])  # Start with source in the path
-    visited = set()
+    visited = {source}  # Mark the source as visited before the loop
 
     while queue:
         current, path = queue.popleft()
@@ -99,10 +99,9 @@ def find_shortest_path(flights, source, destination):
         if current == destination:
             return path
 
-        visited.add(current)
-
         for neighbor in flights.get(current, []):
             if neighbor not in visited:
+                visited.add(neighbor)  # Mark when enqueued so no location is queued twice
                 queue.append((neighbor, path + [neighbor]))  # Add neighbor to the path
 
     return []
@@ -145,8 +144,8 @@ print(find_shortest_path(flights, 'LAX', 'MIA'))
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-* **Time Complexity**: `O(V + E)`, where `V` is the number of vertices (locations) and `E` is the number of edges (flights). Each location is dequeued and processed once, and each flight (edge) is explored once.
+* **Time Complexity**: `O(V^2 + E)`, where `V` is the number of vertices (locations) and `E` is the number of edges (flights). Because a location is marked as visited when it is enqueued, each location is enqueued and dequeued at most once, and each flight (edge) is checked once, which is `O(V + E)`. On top of that, `path + [neighbor]` copies the whole path for every enqueued location, and a path can hold up to `V` locations, so the copies cost up to `O(V^2)` in total (for example, when the locations form one long chain).
   
-* **Space Complexity**: `O(V)` for storing the visited set and queue.
+* **Space Complexity**: `O(V^2)`. The visited set is `O(V)`, but each queued location carries its own copy of its path. If `V / 2` locations form a chain that ends at a hub with direct flights to the other `V / 2` locations, the queue holds about `V / 2` paths of about `V / 2` locations each. Storing a parent pointer for each location instead of a full path, and rebuilding the path once the destination is reached, brings both bounds down to `O(V + E)` time and `O(V)` space.
   
-* **Adjacency Matrix vs. Adjacency List**: If an adjacency matrix is used, the time complexity would change to `O(V^2)`, since we would need to iterate over all possible locations (V) for each vertex when checking neighbors.
+* **Adjacency Matrix vs. Adjacency List**: If an adjacency matrix is used, the neighbor checks alone would cost `O(V^2)` instead of `O(V + E)`, even with parent pointers, since we would need to iterate over all possible locations (V) for each vertex when checking neighbors.

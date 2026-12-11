@@ -19,6 +19,7 @@
 - Are there constraints on input?
     - The input will always be a list of lists.
 
+~~~
 HAPPY CASE
 Input: 
     nested_list = [ [1, 2], [3, 4], [5, 6] ]
@@ -34,6 +35,7 @@ Output:
     []
 Explanation:
     A list containing only an empty sublist results in an empty flattened list.
+~~~
 
 ## 2: M-atch
 
