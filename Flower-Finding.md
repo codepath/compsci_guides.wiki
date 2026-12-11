@@ -105,8 +105,8 @@ def find_flower(inventory, name):
     - Input: `garden = TreeNode("Rose", TreeNode("Lilac", TreeNode("Daisy"), TreeNode("Lily")), TreeNode("Tulip", None, TreeNode("Violet")))`, `name = "Sunflower"`
     - Execution: 
         - Start at "Rose", "Sunflower" > "Rose", move to the right child "Tulip".
-        - "Sunflower" > "Tulip", move to the right child "Violet".
-        - "Sunflower" > "Violet", no right child, return `False`.
+        - "Sunflower" < "Tulip" ("S" comes before "T"), move to the left child of "Tulip".
+        - "Tulip" has no left child (`None`), return `False`.
     - Output: `False`
 ~~~
 

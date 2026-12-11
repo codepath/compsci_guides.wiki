@@ -23,7 +23,7 @@
 
 ### ⚠️ Common Mistakes
 
-- Make sure your input numbers are your dict's keys, and your dict's values are the count of how many time that number appeared.
+- Make sure your input numbers are your dict's keys, and your dict's values are the count of how many times that number appeared.
 
 ## I-mplement
 
