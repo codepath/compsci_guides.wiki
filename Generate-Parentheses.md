@@ -61,7 +61,7 @@ Output: []
 
 **⚠️ Common Mistakes**
 
-From the problem's description, recursion seems like the way to go. However, this naive approach is to generate all the permutations. All sequence of length n is ( plus all sequences of length n - 1. The time complexity of this will be O(2 to the nth power) which is quite large.
+From the problem's description, recursion seems like the way to go. However, the naive approach generates every string of length 2n in which each character is ( or ), and only then filters out the invalid ones. There are 2^(2n) = 4^n such strings, so this takes O(4^n · n) time, which is quite large.
 
 ## 4: I-mplement
 
@@ -139,5 +139,5 @@ class Solution {
 
 The complexity analysis based on how many elements there are in generateParenthesis(n).
 
-* **Time Complexity**: This is the n-th [Catalan number](https://en.wikipedia.org/wiki/Catalan_number), where the first Catalan numbers for n = 0, 1, 2, 3, ... are 1, 1, 2, 5, 14, 42, 132, 429, 1430, 4862, 16796, 58786,...
-* **Space Complexity**:  n-th Catalan Number
+* **Time Complexity**: O(C_n · n) = O(4^n / sqrt(n)). The number of valid sequences is the n-th [Catalan number](https://en.wikipedia.org/wiki/Catalan_number) C_n, where the first Catalan numbers for n = 0, 1, 2, 3, ... are 1, 1, 2, 5, 14, 42, 132, 429, 1430, 4862, 16796, 58786,... C_n grows as 4^n / (n^(3/2) · sqrt(pi)), and each valid sequence costs O(n) to build, as worked out under U-nderstand.
+* **Space Complexity**: O(C_n · n) for the output, which holds C_n strings of length 2n. Apart from the output, the recursion is at most 2n frames deep and each frame keeps its own prefix string of up to 2n characters, so the call stack uses O(n^2) space.

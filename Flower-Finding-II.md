@@ -23,12 +23,12 @@
 
 ~~~
 HAPPY CASE
-Input: ["Daisy", "Lily", "Tulip", "Rose", "Violet", "Lilac"], "Lilac"
+Input: ["Daisy", "Lily", "Tulip", "Rose", "Violet", None, "Lilac"], "Lilac"
 Output: True
 Explanation: "Lilac" exists in the tree as a node.
 
 EDGE CASE
-Input: ["Daisy", "Lily", "Tulip", "Rose", "Violet", "Lilac"], "Sunflower"
+Input: ["Daisy", "Lily", "Tulip", "Rose", "Violet", None, "Lilac"], "Sunflower"
 Output: False
 Explanation: "Sunflower" does not exist in the tree, so the output is `False`.
 ~~~
@@ -92,7 +92,8 @@ def non_bst_find_flower(root, name):
     - Execution: 
         - Start at "Daisy", "Lilac" != "Daisy", check both left and right children.
         - Check "Lily", "Lilac" != "Lily", check both left and right children.
-        - Check "Tulip", "Lilac" != "Tulip", move to the right child "Lilac".
+        - Check "Rose" and "Violet", neither matches and both are leaves, so the left subtree of "Daisy" returns `False`.
+        - Check "Tulip", "Lilac" != "Tulip", its left child is `None`, move to the right child "Lilac".
         - Found "Lilac", return `True`.
     - Output: `True`
 ~~~
@@ -103,7 +104,9 @@ def non_bst_find_flower(root, name):
     - Execution: 
         - Start at "Daisy", "Sunflower" != "Daisy", check both left and right children.
         - Check "Lily", "Sunflower" != "Lily", check both left and right children.
-        - Check "Tulip", "Sunflower" != "Tulip", no match found, return `False`.
+        - Check "Rose" and "Violet", neither matches and both are leaves, so the left subtree of "Daisy" returns `False`.
+        - Check "Tulip", "Sunflower" != "Tulip", check both children.
+        - Check "Lilac", "Sunflower" != "Lilac", it is a leaf, so every node has been checked with no match, return `False`.
     - Output: `False`
 ~~~
 
