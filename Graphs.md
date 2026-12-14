@@ -84,7 +84,7 @@ Credit: [UC Berkeley data structures course](https://docs.google.com/presentatio
 ## Extra graph algorithms
 **NOTE**: This section covers algorithms that will generally not come up in interviews.
 ### Union find, disjoint sets
-* Guide: https://www.hackerearth.com/practice/notes/disjoint-set-union-union-find/
+* Guide: https://www.hackerearth.com/practice/data-structures/disjoint-data-strutures/basics-of-disjoint-data-structures/tutorial/
 * Interview question bank: https://leetcode.com/tag/union-find/
 
 ### Shortest paths algorithms

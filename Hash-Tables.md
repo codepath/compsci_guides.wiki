@@ -54,5 +54,5 @@ For interviews, it is generally assumed that the hash table is a well formed one
 ## Resources
 To get a more thorough understanding on the internals of hash tables, here are a few links to helpful resources.
 * Hash table guide with helpful diagrams: https://medium.com/basecs/hashing-out-hash-functions-ea5dd8beb4dd
-* Princeton Coursera video lecture series: https://www.coursera.org/learn/algorithms-part1/lecture/CMLqa/hash-tables
+* Princeton Coursera video lecture series (see the Hash Tables module): https://www.coursera.org/learn/algorithms-part1
 * HackerRank video (short summary): https://youtu.be/shs0KM3wKv8

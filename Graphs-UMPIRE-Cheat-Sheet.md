@@ -212,9 +212,11 @@ If we need to do literally anything else, convert it to an adjacency list. Think
 
 |                           | Average Case   | Worst Case     | 
 |---------------------------|----------------|----------------| 
-| Dijkstra's Algorithm 	    | `O(E log V)`   | `O(V^2)`       | 
-| Prim's Algorithm          | `O(E log V)`   | `O(V^2)`       |
+| Dijkstra's Algorithm 	    | `O(E log V)`   | `O(E log V)`   | 
+| Prim's Algorithm          | `O(E log V)`   | `O(E log V)`   |
 | Topological Sort          | `O(V + E)`     | `O(V + E)`     |
 | Bellman-Ford Algorithm    | `O(V * E)`     | `O(V * E)`     | 
 | Floyd-Warshall Algorithm  | `O(V^3)`       | `O(V^3)`       |
+
+**Note:** The Dijkstra's and Prim's rows assume a binary-heap priority queue and a connected graph (in general the bound is `O((V + E) log V)`). Versions that find the next vertex by scanning an array of all vertices take `O(V^2)` on every input, which can beat the heap version on dense graphs.
 

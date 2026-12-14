@@ -85,4 +85,4 @@ See [explanation](https://www.quora.com/Why-is-the-complexity-of-DFS-O-V+E) of w
 ## References
 
 * https://medium.com/basecs/deep-dive-through-a-graph-dfs-traversal-8177df5d0f13
-* https://medium.freecodecamp.org/deep-dive-into-graph-traversals-227a90c6a261
+* https://www.freecodecamp.org/news/deep-dive-into-graph-traversals-227a90c6a261

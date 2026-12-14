@@ -15,7 +15,7 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - What should be returned if one of the strings is empty?
-    - Return the other string since any string divides an empty string.
+    - Return the other string. The canonical problem guarantees both strings have at least one character, so this is a defensive policy, and the code checks for it before computing the GCD.
 
 ```
 HAPPY CASE
@@ -78,6 +78,11 @@ def gcd_of_strings(str1, str2):
         while b:
             a, b = b, a % b
         return a
+
+    # Defensive policy: if either string is empty, return the other one
+    # (an empty candidate would make is_divisible divide by zero)
+    if not str1 or not str2:
+        return str1 + str2
     
     gcd_length = gcd(len(str1), len(str2))
     candidate = str1[:gcd_length]
