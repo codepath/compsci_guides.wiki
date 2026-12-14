@@ -20,8 +20,8 @@
 ```
 HAPPY CASE
 Input: start_node = [3, 4, 1], insert_val = 2
-Output: [1, 2, 3, 4]
-Explanation: The value 2 can be inserted between 1 and 3.
+Output: [3, 4, 1, 2]
+Explanation: The value 2 can be inserted between 1 and 3. The function still returns the original start node 3, so the list reads 3, 4, 1, 2 from there.
 
 HAPPY CASE
 Input: start_node = [1, 3, 5], insert_val = 2

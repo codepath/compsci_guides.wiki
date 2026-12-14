@@ -44,6 +44,6 @@ def is_monotonic(nums):
     return increasing or decreasing
 ``` 
 
-*Note: You could potentially give this function a better best-case & average-case efficiency by exiting the loop early when both `decreasing` and `increasing` are false.
+*Note: You could potentially give this function a better best-case & average-case efficiency by exiting the loop early when both `decreasing` and `increasing` are false.*
 
-However, this won't affect the worst-case efficiency (Big-O) of the solution.*
+*However, this won't affect the worst-case efficiency (Big-O) of the solution.*

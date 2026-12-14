@@ -56,7 +56,7 @@ Output: "0"
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Iterate from left to right and multiply the integer by 10 each time to shift the number.
+**General Idea:** Peel off digits from right to left with `% 10` and `// 10`, then reverse them and join them into a string.
 
 
 ```markdown
@@ -111,7 +111,7 @@ class Solution:
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-Assume N represents the number of character in the string.
+Assume N represents the number of characters in the string.
 
 
 * **Time Complexity**: O(n), traversing done on every digit in integer 

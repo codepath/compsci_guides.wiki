@@ -53,13 +53,13 @@ Output: []
 If you are dealing with Binary Trees some common techniques you can employ to help you solve the problem:
 
 - Think about appropriate Tree Traversal: Pre-Order, In-Order, Post-Order, Level-Order
-    - Since we need to swap nodes all the way down the tree, we should recursively swap nodes. a Pre-Order traversal would be appropriate
+    - Since we need to swap nodes all the way down the tree, we should recursively swap nodes. A Pre-Order traversal would be appropriate
 - Store nodes within a HashMap to refer to later
     - We don't need to access the nodes or their values after they have been processed, so this technique is not useful for this problem
 - Using Binary Search to find an element
     - We are not looking to find an element in this problem so this technique is not useful for this problem
 - Applying a level-order traversal with a queue
-    - Since we need to swap nodes, we could swap each node by level. a level-order traversal using a queue would be appropriate
+    - Since we need to swap nodes, we could swap each node by level. A level-order traversal using a queue would be appropriate
 
 ## 3: P-lan
 
