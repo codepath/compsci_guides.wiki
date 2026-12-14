@@ -4,7 +4,7 @@
 
 * 💡 **Difficulty:** Hard
 * ⏰ **Time to complete**: 30-35 mins
-* 🛠️ **Topics**: Trees, Recursion, Tree Comparison
+* 🛠️ **Topics**: Trees, Recursion, Tree Transformation
     
 ## 1: U-nderstand
  
@@ -14,12 +14,14 @@
 > - Have fully understood the problem and have no clarifying questions.
 > - Have you verified any Time/Space Constraints for this problem?
 
-- What is the structure of the trees?
-    - The trees are binary trees where each node represents an object the vampire is trying to see in the mirror.
+- What is the structure of the tree?
+    - The tree is a binary tree where each node represents an object the vampire is trying to see in the mirror.
 - What operation needs to be performed?
-    - The function needs to determine whether one tree can be transformed into another by swapping the left and right subtrees any number of times.
+    - The function needs to mirror the tree: at every node, the left and right children are swapped, so the tree becomes its own reflection.
 - What should be returned?
-    - The function should return `True` if the first tree can be rearranged to match the second tree, and `False` otherwise.
+    - The function should return the root of the mirrored tree. The examples below show that tree in level order.
+- What if the tree is empty?
+    - Return `None`, since there is nothing to mirror.
 
 ~~~
 HAPPY CASE
@@ -45,32 +47,29 @@ Explanation:
 
 > **Match** what this problem looks like to known categories of problems, e.g., Linked List or Dynamic Programming, and strategies or patterns in those categories.
 
-For **Tree Comparison** problems, we want to consider the following approaches:
+For **Tree Transformation** problems, we want to consider the following approaches:
 
-- **Recursion**: Recursion is a natural fit for tree problems, allowing us to break down the problem into smaller subproblems (e.g., comparing subtrees).
-- **Tree Traversal**: Traversal methods (preorder, inorder, postorder) can be used to systematically compare tree structures.
+- **Recursion**: Recursion is a natural fit for tree problems. Mirroring a tree means mirroring its left subtree, mirroring its right subtree, and then swapping the two.
+- **Tree Traversal**: Every node must be visited once so that its children can be swapped. Any traversal order works, including a level-order (BFS) traversal that swaps the children of each node it dequeues.
 
 ## 3: P-lan
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Recursively check whether two trees are identical, either directly or when one tree is a mirror image of the other. We compare the current nodes, then check both the direct and swapped matches of their subtrees.
+**General Idea:** Recursively mirror the left and right subtrees of each node, then swap them, so that every node in the tree has its children reversed.
 
 ~~~
-1) Define a recursive function `mirror_tree(order1, order2)`:
-    - If both `order1` and `order2` are `None`, return `True` (both trees are empty).
-    - If one is `None` and the other is not, return `False` (one tree is empty).
-    - If the values of `order1` and `order2` do not match, return `False`.
-    - Recursively check if the left and right subtrees can be matched:
-        - First, check if the left subtree of `order1` matches the left subtree of `order2` and the right subtree of `order1` matches the right subtree of `order2`.
-        - Second, check if the left subtree of `order1` matches the right subtree of `order2` and the right subtree of `order1` matches the left subtree of `order2`.
-    - Return `True` if either condition holds, otherwise return `False`.
+1) Define a recursive function `mirror_tree(root)`:
+    - If `root` is `None`, return `None` (an empty tree is its own mirror).
+    - Recursively mirror the left subtree and the right subtree.
+    - Swap them: the mirrored right subtree becomes `root.left`, and the mirrored left subtree becomes `root.right`.
+    - Return `root`.
 ~~~
 
 **⚠️ Common Mistakes**
 
-- Forgetting to check both the direct match and the swapped match of subtrees.
-- Not handling the base cases where one or both subtrees are `None`.
+- Swapping only the root's children and forgetting to mirror the subtrees below them.
+- Writing `root.left = mirror_tree(root.right)` and then `root.right = mirror_tree(root.left)`: the second line reads the `root.left` the first line just replaced, so the original left subtree is lost. Mirror both subtrees into temporary variables first, or swap with a single tuple assignment.
 
 ## 4: I-mplement
 
@@ -78,35 +77,32 @@ For **Tree Comparison** problems, we want to consider the following approaches:
 
 ~~~python
 class TreeNode():
-    def __init__(self, flavor, left=None, right=None):
-        self.val = flavor
+    def __init__(self, value, left=None, right=None):
+        self.val = value
         self.left = left
         self.right = right
 
-def mirror_tree(order1, order2):
-    # Base cases
-    if not order1 and not order2:
-        return True
-    if not order1 or not order2:
-        return False
-    if order1.val != order2.val:
-        return False
+def mirror_tree(root):
+    # Base case: an empty tree is its own mirror
+    if not root:
+        return None
     
-    # Check if the subtrees can be matched directly or by swapping
-    return (
-        (mirror_tree(order1.left, order2.left) and 
-         mirror_tree(order1.right, order2.right)) or
-        (mirror_tree(order1.left, order2.right) and 
-         mirror_tree(order1.right, order2.left))
-    )
+    # Mirror both subtrees first, then swap them
+    left = mirror_tree(root.left)
+    right = mirror_tree(root.right)
+    root.left = right
+    root.right = left
+    
+    return root
     
 # Example Usage:
-flavors1 = ["Red Velvet", "Vanilla", "Lemon", "Ube", "Almond", "Chai", "Carrot", None, None, None, None, "Chai", "Maple", None, "Smore"]
-flavors2 = ["Red Velvet", "Lemon", "Vanilla", "Carrot", "Chai", "Almond", "Ube", "Smore", None, "Maple", "Chai"]
-order1 = build_tree(flavors1)
-order2 = build_tree(flavors2)
+body_parts = ["🧛‍♂️", "💪🏼", "🤳", "👟", None, None, "👞"]
+vampire = build_tree(body_parts)
+print_tree(mirror_tree(vampire))  # ['🧛‍♂️', '🤳', '💪🏼', '👞', None, None, '👟']
 
-print(mirror_tree(order1, order2))  # True
+spooky_objects = ["🎃", "😈", "🕸️", None, None, "🧟‍♂️", "👻"]
+spooky_tree = build_tree(spooky_objects)
+print_tree(mirror_tree(spooky_tree))  # ['🎃', '🕸️', '😈', '👻', '🧟‍♂️']
 ~~~
  
 ## 5: R-eview
@@ -116,28 +112,27 @@ print(mirror_tree(order1, order2))  # True
 ~~~
 - Example 1:
     - Input: 
-        `flavors1 = ["Red Velvet", "Vanilla", "Lemon", "Ube", "Almond", "Chai", "Carrot", None, None, None, None, "Chai", "Maple", None, "Smore"]`
-        `flavors2 = ["Red Velvet", "Lemon", "Vanilla", "Carrot", "Chai", "Almond", "Ube", "Smore", None, "Maple", "Chai"]`
-        `order1 = build_tree(flavors1)`
-        `order2 = build_tree(flavors2)`
+        `body_parts = ["🧛‍♂️", "💪🏼", "🤳", "👟", None, None, "👞"]`
+        `vampire = build_tree(body_parts)`
     - Execution: 
-        - Recursively check each subtree.
-        - Subtrees can be rearranged to match.
+        - Mirror the left subtree rooted at "💪🏼": its only child "👟" moves from the left to the right.
+        - Mirror the right subtree rooted at "🤳": its only child "👞" moves from the right to the left.
+        - Swap the root's children: "🤳" becomes the left child and "💪🏼" the right child.
     - Output: 
-        True
+        ['🧛‍♂️', '🤳', '💪🏼', '👞', None, None, '👟']
 ~~~
 
 ~~~
 - Example 2:
     - Input: 
-        `flavors1 = ["Red Velvet"]`
-        `flavors2 = ["Chocolate"]`
-        `order1 = build_tree(flavors1)`
-        `order2 = build_tree(flavors2)`
+        `spooky_objects = ["🎃", "😈", "🕸️", None, None, "🧟‍♂️", "👻"]`
+        `spooky_tree = build_tree(spooky_objects)`
     - Execution: 
-        - Root values do not match.
+        - "😈" is a leaf, so mirroring it changes nothing.
+        - Mirror the subtree rooted at "🕸️": its children "🧟‍♂️" and "👻" swap.
+        - Swap the root's children: "🕸️" becomes the left child and "😈" the right child.
     - Output: 
-        False
+        ['🎃', '🕸️', '😈', '👻', '🧟‍♂️']
 ~~~
 
 ## 6: E-valuate
@@ -146,10 +141,10 @@ print(mirror_tree(order1, order2))  # True
 
 ### Time Complexity:
 
-- **Time Complexity**: `O(N * M)` where `N` and `M` are the number of nodes in `order1` and `order2`, respectively.
-  - **Explanation**: Each node in `order1` may need to be compared with each node in `order2` in the worst case.
+- **Time Complexity**: `O(N)` where `N` is the number of nodes in the tree.
+  - **Explanation**: Each node is visited once, and swapping its children takes constant time.
 
 ### Space Complexity:
 
-- **Space Complexity**: `O(H1 + H2)` where `H1` and `H2` are the heights of the two trees.
-  - **Explanation**: The recursion stack space depends on the height of the trees.
+- **Space Complexity**: `O(H)` where `H` is the height of the tree.
+  - **Explanation**: The recursion stack holds one frame per level of the current path. This is `O(log N)` for a balanced tree and `O(N)` in the worst case, for a skewed tree. The tree is mirrored in place, so no other extra space is used.

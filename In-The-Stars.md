@@ -98,7 +98,7 @@ def insert_stars_iterative(s):
 
 * **Time Complexity**:
   * Recursive approach: `O(n^2)` where `n` is the length of the string. The function makes `n` recursive calls, and each call evaluates `s[1:]`, which copies the remaining characters (an `O(k)` operation on a string of length `k`); summed over the `n` calls, the slicing work is quadratic.
-  * Iterative approach: `O(n)` where `n` is the length of the string, as each character is appended once.
+  * Iterative approach: `O(n^2)` in the worst case, where `n` is the length of the string. Python strings are immutable, so each `result += '*' + char` builds a new string and copies the result built so far, and the Python documentation states that building a string by repeated concatenation has a quadratic runtime cost. Appending the pieces to a list and calling `''.join(...)` once at the end (or simply `'*'.join(s)`) brings this down to `O(n)`.
 * **Space Complexity**:
   * Recursive approach: `O(n^2)` because the string slices allocated by successive `s[1:]` calls (of sizes `n-1`, `n-2`, ..., `1`) remain alive on the call stack, in addition to the `O(n)` call stack itself.
   * Iterative approach: `O(n)` for the result string.

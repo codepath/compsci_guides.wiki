@@ -24,11 +24,11 @@
 > **Match** this problem to known complexity analysis concepts and strategies.
 
 ### Time Complexity:
-- Linear Search (`hunt()`): Sequentially examines elements; time complexity is \(O(n)\).
-- Binary Search: Operates on sorted data; time complexity is \(O(\log n)\).
+- Linear Search (`hunt()`): Sequentially examines elements; time complexity is `O(n)`.
+- Binary Search: Operates on sorted data; time complexity is `O(log n)`.
 
 ### Space Complexity:
-- Both algorithms do not create additional data structures; their space complexity is \(O(1)\).
+- Both algorithms do not create additional data structures; their space complexity is `O(1)`.
 
 ### Key Points for Comparison:
 1. **Efficiency of Linear Search**:
@@ -52,27 +52,27 @@
 > **Implement** the explanations and analysis.
 
 ### 1. Time Complexity of `hunt()`
-- The time complexity of `hunt()` is \(O(n)\) in the worst case.
+- The time complexity of `hunt()` is `O(n)` in the worst case.
 - **Reasoning**: 
     - The function examines every element in the list.
-    - If the target is at the last index or not in the list, \(n\) comparisons are required.
+    - If the target is at the last index or not in the list, `n` comparisons are required.
 
 ### 2. Space Complexity of `hunt()`
-- The space complexity of `hunt()` is \(O(1)\).
+- The space complexity of `hunt()` is `O(1)`.
 - **Reasoning**:
     - The function uses only a few variables (e.g., loop index and target), and no additional data structures are created.
 
 ### 3. Efficiency Comparison
 #### Binary Search:
 - **Time Complexity**:
-    - Sorting: \(O(n \log n)\)
-    - Searching: \(O(\log n)\)
-    - Combined: \(O(n \log n)\)
+    - Sorting: `O(n log n)`
+    - Searching: `O(log n)`
+    - Combined: `O(n log n)`
 - **Efficiency**:
     - Binary search is faster for **repeated lookups** on sorted data.
 
 #### Linear Search (`hunt()`):
-- **Time Complexity**: \(O(n)\)
+- **Time Complexity**: `O(n)`
 - **Efficiency**:
     - Linear search is faster for a **single lookup** on unsorted data.
 
@@ -87,7 +87,7 @@
 
 3. Binary Search on sorted list:
    - Input: `items = [1, 2, 3, 4]`, `target = 3`
-   - Expected Output: Found at index 2 in \(O(\log n)\).
+   - Expected Output: Found at index 2 in `O(log n)`.
 
 ## 6: E-valuate
 
@@ -101,7 +101,7 @@
 
 2. Binary Search:
    - Faster for sorted data or repeated lookups.
-   - Requires \(O(n \log n)\) preprocessing time for sorting.
+   - Requires `O(n log n)` preprocessing time for sorting.
 
 ### Final Notes:
 - Use `hunt()` for single searches on small or unsorted lists.

@@ -24,25 +24,16 @@
 ~~~
 HAPPY CASE
 Input: 
-```python
-roads_1 = [[0,1],[0,2],[0,3]]
-seats_1 = 5
-```
-Output:
-```markdown
-3
+    roads_1 = [[0,1],[0,2],[0,3]]
+    seats_1 = 5
+Output: 3
 Explanation: Each city (1, 2, and 3) sends 1 representative directly to city 0. Since all cities are directly connected to city 0, and each city has only one representative, the total fuel cost is 3 liters.
-```
 
 EDGE CASE
 Input: 
-```python
-roads_2 = [[3,1],[3,2],[1,0],[0,4],[0,5],[4,6]]
-seats_2 = 2
-```
-Output:
-```markdown
-7
+    roads_2 = [[3,1],[3,2],[1,0],[0,4],[0,5],[4,6]]
+    seats_2 = 2
+Output: 7
 Explanation: Representatives travel from cities 6 -> 4 -> 0, 5 -> 0, 3 -> 1 -> 0, and 2 -> 3 -> 1 -> 0. The minimum fuel needed is 7 liters due to the limited number of seats and the need for multiple trips.
 ~~~
     

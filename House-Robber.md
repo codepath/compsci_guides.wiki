@@ -46,7 +46,7 @@ The dynamic programming approach can be used here. Every DP solution has a table
 We start by populating the dynamic programming table with these initial values and then build the table in a bottom-up fashion which is the essence of this solution.
 
 ```markdown
-1. Define a table which we will use to store the results of our sub-problems. Call this table maxRobbedAmount where maxRobbedAmount[i] is the same value that would be returned by recurse(i) in the previous solution
+1. Define a table which we will use to store the results of our sub-problems. Call this table maxRobbedAmount where maxRobbedAmount[i] is the maximum amount that can be robbed from houses i through N - 1
 2. Set maxRobbedAmount[N] to 0 
 3. Set maxRobbedAmount[N - 1] to nums[N - 1]
 4. Iterate from N - 2 down to 0 and set maxRobbedAmount[i] = max(maxRobbedAmount[i + 1], maxRobbedAmount[i + 2] + nums[i])
@@ -58,7 +58,7 @@ We start by populating the dynamic programming table with these initial values a
 
 * Trying a greedy strategy such as "rob every other house" — it fails on inputs like `[2,1,1,2]`, where greedy takes `2+1=3` but the optimal is `2+2=4`.
 * Off-by-one errors in the recurrence: mixing up `maxRobbedAmount[i+1]` (skip the current house) and `maxRobbedAmount[i+2] + nums[i]` (rob the current house), or writing `maxRobbedAmount[i-1]` when iterating bottom-up from the end.
-* Forgetting to guard the empty-array case — without the `if not nums: return 0` check, `nums[N - 1]` reads `nums[-1]` and either throws `IndexError` or silently uses the wrong value.
+* Forgetting to guard the empty-array case — without the `if not nums: return 0` check, `nums[N - 1]` reads index `-1` of an empty array, which raises `IndexError` in Python and `ArrayIndexOutOfBoundsException` in Java.
 
 ## 4: I-mplement
 
@@ -81,7 +81,7 @@ class Solution:
         # DP table calculations.
         for i in range(N - 2, -1, -1):
             
-            # Same as recursive solution.
+            # Skip house i, or rob it and skip house i + 1, whichever earns more.
             maxRobbedAmount[i] = max(maxRobbedAmount[i + 1], maxRobbedAmount[i + 2] + nums[i])
             
         return maxRobbedAmount[0]    
@@ -107,7 +107,7 @@ class Solution {
         // DP table calculations.
         for (int i = N - 2; i >= 0; --i) {
             
-            // Same as the recursive solution.
+            // Skip house i, or rob it and skip house i + 1, whichever earns more.
             maxRobbedAmount[i] = Math.max(maxRobbedAmount[i + 1], maxRobbedAmount[i + 2] + nums[i]);
         }
         

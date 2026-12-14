@@ -13,7 +13,7 @@ Heaps are an often overlooked data structure, but come up quite often in intervi
 In order to understand the runtimes of heap operations, it is vital to understand how insertion and deletion work within a heap.
 
 ### Insertion
-When a new element is inserted into a heap, it is added in the next empty spot in the heap, in the right most position in the last level of the heap, in order to maintain the full shape of the heap. However, this new item may violate the other key property of the heap, its ordering.
+When a new element is inserted into a heap, it is added in the next empty spot in the heap, the leftmost open position in the last level of the heap (just to the right of the current last node), in order to maintain the full shape of the heap. However, this new item may violate the other key property of the heap, its ordering.
 
 In a min heap, if the parent of the new element is greater than it, it gets swapped with the parent. This element keeps getting **bubbled up** in the tree until it either reaches the root of the heap or it has been placed in the right order. The same process applies to max heaps as well, but the comparison is reversed: if the parent of the new element is less than it, the element is swapped with the parent, and this repeats until the element is less than or equal to its parent (or it reaches the root).
 
@@ -43,7 +43,7 @@ With the guarantee of fullness and the binary tree property of the heap, we can 
 
 <img src="https://i.imgur.com/VHtiUsL.png" width="700" height="500"/>
 
-These calculations enable it to easily implement the insertion and removal procedures within the array.  When we perform insertion, we need to calculate the location of the parent to swap with it to maintain the heap property. We also need to use the calculation of the left and right child in case an element needs to be swapped with one of its children during insertion operations.
+These calculations enable it to easily implement the insertion and removal procedures within the array.  When we perform insertion, we need to calculate the location of the parent to swap with it to maintain the heap property. We also need to use the calculation of the left and right child in case an element needs to be swapped with one of its children during removal operations.
 
 
 
@@ -81,7 +81,7 @@ In the worst case scenario, the swapping procedure for insertions and deletions 
 ## Resources
 To get a more thorough understanding of the internals of heaps, here are a few links to helpful resources.
 * Guide on heaps, with helpful diagrams: https://medium.com/basecs/learning-to-love-heaps-cef2b273a238
-* Princeton Coursera video lecture series: https://www.coursera.org/learn/algorithms-part1/lecture/Uzwy6/binary-heaps
+* Princeton Coursera video lecture series: https://www.coursera.org/learn/algorithms-part1
 * HackerRank video: https://youtu.be/t0Cq6tVNRBA
 * How to implement max heap in Python: https://www.youtube.com/watch?v=GnKHVXv_rlQ
 * Heapify Python Documentation: https://docs.python.org/3/library/heapq.html#heapq.heapify
