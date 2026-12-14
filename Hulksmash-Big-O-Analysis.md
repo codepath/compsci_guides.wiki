@@ -94,11 +94,11 @@
 > **Review** the scenarios and validate with examples.
 
 1. Input: `n = 5`
-   - Expected Output: ["1", "2", "Fizz", "4", "Buzz"]
+   - Expected Output: ["1", "2", "Hulk", "4", "Smash"]
    - Observed Complexity: `O(n)` with `O(n)` space.
 
 2. Input: `n = 15`
-   - Expected Output: ["1", "2", "Fizz", "4", "Buzz", "Fizz", ..., "FizzBuzz"]
+   - Expected Output: ["1", "2", "Hulk", "4", "Smash", "Hulk", ..., "HulkSmash"]
    - Observed Complexity: `O(n)`, with `n` modulus checks and a list of size `n`.
 
 ---

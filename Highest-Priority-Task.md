@@ -11,7 +11,7 @@
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** Loop through the list of tasks, and find the key for the task with the highest priority.  Remove and return that task.
+**General Idea:** Loop through the dict of tasks, and find the key for the task with the highest priority.  Remove and return that task.
 
 ```markdown
 1) If the task dict is empty, return None
@@ -21,7 +21,7 @@
   a) If the priority is the highest value
      i) If highest task is still None, this task is our new highest
     ii) If this task < highest task, this task is our new highest
-5) Remove the highest task from the list
+5) Remove the highest task from the dict
 6) Return the highest task
 ```
 
