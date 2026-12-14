@@ -25,13 +25,13 @@
 ```markdown
 HAPPY CASE
 Input: 
-display = build_tree(["Chocolate", "Vanilla", "Strawberry", None, None, "Chocolate", "Red Velvet"])
+display = build_tree(["Chocolate", "Vanilla", "Strawberry", None, None, "Chocolate", "Red Velvet"]), flavor = "Mocha", depth = 3
 Output: ['Chocolate', 'Vanilla', 'Strawberry', 'Mocha', 'Mocha', 'Mocha', 'Mocha', None, None, None, None, 'Chocolate', None, None, 'Red Velvet']
 Explanation: 
 * A row of "Mocha" is added at depth 3. The original subtrees are moved under the newly added nodes.
 
 Input: 
-display = build_tree(["Vanilla"])
+display = build_tree(["Vanilla"]), flavor = "Mocha", depth = 1
 Output: ['Mocha', 'Vanilla']
 Explanation: 
 * A new root "Mocha" is created, and "Vanilla" becomes the left subtree.
