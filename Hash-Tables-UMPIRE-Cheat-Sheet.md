@@ -2,8 +2,8 @@
 
 * A hash table is a data structure that stores keys and values associated with unique keys. If two keys are indexed at the same location, a collision occurs.
 * A hash table is unordered.
-* A **Hash Set** is an implementation of a [Set](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Set.html) interface that does not allow storing of any duplicate values. In Python, there is a built-in [set()](https://docs.python.org/3/library/stdtypes.html#set-types-set-frozenset) collection. 
-* A **Hash Map** is an implementation of a [Map](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Map.html) interface that allows key/value pairs. Each key must be unique, but values may be duplicated. In Python, we use [dictionaries](https://docs.python.org/3/tutorial/datastructures.html#dictionaries) which act in a similar manner as Hash Maps.  
+* A **Hash Set** is an implementation of a [Set](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Set.html) interface that does not allow storing of any duplicate values. In Python, there is a built-in [set()](https://docs.python.org/3/library/stdtypes.html#set-types-set-frozenset) collection. 
+* A **Hash Map** is an implementation of a [Map](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Map.html) interface that allows key/value pairs. Each key must be unique, but values may be duplicated. In Python, we use [dictionaries](https://docs.python.org/3/tutorial/datastructures.html#dictionaries) which act in a similar manner as Hash Maps.  
 
 ### U-nderstand
 

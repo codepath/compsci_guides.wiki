@@ -30,8 +30,8 @@ Output: [["abc", "bca", "cab"], ["xyz", "zyx"]]
 Explanation: "abc", "bca", and "cab" are anagrams and form one group, while "xyz" and "zyx" form another.
 
 EDGE CASE
-Input: strs = ["]
-Output: [["]]
+Input: strs = [""]
+Output: [[""]]
 Explanation: The only string is an empty string, which forms a group by itself.
 
 EDGE CASE
