@@ -60,7 +60,7 @@ For **Grid Traversal** problems, we want to consider the following approaches:
 
 ~~~
 1) Define a helper function `next_moves` that returns valid adjacent cells that are safe zones and unvisited.
-2) Define a recursive DFS function `explore_safe_zone` that explores the connected component starting from a given safe zone.
+2) Define a recursive DFS function `explore_safe_zone` that explores the connected component starting from a given safe zone. Before recursing into each move, check that the cell is still unvisited, because an earlier recursive call may have reached it after the list of moves was built.
 3) Iterate over each cell in the grid:
     a) If the cell is a safe zone (`1`) and has not been visited, call `explore_safe_zone`.
     b) Keep track of the size of the connected component and update the largest size found.
@@ -70,6 +70,7 @@ For **Grid Traversal** problems, we want to consider the following approaches:
 **⚠️ Common Mistakes**
 
 - Forgetting to mark zones as visited can lead to infinite loops.
+- Trusting a list of unvisited neighbors that was built before recursing. A neighbor can be visited by an earlier sibling call, and exploring it again counts it twice (without the check, the happy case returns 10 instead of 8).
 - Failing to handle edge cases such as grids with no safe zones.
 
 ## 4: I-mplement
@@ -105,7 +106,9 @@ def explore_safe_zone(row, col, grid, visited):
     
     # Get valid next moves and recursively explore them
     for next_row, next_col in next_moves((row, col), grid, visited):
-        size += explore_safe_zone(next_row, next_col, grid, visited)
+        # An earlier recursive call may have visited this cell after the list was built
+        if (next_row, next_col) not in visited:
+            size += explore_safe_zone(next_row, next_col, grid, visited)
     
     return size
 

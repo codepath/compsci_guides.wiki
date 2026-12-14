@@ -49,7 +49,7 @@ Output: "9534330"
 
 ```markdown
 1. Convert each integer to a string. Then, we sort the array of strings.
-2. Once the array is sorted, the most "significant" number will be at the front. There is a minor edge case that comes up when the array consists of only zeroes, so if the most significant number is 00, we can simply return 00. Otherwise, we build a string out of the sorted array and return it.
+2. Once the array is sorted, the most "significant" number will be at the front. There is a minor edge case that comes up when the array consists of only zeroes, so if the most significant number is "0", the whole result is zero and we can simply return "0". Otherwise, we build a string out of the sorted array and return it.
 ```
 
 **⚠️ Common Mistakes**
@@ -102,12 +102,13 @@ class Solution {
         }
 
         // build largest number from sorted array.
-        String largestNumberStr = new String();
+        // StringBuilder appends in place; String is immutable, so += would copy the whole result on every pass.
+        StringBuilder largestNumberStr = new StringBuilder();
         for (String numAsStr : asStrs) {
-            largestNumberStr += numAsStr;
+            largestNumberStr.append(numAsStr);
         }
 
-        return largestNumberStr;
+        return largestNumberStr.toString();
     }
 }
 ```

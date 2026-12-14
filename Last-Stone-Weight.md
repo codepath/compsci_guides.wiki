@@ -19,7 +19,7 @@
     - Yes, the number stones will always be one or more
 
 - What is the space and time complexity?
-    - We want O(nlogk) time and O(n) space. 
+    - We want O(nlogn) time and O(n) space. 
 
 
 ```markdown
@@ -55,19 +55,19 @@ Output: 1
 For Array problems, we want to consider the following approaches:
 
 - Sort. 
-    - The runtime will already be nlogn with the first sort, this is over our runtime expectations.
+    - Sorting once is not enough, because each smash can produce a new stone that has to go back in order. Re-sorting after every smash costs nlogn per round, which is over our runtime expectations.
 - Two pointer solutions (left and right pointer variables). 
-    - We appoarch this array from both sides, but that requires sorting.
+    - We approach this array from both sides, but that requires sorting.
 - Storing the elements of the array in a HashMap or a Set. 
     - A HashMap or Set just complicates our code.
 - Traversing the array with a sliding window. Similar to the two pointer solution. 
     - A sliding window doesn't really help us here.
 - Heap
-    - Lets use a heap to get the largest two items each time. The cost is logk. That will meet our runtime expectations.
+    - Lets use a heap to get the largest two items each time. The cost is logn per heap operation. That will meet our runtime expectations.
 
 **⚠️ Common Mistakes**
 
-* We want to ask for space/time complexity. Yes this is an easy problem if we had O(n*nlogn) time. But the interviewer wants to solve this problem in O(nlogk) time.
+* We want to ask for space/time complexity. Yes this is an easy problem if we had O(n*nlogn) time. But the interviewer wants to solve this problem in O(nlogn) time.
 
 
 ## 3: P-lan

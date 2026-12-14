@@ -16,9 +16,9 @@
 > - Have you verified any Time/Space Constraints for this problem?
 
 - What is an LRU?
- - A Least Recently Used (LRU) Cache organizes items in order of use, allowing you to quickly identify which item hasn't been used for the longest amount of time. An LRU cache is built by combining two data structures: a doubly linked list and a hash map.You can read more [here](https://en.wikipedia.org/wiki/Cache_replacement_policies#LRU).
+ - A Least Recently Used (LRU) Cache organizes items in order of use, allowing you to quickly identify which item hasn't been used for the longest amount of time. An LRU cache is built by combining two data structures: a doubly linked list and a hash map. You can read more [here](https://en.wikipedia.org/wiki/Cache_replacement_policies#LRU).
 - What operations do we need to implement?
- - You need to implement 1) Get the key / Check if the key exists 2) Put the key and 3) Delete the first added key
+ - You need to implement 1) Get the key / Check if the key exists 2) Put the key and 3) Evict the least recently used key when a put goes over capacity
 
 Run through a set of example cases:
 
@@ -49,11 +49,11 @@ lRUCache.get(4);    // return 4
 For Linked Lists, the top three things we want to consider are:
 
 - If we were able to take multiple passes of the linked list, would that help solve the problem?
-   - Knowing the length of the list is important since we want to rotate only `k % len(list)` times. Note: This computation may not be necessary for some approaches.
+   - No. `get` and `put` must each run in O(1), so we cannot walk the list. A hash map from key to list node lets us jump straight to the node we need to move or remove.
 - Would using a dummy head as a starting point help simplify our code and handle edge cases?
-   - Since we are manipulating the order of the list, a dummy head may look like a good strategy, and it may work. However, we don’t necessarily need one to solve this problem.
+   - Yes. The code below uses a dummy `head` and a dummy `tail`, so the most recently used node always sits right after `head` and the least recently used node right before `tail`. Adding or removing a node never has to special-case an empty list or the ends of the list.
 - If we used two pointers to iterate through the list at different speeds, would that help us solve this problem?
-   - A slow and fast pointer may not help the problem.
+   - No. We never iterate through the list, so a slow and fast pointer does not help.
 
 ## 3: P-lan
 
@@ -62,16 +62,19 @@ For Linked Lists, the top three things we want to consider are:
 **General Idea:** Solve with a hashmap that keeps track of the keys and its values in the double linked list. 
 
 ```markdown
-In get method we have to return -1 if key is not in our dict. If it does, then we have to move our key, value pair to the end of our dict. Now it is our most recent key, value pair.
+Keep a doubly linked list between a dummy head and a dummy tail, ordered from most recently used (right after head) to least recently used (right before tail), and a hashmap from each key to its node.
 
-In put method if key is not in our dict and we would go above capacity, then we remove first item in our dict by .popitem(last=False) method.
+In get method we have to return -1 if key is not in our hashmap. If it is, then we move its node right after head, since it is now the most recently used, and return its value.
 
-If we only update value of the existed key, then we have to pop the value from the dict and then assign the value, to put the key, value pair at the end of our dict (so we make the key, value pair most recent one).
+In put method, if the key is already in our hashmap, we update the node's value and move the node right after head.
+
+Otherwise we create a new node, add it right after head and store it in the hashmap. If the size now goes above capacity, we remove the node right before tail (the least recently used one) and delete its key from the hashmap. Each node stores its key so we know which entry to delete.
 ```
 
 ⚠️ **Common Mistakes**
 
-* If we have the iterator for a particular element then we can access that element in O(1) in any STL. That lets us find an element in our cache's linked list in O(1) time, instead of O(n). 
+* Storing only values in the hashmap. The hashmap must point to the linked list nodes, so `get` and `put` can unlink a node in O(1) time instead of searching the list in O(n).
+* Forgetting to delete the evicted key from the hashmap after removing the least recently used node from the list.
 
 ## 4: I-mplement
 
