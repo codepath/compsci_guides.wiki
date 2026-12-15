@@ -24,7 +24,7 @@ Input: "nap"
 Output: I have one power. I never nap. - Batman
 
 EDGE CASE
-In the case of the madlib() function, there aren’t any traditional edge cases to consider, as the function simply prints a fixed string without any inputs or conditions that could vary the output. 
+In the case of the madlib() function, there aren’t any traditional edge cases to consider, as the function simply inserts whatever string it receives into a fixed sentence and prints it, without any conditions that could vary the output. 
 ```
 
 ## P-lan
