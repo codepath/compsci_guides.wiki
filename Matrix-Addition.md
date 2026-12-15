@@ -52,12 +52,13 @@ Expected Output: [[2]]
 **General Idea:** Iterate through both matrices and sum the corresponding elements to create a new matrix.
 
 ```markdown
-1. Get the dimensions of the matrices (rows and columns).
-2. Initialize a new sum matrix with the same dimensions, filled with zeros.
-3. Loop through each row and column:
+1. If the matrices are empty, return an empty matrix.
+2. Get the dimensions of the matrices (rows and columns).
+3. Initialize a new sum matrix with the same dimensions, filled with zeros.
+4. Loop through each row and column:
    a. Sum the corresponding elements from matrix1 and matrix2.
    b. Store the result in the sum matrix.
-4. Return the sum matrix
+5. Return the sum matrix
 ```
 
 **⚠️ Common Mistakes**
@@ -71,6 +72,10 @@ Expected Output: [[2]]
 
 ```python
 def add_matrices(matrix1, matrix2):
+    # Empty input matrices produce an empty sum matrix
+    if not matrix1:
+        return []
+
     # Get the dimensions of the matrices
     rows = len(matrix1)
     cols = len(matrix1[0])

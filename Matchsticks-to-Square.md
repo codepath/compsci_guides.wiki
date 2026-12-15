@@ -17,9 +17,9 @@
 
 - Are bucket filled from left to right?
   - Yes. Since buckets are filled from left to right, if any bucket remains empty (i.e. no combination of elements sum up to target), then all buckets to the right of it will also be empty.
-- What are the basic checked needed?
+- What are the basic checks needed?
   - Few basic checks are needed – there should be at least 4 matchsticks, the sum of matchstick lengths should be divisible by 4, and none of the matchstick length should exceed the side length of the square.
-- What would be considered a invalid case?
+- What would be considered an invalid case?
   - If total sum of matchsticks array is not divisible by 4, then we are sure that matchsticks elements can not be equally divided into 4 subsets.
 
 Run through a set of example cases:

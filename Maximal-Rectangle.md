@@ -19,7 +19,6 @@
   - Yes, the input can be empty. In that case, let’s return 0 since there is no rectangle.
 - What is the maximal width of a rectangle?
   - The maximal width of a rectangle spanning from the original point to the current point is the running minimum of each maximal width.
-- 
    
 ```markdown
 HAPPY CASE
@@ -64,15 +63,16 @@ There may be other DP techniques not covered here that may seem fit to discuss
 We can compute the maximum width of a rectangle that ends at a given coordinate in constant time. We do this by keeping track of the number of consecutive ones each square in each row.
 
 ```markdown
-Compute Largest Rectangle Algorithm
-1) Create a stack to store ascending heights of row
-2) Iterate through the row from left to right
-    a) While the current index height is smaller than the top of the stack height
-        i) Compute the area of the current index to the top of the stack index and 
-            update the max value variable
-            - NOTE: Computation of area requires more specific details
-    b) Push current index onto stack
-3) Return largest rectangle area for this row
+1) If the matrix is empty, return 0.
+2) Create a dp grid the same size as the matrix. dp[i][j] holds the number of
+    consecutive '1's in row i that end at column j, which is the maximum width of
+    a rectangle whose lower right corner is at [i, j].
+3) For each cell [i, j] that holds a '1':
+    a) Set dp[i][j] to dp[i][j-1] + 1, or to 1 when j is 0.
+    b) Walk up column j from row i to row 0, keeping a running minimum of dp[k][j].
+        i) The rectangle spanning rows k to i with its lower right corner at [i, j]
+            has area (running minimum width) * (i - k + 1). Update the max area.
+4) Return the max area.
 ```
 
 **⚠️ Common Mistakes**
@@ -86,6 +86,7 @@ Compute Largest Rectangle Algorithm
 ```python
 class Solution:
     def maximalRectangle(self, matrix: List[List[str]]) -> int:
+        if not matrix: return 0
         maxarea = 0
 
         dp = [[0] * len(matrix[0]) for _ in range(len(matrix))]
