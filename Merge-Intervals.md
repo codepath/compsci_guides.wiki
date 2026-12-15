@@ -58,13 +58,13 @@ For Array/Strings, common solution patterns include:
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** We will match the previous high against each low. If previous high is higher than low, then extend the sliding window and merge, otherwise close the window. 
+**General Idea:** We will match the previous high against each low. If previous high is greater than or equal to low, then extend the sliding window and merge, otherwise close the window. 
 
 ```markdown
 1. Go through all intervals in sorted order
 2. Store first interval into results to start sliding window
 3. Check high in previous sliding window against current low
-    a. If previous high is higher than low, then extend the sliding window and merge
+    a. If previous high is greater than or equal to low, then extend the sliding window and merge
     b. Otherwise close the window
 4. Return the results
 ```
@@ -90,7 +90,7 @@ class Solution:
             # Check high in previous sliding window against current low
             previousHigh = result[-1][1]
             if previousHigh >= low:
-                # If previous high is higher than low, then extend the sliding window and merge
+                # If previous high is greater than or equal to low, then extend the sliding window and merge
                 result[-1][1] = max(previousHigh, high)
             else:
                 # Otherwise close the window
@@ -117,7 +117,7 @@ class Solution {
             if(mergedIntervals.isEmpty() || mergedIntervals.getLast()[1] < curr[0])
                 mergedIntervals.add(curr);
 
-            // If previous high is higher than low, then extend the sliding window and merge
+            // If previous high is greater than or equal to low, then extend the sliding window and merge
             else 
                 mergedIntervals.getLast()[1] = Math.max(mergedIntervals.getLast()[1], curr[1]);
         }

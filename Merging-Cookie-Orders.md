@@ -121,7 +121,7 @@ def merge_orders(order1, order2):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-Assume `N` represents the number of nodes in the larger tree.
+Assume `N` represents the number of nodes in the smaller tree.
 
-* **Time Complexity**: `O(N)` because each node in the larger tree must be visited once.
-* **Space Complexity**: `O(N)` due to the recursive call stack and the space required to create the merged tree.
+* **Time Complexity**: `O(N)` because the recursion only continues at positions where both trees have a node. As soon as one side is `None`, the other subtree is returned as it is, without being traversed.
+* **Space Complexity**: `O(N)` for the new nodes created at overlapping positions and for the recursive call stack, whose depth is at most the height of the overlapping part of the two trees (`O(log N)` when the trees are balanced).

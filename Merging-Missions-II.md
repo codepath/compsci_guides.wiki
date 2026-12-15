@@ -52,7 +52,7 @@ def merge_missions(mission1, mission2):
 ### Similarities:
 1. **Purpose**: Both the iterative and recursive solutions aim to merge two sorted linked lists into a single sorted linked list.
 2. **Functionality**: Both approaches involve comparing the values of the nodes at the heads of the two lists and adding the smaller node to the merged list.
-3. **Final Output**: Both methods yield a new linked list with nodes ordered according to their values, maintaining the sorted order.
+3. **Final Output**: Both methods splice the existing nodes into a single linked list ordered according to their values, maintaining the sorted order.
 
 ### Differences:
 1. **Approach**:

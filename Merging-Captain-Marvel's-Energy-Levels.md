@@ -19,6 +19,7 @@
 - Are there constraints on input?
     - Both input lists are already sorted.
 
+```
 HAPPY CASE
 Input: 
     energy_readings1 = [1, 3, 5]
@@ -45,6 +46,7 @@ Output:
     [1, 2, 3]
 Explanation:
     One input list is empty, so the result is the non-empty list.
+```
 
 ## 2: M-atch
 
