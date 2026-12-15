@@ -106,6 +106,8 @@ For Array/Strings, common solution patterns include:
 > **Implement** the code to solve the algorithm.
 
 ```python
+import heapq
+
 class KthLargest:
 
     def __init__(self, k: int, nums: List[int]):

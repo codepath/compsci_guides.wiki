@@ -52,13 +52,13 @@ Output: [[0,0], [1,1]]
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** According to the distance of the point from the origin, use a priority queue to store the coordinates of the point in a priority queue of pairs. To assign the maximum priority to the least distant point from the origin, we use the Comparator class in Priority Queue. Next, we can print the first K elements of the priority queue.
+**General Idea:** Keep a max-heap, ordered by squared distance from the origin, that never holds more than K points. The farthest of the kept points sits at the top, so whenever a closer point arrives it can replace that top in O(log K) time. After every point has been processed, the heap holds the K closest points.
 
 ```markdown
-1. Place the points into a PriorityQueue 
-2. Whenever the size reach K + 1, poll the farthest point out
-3. Then for each point, we add it to the heap.
-4. If the heap top is far from the origin compared to the incoming point then add the incoming point in the heap and remove the earlier top.
+1. Create an empty max-heap keyed by squared distance from the origin (in Python, push the negated distance onto a min-heap)
+2. For each point, add it to the heap
+3. Whenever the size reaches K + 1, poll the farthest point (the heap top) out
+4. Return the points left in the heap
 ```
 
 ⚠️ **Common Mistakes**

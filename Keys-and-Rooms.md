@@ -4,7 +4,7 @@
 * 💡 **Problem Difficulty:** Medium
 * ⏰ **Time to complete**: __ mins
 * 🛠️ **Topics**: Graphs
-* 🗒️ **Similar Questions**: [ Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree)
+* 🗒️ **Similar Questions**: [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree)
 
 > **Understand** what the interviewer is asking for by using test cases and questions about the problem.
 > 
@@ -34,9 +34,9 @@
 ## 2: M-atch
 
 > **Match** what this problem looks like to known categories of problems, e.g. Linked List or Dynamic Programming, and strategies or patterns in those categories.
-    
-    To apply a graph algorithm for this problem, here are things we want to consider are:
-    
+
+To apply a graph algorithm for this problem, here are things we want to consider:
+
 - BFS/DFS: Think about a BFS queue or a DFS stack approach, or even a DFS recursion approach here. The DFS can be implemented in Recursion or the classic iterative approach with the help of a stack. We would need a hash set e.g. unordered_set to remember the rooms that we have been to. Then, as long as we are in the room, we can depth first search the rooms whose keys are in the room. Once the search is finished, we can count the number of the keys in the set, and compare to the number of the rooms.
 - Adjacency List: We can use an adjacency list to store the graph, especially when the graph is sparse.
 - Adjacency Matrix: We can use an adjacency matrix to store the graph, but a sparse graph will cause an unneeded worst-case runtime.
@@ -49,13 +49,13 @@
     
 **General Idea:** Model the rooms and keys as a directed graph and perform DFS from room 0 using a stack and a `visited`/`seen` array. Push room 0, then repeatedly pop a room and push every key it contains that has not been seen. After the traversal, the answer is `True` iff every room was marked seen.
     
-1. create a hashmap to hold graph that it will be a map of Integer: [], because we will insert room: [list of keys]
-2. build the map from the given list of lists
-3. create a boolean array to say whether a room is visited
-4. iterate over each room, perform DFS.
-5. for each room, push it onto stack
-6. while we still have rooms on stack (current room or rooms we could go to using the keys that we will find.
-7. finally, we iterate over all the rooms and see if we have any unvisited rooms
+1. use `rooms` itself as the adjacency list: `rooms[i]` is the list of keys (neighbors) found in room `i`
+2. create a boolean array to say whether a room is seen, and mark room 0 as seen
+3. push room 0 onto a stack
+4. while we still have rooms on the stack (rooms we can enter using the keys we have found):
+    - pop a room
+    - for each key in that room, if the key's room has not been seen, mark it seen and push it onto the stack
+5. finally, we iterate over all the rooms and see if we have any unvisited rooms
 
     
 ⚠️ **Common Mistakes**

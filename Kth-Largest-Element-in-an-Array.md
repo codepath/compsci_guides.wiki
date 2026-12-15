@@ -4,7 +4,7 @@
 * 💡 **Difficulty:** Medium
 * ⏰ **Time to complete**: 15 mins
 * 🛠️ **Topics**: Array, Heap 
-* 🗒️ **Similar Questions**: [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/), [Find K Pairs with Smallest Sums](https://leetcode.com/problems/find-k-pairs-with-smallest-sums/),[Last Stone Weight](https://leetcode.com/problems/last-stone-weight/)
+* 🗒️ **Similar Questions**: [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/), [Find K Pairs with Smallest Sums](https://leetcode.com/problems/find-k-pairs-with-smallest-sums/), [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/)
     
 ## 1: U-nderstand
  
@@ -18,7 +18,7 @@
 - Will k be smaller or equal to nums?
     - Yes, k is always smaller or equal to nums
 - What is the space and time complexity?
-    - We want O(n) time and O(n) space. 
+    - We want to beat the O(n log n) cost of fully sorting the array when k is small. A heap does this, and the E-valuate section gives the exact bounds for each solution below. 
 
 ```markdown
 HAPPY CASE
@@ -56,11 +56,11 @@ For Array problems, we want to consider the following approaches:
 
 > **Plan** the solution with appropriate visualizations and pseudocode.
 
-**General Idea:** We will heapify the nums, so that we can identify the largest stones at all times. We will remove k items to get the kth largest item at the top of the heap
+**General Idea:** We will heapify the nums, so that we can identify the largest numbers at all times. We will remove k - 1 items to get the kth largest item at the top of the heap
 
 ```markdown
 1. Heapify the num array, create new array with negative values for each num, because python only supports minimum heaps.
-2. Remove k items from heap
+2. Remove k - 1 items from heap
 3. Return the top of the heap. 
 ```
 
@@ -73,6 +73,8 @@ For Array problems, we want to consider the following approaches:
 > **Implement** the code to solve the algorithm.
 
 ```python
+import heapq
+
 class Solution:
     def findKthLargest(self, nums: List[int], k: int) -> int:
         # Heapify the num array, create new array with negative values for each num, because python only supports minimum heaps.
