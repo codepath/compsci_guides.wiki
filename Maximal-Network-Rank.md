@@ -147,5 +147,5 @@ class Solution {
 Assume `V` represents the number of vertices.
 Assume `E` represents the number of edges
 
-* **Time Complexity**: O(E + V^2) The worst case runtime is O(V^2). This will happen when all nodes have the same amount of edges.
+* **Time Complexity**: O(E + V^2). Building the neighbor sets takes O(E), and the nested loop always examines all V(V-1)/2 pairs of cities, so the pair scan costs O(V^2) on every input, whatever the degrees are.
 * **Space Complexity**: O(V + E) accounting for the use of a hash table with one neighbor set per city (V sets), holding two entries per edge overall

@@ -19,6 +19,7 @@
 - Are there constraints on input?
     - The input may include empty matrices or rectangular matrices (not necessarily square).
 
+```
 HAPPY CASE
 Input: 
     matrix = [
@@ -49,6 +50,7 @@ Output:
     [ [1] ]
 Explanation:
     A 1x1 matrix remains the same when transposed.
+```
 
 ## 2: M-atch
 
