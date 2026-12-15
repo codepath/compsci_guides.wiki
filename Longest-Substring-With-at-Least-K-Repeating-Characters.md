@@ -114,7 +114,7 @@ def longest_substring(s, k):
 
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
 
-Assume `N` represents the length of the string `s`.
+Assume `N` represents the length of the string `s` and `D` represents the number of distinct characters in `s`.
 
-* **Time Complexity**: `O(N * log N)` in the worst case, as the string is recursively divided.
-* **Space Complexity**: `O(N)` due to the recursive call stack and frequency map storage.
+* **Time Complexity**: `O(N * D)`. Each call counts and splits its own string in time linear in that string's length, and the pieces it recurses on are disjoint, so all the calls at one recursion depth do `O(N)` work together. Each split removes every occurrence of one character from the pieces passed down, so the recursion is at most `D + 1` levels deep. When the input is limited to lowercase English letters (`D <= 26`), this is `O(N)`. When every character is distinct, for example `s = "abcdef"` with `k = 2`, each level strips off only the first character, so the total work is about `N^2 / 2` and the bound is not `O(N log N)`.
+* **Space Complexity**: `O(N * D)` in the worst case. The recursion is at most `D + 1` levels deep, and every frame on the stack keeps the list returned by `s.split(char)`, whose pieces add up to almost the length of that frame's string, plus a frequency map of up to `D` entries. On a string of all-distinct characters, the split pieces still alive on the stack have lengths `N - 1, N - 2, ...`, so the retained memory grows quadratically.

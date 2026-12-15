@@ -125,7 +125,7 @@ def find_lca(root, p, q):
 
 ### Time Complexity:
 - **O(N)**, where N is the number of nodes in the tree.
-- This is because we must visit each node exactly once to determine the LCA.
+- This is because each node is visited at most once. The search stops descending once it reaches p or q, but in the worst case it still reaches all N nodes.
 
 ### Space Complexity:
 - **O(N)**, where N is the number of nodes in the tree.

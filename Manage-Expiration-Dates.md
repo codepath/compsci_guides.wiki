@@ -24,12 +24,13 @@
 ```markdown
 1) Initialize an empty stack `expiration_stack`.
 2) Push all expiration dates onto the stack.
-3) Pop the first date from the stack and store it as `previous_date`.
-4) While the stack is not empty:
+3) If the stack is empty, return `True`, since no items can be out of order.
+4) Pop the first date from the stack and store it as `previous_date`.
+5) While the stack is not empty:
    a) Pop the next date from the stack and store it as `current_date`.
    b) If `current_date` is greater than `previous_date`, return `False`.
    c) Update `previous_date` to `current_date`.
-5) If all dates are in the correct order, return `True`.
+6) If all dates are in the correct order, return `True`.
 ```
 
 **⚠️ Common Mistakes**
@@ -48,6 +49,10 @@ def check_expiration_order(expiration_dates):
     # Push all expiry dates onto the stack
     for item, date in expiration_dates:
         expiration_stack.append(date)
+
+    # An empty stack has no items out of order (popping it would raise IndexError)
+    if not expiration_stack:
+        return True
 
     # Initialize previous date with the first element popped from the stack
     previous_date = expiration_stack.pop()

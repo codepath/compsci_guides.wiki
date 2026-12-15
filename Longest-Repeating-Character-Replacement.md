@@ -57,7 +57,7 @@ For this string problem, we can think about the following techniques:
 **General Idea:** The initial step is to extend the window to its limit, that is, the longest we can get to with maximum number of modifications. Until then the variable start will remain at 0. Use sliding window to update start accordingly. 
 
 ```markdown
-1. Initialize start = 0 and end = -1. They represent the indexes of the window's left most and the most characters respectively.
+1. Initialize start = 0 and end = -1. They represent the indexes of the window's leftmost and rightmost characters respectively.
 2. Initialize a hash map frequencyMap to contain characters and their frequencies.
 3. Initially the size of the window is 0. Expand the window by moving end pointer forward. We do so until the window becomes invalid.
 4. Every time end moves forward, we update the frequency map of the newly added element. We update maxFrequency if its frequency is the maximum we have seen so far.
@@ -149,4 +149,4 @@ class Solution {
 > **Evaluate** the performance of your algorithm and state any strong/weak or future potential work.
     
 * **Time Complexity**: O(n), where n is the number of characters in the string
-* **Space Complexity**: 0(m), where m is represents if there are m unique characters, then the memory required is proportional to m. 
+* **Space Complexity**: O(m), where m is the number of unique characters in the string; the memory required is proportional to m. 

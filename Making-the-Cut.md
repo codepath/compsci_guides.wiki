@@ -49,10 +49,9 @@ For Linked List problems, we want to consider the following approaches:
 ~~~
 1) Initialize an empty list `result` to store the values.
 2) Initialize a pointer `current` to the head of the linked list and a counter `count` to 0.
-3) Traverse the linked list:
+3) Traverse the linked list while `current` is not `None` and `count` is less than `n`:
     a) Append the value of the current node to the `result` list.
     b) Move the pointer to the next node and increment the counter.
-    c) Stop if the counter reaches `n`.
 4) Return the `result` list.
 ~~~
 
