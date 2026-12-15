@@ -38,7 +38,7 @@ Edge Cases: What happens at the edges of the domain of our input (i.e. what abou
 
 
 > Since we’re being passed in the year as a parameter, we can immediately use the variable year.
-> We need to check the three conditions that make a leap year. If it divisible by 4, then we should check if it is divisible by 100. If it is, then it’s not a leap year. If it is divisible by 400, then it is.
+> We need to check the three conditions that make a leap year. If it is divisible by 4, then we should check if it is divisible by 100. If it is, then it’s not a leap year. If it is divisible by 400, then it is.
 >To determine if a number is divisible by another number, we can use the modulus operator. If it is divisible, then the modulus will equal 0.
 >If the year is not divisible by 4 to begin with, then we don’t need to check any other condition and can print out that it is not a leap year
 >In our print statement, we would use the year variable again to print any dynamic year that was passed into the function
