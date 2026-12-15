@@ -96,5 +96,5 @@ def leaf_similar(root1, root2):
 
 Assume `N` and `M` represent the number of nodes in `root1` and `root2` respectively.
 
-* **Time Complexity**: `O(N + M)` because we need to traverse all nodes in both trees.
+* **Time Complexity**: `O(N^2 + M^2)` in the worst case. The traversal visits every node once (`O(N + M)`), but each `get_leaves(node.left) + get_leaves(node.right)` builds a new list holding every leaf below `node`, and concatenating two lists costs the sum of their lengths. Each leaf is therefore copied once per ancestor, so the copying adds up to the sum of the leaf depths. On a caterpillar-shaped tree (a path whose nodes each also have one leaf child), about N/2 leaves sit at depths 1 through N/2, which is about N^2/8 copies. On a balanced tree the total is `O(N log N + M log M)`. Appending leaves to one shared list instead of concatenating would bring the time down to `O(N + M)`.
 * **Space Complexity**: `O(N + M)` because we need to store the leaf nodes of both trees in lists.

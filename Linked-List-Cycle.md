@@ -81,7 +81,7 @@ For Linked List problems, we want to consider the following approaches:
 
 **⚠️ Common Mistakes**
 
-* The first approach takes N space, if there are N nodes, which may not be allowed depending on interviewer. 
+* The first (counter) approach uses only one counter variable, but it works only because the problem caps the list at 10000 nodes. Without a known maximum length, a counter cannot tell a long list from a cycle, so the two-pointer approach is the general solution.
 
 ## 4: I-mplement
 
