@@ -19,6 +19,7 @@
 - Are there constraints on input?
     - Intervals are represented as a list of two integers `[start, end]` where `start <= end`.
 
+```
 HAPPY CASE
 Input: 
     intervals = [ [1, 3], [2, 4], [5, 7], [6, 8] ]
@@ -43,6 +44,7 @@ Output:
     [ [1, 3] ]
 Explanation:
     The intervals [1, 2] and [2, 3] are contiguous and merged into [1, 3].
+```
 
 ## 2: M-atch
 

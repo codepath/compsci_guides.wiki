@@ -81,7 +81,7 @@ For Linked Lists problems, we want to consider the following approaches:
 
 
 ```markdown
-1) Iterate over the LLs (while head1 or head2) where head1 and head2 are pointers to the heads of the input LLs
+1) Iterate over the LLs (while head1 and head2) where head1 and head2 are pointers to the heads of the input LLs
     a) If head1.val <= head2.val, create and append a node with a value of head1.val to the return list.
        Move head1 forward one node.
     b) Otherwise, create and append a node with value of head2.val to the return list
@@ -99,7 +99,7 @@ For Linked Lists problems, we want to consider the following approaches:
    This will be our dummy node, the node to the left of the head of our return list. 
    Store a reference to this node so that we can return the list at the end.
 2) Create a pointer, tail, that always points to the end of our LL. Initialize it to point to the dummy node.
-3) Iterate over the LLs (while head1 or head2) where head1 and head2 are pointers to the heads of the input LLs
+3) Iterate over the LLs (while head1 and head2) where head1 and head2 are pointers to the heads of the input LLs
     a) If head1.val <= head2.val, append head1 to the list by pointing tail's next pointer to head1.
        Move head1 forward one node.
     b) Otherwise, append head2 to the list by pointing tail's next pointer to head2.
@@ -122,10 +122,10 @@ class Solution:
         # Instantiate a new node with a value of 0 + Create a pointer, tail, that always points to the end of our LL. Initialize it to point to the dummy node.
         dummyNode = tail = ListNode()
         
-        # Iterate over the LLs (while head1 or head2) where head1 and head2 are pointers to the heads of the input LLs
+        # Iterate over the LLs (while head1 and head2) where head1 and head2 are pointers to the heads of the input LLs
         while list1 and list2:
             # If head1.val <= head2.val, append head1 to the list by pointing tail's next pointer to head1.
-            if list1.val < list2.val:
+            if list1.val <= list2.val:
                 tail.next = list1
                 list1 = list1.next
             else:

@@ -73,7 +73,7 @@ def merge_two_lists(head_a, head_b):
             current_b = current_b.next
         tail = tail.next
 
-    # At least one of l1 and l2 can still have nodes 
+    # At least one of current_a and current_b can still have nodes 
     # at this point, so connect the remainder
     if current_a:
         tail.next = current_a
